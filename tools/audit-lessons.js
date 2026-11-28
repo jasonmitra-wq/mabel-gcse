@@ -129,6 +129,14 @@ function auditLesson(file, subject, teachOn = false) {
     const bad = (k.keyTerms || []).filter(t => !t || typeof t !== 'object' || !t.term || !t.def);
     if (bad.length) add('ERROR', 'keyTerms not {term, def}', `keyPoints[${i}].keyTerms`, `${bad.length} entr${bad.length === 1 ? 'y' : 'ies'}`);
     if (!String(k.content || '').trim()) add('ERROR', 'empty content', `keyPoints[${i}].content`, '');
+    // higherOnly (brief 2026-11-28 tier labels): Higher-tier content recorded, never shown. true, or exact strings
+    // each found in this key point's content or writeBullets.
+    if (k.higherOnly !== undefined) {
+      const ho = k.higherOnly, hay = [String(k.content || ''), ...(k.writeBullets || []).map(String)];
+      if (ho !== true && !(Array.isArray(ho) && ho.length && ho.every(s => typeof s === 'string' && s.trim())))
+        add('ERROR', 'higherOnly not true or [strings]', `keyPoints[${i}].higherOnly`, JSON.stringify(ho).slice(0, 60));
+      else if (Array.isArray(ho)) ho.forEach((s, j) => { if (!hay.some(h => h.includes(s))) add('ERROR', 'higherOnly text not in its key point', `keyPoints[${i}].higherOnly[${j}]`, s.slice(0, 60)); });
+    }
     if (k.diagram && !fs.existsSync(path.join(ROOT, 'diagrams', subject, `${k.diagram}.svg`))) {
       add('ERROR', 'diagram file missing', `keyPoints[${i}].diagram`, `diagrams/${subject}/${k.diagram}.svg`);
     }

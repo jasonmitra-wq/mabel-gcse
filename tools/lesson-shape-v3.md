@@ -118,6 +118,8 @@ Key point level:
   appear in the last step's text.
 - `checkpoints["<i>"]`: one quick "try it" question per key point, testing
   that key point.
+- `keyPoints[i].higherOnly`: Higher-tier content, recorded for a future Foundation version; never shown. Either
+  `true` (the whole key point) or an array of exact strings, each a substring of that key point's `content` or `writeBullets`.
 
 ## Slides
 

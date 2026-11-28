@@ -327,6 +327,30 @@ STOP and ask Jason only for the same things as PHASE B: a blocked
 download; a fact dispute after one fix round; deleting a file; a
 change to shared teach-mode code beyond adding lessons to
 SCRIPTED_LESSONS.
+Amendments from P5 (installed 2026-11-28, brief
+docs/briefs/2026-11-28-p6-continue.md; apply to P6, P7 and P8):
+1. C0 checks existing checkpoints too, not only adds missing ones.
+   For every checkpoint in the topic, check it tests the key point it
+   follows, using only what that key point teaches. Rewrite any that
+   don't, with the same rules as new ones (keep the key; correct: 0 or
+   the existing index). Recount the missing ones and report.
+2. Triage gate after the spec-check (C0/B2 run), before B3 scripting.
+   Fix factual_error and checkpoint_mismatch as now. Then STOP and
+   report every missing_spec_content and above_gcse item per lesson:
+   field, the spec text quoted, and the reason given. The planning
+   chat triages them, and the lesson files are fixed before any script
+   is written.
+3. Lesson file and script move together. Any change that adds, removes
+   or reorders a key point in a lesson file changes its script in the
+   same commit. check-script's count check must pass on every scripted
+   lesson before each commit. Any content the triage cuts from a lesson
+   file is also cut from its script in the same commit.
+4. House rules apply from the start: no tier labels in anything she
+   sees (tools/lesson-shape-v3.md); Higher-only content goes in
+   higherOnly. No figure without a source quoted in the fix log; an
+   unsourced figure is logged "unsourced, not written". Report counts
+   as items, not fields, and spend as both the recorded figure and the
+   "up to" figure.
 
 Phase B — Physics (superseded 2026-11-15 by PHASE B above)
 B1 The lessons live with the AI tutor first: the rest of P2, then P1,

@@ -273,3 +273,9 @@ One line per real call: date | lesson | status | findings | tokens in/out | cost
 - 2026-11-28 | p5-gravity | OK | missing_spec_content 3, above_gcse 3, factual_errors 1, wrong_terms 1, checkpoint_mismatch 0, not_checked 3 | 5301/4266 | $0.1065
 - 2026-11-28 | p5-elasticity | OK | missing_spec_content 0, above_gcse 0, factual_errors 0, wrong_terms 0, checkpoint_mismatch 0, not_checked 3 | 6286/1762 | $0.0604
 - 2026-11-28 | p5-moments | OK | missing_spec_content 0, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 0 | 4764/1322 | $0.0455
+- 2026-11-28 | p6-wave-properties | OK | missing_spec_content 11, above_gcse 2, factual_errors 4, wrong_terms 4, checkpoint_mismatch 0, not_checked 3 | 7794/4986 | $0.1309
+- 2026-11-28 | p6-em-spectrum | OK | missing_spec_content 18, above_gcse 5, factual_errors 7, wrong_terms 3, checkpoint_mismatch 0, not_checked 3 | 8416/6863 | $0.1709
+- 2026-11-28 | p6-light | FAILED | fetch failed | – | –
+- 2026-11-29 | p6-sound | OK | missing_spec_content 8, above_gcse 5, factual_errors 3, wrong_terms 2, checkpoint_mismatch 0, not_checked 2 | 8775/4370 | $0.1225
+- 2026-11-29 | p6-black-body | OK | missing_spec_content 1, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 1 | 4648/1680 | $0.0522
+- 2026-11-29 | p6-light | OK | missing_spec_content 17, above_gcse 4, factual_errors 3, wrong_terms 5, checkpoint_mismatch 0, not_checked 3 | 7980/6514 | $0.1622

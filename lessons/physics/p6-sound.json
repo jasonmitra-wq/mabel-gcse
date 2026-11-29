@@ -62,11 +62,11 @@
       "keyTerms": [
         {
           "term": "speed of sound",
-          "def": "The rate at which sound travels through a medium; ~340 m/s in air at room temperature; faster in denser media"
+          "def": "The rate at which sound travels through a medium; ~340 m/s in air at room temperature; fastest in solids, slowest in gases"
         }
       ],
       "memTip": "Solid > Liquid > Gas for sound speed. Particles closer together = faster passing on of vibrations.",
-      "tutor_note": "Light slows down in denser media, but sound speeds up. These are easy to mix up. Remember the opposite relationship, and why: particle spacing and the forces between particles."
+      "tutor_note": "Light travels more slowly in glass than in air, but sound travels faster in solids than in gases. These are easy to mix up. For sound, the reason is the forces between particles."
     },
     {
       "heading": "Frequency, amplitude, pitch, and loudness",
@@ -134,6 +134,7 @@
     },
     {
       "heading": "Seismic waves and the Earth's core",
+      "higherOnly": true,
       "content": "Waves travel through solids and liquids at different speeds. Some are absorbed or reflected at boundaries. Scientists use these differences to explore structures they cannot see directly.\n\n<strong>Seismic waves</strong> are produced by earthquakes. There are two types.\n- <strong>P-waves</strong> are longitudinal seismic waves. They travel at different speeds through solids and liquids.\n- <strong>S-waves</strong> are transverse seismic waves. They <strong>cannot travel through a liquid</strong>.\n\nDetectors around the world record the waves from an earthquake. S-waves are not detected on the far side of the Earth. So part of the Earth's core must be liquid. P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core.\n\nSo P-waves and S-waves give evidence for the structure and size of the Earth's core. The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly.\n\n<strong>Echo sounding</strong> uses high frequency sound waves. It detects objects in deep water and measures water depth.",
       "examFlag": true,
       "cardFlag": true,
@@ -160,7 +161,7 @@
           "def": "Transverse seismic waves that cannot travel through a liquid"
         }
       ],
-      "memTip": "P-waves Push through anything. S-waves are Stopped by liquid.",
+      "memTip": "P-waves Push through solids and liquids. S-waves are Stopped by liquid.",
       "tutor_note": "Ask why missing S-waves tell us about the core. The key link is that S-waves cannot travel through a liquid."
     }
   ],
@@ -179,16 +180,28 @@
       "wrongFeedback": "Sound is a mechanical wave, so it needs a medium (particles) to travel. Electromagnetic waves, like light, can travel through a vacuum. Sound cannot, because there are no particles to vibrate."
     },
     "1": {
-      "question": "A sound wave's frequency is increased, but its amplitude stays the same. How does this change the sound you hear?",
+      "question": "Sound travels through steel, water and air. Which order is fastest to slowest?",
       "options": [
-        "The pitch increases but the loudness stays the same",
-        "The pitch and loudness both increase",
-        "The loudness increases but the pitch stays the same",
-        "The sound becomes quieter and higher"
+        "Steel, water, air",
+        "Air, water, steel",
+        "Water, steel, air",
+        "Water, air, steel"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Frequency controls pitch: a higher frequency = a higher pitch. Amplitude controls loudness. The amplitude is unchanged, so the loudness stays the same.",
-      "wrongFeedback": "Remember: frequency → pitch, and amplitude → loudness. Changing the frequency only changes the pitch. The amplitude is unchanged, so the loudness stays the same."
+      "correctFeedback": "Correct! Sound is fastest in solids, slower in liquids and slowest in gases.",
+      "wrongFeedback": "Sound travels fastest in solids, where particles are closest together. It is slower in liquids and slowest in gases."
+    },
+    "2": {
+      "question": "A sound's frequency goes up, but its amplitude stays the same. How does the sound change?",
+      "options": [
+        "Higher pitch, same loudness",
+        "Higher pitch, louder sound",
+        "Same pitch, louder sound",
+        "Lower pitch, same loudness"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct! A higher frequency gives a higher pitch. Amplitude controls loudness, and it has not changed.",
+      "wrongFeedback": "Frequency decides pitch, and amplitude decides loudness. Only the frequency changed, so only the pitch changes. It gets higher."
     },
     "3": {
       "question": "A ship sends an ultrasound pulse downward. It gets the echo back 0.6 seconds later. The speed of sound in water is 1500 m/s. How deep is the water?",

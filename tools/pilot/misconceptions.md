@@ -222,3 +222,30 @@ No IOPSpark misconception page was found on stopping distances, springs (Hooke's
 law, elastic potential energy) or moments; the evidence there is the examiner
 reports (E124 to E128, E133 to E136: length used for extension, "slower" reaction
 times, braking factors listed not explained, "momentum" for "moment").
+
+## Phase C, P6 Waves (wave properties, EM spectrum, light, sound, black body radiation)
+
+Brief docs/briefs/2026-11-28-p6-continue.md, step B1. Sources opened on
+2026-11-28 in the browser pane (IOPSpark refuses automated fetches); the wording
+is ours. Outside the pilot, as for M15–M60. Examiner errors E141 to E165 are in
+data/exam/p6-outcomes.md (local).
+
+| Id | Misconception (our words) | Lesson | Source (opened) |
+|---|---|---|---|
+| M61 | A wave carries the water (or air) along with it; one particle in a water wave moves along a wavy path. | p6-wave-properties, p6-sound | IOPSpark, "Most students think of waves 'carrying' material from one place to another": https://spark.iop.org/most-students-think-waves-carrying-material-one-place-another |
+| M62 | Amplitude goes up with frequency and speed; a bigger wave travels faster. | p6-wave-properties | IOPSpark, "Many students think that the amplitude (like wavelength) is in some way proportional to frequency and speed": https://spark.iop.org/many-students-think-amplitude-wavelength-some-way-proportional-frequency-and-speed |
+| M63 | Sound is carried by single air molecules travelling from the source to the ear. | p6-sound | IOPSpark, "Some students who have heard sound is 'carried' through the air may think sound is carried by individual molecules": https://spark.iop.org/some-students-who-have-heard-sound-carried-through-air-may-think-sound-carried-individual-molecules |
+| M64 | Sound is slower in a solid because there is more "stuff" in the way. | p6-sound | IOPSpark, "Some students think sound needs an unobstructed path to travel at all": https://spark.iop.org/some-students-think-sound-needs-unobstructed-path-travel-all |
+| M65 | Amplitude and frequency swapped: a louder sound is a higher one. | p6-sound | IOPSpark, "Many students confuse the effects of changing the amplitude and frequency of a sound wave on the pitch and volume of the sound": https://spark.iop.org/many-students-confuse-effects-changing-amplitude-and-frequency-sound-wave-pitch-and-volume-sound |
+| M66 | White light is one colour of its own, not a mixture of colours. | p6-light | IOPSpark, "Students generally do not intuitively recognise white light is a mixture of colours of light": https://spark.iop.org/students-generally-do-not-intuitively-recognise-white-light-mixture-colours-light |
+| M67 | A coloured filter adds its colour to the light, rather than absorbing the other colours. | p6-light | IOPSpark, "White light and filters" (Wrong Track and Right Lines): https://spark.iop.org/white-light-and-filters |
+| M68 | A lens that is cut or partly covered makes only part of the image, or none. | p6-light | IOPSpark, "Some students believe a lens will not form an image if it is not whole": https://spark.iop.org/some-students-believe-lens-will-not-form-image-if-it-not-whole |
+| M69 | Refraction drawn wrongly when the boundary is vertical, after learning it on horizontal boundaries. | p6-light, p6-wave-properties | IOPSpark, "Some students struggle to draw ray diagrams showing refraction when the boundary is depicted as vertical…": https://spark.iop.org/some-students-struggle-draw-ray-diagrams-showing-refraction-when-boundary-depicted-vertical-if-they |
+| M70 | Radiation risk judged from the news, not the science: every "radiation" is dangerous; radiotherapy is dangerous in itself. | p6-em-spectrum | IOPSpark, "Students' views about the risk of radiation and radioactive materials are based more strongly on everyday information than scientific ideas": https://spark.iop.org/students-views-about-risk-radiation-and-radioactive-materials-are-based-more-strongly-everyday |
+
+## Not found (P6)
+
+No IOPSpark misconception page was opened on black body radiation, the order of
+the EM spectrum or seismic waves; the evidence there is the examiner reports
+(E150, E151, E163, E164: same speed in a vacuum, infrared above visible, black
+body confused with radioactivity, liquid and solid layers confused).

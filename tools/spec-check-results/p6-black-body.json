@@ -1,0 +1,45 @@
+{
+  "lesson": "p6-black-body",
+  "source_file": "lessons/physics/p6-black-body.json",
+  "lesson_md5": "ab7aa909cb3c847b009d38f3b8c73f63",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-29T09:27:16.306Z",
+  "specRefs_sent": [
+    "4.6.3.1",
+    "4.6.3.2"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 4648,
+    "output_tokens": 1680
+  },
+  "cost_usd": 0.052192,
+  "status": "OK",
+  "result": {
+    "lesson": "p6-black-body",
+    "missing_spec_content": [
+      {
+        "specRef": "4.6.3.2",
+        "spec_text": "(HT only) Students should be able to use information, or draw/ interpret diagrams to show how radiation affects the temperature of the Earth's surface and atmosphere.",
+        "why": "The lesson describes the Earth's radiation balance in words only (keyPoints[2].content). Every key point has \"diagram\": null, and no task asks the student to draw or interpret a diagram, or to use given information, to show how radiation affects the temperature of the Earth's surface and atmosphere."
+      }
+    ],
+    "above_gcse": [],
+    "factual_errors": [
+      {
+        "field": "keyPoints[2].content",
+        "text": "Everyday example: a hot drink in a room emits radiation faster than it absorbs it. So it cools down. When it reaches room temperature, the two rates are equal.",
+        "correction": "The statement about radiation rates is correct. However, it implies the drink cools only because of the radiation imbalance. A hot drink also loses a large share of its energy by conduction, convection and evaporation. The lesson should say the radiation imbalance is one reason it cools, not the only reason.",
+        "basis": "own knowledge"
+      }
+    ],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "The specification lists 'Key opportunities for skills development: WS 1.2'. The text of WS 1.2 was not provided, so I could not check whether the lesson supports it."
+    ]
+  }
+}

@@ -6,7 +6,7 @@
   "introTips": [
     "The normal is your reference line for all angle measurements. Draw it first, before adding any rays.",
     "Refraction is about a change of speed at a boundary. If light slows down, it bends toward the normal.",
-    "Total internal reflection needs light going from a denser medium to a less dense one. It also needs a large angle.",
+    "Total internal reflection needs light going from an optically denser medium to an optically less dense one. It also needs a large angle.",
     "A converging lens is thicker in the middle. It bends parallel rays inward to a focal point.",
     "Real images can be projected onto a screen, but virtual images cannot. This difference comes up in exam questions."
   ],
@@ -48,15 +48,15 @@
     },
     {
       "heading": "Refraction — light bending at a boundary",
-      "content": "<strong>Refraction</strong> is the change in direction of a wave as it crosses a boundary between two media. The media have different densities, and so different wave speeds.\n\nWhen light enters a <strong>denser medium</strong> (for example, glass or water), it <strong>slows down</strong>. It bends <strong>toward the normal</strong>, so the angle of refraction is smaller than the angle of incidence.\n\nWhen it enters a <strong>less dense medium</strong> (for example, from glass into air), it <strong>speeds up</strong>. It bends <strong>away from the normal</strong>.\n\nIf light hits the boundary <strong>along the normal</strong> (0° incidence), it does not change direction. Only its speed changes.\n\nFrequency does <strong>not</strong> change during refraction, but wavelength does. This is because v = fλ, and the speed changes.\n\nThis is Snell's law described in words. At GCSE you don't need to calculate the exact angle. But you need to draw and explain which way the light bends.",
+      "content": "<strong>Refraction</strong> is the change in direction of a wave as it crosses a boundary between two media. The wave travels at a different speed in each medium.\n\nA medium in which light travels more slowly is called <strong>optically denser</strong>. This is not the same as having more mass in each cubic metre.\n\nWhen light enters an <strong>optically denser medium</strong> (for example, glass or water), it <strong>slows down</strong>. It bends <strong>toward the normal</strong>, so the angle of refraction is smaller than the angle of incidence.\n\nWhen it enters an <strong>optically less dense medium</strong> (for example, from glass into air), it <strong>speeds up</strong>. It bends <strong>away from the normal</strong>.\n\nIf light hits the boundary <strong>along the normal</strong> (0° incidence), it does not change direction. Only its speed changes.\n\nFrequency does <strong>not</strong> change during refraction, but wavelength does. This is because v = fλ, and the speed changes.\n\nYou need to be able to draw and explain which way the light bends.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Refraction — a wave changes speed at a boundary. It changes direction too, unless it hits along the normal",
-        "Enters a denser medium (for example, air → glass) → slows down → bends toward the normal",
-        "Enters a less dense medium (for example, glass → air) → speeds up → bends away from the normal",
-        "Hits the boundary at 90° (along the normal) → no change in direction. Only the speed changes",
+        "Enters an optically denser medium (for example, air → glass) → slows down → bends toward the normal",
+        "Enters an optically less dense medium (for example, glass → air) → speeds up → bends away from the normal",
+        "Hits the boundary along the normal (0° incidence) → no change in direction. Only the speed changes",
         "Frequency unchanged; wavelength changes (v = fλ: speed changes, f stays the same)"
       ],
       "keyTerms": [
@@ -74,21 +74,21 @@
     },
     {
       "heading": "Total internal reflection",
-      "content": "<strong>Total internal reflection (TIR)</strong> can happen when light in a denser medium meets a less dense medium. If the angle is <strong>greater than the critical angle</strong>, the light does not refract out. Instead, all of it reflects back inside the denser medium.\n\nAt exactly the <strong>critical angle</strong>, the refracted ray travels along the boundary (90° from the normal).\n- Below the critical angle: most light refracts out, and some reflects.\n- Above the critical angle: all the light reflects inside. There is no refraction.\n\nTIR is the basis of <strong>optical fibres</strong>. Light pulses bounce along a glass fibre by TIR. This lets data travel long distances, losing very little energy. Optical fibres are used for broadband internet and medical endoscopes. TIR is also used in reflective road signs and bicycle reflectors.",
+      "content": "<strong>Total internal reflection (TIR)</strong> can happen when light in an optically denser medium meets an optically less dense medium. If the angle is <strong>greater than the critical angle</strong>, the light does not refract out. Instead, all of it reflects back inside the optically denser medium.\n\nAt exactly the <strong>critical angle</strong>, the refracted ray travels along the boundary (90° from the normal).\n- Below the critical angle: most light refracts out, and some reflects.\n- Above the critical angle: all the light reflects inside. There is no refraction.\n\nTIR is the basis of <strong>optical fibres</strong>. Light pulses bounce along a glass fibre by TIR. This lets data travel long distances, losing very little energy. Optical fibres are used for broadband internet and medical endoscopes. TIR is also used in reflective road signs and bicycle reflectors.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Total internal reflection — all light reflects inside a denser medium when the angle > the critical angle",
+        "Total internal reflection — all light reflects inside an optically denser medium when the angle > the critical angle",
         "Critical angle — the angle at which the refracted ray travels along the boundary (90° to the normal)",
         "Below the critical angle: refraction (mostly) happens. Above it: total internal reflection",
-        "TIR needs light to go from a denser to a less dense medium (for example, glass → air)",
+        "TIR needs light to go from an optically denser to an optically less dense medium (for example, glass → air)",
         "Optical fibre — uses TIR to carry light pulses along a glass or plastic fibre. Used in broadband and endoscopes"
       ],
       "keyTerms": [
         {
           "term": "total internal reflection (TIR)",
-          "def": "Complete reflection of light back into a denser medium when the angle of incidence exceeds the critical angle"
+          "def": "Complete reflection of light back into an optically denser medium when the angle of incidence exceeds the critical angle"
         },
         {
           "term": "critical angle",
@@ -99,8 +99,8 @@
           "def": "A thin glass or plastic fibre that uses total internal reflection to transmit light signals along its length"
         }
       ],
-      "memTip": "TIR = Total Internal Reflection. It needs two things: a denser-to-less-dense boundary AND an angle > the critical angle.",
-      "tutor_note": "It is easy to mix up which way TIR can happen. It only happens going from denser to less dense, such as glass to air. It never happens the other way round."
+      "memTip": "TIR = Total Internal Reflection. It needs two things: an optically denser-to-less-dense boundary AND an angle > the critical angle.",
+      "tutor_note": "It is easy to mix up which way TIR can happen. It only happens going from optically denser to optically less dense, such as glass to air. It never happens the other way round."
     },
     {
       "heading": "Lenses and ray diagrams",
@@ -156,16 +156,28 @@
       "wrongFeedback": "The law of reflection says angle of incidence = angle of reflection = 35°. Remember, both angles are measured from the normal, not from the surface."
     },
     "1": {
-      "question": "Light in glass hits the glass-air boundary at an angle greater than the critical angle. What happens?",
+      "question": "Light passes from air into glass at an angle. What happens to it?",
       "options": [
-        "Total internal reflection. All the light reflects back into the glass",
-        "All the light refracts out into the air",
-        "The light speeds up and continues straight",
-        "The light is absorbed by the glass"
+        "It slows down and bends toward the normal",
+        "It speeds up and bends away from the normal",
+        "It slows down and bends away from the normal",
+        "It speeds up and bends toward the normal"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! The light is going from a denser to a less dense medium. When the angle of incidence is more than the critical angle, total internal reflection happens. All the light bounces back inside the glass.",
-      "wrongFeedback": "Beyond the critical angle, total internal reflection happens. No light refracts out. It all reflects back inside the glass. This is the idea behind optical fibres."
+      "correctFeedback": "Correct! Light travels more slowly in glass than in air. Light that slows down bends toward the normal.",
+      "wrongFeedback": "Light slows down when it passes from air into glass. When it slows down, it bends toward the normal."
+    },
+    "2": {
+      "question": "Light in glass hits the glass-air boundary at more than the critical angle. What happens?",
+      "options": [
+        "All the light reflects back into the glass",
+        "All the light refracts out into the air",
+        "The light passes straight on into the air",
+        "Half the light reflects and half refracts"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct! This is total internal reflection. Above the critical angle, no light refracts out. It all reflects back inside the glass.",
+      "wrongFeedback": "Above the critical angle, total internal reflection happens. No light refracts out into the air. It all reflects back inside the glass."
     },
     "3": {
       "question": "A converging lens is used as a magnifying glass. The object is between the lens and the focal point. What kind of image does it make?",
@@ -182,15 +194,15 @@
   },
   "commonMistakes": [
     "Measuring angles of incidence and reflection from the surface instead of the normal. Always use the normal (the dashed line at right angles) as your reference.",
-    "Saying light bends away from the normal when it slows down. It bends toward the normal when it slows (entering a denser medium). It bends away when it speeds up.",
-    "Thinking total internal reflection can happen going from a less dense to a denser medium. It only happens going from denser to less dense (for example, glass to air).",
+    "Saying light bends away from the normal when it slows down. It bends toward the normal when it slows (entering an optically denser medium). It bends away when it speeds up.",
+    "Thinking total internal reflection can happen going from an optically less dense to an optically denser medium. It only happens going from optically denser to optically less dense (for example, glass to air).",
     "Mixing up real and virtual images. Real images can be projected onto a screen, because the rays really converge. Virtual images cannot. Their rays only appear to converge when traced backwards.",
     "Forgetting that frequency stays the same during refraction. The wavelength changes because the speed changes, but the frequency stays constant."
   ],
   "examTips": [
     "On ray diagrams, always draw the normal first as a dashed line, before adding rays. Without it, it is easy to mark angles wrongly.",
-    "For refraction questions, say whether the medium is denser or less dense. Say whether the speed goes up or down. Then say which way it bends: toward or away from the normal.",
-    "For TIR questions, always give two conditions. The boundary must go from denser to less dense, AND the angle must be more than the critical angle.",
+    "For refraction questions, say whether the medium is optically denser or optically less dense. Say whether the speed goes up or down. Then say which way it bends: toward or away from the normal.",
+    "For TIR questions, always give two conditions. Light must go from optically denser to optically less dense. The angle must also be more than the critical angle.",
     "When asked to describe an image in a lens question, give all three properties. Real or virtual? Magnified or diminished? Upright or inverted?",
     "Optical fibre questions often ask why TIR is useful. Say that light stays inside the fibre, with no energy lost through the sides. So data travels long distances efficiently."
   ],
@@ -198,10 +210,10 @@
     "Law of reflection: angle of incidence = angle of reflection (both measured from the normal)",
     "Normal — a line at right angles to the surface where the light hits. Drawn as a dashed line",
     "Refraction — a wave changes speed at a boundary. Its direction changes unless it hits along the normal",
-    "Denser medium → slower → bends toward the normal",
-    "Less dense medium → faster → bends away from the normal",
+    "Optically denser medium → slower → bends toward the normal",
+    "Optically less dense medium → faster → bends away from the normal",
     "Frequency is unchanged in refraction. Wavelength changes",
-    "Total internal reflection — angle > critical angle, at a denser-to-less-dense boundary",
+    "Total internal reflection — angle > critical angle, at an optically denser-to-less-dense boundary",
     "Critical angle — at exactly this angle, the refracted ray travels along the boundary",
     "Optical fibre — uses TIR to carry light data. Used in broadband and endoscopes",
     "Converging (convex) lens — parallel rays refract through the focal point",

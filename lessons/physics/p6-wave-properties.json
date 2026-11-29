@@ -4,7 +4,7 @@
   "topic": "P6",
   "examTip": "v = fλ is the key equation. Speed is in m/s, frequency in Hz and wavelength in metres. Always check units before substituting.",
   "introTips": [
-    "Waves transfer energy from place to place without transferring matter. The medium itself just oscillates.",
+    "Waves transfer energy from place to place without transferring matter. In a water or sound wave, the water or air just oscillates.",
     "Transverse and longitudinal waves both carry energy. But they do it in very different ways.",
     "The wave equation v = fλ connects three things you can measure. Learn to rearrange it both ways.",
     "Diffraction is why you can hear someone around a corner, even though you can't see them.",
@@ -23,7 +23,7 @@
         "Longitudinal wave — oscillation parallel to the direction of travel (for example, sound)",
         "Compression — a region where particles are pushed close together in a longitudinal wave",
         "Rarefaction — a region where particles are spread apart in a longitudinal wave",
-        "All waves transfer energy but not matter. The medium oscillates in place"
+        "All waves transfer energy but not matter. In water and sound waves, the water or air oscillates in place"
       ],
       "keyTerms": [
         {
@@ -77,7 +77,7 @@
           "def": "Time for one complete wave cycle; T = 1/f; measured in seconds"
         }
       ],
-      "memTip": "AWFP: Amplitude, Wavelength, Frequency, Period. These four properties are all linked by T = 1/f and v = fλ.",
+      "memTip": "AWFP: Amplitude, Wavelength, Frequency, Period. T = 1/f links period and frequency. v = fλ links frequency and wavelength to speed.",
       "tutor_note": "Amplitude and wavelength are often mixed up on wave diagrams. Practise labelling diagrams. Amplitude is measured vertically, and wavelength horizontally."
     },
     {
@@ -138,7 +138,7 @@
         }
       ],
       "memTip": "Refraction: waves slow → bend toward the normal, like a car wheel catching mud on one side. Diffraction is strongest when gap ≈ wavelength.",
-      "tutor_note": "People often say diffraction happens 'when the gap is smaller than the wavelength'. The correct phrase is 'similar to the wavelength'. Also describe what happens to the shape of the wavefronts."
+      "tutor_note": "People often think a wide gap spreads waves as much as a narrow one. Diffraction is most noticeable when the gap is about the same size as the wavelength. Also describe what happens to the shape of the wavefronts."
     }
   ],
   "tables": [],
@@ -156,6 +156,18 @@
       "wrongFeedback": "Longitudinal means 'along the line'. Particles vibrate parallel to the direction of travel. In transverse waves, like light and water waves, the oscillation is perpendicular to the travel."
     },
     "1": {
+      "question": "A wave has a frequency of 4 Hz. What is its period?",
+      "options": [
+        "0.25 s",
+        "4 s",
+        "0.4 s",
+        "25 s"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct! Period and frequency are reciprocals. T = 1/f = 1 ÷ 4 = 0.25 s.",
+      "wrongFeedback": "Use T = 1/f. The period is 1 ÷ 4 = 0.25 s. A higher frequency always means a shorter period."
+    },
+    "2": {
       "question": "A wave has a frequency of 500 Hz and travels at 340 m/s. What is its wavelength?",
       "options": [
         "0.68 m",
@@ -164,8 +176,8 @@
         "0.34 m"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! λ = v ÷ f = 340 ÷ 500 = 0.68 m. When you want the wavelength, always rearrange v = fλ to λ = v/f.",
-      "wrongFeedback": "Use λ = v ÷ f = 340 ÷ 500 = 0.68 m. Make sure you divide speed by frequency. Don't multiply."
+      "correctFeedback": "Correct! λ = v ÷ f = 340 ÷ 500 = 0.68 m. To find the wavelength, rearrange v = fλ to λ = v/f.",
+      "wrongFeedback": "Use λ = v ÷ f = 340 ÷ 500 = 0.68 m. Divide the speed by the frequency. Don't multiply them."
     },
     "3": {
       "question": "A wave passes through a gap. When does it diffract (spread out) most?",
@@ -182,7 +194,7 @@
   },
   "commonMistakes": [
     "Mixing up amplitude and wavelength on a wave diagram. Amplitude is the vertical distance from rest to crest. Wavelength is the horizontal distance from crest to crest.",
-    "Saying diffraction only happens when the gap is smaller than the wavelength. It is strongest when gap ≈ wavelength. It still happens at other sizes, but much less.",
+    "Thinking a wide gap spreads waves as much as a narrow one. Diffraction is most noticeable when the gap is about the same size as the wavelength. A gap much wider than the wavelength gives very little spreading.",
     "Forgetting to check units before using v = fλ. Frequency must be in Hz and wavelength in metres to get speed in m/s.",
     "Saying that refraction changes a wave's frequency. Refraction changes the speed and wavelength, but the frequency stays constant.",
     "Describing sound as a transverse wave. Sound is longitudinal. Its particles oscillate parallel to the direction of travel."

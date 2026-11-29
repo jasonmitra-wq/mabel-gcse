@@ -655,3 +655,10 @@ Seven lessons were run ($0.6743). p5-fluid-pressure was not run, because one mor
 - **DONE 2026-11-28 (scripts catch-up commit): field lines and orbital period removed from p5-gravity.script.json (steps 2.3, 2.4, 3.10, 3.11 removed; 3.9 and quiz 3.17 changed); the Higher items are in the scripts (tangent at forces-motion 2.15, counting squares added at 3.10c and 3.10d, resolving at newtons-laws 4.12 with question 4.12b); the required practical is newtons-laws script key point 5.** Was: Scripts (a separate prompt): p5-gravity.script.json still teaches field lines (2.4, quiz 3.17) and the orbital period (3.10, 3.11), which the triage cut from the lesson file (A0, A1, A2). The Higher items the B4 reviews disputed (tangents, resolving forces) and the required practical are in no script.
 
 - Done 2026-11-28 (scripts catch-up): live fault, p5-newtons-laws could never be marked finished as an AI lesson (lesson 5 key points, script 4), caused by 1b1d77d. Fixed in the script; tools/check-script.js now checks the key-point count on every scripted lesson (all 32 pass).
+
+## P6 triage gate (2026-11-29, brief docs/briefs/2026-11-28-p6-continue.md)
+
+- Open, for the planning chat (runbook Phase C amendment 2): P6 spec-check items untriaged, 55 missing_spec_content and 16 above_gcse (wave-properties 11 + 2, em-spectrum 18 + 5, light 17 + 4, sound 8 + 5, black-body 1 + 0), with 14 wrong_terms and six other open items: tools/spec-check-results/P6-TRIAGE-INPUT.md. No P6 script is written until the lesson files carry the triage.
+- Open, pre-existing lesson text found by the lesson-auditor (tools/audit-runs/25b92ce-1.md findings 2, 5, 6, 7, 9): speed of sound 340 versus the spec's 330 m/s; weak options in five older checkpoints; "focal point" for "principal focus"; the "figure must be in the key point" rule versus given calculation inputs in checkpoints (4 Hz, 500 Hz). Listed in P6-TRIAGE-INPUT.md.
+- Note: IOPSpark refuses WebFetch (HTTP 403); the P6 misconception pages were opened in the browser pane, as for P5.
+- Note: the first p6-light spec-check call failed on a network drop and reported no cost (at most its 0.3436 estimate); the re-run cost 0.1622.

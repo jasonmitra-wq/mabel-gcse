@@ -6,7 +6,7 @@
   "introTips": [
     "All electromagnetic waves are transverse. They all travel at the same speed in a vacuum: 3×10⁸ m/s (300,000,000 m/s).",
     "The only difference between types of EM wave is their frequency, and so their wavelength.",
-    "Higher frequency EM waves carry more energy. That is why gamma rays are dangerous and radio waves are not.",
+    "X-rays and gamma rays are ionising: they can cause gene mutation and cancer. UV can age skin early and cause skin cancer.",
     "A common exam question asks for the use AND the hazard of each wave type.",
     "The visible spectrum is a tiny sliver of the full EM spectrum. Most EM waves are invisible."
   ],
@@ -14,83 +14,119 @@
   "keyPoints": [
     {
       "heading": "What all EM waves have in common",
-      "content": "All electromagnetic waves are <strong>transverse waves</strong>. They can travel through a <strong>vacuum</strong> (empty space) at a speed of <strong>3 × 10⁸ m/s</strong>. That is about 300,000,000 m/s, the speed of light. They carry energy and do not need a medium to travel through.\n\nThe equation <strong>v = fλ</strong> applies to all EM waves, with v = 3 × 10⁸ m/s. EM waves can be reflected, refracted, diffracted and absorbed.\n\nThe <strong>only difference</strong> between types of EM radiation is their <strong>frequency</strong>, and so their wavelength. The speed is constant. So a higher frequency means a shorter wavelength, and the other way round. Higher frequency EM waves carry more energy per photon.",
+      "content": "Electromagnetic (EM) waves are <strong>transverse waves</strong>. They transfer energy from the <strong>source</strong> of the waves to an <strong>absorber</strong>. For example, the Sun is a source. Its infrared and light travel to Earth, and your skin absorbs them and warms up. An electric heater is a source too: it transfers energy to the things in the room.\n\nEM waves form a <strong>continuous spectrum</strong>: one range with no gaps, grouped by wavelength and frequency. All types travel at the same velocity through a <strong>vacuum</strong> (empty space) or air. That velocity is about <strong>3 × 10⁸ m/s</strong> (300,000,000 m/s), the speed of light. EM waves do not need a medium.\n\nThe equation <strong>v = fλ</strong> applies to all EM waves, with v = 3 × 10⁸ m/s. EM waves can be reflected, refracted and absorbed.\n\nThe <strong>only difference</strong> between types of EM wave is their <strong>frequency</strong>, and so their wavelength. They all travel at the same velocity, so a higher frequency means a shorter wavelength, and the other way round.\n\n<strong>Where EM waves come from.</strong> Changes in atoms, and in the nuclei of atoms, can make or absorb EM waves. This happens over a wide range of frequencies. Gamma rays come from changes in the nucleus of an atom.\n\n<strong>Different substances, different wavelengths.</strong> A substance may absorb, transmit, refract or reflect EM waves, and what it does depends on the wavelength. For example, a brick wall absorbs or reflects visible light, but radio waves pass through it.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "All EM waves are transverse. They travel through a vacuum at 3 × 10⁸ m/s",
-        "No medium is needed. EM waves travel through empty space",
-        "v = fλ applies to all EM waves (v = 3 × 10⁸ m/s)",
+        "EM waves transfer energy from a source to an absorber (the Sun to your skin)",
+        "All EM waves are transverse. They travel through a vacuum or air at the same velocity, 3 × 10⁸ m/s",
+        "EM waves form a continuous spectrum, grouped by wavelength and frequency",
         "The only difference between types: frequency (and so wavelength)",
-        "Higher frequency = shorter wavelength = more energy per photon"
+        "Changes in atoms and nuclei make or absorb EM waves. Gamma rays come from the nucleus"
       ],
       "keyTerms": [
-        { "term": "electromagnetic wave", "def": "A transverse wave that can travel through a vacuum at 3 × 10⁸ m/s; consists of oscillating electric and magnetic fields" },
-        { "term": "speed of light", "def": "3 × 10⁸ m/s — the speed of all EM waves in a vacuum" }
+        {
+          "term": "electromagnetic wave",
+          "def": "A transverse wave that transfers energy from a source to an absorber; can travel through a vacuum at 3 × 10⁸ m/s"
+        },
+        {
+          "term": "speed of light",
+          "def": "3 × 10⁸ m/s — the speed of all EM waves in a vacuum"
+        }
       ],
       "memTip": "All EM waves have the same speed (3×10⁸ m/s), the same type (transverse) and the same equation (v=fλ). A different frequency = a different type.",
-      "tutor_note": "It is easy to think light is faster than radio waves. All EM waves travel at exactly the same speed in a vacuum. Only the frequency differs."
+      "tutor_note": "It is easy to think light is faster than radio waves. All EM waves travel at exactly the same speed in a vacuum. Only the frequency differs.",
+      "higherOnly": [
+        "<strong>Different substances, different wavelengths.</strong> A substance may absorb, transmit, refract or reflect EM waves, and what it does depends on the wavelength. For example, a brick wall absorbs or reflects visible light, but radio waves pass through it."
+      ]
     },
     {
       "heading": "Order of the EM spectrum",
-      "content": "From <strong>lowest to highest frequency</strong> (and longest to shortest wavelength): <strong>Radio waves → Microwaves → Infrared → Visible light → Ultraviolet → X-rays → Gamma rays</strong>.\n\nA useful mnemonic: <em>\"Raging Martians Invaded Venus Using X-ray Guns\"</em>.\n\nRadio waves have the longest wavelengths, up to kilometres. Gamma rays have the shortest, smaller than an atom.\n\nVisible light is a narrow band in the middle. Within it, red has the longest wavelength and violet the shortest. Remember Roy G Biv: red, orange, yellow, green, blue, indigo, violet.\n\nAs you move from radio towards gamma, frequency increases and wavelength decreases. The energy per photon increases too.",
+      "content": "From <strong>lowest to highest frequency</strong> (and longest to shortest wavelength): <strong>Radio waves → Microwaves → Infrared → Visible light → Ultraviolet → X-rays → Gamma rays</strong>.\n\nA useful mnemonic: <em>\"Raging Martians Invaded Venus Using X-ray Guns\"</em>.\n\nRadio waves have the longest wavelengths, up to kilometres. Gamma rays have the shortest, smaller than an atom.\n\nVisible light is a narrow band in the middle. Within it, red has the longest wavelength and violet the shortest. Remember Roy G Biv: red, orange, yellow, green, blue, indigo, violet.\n\nOur eyes only detect visible light, so we see only a small part of the spectrum.\n\nAs you move from radio towards gamma, frequency increases and wavelength decreases.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Order (low → high frequency): Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma",
         "Mnemonic: 'Raging Martians Invaded Venus Using X-ray Guns'",
-        "Longer wavelength = lower frequency (because the speed is constant)",
+        "Longer wavelength = lower frequency (because all EM waves travel at the same velocity)",
         "Visible spectrum: red (longest λ) → violet (shortest λ). Roy G Biv",
-        "Gamma rays have the highest frequency, the shortest wavelength and the most energy"
+        "Gamma rays have the highest frequency and the shortest wavelength"
       ],
       "keyTerms": [
-        { "term": "electromagnetic spectrum", "def": "The complete range of EM radiation ordered by frequency (or wavelength), from radio waves to gamma rays" },
-        { "term": "visible light", "def": "The narrow band of EM spectrum detectable by the human eye; wavelengths ~400–700 nm; red to violet" }
+        {
+          "term": "electromagnetic spectrum",
+          "def": "The complete range of EM radiation ordered by frequency (or wavelength), from radio waves to gamma rays"
+        },
+        {
+          "term": "visible light",
+          "def": "The narrow band of the EM spectrum that our eyes can detect; red to violet"
+        }
       ],
       "memTip": "Raging Martians Invaded Venus Using X-ray Guns: Radio, Micro, IR, Visible, UV, X-ray, Gamma. Low to high frequency.",
       "tutor_note": "Practise writing the spectrum order from memory in both directions. Exams ask for it both ways."
     },
     {
       "heading": "Uses of each part of the EM spectrum",
-      "content": "Uses of each type:\n- <strong>Radio waves</strong>: broadcasting (TV, radio), long-range communication, MRI scanners.\n- <strong>Microwaves</strong>: cooking, satellite communication and mobile phone signals. In cooking, water molecules in food absorb the microwaves, which heats the food.\n- <strong>Infrared (IR)</strong>: thermal imaging (heat cameras), remote controls (TV remotes), optical fibre communications and night-vision equipment.\n- <strong>Visible light</strong>: human vision, photography, cameras and fibre optics.\n- <strong>Ultraviolet (UV)</strong>: sterilising water and surgical equipment (it kills bacteria), spotting forged banknotes (fluorescent ink), sunbeds and tanning.\n- <strong>X-rays</strong>: medical imaging and airport security scanners. In imaging, bones absorb X-rays strongly, but most X-rays pass through soft tissue. This makes a shadow image.\n- <strong>Gamma rays</strong>: killing cancer cells (radiotherapy), sterilising medical equipment and detecting tumours (PET and gamma scans).",
+      "content": "Uses of each type:\n- <strong>Radio waves</strong>: television and radio broadcasting, long-range communication, MRI scanners.\n- <strong>Microwaves</strong>: satellite communications, cooking food and mobile phone signals. In cooking, water molecules in food absorb the microwaves, which heats the food.\n- <strong>Infrared (IR)</strong>: electrical heaters, cooking food, infrared cameras and remote controls (TV remotes).\n- <strong>Visible light</strong>: fibre optic communications, human vision and photography.\n- <strong>Ultraviolet (UV)</strong>: energy-efficient lamps, sun tanning, sterilising water and surgical equipment (it kills bacteria), and spotting forged banknotes.\n- <strong>X-rays</strong>: medical imaging and treatments, and airport security scanners. In imaging, bones absorb X-rays strongly, but most X-rays pass through soft tissue. This makes a shadow image.\n- <strong>Gamma rays</strong>: medical imaging (gamma scans, to detect tumours) and treatments (killing cancer cells in radiotherapy), and sterilising medical equipment.\n\n<strong>Making and receiving radio waves.</strong> Radio waves can be produced by oscillations in electrical circuits. An alternating current in an aerial makes radio waves with the same frequency. When an aerial absorbs radio waves, they can create an alternating current with the same frequency as the radio wave. So radio waves can make a circuit oscillate too.\n\n<strong>Why each wave suits its use.</strong>\n- Radio waves travel long distances and pass through walls, so they suit broadcasting.\n- Microwaves pass through the atmosphere to satellites. Water in food absorbs them, which heats the food.\n- Infrared is absorbed by surfaces and heats them, so it suits heaters and cooking. Warm objects give out more infrared, so cameras can detect them.\n- Visible light travels along thin glass fibres, so it can carry signals.\n- Ultraviolet makes some materials glow, which energy-efficient lamps use. It also darkens skin.\n- X-rays pass through soft tissue but bone absorbs them, so they make shadow images. Carefully aimed X-rays and gamma rays kill cancer cells.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Radio — broadcasting (TV and radio), MRI, long-range communication",
-        "Microwave — cooking (absorbed by water), satellite and mobile communication",
-        "Infrared — thermal imaging, remote controls, optical fibres",
-        "Visible — sight, photography, optical fibres",
-        "UV — sterilisation, banknote detection, sunbeds",
-        "X-ray — medical imaging, airport security"
+        "Radio — television and radio, long-range communication",
+        "Microwave — satellite communications, cooking (absorbed by water)",
+        "Infrared — electrical heaters, cooking, infrared cameras, remote controls",
+        "Visible — fibre optic communications, sight, photography",
+        "UV — energy-efficient lamps, sun tanning, sterilisation",
+        "X-rays and gamma rays — medical imaging and treatments"
       ],
       "keyTerms": [
-        { "term": "infrared radiation", "def": "EM waves just below visible light in frequency; associated with thermal energy; used in remote controls and thermal cameras" },
-        { "term": "ultraviolet (UV)", "def": "EM waves just above visible light in frequency; used in sterilisation; can cause skin cancer" }
+        {
+          "term": "infrared radiation",
+          "def": "EM waves just below visible light in frequency; absorbed by surfaces, which warm up; used in heaters, cooking and infrared cameras"
+        },
+        {
+          "term": "ultraviolet (UV)",
+          "def": "EM waves just above visible light in frequency; used in energy-efficient lamps and sun tanning; can age skin early and cause skin cancer"
+        }
       ],
       "memTip": "For each wave type, think of one use you can picture. Radio (music), microwave (oven), IR (TV remote), visible (your eyes), UV (sunbed), X-ray (dentist), gamma (radiotherapy).",
-      "tutor_note": "Uses often come up in 1–2 mark questions. Learn at least two uses for each wave type."
+      "tutor_note": "Uses often come up in 1–2 mark questions. Learn at least two uses for each wave type.",
+      "higherOnly": [
+        "<strong>Making and receiving radio waves.</strong> Radio waves can be produced by oscillations in electrical circuits. An alternating current in an aerial makes radio waves with the same frequency. When an aerial absorbs radio waves, they can create an alternating current with the same frequency as the radio wave. So radio waves can make a circuit oscillate too.",
+        "<strong>Why each wave suits its use.</strong>\n- Radio waves travel long distances and pass through walls, so they suit broadcasting.\n- Microwaves pass through the atmosphere to satellites. Water in food absorbs them, which heats the food.\n- Infrared is absorbed by surfaces and heats them, so it suits heaters and cooking. Warm objects give out more infrared, so cameras can detect them.\n- Visible light travels along thin glass fibres, so it can carry signals.\n- Ultraviolet makes some materials glow, which energy-efficient lamps use. It also darkens skin.\n- X-rays pass through soft tissue but bone absorbs them, so they make shadow images. Carefully aimed X-rays and gamma rays kill cancer cells."
+      ]
     },
     {
       "heading": "Hazards of EM radiation",
-      "content": "Not all EM waves are harmless. The higher the frequency, the more energy per photon. And the more energy, the more damage it can do to living things.\n- <strong>Infrared</strong>: too much causes skin burns. It is the heat you feel from fire and sun.\n- <strong>Ultraviolet (UV)</strong>: damages DNA in skin cells and can cause <strong>skin cancer</strong>. It damages eyes too, and can cause cataracts.\n- <strong>X-rays</strong>: these are <strong>ionising radiation</strong>. They have enough energy to remove electrons from atoms. This damages DNA and may cause <strong>cancer or mutation</strong>. Controlled doses are used for medical imaging.\n- <strong>Gamma rays</strong>: ionising, and they carry the most energy. They cause cancer and cell mutation. They are used in radiotherapy, because when carefully targeted they can also kill cancer cells.\n\nRadio, microwave, infrared and visible light are usually thought of as non-ionising. They are safe at normal exposure levels. But too much microwave absorption, or intense IR, can cause heating damage.",
+      "content": "Not all EM waves are harmless. Higher-frequency waves can do more harm to body tissue. The harm depends on the type of radiation and the size of the dose.\n- <strong>Infrared</strong>: too much causes skin burns. It is the heat you feel from a fire and the Sun.\n- <strong>Ultraviolet (UV)</strong>: makes skin age early (prematurely) and increases the risk of <strong>skin cancer</strong>. It can damage the eyes too, and can cause cataracts.\n- <strong>X-rays and gamma rays</strong>: these are <strong>ionising radiation</strong>. They have enough energy to remove electrons from atoms. They can cause <strong>mutation of genes</strong> and <strong>cancer</strong>. Carefully controlled doses are used in medicine. Carefully targeted gamma rays kill cancer cells in radiotherapy.\n\nRadio waves, microwaves, infrared and visible light are not ionising. They are safe at normal levels. But too much microwave absorption, or intense IR, can cause heating damage.\n\n<strong>Radiation dose.</strong> <dfn>Radiation dose</dfn> is a measure of the risk of harm when the body is exposed to radiation. It is measured in sieverts (Sv). 1000 millisieverts (mSv) = 1 sievert (Sv). You do not need to learn this unit, but you should be able to use it.\n\n<strong>Using data about risk.</strong> Example data: a chest X-ray gives a dose of about 0.1 mSv. An X-ray of the upper digestive system gives about 5.0 mSv. The risk of an X-ray causing cancer is about 1 in 20 000 for each mSv. So the digestive-system X-ray gives 5.0 ÷ 0.1 = 50 times the dose. Its risk is about 50 times bigger: about 1 in 4000, against about 1 in 200 000 for the chest X-ray.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Infrared — burns skin if there is too much. Thermal damage",
-        "UV — damages DNA. Causes skin cancer and cataracts",
-        "X-rays — ionising radiation. DNA damage and cancer risk. Controlled medical doses are low",
-        "Gamma — ionising, with the most energy. Causes cancer and gene mutation. Also used to kill cancer cells in radiotherapy",
-        "Radio, microwave and visible — usually non-ionising, and safe at normal levels"
+        "Infrared — burns skin if there is too much",
+        "UV — skin ages early, and the risk of skin cancer rises",
+        "X-rays and gamma rays — ionising. Can cause mutation of genes and cancer",
+        "Harm depends on the type of radiation and the size of the dose",
+        "Radiation dose in sieverts (Sv) measures the risk of harm. 1000 mSv = 1 Sv",
+        "Radio, microwave, infrared and visible — not ionising, safe at normal levels"
       ],
       "keyTerms": [
-        { "term": "ionising radiation", "def": "Radiation with enough energy to remove electrons from atoms, potentially damaging DNA — X-rays and gamma rays are ionising" },
-        { "term": "gamma ray", "def": "Highest-frequency EM wave; ionising; used in cancer treatment (radiotherapy) and sterilisation" }
+        {
+          "term": "ionising radiation",
+          "def": "Radiation with enough energy to remove electrons from atoms, potentially damaging DNA — X-rays and gamma rays are ionising"
+        },
+        {
+          "term": "gamma ray",
+          "def": "Highest-frequency EM wave; ionising; used in cancer treatment (radiotherapy) and sterilisation"
+        },
+        {
+          "term": "radiation dose",
+          "def": "A measure of the risk of harm from the body being exposed to radiation; measured in sieverts (Sv); 1000 mSv = 1 Sv"
+        }
       ],
-      "memTip": "The hazard increases with frequency. IR burns skin, UV causes skin cancer, and X-rays and gamma cause cancer and mutation (ionising). The higher the frequency, the greater the energy and the risk.",
+      "memTip": "Only X-rays and gamma rays are ionising. UV ages skin and can cause skin cancer. IR can burn. Harm depends on the type and the dose.",
       "tutor_note": "People sometimes say X-rays 'see through' the body. In fact, bones absorb X-rays and show up white on the image. Soft tissue lets them pass and shows up dark."
     }
   ],
@@ -98,15 +134,63 @@
     {
       "title": "The electromagnetic spectrum — properties, uses, and hazards",
       "examFlag": true,
-      "headers": ["Type", "Relative frequency", "Wavelength range", "Key uses", "Key hazards"],
+      "headers": [
+        "Type",
+        "Relative frequency",
+        "Relative wavelength",
+        "Key uses",
+        "Key hazards"
+      ],
       "rows": [
-        ["Radio waves", "Lowest", "Longer than microwaves", "Broadcasting, MRI, long-range comms", "None at normal levels"],
-        ["Microwaves", "Very low", "~1 mm – 1 m", "Cooking (water absorption), satellite/mobile comms", "Internal heating of tissue at high intensity"],
-        ["Infrared (IR)", "Low", "~700 nm – 1 mm", "Thermal imaging, remote controls, optical fibres", "Skin burns from excessive exposure"],
-        ["Visible light", "Medium", "~400 – 700 nm", "Sight, cameras, photography, optical fibres", "Eye damage from intense laser light"],
-        ["Ultraviolet (UV)", "Medium-high", "~10 – 400 nm", "Sterilisation, banknote detection, sunbeds", "Skin cancer, DNA damage, cataracts"],
-        ["X-rays", "High", "~0.01 – 10 nm", "Medical imaging, airport security", "DNA damage, cancer (ionising)"],
-        ["Gamma rays", "Highest", "<0.01 nm", "Radiotherapy, sterilising equipment, tumour detection", "Ionising; cancer, mutation of genes"]
+        [
+          "Radio waves",
+          "Lowest",
+          "Longest",
+          "Television and radio, long-range communication",
+          "None at normal levels"
+        ],
+        [
+          "Microwaves",
+          "Very low",
+          "Very long",
+          "Cooking (water absorption), satellite and mobile communications",
+          "Internal heating of tissue at high intensity"
+        ],
+        [
+          "Infrared (IR)",
+          "Low",
+          "Long",
+          "Electrical heaters, cooking, infrared cameras",
+          "Skin burns from excessive exposure"
+        ],
+        [
+          "Visible light",
+          "Medium",
+          "Medium",
+          "Fibre optic communications, sight, photography",
+          "Eye damage from intense laser light"
+        ],
+        [
+          "Ultraviolet (UV)",
+          "Medium-high",
+          "Short",
+          "Energy-efficient lamps, sun tanning, sterilisation",
+          "Skin ages early; skin cancer; cataracts"
+        ],
+        [
+          "X-rays",
+          "High",
+          "Very short",
+          "Medical imaging and treatments, airport security",
+          "Ionising; can cause mutation of genes and cancer"
+        ],
+        [
+          "Gamma rays",
+          "Highest",
+          "Shortest",
+          "Medical imaging and treatments, sterilising equipment",
+          "Ionising; can cause mutation of genes and cancer"
+        ]
       ]
     }
   ],
@@ -114,14 +198,14 @@
     "0": {
       "question": "Which property is the same for all types of electromagnetic wave?",
       "options": [
-        "Speed in a vacuum (3 × 10⁸ m/s)",
-        "Frequency",
-        "Wavelength",
-        "Energy"
+        "The same speed in a vacuum",
+        "The same frequency",
+        "The same wavelength",
+        "The same amplitude"
       ],
       "correct": 0,
       "correctFeedback": "Correct! All EM waves travel at the same speed in a vacuum, about 3 × 10⁸ m/s. Their frequencies and wavelengths differ. That is what makes them different types.",
-      "wrongFeedback": "All EM waves have the same speed in a vacuum: 3 × 10⁸ m/s. What differs is their frequency, and so their wavelength and energy."
+      "wrongFeedback": "All EM waves have the same speed in a vacuum: 3 × 10⁸ m/s. What differs is their frequency, and so their wavelength."
     },
     "1": {
       "question": "Which list puts these EM waves in order, from lowest to highest frequency?",
@@ -150,20 +234,20 @@
     "3": {
       "question": "UV radiation is described as a hazard. What is the main risk to the body from too much UV?",
       "options": [
-        "Skin cancer and DNA damage",
+        "Skin ageing early and skin cancer",
         "Skin burns from heating",
         "Heating of tissue inside the body",
         "Damage to bones"
       ],
       "correct": 0,
-      "correctFeedback": "Exactly right! UV radiation has enough energy to damage DNA in skin cells. This can trigger mutations that lead to skin cancer. It can also damage the eyes.",
-      "wrongFeedback": "UV radiation damages DNA in skin cells. This can cause skin cancer. It can also cause cataracts in the eyes."
+      "correctFeedback": "Exactly right! Too much UV makes skin age early and increases the risk of skin cancer. It can damage the eyes too.",
+      "wrongFeedback": "UV makes skin age early (prematurely) and increases the risk of skin cancer. It can also cause cataracts in the eyes."
     }
   },
   "commonMistakes": [
     "Getting the order of the spectrum wrong. Practise the mnemonic: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma (low to high frequency).",
     "Saying microwaves cook food by 'vibrating water molecules', without the key detail. Water molecules absorb the microwaves, which transfers energy to them as thermal energy.",
-    "Mixing up which way wavelength and frequency go. If frequency increases, wavelength decreases, because the speed is constant: v = fλ.",
+    "Mixing up which way wavelength and frequency go. If frequency increases, wavelength decreases, because all EM waves travel at the same velocity: v = fλ.",
     "Saying X-rays 'pass through everything'. Bones absorb X-rays, which is why they look white on X-ray images. It is soft tissue that lets them through.",
     "Forgetting that visible light is part of the EM spectrum too. It is often treated as separate from EM radiation."
   ],
@@ -171,21 +255,23 @@
     "Learn the order of the spectrum in both directions. Questions use 'from lowest to highest frequency' and 'from longest to shortest wavelength'.",
     "For uses and hazards, link the two. Gamma rays are dangerous because they are ionising. But that is exactly why they can kill cancer cells in radiotherapy.",
     "Use v = fλ with v = 3 × 10⁸ m/s for any EM wave calculation.",
-    "In 6-mark questions about hazards, always give the frequency comparison to back up your answer. Higher frequency = more energy = more ionising.",
+    "In questions about hazards, say which waves are ionising: only X-rays and gamma rays. UV can still cause skin cancer, and the harm depends on the dose.",
     "For the order of colours within the visible band, remember Roy G Biv: red (lowest frequency) to violet (highest frequency)."
   ],
   "revisionCardBullets": [
     "All EM waves are transverse, travel at 3 × 10⁸ m/s in a vacuum, and obey v = fλ",
     "Order (low → high frequency): Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma",
     "Mnemonic: 'Raging Martians Invaded Venus Using X-ray Guns'",
-    "Radio — broadcasting, MRI. Microwave — cooking (absorbed by water), satellite comms",
-    "Infrared — thermal imaging, remote controls. Visible — sight, cameras",
-    "UV — sterilisation, banknote detection. X-ray — medical imaging, airport security",
-    "Gamma — radiotherapy, and sterilising equipment",
-    "Hazards increase with frequency. IR burns, UV causes skin cancer, X-ray and gamma are ionising",
+    "Radio — television and radio. Microwave — cooking (absorbed by water), satellite communications",
+    "Infrared — heaters, cooking, infrared cameras. Visible — fibre optic communications",
+    "UV — energy-efficient lamps, sun tanning. X-ray — medical imaging and treatments",
+    "Gamma — medical imaging and treatments, and sterilising equipment",
+    "IR burns. UV ages skin and can cause skin cancer. X-rays and gamma rays are ionising",
     "Ionising radiation has enough energy to remove electrons from atoms. It damages DNA",
     "X-rays and gamma rays are ionising. Radio, microwave, IR and visible light are not",
-    "Within the visible band: red (long λ) → violet (short λ). Roy G Biv"
+    "Within the visible band: red (long λ) → violet (short λ). Roy G Biv",
+    "Radiation dose in sieverts (Sv) measures the risk of harm. 1000 mSv = 1 Sv",
+    "EM waves transfer energy from a source to an absorber, and form a continuous spectrum"
   ],
   "videos": [
     {

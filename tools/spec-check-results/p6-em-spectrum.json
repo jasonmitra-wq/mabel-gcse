@@ -1,9 +1,9 @@
 {
   "lesson": "p6-em-spectrum",
   "source_file": "lessons/physics/p6-em-spectrum.json",
-  "lesson_md5": "592dea0e0e7a9b60906abe480235a407",
+  "lesson_md5": "e772e5718ddeaeec580e5e6f018f612e",
   "model": "claude-opus-5-5",
-  "date": "2026-11-28T22:37:47.055Z",
+  "date": "2026-12-01T19:23:01.433Z",
   "specRefs_sent": [
     "4.6.2.1",
     "4.6.2.2",
@@ -15,198 +15,77 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 8416,
-    "output_tokens": 6863
+    "input_tokens": 10062,
+    "output_tokens": 4486
   },
-  "cost_usd": 0.170924,
+  "cost_usd": 0.129968,
   "status": "OK",
   "result": {
     "lesson": "p6-em-spectrum",
     "missing_spec_content": [
       {
-        "specRef": "4.6.2.1",
-        "spec_text": "Electromagnetic waves are transverse waves that transfer energy from the source of the waves to an absorber.",
-        "why": "The lesson says only that EM waves 'carry energy'. It never frames this as energy transfer from a source to an absorber."
-      },
-      {
-        "specRef": "4.6.2.1",
-        "spec_text": "Students should be able to give examples that illustrate the transfer of energy by electromagnetic waves.",
-        "why": "The lesson gives no examples presented as energy transfer from a source to an absorber, such as the Sun to skin or a heater to a room."
-      },
-      {
-        "specRef": "4.6.2.1",
-        "spec_text": "Electromagnetic waves form a continuous spectrum and all types of electromagnetic wave travel at the same velocity through a vacuum (space) or air.",
-        "why": "The lesson never says the spectrum is continuous. It also gives the shared speed only for a vacuum and does not mention air."
-      },
-      {
-        "specRef": "4.6.2.2",
-        "spec_text": "(HT only) Different substances may absorb, transmit, refract or reflect electromagnetic waves in ways that vary with wavelength.",
-        "why": "The lesson lists reflection, refraction and absorption in general. It never mentions transmission and never says that the behaviour depends on wavelength and substance."
-      },
-      {
         "specRef": "4.6.2.2",
         "spec_text": "(HT only) Some effects, for example refraction, are due to the difference in velocity of the waves in different substances.",
-        "why": "The lesson does not explain refraction as a change of speed between substances."
+        "why": "The lesson only says 'EM waves can be reflected, refracted and absorbed' (keyPoints[0].content). It never explains that refraction happens because the wave's velocity differs between substances."
       },
       {
         "specRef": "4.6.2.2",
         "spec_text": "Students should be able to construct ray diagrams to illustrate the refraction of a wave at the boundary between two different media.",
-        "why": "The lesson does not cover ray diagrams for refraction."
+        "why": "The lesson has no ray diagrams and no instructions for drawing them. Every 'diagram' field is null."
       },
       {
         "specRef": "4.6.2.2",
         "spec_text": "(HT only) Students should be able to use wave front diagrams to explain refraction in terms of the change of speed that happens when a wave travels from one medium to a different medium.",
-        "why": "The lesson does not cover wave front diagrams."
+        "why": "Wave front diagrams and the change-of-speed explanation of refraction are not taught anywhere in the lesson."
       },
       {
         "specRef": "4.6.2.2",
         "spec_text": "Required practical activity 10: investigate how the amount of infrared radiation absorbed or radiated by a surface depends on the nature of that surface.",
-        "why": "The required practical is not mentioned. Nothing covers how the nature of a surface affects infrared absorption or emission."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "(HT only) Radio waves can be produced by oscillations in electrical circuits.",
-        "why": "This is not taught."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "(HT only) When radio waves are absorbed they may create an alternating current with the same frequency as the radio wave itself, so radio waves can themselves induce oscillations in an electrical circuit.",
-        "why": "This is not taught."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "Changes in atoms and the nuclei of atoms can result in electromagnetic waves being generated or absorbed over a wide frequency range. Gamma rays originate from changes in the nucleus of an atom.",
-        "why": "The lesson never explains where EM waves come from. It does not say that gamma rays come from changes in the nucleus."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "The effects depend on the type of radiation and the size of the dose. Radiation dose (in sieverts) is a measure of the risk of harm resulting from an exposure of the body to the radiation.",
-        "why": "The lesson does not explain that effects depend on dose. Radiation dose and the sievert are not introduced. The phrase 'Controlled doses' appears, but without this meaning."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "Students should be able to draw conclusions from given data about the risks and consequences of exposure to radiation.",
-        "why": "The lesson contains no data interpretation about radiation risk."
-      },
-      {
-        "specRef": "4.6.2.3",
-        "spec_text": "Ultraviolet waves can cause skin to age prematurely and increase the risk of skin cancer.",
-        "why": "Premature skin ageing is not mentioned."
-      },
-      {
-        "specRef": "4.6.2.4",
-        "spec_text": "infrared – electrical heaters, cooking food, infrared cameras",
-        "why": "The infrared uses given are thermal imaging, remote controls, optical fibres and night vision. Electrical heaters and cooking food are missing."
-      },
-      {
-        "specRef": "4.6.2.4",
-        "spec_text": "ultraviolet – energy efficient lamps, sun tanning",
-        "why": "Energy efficient lamps are not mentioned as a UV use."
-      },
-      {
-        "specRef": "4.6.2.4",
-        "spec_text": "X-rays and gamma rays – medical imaging and treatments.",
-        "why": "X-rays are given only imaging and security uses. X-ray treatments are not mentioned."
-      },
-      {
-        "specRef": "4.6.2.4",
-        "spec_text": "(HT only) Students should be able to give brief explanations why each type of electromagnetic wave is suitable for the practical application.",
-        "why": "Suitability is explained only for microwave cooking and X-ray imaging. It is not explained for the other wave types."
+        "why": "The required practical is not mentioned. The lesson also does not teach how the type of surface affects how much infrared it absorbs or emits."
       }
     ],
     "above_gcse": [
       {
-        "field": "keyPoints[0].content",
-        "text": "Higher frequency EM waves carry more energy per photon.",
-        "why": "Photons are not part of this specification. The term may confuse the student, and it appears repeatedly ('energy per photon' in keyPoints[1], keyPoints[3] and writeBullets)."
-      },
-      {
-        "field": "keyPoints[0].keyTerms[0].def",
-        "text": "consists of oscillating electric and magnetic fields",
-        "why": "The nature of EM waves as electric and magnetic fields is not required by the specification."
-      },
-      {
-        "field": "keyPoints[0].content",
-        "text": "EM waves can be reflected, refracted, diffracted and absorbed.",
-        "why": "Diffraction does not appear in these specification sections."
-      },
-      {
         "field": "keyPoints[2].content",
-        "text": "detecting tumours (PET and gamma scans)",
-        "why": "PET scanning involves positron annihilation, which is beyond GCSE. The specification only requires 'medical imaging and treatments'."
+        "text": "<strong>Radio waves</strong>: television and radio broadcasting, long-range communication, MRI scanners.",
+        "why": "MRI is not in the specification. MRI also depends on strong magnetic fields, so listing it as simply a radio-wave use could confuse the student."
       },
       {
-        "field": "tables[0].rows",
-        "text": "\"~700 nm – 1 mm\", \"~10 – 400 nm\", \"~0.01 – 10 nm\", \"<0.01 nm\"",
-        "why": "Numerical wavelength ranges in nanometres are not required. The specification only requires the order of the groups."
+        "field": "keyPoints[3].content",
+        "text": "It can damage the eyes too, and can cause cataracts.",
+        "why": "The specification lists only premature skin ageing and skin cancer as UV effects. Cataracts are extra content that the student may then give in place of the required answers."
       }
     ],
     "factual_errors": [
       {
-        "field": "keyPoints[3].keyTerms[0].def",
-        "text": "Radiation with enough energy to remove electrons from atoms, potentially damaging DNA — includes UV, X-rays, and gamma rays",
-        "correction": "The specification names only X-rays and gamma rays as ionising radiation. UV is listed separately, as causing premature skin ageing and skin cancer. This definition also contradicts keyPoints[3].content, which lists only X-rays and gamma as ionising.",
-        "basis": "spec"
-      },
-      {
-        "field": "revisionCardBullets[9]",
-        "text": "UV, X-ray and gamma are all ionising. Radio, microwave and IR usually are not",
-        "correction": "The specification states: 'X-rays and gamma rays are ionising radiation'. UV is not described as ionising.",
-        "basis": "spec"
-      },
-      {
-        "field": "checkpoints.0.correctFeedback",
-        "text": "All EM waves travel at exactly 3 × 10⁸ m/s in a vacuum.",
-        "correction": "3 × 10⁸ m/s is an approximation. The exact value is 299 792 458 m/s. It would be correct to say all EM waves travel at the same speed, about 3 × 10⁸ m/s.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[1].content",
-        "text": "Gamma rays have the shortest, smaller than an atomic nucleus.",
-        "correction": "Typical gamma ray wavelengths are around 10⁻¹¹ to 10⁻¹² m. This is larger than a nucleus, which is about 10⁻¹⁴ m. Only very high-energy gamma rays have wavelengths smaller than a nucleus.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "tables[0].rows[0]",
-        "text": "\"Radio waves\", \"Lowest\", \"mm to km\"",
-        "correction": "Radio waves have wavelengths from about 1 m (some definitions go down to about 10 cm) up to kilometres and beyond. 'mm' overlaps the microwave range given in the next row (~1 mm – 1 m).",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "Gamma rays: highly ionising, and the most dangerous type.",
-        "correction": "Gamma rays are weakly ionising but highly penetrating. They are less ionising than alpha or beta radiation. Calling them 'highly ionising' will mislead the student in the radioactivity topic.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[2].content",
-        "text": "In imaging, bones absorb X-rays but soft tissue does not.",
-        "correction": "Soft tissue absorbs some X-rays, just much less than bone. Soft tissue mostly transmits them.",
+        "field": "introTips[2]",
+        "text": "Only X-rays and gamma rays are ionising. UV is not ionising, but it can still cause skin cancer.",
+        "correction": "Higher-frequency ultraviolet can ionise some atoms, so the flat claim 'UV is not ionising' is incorrect. The specification names X-rays and gamma rays as ionising and is silent on whether UV is. The safe wording is that UV can damage skin cells, age skin prematurely and increase the risk of skin cancer.",
         "basis": "own knowledge"
       }
     ],
     "wrong_terms": [
       {
-        "field": "keyPoints[0].content",
-        "text": "The speed is constant.",
-        "spec_term": "velocity (\"all types of electromagnetic wave travel at the same velocity through a vacuum (space) or air\")"
+        "field": "introTips[0]",
+        "text": "They all travel at the same speed in a vacuum: 3×10⁸ m/s (300,000,000 m/s).",
+        "spec_term": "velocity ('all types of electromagnetic wave travel at the same velocity through a vacuum (space) or air')"
       },
       {
         "field": "keyPoints[2].content",
-        "text": "thermal imaging (heat cameras)",
-        "spec_term": "infrared cameras"
-      },
-      {
-        "field": "tables[0].rows[6]",
-        "text": "Highly ionising; cancer, cell mutation",
-        "spec_term": "mutation of genes"
+        "text": "So radio waves can make a circuit oscillate too.",
+        "spec_term": "induce oscillations ('radio waves can themselves induce oscillations in an electrical circuit')"
       }
     ],
-    "checkpoint_mismatch": [],
+    "checkpoint_mismatch": [
+      {
+        "checkpoint": "3",
+        "key_point": "keyPoints[3].content: 'Ultraviolet (UV): makes skin age early (prematurely) and increases the risk of skin cancer... X-rays and gamma rays: ... They can cause mutation of genes and cancer.'",
+        "why": "The correct option, 'Skin cancer and DNA damage', and its feedback, 'UV radiation has enough energy to damage DNA in skin cells. This can trigger mutations', are not supported by the key point. The key point links gene mutation only to X-rays and gamma rays, and it never mentions DNA damage from UV. The feedback also sits awkwardly with introTips[2], which says 'UV is not ionising'."
+      }
+    ],
     "not_checked": [
-      "All diagram fields are null, so there were no images to check.",
-      "I assumed checkpoint keys 0–3 map to keyPoints[0]–[3] by index.",
-      "The specification refers to skills details (WS 1.2, WS 1.4, WS 1.5, AT 1 and 4, 'page 98') whose text was not provided, so I could not check coverage of those skills."
+      "Every 'diagram' field is null, so there were no diagrams or images to check.",
+      "I could not check whether the 'higherOnly' content is shown only to Higher Tier students when the lesson is displayed. The same text also appears in the main 'content' fields of keyPoints[0] and keyPoints[2]."
     ]
   }
 }

@@ -662,3 +662,28 @@ Seven lessons were run ($0.6743). p5-fluid-pressure was not run, because one mor
 - Open, pre-existing lesson text found by the lesson-auditor (tools/audit-runs/25b92ce-1.md findings 2, 5, 6, 7, 9): speed of sound 340 versus the spec's 330 m/s; weak options in five older checkpoints; "focal point" for "principal focus"; the "figure must be in the key point" rule versus given calculation inputs in checkpoints (4 Hz, 500 Hz). Listed in P6-TRIAGE-INPUT.md.
 - Note: IOPSpark refuses WebFetch (HTTP 403); the P6 misconception pages were opened in the browser pane, as for P5.
 - Note: the first p6-light spec-check call failed on a network drop and reported no cost (at most its 0.3436 estimate); the re-run cost 0.1622.
+
+## P6 confirming spec-check (2026-12-01, after the triage; brief docs/briefs/2026-12-01-p6-triage-apply.md)
+
+One lesson at a time ($0.6076 recorded; the first p6-black-body call failed on a network drop, no cost reported, up to $0.3386). factual_errors 4 and checkpoint_mismatch 3 fixed in one round (P6-FIX-LOG "2026-11-29 triage"). Left, for the planning chat: 16 missing_spec_content and 5 above_gcse items.
+
+Triage rows already applied; flagged because the lesson's specRef shares a spec section with another P6 lesson (the one-home rule), not because content is missing from P6 (11 items):
+- p6-wave-properties M0 reflection ray diagrams: row wave-properties M9, MOVE, applied in p6-light kp0. M1 required practical 9: row wave-properties M10, MOVE, applied in p6-light kp4.
+- p6-em-spectrum M0, M1, M2 refraction by velocity (HT), refraction ray diagrams, wave fronts (HT): rows em-spectrum M4-M6, MOVE, applied in p6-light kp1. M3 required practical 10: row em-spectrum M7, MOVE, applied in p6-black-body kp3.
+- p6-light M0 required practical 10: row light M5, MOVE, in p6-black-body kp3. M1 wavelength-dependent behaviour (HT): row light M3, COVERED in p6-em-spectrum kp0. M2 effects at interfaces: rows light M0, M1, COVERED in p6-wave-properties kp3 with one cross-reference, as decided.
+- p6-black-body M0-M3 (4.6.2.2 wavelength behaviour, velocity, ray diagrams, wave fronts): 4.6.2.2 was added to its specRef for required practical 10; the other 4.6.2.2 points live in p6-em-spectrum kp0 and p6-light kp1.
+
+Triage row applied as decided, still flagged (1 item):
+- p6-sound A0 (above_gcse) the solid > liquid > gas speed rule: row sound A3, KEEP. With 4.6.1.1 dropped from p6-sound's specRef (COVERED row), the rule is outside the sections sent. Decide: keep in p6-sound, or move to p6-wave-properties (4.6.1.2 sound changing medium).
+
+New items (9):
+- p6-sound M0: the spec says "explain why" hearing works over a limited frequency range; the lesson states it but gives no reason.
+- p6-sound M1: absorption differences used for detection and exploration (4.6.1.5) are named, not developed.
+- p6-sound A1 (above_gcse): kp1 tutor_note compares sound with light in glass (from the B2 fact fix).
+- p6-sound A2 (above_gcse): pitch and loudness (kp2) are in no 4.6 section. Not flagged in the first spec-check, so not triaged. Checkpoint 2 now tests the ear and the hearing range instead.
+- p6-em-spectrum A0 (above_gcse): MRI listed as a radio-wave use (not in the spec).
+- p6-em-spectrum A1 (above_gcse): UV causing cataracts (the spec lists early skin ageing and skin cancer only).
+- p6-black-body M4: "draw" the Earth radiation diagram; the lesson teaches reading one (diagram pending, S4).
+- wrong_terms (not asked for in this brief): wave-properties 1, em-spectrum 2, black-body 1 (tools/spec-check-results/p6-*.json).
+
+Lesson-auditor 5992170-1 LOW findings not fixed (one round fixed the 5 MEDIUM, plus L-1, L-2, L-3, L-5, L-11): L-4 UV wording in kp3, table and checkpoint 3; L-6 intro "150 million km" unsourced (existing); L-7 HT reasons paragraph wording; L-8 wave-properties worked example 2 and checkpoint 2 use 340 m/s as a given input while p6-sound uses 330 m/s; L-9 wave-properties revision card "Speed unchanged" (reflection); L-10 light kp4 "a graph … is a curve" beyond the spec; L-12 terms not explained at first use (signal generator, pulley, aerial, plane mirror, principal axis); L-13 echo sounding taught in both sound kp3 and kp4; L-14 black-body kp3 gives no result for the white face; L-15 introTips, examTip, tables carry Higher content not recorded in higherOnly (the field is per key point); L-16 sound video search query says "sonar".

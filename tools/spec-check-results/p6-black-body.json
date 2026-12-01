@@ -1,45 +1,66 @@
 {
   "lesson": "p6-black-body",
   "source_file": "lessons/physics/p6-black-body.json",
-  "lesson_md5": "ab7aa909cb3c847b009d38f3b8c73f63",
+  "lesson_md5": "0a7792a3d4acd5c3db1f342cb1795746",
   "model": "claude-opus-5-5",
-  "date": "2026-11-29T09:27:16.306Z",
+  "date": "2026-12-01T20:01:01.351Z",
   "specRefs_sent": [
     "4.6.3.1",
-    "4.6.3.2"
+    "4.6.3.2",
+    "4.6.2.2"
   ],
   "blocking_only": false,
   "decided_file": null,
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 4648,
-    "output_tokens": 1680
+    "input_tokens": 6379,
+    "output_tokens": 2717
   },
-  "cost_usd": 0.052192,
+  "cost_usd": 0.079856,
   "status": "OK",
   "result": {
     "lesson": "p6-black-body",
     "missing_spec_content": [
       {
+        "specRef": "4.6.2.2",
+        "spec_text": "(HT only) Different substances may absorb, transmit, refract or reflect electromagnetic waves in ways that vary with wavelength.",
+        "why": "The lesson never teaches that how a substance absorbs, transmits, refracts or reflects electromagnetic waves depends on wavelength. The practical section only compares absorption and emission of infrared by different surfaces."
+      },
+      {
+        "specRef": "4.6.2.2",
+        "spec_text": "(HT only) Some effects, for example refraction, are due to the difference in velocity of the waves in different substances.",
+        "why": "The lesson does not mention refraction, or the change in wave velocity between substances."
+      },
+      {
+        "specRef": "4.6.2.2",
+        "spec_text": "Students should be able to construct ray diagrams to illustrate the refraction of a wave at the boundary between two different media.",
+        "why": "The lesson has no content on ray diagrams or refraction at a boundary."
+      },
+      {
+        "specRef": "4.6.2.2",
+        "spec_text": "(HT only) Students should be able to use wave front diagrams to explain refraction in terms of the change of speed that happens when a wave travels from one medium to a different medium.",
+        "why": "The lesson has no content on wave front diagrams or on explaining refraction by a change of speed."
+      },
+      {
         "specRef": "4.6.3.2",
         "spec_text": "(HT only) Students should be able to use information, or draw/ interpret diagrams to show how radiation affects the temperature of the Earth's surface and atmosphere.",
-        "why": "The lesson describes the Earth's radiation balance in words only (keyPoints[2].content). Every key point has \"diagram\": null, and no task asks the student to draw or interpret a diagram, or to use given information, to show how radiation affects the temperature of the Earth's surface and atmosphere."
+        "why": "keyPoints[2].content teaches how to read and interpret a diagram of the Earth's radiation (\"To use a diagram like this\"). It does not teach the student to draw one, so the 'draw' part of this requirement is not covered."
       }
     ],
     "above_gcse": [],
-    "factual_errors": [
+    "factual_errors": [],
+    "wrong_terms": [
       {
-        "field": "keyPoints[2].content",
-        "text": "Everyday example: a hot drink in a room emits radiation faster than it absorbs it. So it cools down. When it reaches room temperature, the two rates are equal.",
-        "correction": "The statement about radiation rates is correct. However, it implies the drink cools only because of the radiation imbalance. A hot drink also loses a large share of its energy by conduction, convection and evaporation. The lesson should say the radiation imbalance is one reason it cools, not the only reason.",
-        "basis": "own knowledge"
+        "field": "keyPoints[3].content",
+        "text": "This practical investigates how the amount of infrared radiation a surface emits or absorbs depends on the type of surface.",
+        "spec_term": "\"depends on the nature of that surface\" (Required practical activity 10). The lesson says \"type of surface\" where the specification says \"nature of that surface\". It also says \"emits\" where the specification wording for this practical is \"radiated\"."
       }
     ],
-    "wrong_terms": [],
     "checkpoint_mismatch": [],
     "not_checked": [
-      "The specification lists 'Key opportunities for skills development: WS 1.2'. The text of WS 1.2 was not provided, so I could not check whether the lesson supports it."
+      "Every keyPoints[].diagram field is null, so there were no diagrams or images to check.",
+      "The specification refers to \"AT skills covered by this practical activity: AT 1 and 4\" and \"WS 1.2\". The supplied text does not define these skill codes, so I could not check whether the lesson meets them."
     ]
   }
 }

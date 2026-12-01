@@ -1,11 +1,10 @@
 {
   "lesson": "p6-sound",
   "source_file": "lessons/physics/p6-sound.json",
-  "lesson_md5": "8219c53636ee1d80ab5ed9b79d737a92",
+  "lesson_md5": "177981d73e683554d01621fdb8cb08e8",
   "model": "claude-opus-5-5",
-  "date": "2026-11-29T09:18:24.924Z",
+  "date": "2026-12-01T19:24:29.482Z",
   "specRefs_sent": [
-    "4.6.1.1",
     "4.6.1.4",
     "4.6.1.5"
   ],
@@ -14,118 +13,66 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 8775,
-    "output_tokens": 4370
+    "input_tokens": 9474,
+    "output_tokens": 5817
   },
-  "cost_usd": 0.1225,
+  "cost_usd": 0.154236,
   "status": "OK",
   "result": {
     "lesson": "p6-sound",
     "missing_spec_content": [
       {
-        "specRef": "4.6.1.1",
-        "spec_text": "Students should be able to describe the difference between longitudinal and transverse waves.",
-        "why": "The lesson defines longitudinal waves (keyPoints[0].content: \"The particles oscillate parallel to the direction of travel. So sound is longitudinal.\"). It never says what a transverse wave is, so the student cannot describe the difference. \"Transverse\" appears only as a label for S-waves (keyPoints[4].content)."
-      },
-      {
-        "specRef": "4.6.1.1",
-        "spec_text": "The ripples on a water surface are an example of a transverse wave.",
-        "why": "The lesson never mentions ripples on a water surface as an example of a transverse wave."
-      },
-      {
-        "specRef": "4.6.1.1",
-        "spec_text": "Students should be able to describe evidence that, for both ripples on a water surface and sound waves in air, it is the wave and not the water or air itself that travels.",
-        "why": "No evidence is given. The idea appears only as an assertion in keyPoints[0].tutor_note: \"The molecules themselves don't travel along with the wave.\" There is no evidence for water ripples (for example, a floating object bobbing in place) or for sound in air."
-      },
-      {
-        "specRef": "4.6.1.4",
-        "spec_text": "Within the ear, sound waves cause the ear drum and other parts to vibrate which causes the sensation of sound.",
-        "why": "The lesson never mentions the ear drum or how the ear turns sound waves into vibrations."
-      },
-      {
-        "specRef": "4.6.1.4",
-        "spec_text": "describe, with examples, processes which convert wave disturbances between sound waves and vibrations in solids. Examples may include the effect of sound waves on the ear drum",
-        "why": "The lesson discusses the speed of sound in solids. It does not describe any process that converts sound waves into vibrations of a solid, or vibrations of a solid into sound waves, as a conversion of wave disturbances."
-      },
-      {
         "specRef": "4.6.1.4",
         "spec_text": "explain why such processes only work over a limited frequency range and the relevance of this to human hearing.",
-        "why": "The lesson states the hearing range and that \"These limits change with age\" (keyPoints[2].content). It never explains that the conversion of sound into vibrations of solids only works over a limited frequency range, and that this is what restricts human hearing."
+        "why": "The lesson states the limit but does not explain why it exists. keyPoints[2].content says only: \"This change from sound waves to vibrations in solids only works over a limited range of frequencies. That is why human hearing has limits.\" No reason is given for why the ear drum and other parts of the ear only respond to a limited range of frequencies. The spec asks students to explain this, not just state it."
       },
       {
         "specRef": "4.6.1.5",
-        "spec_text": "Ultrasound waves are partially reflected when they meet a boundary between two different media.",
-        "why": "The lesson says only that ultrasound \"reflect[s] off boundaries between tissues\" (keyPoints[3].content) and \"reflects off boundaries inside the body\" (introTips[4]). It never says the reflection is partial, which is why some of the wave carries on to deeper boundaries."
-      },
-      {
-        "specRef": "4.6.1.5",
-        "spec_text": "This allows ultrasound waves to be used for both medical and industrial imaging.",
-        "why": "Industrial imaging (for example, detecting hidden flaws in materials) is not taught. The lesson gives \"industrial cleaning\" instead (keyPoints[3].content)."
+        "spec_text": "explain in qualitative terms, how the differences in velocity, absorption and reflection between different types of wave in solids and liquids can be used both for detection and exploration of structures which are hidden from direct observation.",
+        "why": "Absorption is named once and never developed. keyPoints[4].content says only: \"Some are absorbed or reflected at boundaries.\" Velocity is covered through P-waves changing speed. Reflection is covered through ultrasound. No example shows how differences in absorption are used for detection or exploration. Absorption is part of the required qualitative explanation."
       }
     ],
     "above_gcse": [
       {
-        "field": "keyPoints[2].content",
-        "text": "Below 20 Hz: <strong>infrasound</strong>. It is too low to hear. Earthquakes and whales make it.",
-        "why": "Infrasound is not in the specification sections. It adds a term the student is not required to know."
-      },
-      {
-        "field": "keyPoints[2].content",
-        "text": "Loudness is measured indirectly in decibels (dB).",
-        "why": "Decibels are not in the specification. \"Measured indirectly\" is unexplained and could confuse."
-      },
-      {
-        "field": "keyPoints[2].content",
-        "text": "These limits change with age. Older adults often cannot hear above 15,000–17,000 Hz.",
-        "why": "Not required, and it gives a second set of figures that could be confused with the required range of 20 Hz to 20 kHz."
-      },
-      {
         "field": "keyPoints[1].content",
-        "text": "Approximate speeds: <strong>steel ~5000 m/s</strong>, <strong>water ~1500 m/s</strong>, <strong>air ~340 m/s</strong>.",
-        "why": "The specification sections do not require recall of speeds of sound in particular media."
+        "text": "The key rule: sound travels fastest through <strong>solids</strong>, slower through <strong>liquids</strong> and slowest through <strong>gases</strong>. In solids, particles are closest together, with the strongest forces between them. So they pass on vibrations very efficiently. In gases, particles are far apart and interact weakly. So vibrations spread more slowly.",
+        "why": "The supplied sections (4.6.1.4 and 4.6.1.5) do not require the order of sound speed in solids, liquids and gases, or a particle-level explanation of it. Placed in a lesson that claims these sections, it is extra content. The explanation given is also oversimplified (see factual_errors)."
       },
       {
-        "field": "keyPoints[3].content",
-        "text": "<strong>industrial cleaning</strong>: high-frequency vibrations shake dirt loose.",
-        "why": "Not in the specification. It stands where the specification requires industrial imaging."
+        "field": "keyPoints[1].tutor_note",
+        "text": "Light travels more slowly in glass than in air, but sound travels faster in solids than in gases. These are easy to mix up. For sound, the reason is the forces between particles.",
+        "why": "The speed of light in glass is not part of either supplied section. Bringing it in as a contrast adds content that is not required and that could confuse the student."
+      },
+      {
+        "field": "keyPoints[2].content",
+        "text": "<strong>Frequency → pitch</strong>: a higher frequency = a higher pitch. A piccolo makes high-frequency sound. A bass guitar makes low-frequency sound. Frequency is measured in hertz (Hz).\n\n<strong>Amplitude → loudness</strong>: a larger amplitude = a louder sound.",
+        "why": "Neither supplied section mentions pitch or loudness. This content goes beyond the sections the lesson claims to teach. Checkpoint 2 then tests it instead of the spec content in the same key point."
       }
     ],
     "factual_errors": [
       {
-        "field": "keyPoints[1].keyTerms[0].def",
-        "text": "~340 m/s in air at room temperature; faster in denser media",
-        "correction": "The speed of sound is not simply faster in denser media. It depends mainly on how stiff the medium is compared with its density. For media of the same type, greater density on its own lowers the speed (for example, sound is slower in denser gases). The solid > liquid > gas trend comes from stiffness and the forces between particles, not from density.",
+        "field": "keyPoints[1].memTip",
+        "text": "Solid > Liquid > Gas for sound speed. Particles closer together = faster passing on of vibrations.",
+        "correction": "Particles being closer together does not by itself make sound faster. Speed depends on how stiff the material is (the strength of the forces between particles) compared with its density. A higher density on its own would lower the speed. The rule 'solids > liquids > gases' is a general trend, not a law. Some soft solids, such as rubber, carry sound more slowly than water. keyPoints[1].tutor_note correctly says \"the reason is the forces between particles\", but the memTip, keyPoints[1].writeBullets[1] (\"particles are closest together → vibrations pass on most efficiently\") and checkpoint 1's wrongFeedback (\"where particles are closest together\") give closeness as the cause.",
         "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[1].tutor_note",
-        "text": "Light slows down in denser media, but sound speeds up.",
-        "correction": "As above, sound does not in general speed up because a medium is denser. Stiffness and the forces between particles are what matter. Light slowing down depends on optical density, not mass density.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[4].memTip",
-        "text": "P-waves Push through anything.",
-        "correction": "P-waves are mechanical waves and cannot travel through a vacuum. The specification says only that \"P-waves travel at different speeds through solids and liquids\". They do not pass through \"anything\".",
-        "basis": "spec"
       }
     ],
-    "wrong_terms": [
+    "wrong_terms": [],
+    "checkpoint_mismatch": [
       {
-        "field": "keyPoints[3].content",
-        "text": "<strong>sonar</strong>: ships send ultrasound pulses toward the seabed. They time the returning echo to measure the water depth.",
-        "spec_term": "echo sounding"
+        "checkpoint": "2",
+        "key_point": "keyPoints[2] \"Frequency, amplitude, pitch, and loudness\"",
+        "why": "The checkpoint tests only pitch and loudness (\"A sound's frequency goes up, but its amplitude stays the same. How does the sound change?\"), and that content is not in the supplied spec sections. The spec content this key point carries is not tested at all: the ear drum converting sound to vibrations, the limited frequency range, and \"Human hearing range: 20 Hz to 20 kHz\"."
       },
       {
-        "field": "keyPoints[3].content",
-        "text": "<strong>industrial cleaning</strong>: high-frequency vibrations shake dirt loose.",
-        "spec_term": "industrial imaging"
+        "checkpoint": "3",
+        "key_point": "keyPoints[3] \"Echoes and ultrasound\"",
+        "why": "The checkpoint tests only the echo distance calculation (\"You shout towards a cliff and hear the echo 2.0 seconds later\"). It does not test the spec content of this key point: that ultrasound is \"partially reflected when they meet a boundary between two different media\", and that reflection timing is used for medical and industrial imaging. The answer itself (330 m) is correct and is supported by the key point."
       }
     ],
-    "checkpoint_mismatch": [],
     "not_checked": [
-      "The 'Key opportunities for skills development' references (WS 1.1, 1.2, 1.4, 2.2) could not be checked because the content of those working-scientifically statements was not provided.",
-      "All keyPoints have \"diagram\": null, so there were no diagrams or images to check."
+      "Tier flagging. Both supplied spec sections are marked \"(physics only) (HT only)\". In the lesson, keyPoints[0] and keyPoints[1] have no higherOnly flag. keyPoints[2] and keyPoints[3] carry higherOnly arrays that repeat parts of their content (for example \"Human hearing range: 20 Hz to 20 kHz\"). keyPoints[4] has \"higherOnly\": true. I could not check how this flagging and repeated text are shown to the student, or whether HT-only spec content appears to foundation students.",
+      "All diagram fields are null, so there were no diagrams or images to check."
     ]
   }
 }

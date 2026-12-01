@@ -1,28 +1,28 @@
 {
   "id": "p6-light",
-  "title": "Reflection, refraction and lenses",
+  "title": "Reflection, refraction, colour and lenses",
   "topic": "P6",
   "examTip": "Always measure angles of incidence and reflection from the normal, NOT from the surface itself. The normal is the dashed line at right angles to the surface. Measuring from the surface loses the most marks in ray diagram questions.",
   "introTips": [
     "The normal is your reference line for all angle measurements. Draw it first, before adding any rays.",
     "Refraction is about a change of speed at a boundary. If light slows down, it bends toward the normal.",
-    "Total internal reflection needs light going from an optically denser medium to an optically less dense one. It also needs a large angle.",
-    "A converging lens is thicker in the middle. It bends parallel rays inward to a focal point.",
+    "White light is a mix of colours. An object's colour comes from the wavelengths it reflects.",
+    "A convex lens is thicker in the middle. It bends parallel rays inward to the principal focus.",
     "Real images can be projected onto a screen, but virtual images cannot. This difference comes up in exam questions."
   ],
-  "intro": "Glasses, contact lenses, cameras, telescopes, microscopes and endoscopes all use the same physics. So do the lenses in your own eyes. Light bends as it crosses the boundary between two materials. Reflection and refraction explain why you can see yourself in a mirror. They explain why a straw looks bent in a glass of water. They explain how optical fibres carry data around the world. Getting confident with ray diagrams and their rules gives you a solid base for optics questions. This topic shows up in more than one exam paper.",
+  "intro": "Glasses, contact lenses, cameras, telescopes and microscopes all use the same physics. So do the lenses in your own eyes. Light bends as it crosses the boundary between two materials. Reflection and refraction explain why you can see yourself in a mirror. They explain why a straw looks bent in a glass of water. Colour explains why a red apple looks red. Getting confident with ray diagrams and their rules gives you a solid base for optics questions. This topic shows up in more than one exam paper.",
   "keyPoints": [
     {
       "heading": "Reflection and the law of reflection",
-      "content": "<strong>Reflection</strong> happens when a wave, such as light, bounces off a surface. The key rule is the <strong>law of reflection</strong>: <strong>angle of incidence = angle of reflection</strong>.\n\nBoth angles are always measured from the <strong>normal</strong>. This is an imaginary line at right angles to the surface. It is drawn where the light hits.\n\nOn a ray diagram:\n- draw the normal first, as a dashed line\n- draw the incoming ray (incident ray) hitting the surface\n- draw the reflected ray leaving at the same angle, on the other side of the normal\n\nDuring reflection, the wave speed, frequency and wavelength do not change.\n\n<strong>Specular reflection</strong>: a smooth surface (a mirror) reflects rays in a single direction → a clear image.\n\n<strong>Diffuse reflection</strong>: a rough surface scatters reflected rays in many directions → no clear image (a matte finish).",
+      "content": "<strong>Reflection</strong> happens when a wave, such as light, bounces off a surface. The key rule is the <strong>law of reflection</strong>: <strong>angle of incidence = angle of reflection</strong>.\n\nBoth angles are always measured from the <strong>normal</strong>. This is an imaginary line at right angles to the surface. It is drawn where the light hits.\n\n<strong>Drawing a reflection ray diagram:</strong>\n- draw the mirror or surface as a straight line\n- where the ray hits, draw the normal at right angles to the surface, as a dashed line\n- draw the incoming ray (incident ray) to that point, with an arrow\n- measure the angle of incidence from the normal with a protractor\n- draw the reflected ray on the other side of the normal, at the same angle, with an arrow\n\nDuring reflection, the wave speed, frequency and wavelength do not change.\n\n<strong>Specular reflection</strong>: a smooth surface (a mirror) reflects rays in a single direction → a clear image.\n\n<strong>Diffuse reflection</strong>: a rough surface scatters reflected rays in many directions → no clear image (a matte finish).\n\nAt any boundary, light can also be absorbed or transmitted, as you saw in the lesson on wave properties.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Law of reflection: angle of incidence = angle of reflection (both measured from the normal)",
         "Normal — a dashed line at right angles to the surface, where the light hits",
-        "Draw the normal first in any reflection or refraction diagram",
-        "Specular reflection — smooth surface → all rays reflect at the same angle → clear image (mirror)",
+        "Ray diagram: draw the normal where the ray hits, then measure both angles from it with a protractor",
+        "Specular reflection — smooth surface → reflects in a single direction (parallel rays stay parallel) → clear image",
         "Diffuse reflection — rough surface → rays scatter in all directions → no clear image"
       ],
       "keyTerms": [
@@ -48,16 +48,18 @@
     },
     {
       "heading": "Refraction — light bending at a boundary",
-      "content": "<strong>Refraction</strong> is the change in direction of a wave as it crosses a boundary between two media. The wave travels at a different speed in each medium.\n\nA medium in which light travels more slowly is called <strong>optically denser</strong>. This is not the same as having more mass in each cubic metre.\n\nWhen light enters an <strong>optically denser medium</strong> (for example, glass or water), it <strong>slows down</strong>. It bends <strong>toward the normal</strong>, so the angle of refraction is smaller than the angle of incidence.\n\nWhen it enters an <strong>optically less dense medium</strong> (for example, from glass into air), it <strong>speeds up</strong>. It bends <strong>away from the normal</strong>.\n\nIf light hits the boundary <strong>along the normal</strong> (0° incidence), it does not change direction. Only its speed changes.\n\nFrequency does <strong>not</strong> change during refraction, but wavelength does. This is because v = fλ, and the speed changes.\n\nYou need to be able to draw and explain which way the light bends.",
+      "content": "<strong>Refraction</strong> is the change in direction of a wave as it crosses a boundary between two media.\n\nWhen light passes from air into glass or water at an angle, it bends <strong>toward the normal</strong>. The angle of refraction is smaller than the angle of incidence.\n\nWhen light passes from glass or water into air, it bends <strong>away from the normal</strong>.\n\nIf light hits the boundary <strong>along the normal</strong> (0° incidence), it does not change direction.\n\n<strong>Why it bends.</strong> The wave travels at a different speed in each medium. A medium in which light travels more slowly is called <strong>optically denser</strong>. This is not the same as having more mass in each cubic metre. Light slows down when it enters an optically denser medium, such as glass, so it bends toward the normal. It speeds up when it enters an optically less dense medium, so it bends away from the normal. Along the normal, only its speed changes.\n\nFrequency does <strong>not</strong> change during refraction, but wavelength does. This is because v = fλ, and the speed changes.\n\n<strong>Drawing a refraction ray diagram:</strong>\n- draw the boundary, for example the edge of a glass block\n- draw the normal as a dashed line where the ray hits\n- draw the incident ray to that point\n- inside the glass, draw the refracted ray bending toward the normal\n- where the ray leaves the block, draw another normal. The ray bends away from it as it passes back into the air\n- mark the angle of incidence and the angle of refraction, both from the normal\n\nThe rules are the same whether the boundary is drawn flat or upright on the page.\n\n<strong>Why refraction happens: wave fronts.</strong> A <dfn>wave front</dfn> is a line joining the points along the crest of one wave. Picture wave fronts reaching a glass block at an angle. One end of each wave front reaches the glass first, so it slows down first. The rest of that wave front is still in the air, moving faster. So the wave front turns, and the wave changes direction. In the glass the wave fronts are closer together, because the wavelength is shorter there.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Refraction — a wave changes speed at a boundary. It changes direction too, unless it hits along the normal",
-        "Enters an optically denser medium (for example, air → glass) → slows down → bends toward the normal",
-        "Enters an optically less dense medium (for example, glass → air) → speeds up → bends away from the normal",
-        "Hits the boundary along the normal (0° incidence) → no change in direction. Only the speed changes",
-        "Frequency unchanged; wavelength changes (v = fλ: speed changes, f stays the same)"
+        "Refraction — a wave changes direction at a boundary, unless it hits along the normal",
+        "Air → glass or water: bends toward the normal",
+        "Glass or water → air: bends away from the normal",
+        "Along the normal (0° incidence) → no change in direction",
+        "Frequency unchanged; wavelength changes (v = fλ: speed changes, f stays the same)",
+        "Ray diagram: draw a normal at each boundary and measure both angles from it",
+        "Why: light slows in an optically denser medium (bends toward the normal) and speeds up in a less dense one"
       ],
       "keyTerms": [
         {
@@ -67,66 +69,83 @@
         {
           "term": "angle of refraction",
           "def": "The angle between the refracted ray and the normal inside the new medium"
+        },
+        {
+          "term": "wave front",
+          "def": "A line joining the points along the crest of one wave; wave fronts turn when one end slows down first"
         }
       ],
       "memTip": "Slower = toward the normal. Faster = away from the normal.",
-      "tutor_note": "People often say the wave 'bends toward the surface' instead of 'toward the normal'. The normal is the reference line for both refraction and reflection."
+      "tutor_note": "People often say the wave 'bends toward the surface' instead of 'toward the normal'. The normal is the reference line for both refraction and reflection.",
+      "higherOnly": [
+        "<strong>Why it bends.</strong> The wave travels at a different speed in each medium. A medium in which light travels more slowly is called <strong>optically denser</strong>. This is not the same as having more mass in each cubic metre. Light slows down when it enters an optically denser medium, such as glass, so it bends toward the normal. It speeds up when it enters an optically less dense medium, so it bends away from the normal. Along the normal, only its speed changes.",
+        "<strong>Why refraction happens: wave fronts.</strong> A <dfn>wave front</dfn> is a line joining the points along the crest of one wave. Picture wave fronts reaching a glass block at an angle. One end of each wave front reaches the glass first, so it slows down first. The rest of that wave front is still in the air, moving faster. So the wave front turns, and the wave changes direction. In the glass the wave fronts are closer together, because the wavelength is shorter there.",
+        "Why: light slows in an optically denser medium (bends toward the normal) and speeds up in a less dense one"
+      ]
     },
     {
-      "heading": "Total internal reflection",
-      "content": "<strong>Total internal reflection (TIR)</strong> can happen when light in an optically denser medium meets an optically less dense medium. If the angle is <strong>greater than the critical angle</strong>, the light does not refract out. Instead, all of it reflects back inside the optically denser medium.\n\nAt exactly the <strong>critical angle</strong>, the refracted ray travels along the boundary (90° from the normal).\n- Below the critical angle: most light refracts out, and some reflects.\n- Above the critical angle: all the light reflects inside. There is no refraction.\n\nTIR is the basis of <strong>optical fibres</strong>. Light pulses bounce along a glass fibre by TIR. This lets data travel long distances, losing very little energy. Optical fibres are used for broadband internet and medical endoscopes. TIR is also used in reflective road signs and bicycle reflectors.",
+      "heading": "Colour",
+      "content": "<strong>White light</strong> is a mix of all the colours of the spectrum, from red to violet. Each colour has its own narrow band of wavelength and frequency. Red has the longest wavelength and the lowest frequency. Violet has the shortest wavelength and the highest frequency.\n\n<strong>Opaque objects.</strong> An <dfn>opaque</dfn> object does not let light through. Its colour depends on which wavelengths it reflects most strongly. The wavelengths it does not reflect are absorbed. A red apple reflects red light and absorbs the other colours.\n- An object that reflects all wavelengths equally looks white.\n- An object that absorbs all wavelengths looks black.\n\n<strong>Transparent and translucent objects.</strong> Objects that let light through are either <dfn>transparent</dfn> or <dfn>translucent</dfn>. You can see clearly through a transparent object, such as clear glass. A translucent object, such as frosted glass, lets light through but scatters it. So you cannot see clearly through it.\n\n<strong>Colour filters.</strong> A <dfn>colour filter</dfn> absorbs some wavelengths and transmits others. A red filter transmits red light and absorbs the other colours. It does not add red to the light. It takes the other colours away.\n\n<strong>Putting it together.</strong> Shine white light through a red filter onto a white shirt. Only red light gets through the filter. The shirt reflects it, so the shirt looks red. Now look at a blue object through the same red filter. The object reflects only blue light, and the filter absorbs blue. So the object looks black.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Total internal reflection — all light reflects inside an optically denser medium when the angle > the critical angle",
-        "Critical angle — the angle at which the refracted ray travels along the boundary (90° to the normal)",
-        "Below the critical angle: refraction (mostly) happens. Above it: total internal reflection",
-        "TIR needs light to go from an optically denser to an optically less dense medium (for example, glass → air)",
-        "Optical fibre — uses TIR to carry light pulses along a glass or plastic fibre. Used in broadband and endoscopes"
+        "White light is a mix of all colours. Each colour has its own narrow band of wavelength and frequency",
+        "Opaque object: its colour is the wavelengths it reflects most. The rest are absorbed",
+        "Reflects all wavelengths equally → white. Absorbs all wavelengths → black",
+        "Transparent: you see clearly through it. Translucent: light gets through, but scattered",
+        "Colour filter: transmits some wavelengths (its own colour) and absorbs the others"
       ],
       "keyTerms": [
         {
-          "term": "total internal reflection (TIR)",
-          "def": "Complete reflection of light back into an optically denser medium when the angle of incidence exceeds the critical angle"
+          "term": "opaque",
+          "def": "Does not let light through; its colour depends on the wavelengths it reflects most strongly"
         },
         {
-          "term": "critical angle",
-          "def": "The angle of incidence at which the refracted ray travels along the boundary; above this, TIR occurs"
+          "term": "transparent",
+          "def": "Lets light through so you can see clearly through it"
         },
         {
-          "term": "optical fibre",
-          "def": "A thin glass or plastic fibre that uses total internal reflection to transmit light signals along its length"
+          "term": "translucent",
+          "def": "Lets light through but scatters it, so you cannot see clearly through it"
+        },
+        {
+          "term": "colour filter",
+          "def": "Absorbs some wavelengths (colours) of light and transmits others"
         }
       ],
-      "memTip": "TIR = Total Internal Reflection. It needs two things: an optically denser-to-less-dense boundary AND an angle > the critical angle.",
-      "tutor_note": "It is easy to mix up which way TIR can happen. It only happens going from optically denser to optically less dense, such as glass to air. It never happens the other way round."
+      "memTip": "You see the colour that reaches your eye. Every other colour was absorbed on the way.",
+      "tutor_note": "Many students think white light is one colour, or that a red filter adds red. White light is a mix of colours. Filters and objects remove colours by absorbing them."
     },
     {
-      "heading": "Lenses and ray diagrams",
-      "content": "A <strong>converging (convex) lens</strong> is thicker in the middle. It refracts parallel rays so they meet at the <strong>focal point</strong> (F) on the other side. The distance from the lens to the focal point is the <strong>focal length</strong>.\n\nRay diagrams for a converging lens use three standard rays:\n(1) a ray parallel to the principal axis → refracts through the focal point\n(2) a ray through the centre of the lens → passes straight through without bending\n(3) a ray through the focal point on the near side → refracts parallel to the axis\n\nWhere these rays meet, an image forms.\n\n<strong>Real image</strong>: the rays really do converge. It can be projected onto a screen, and it is inverted (upside down). It forms when the object is beyond F.\n\n<strong>Virtual image</strong>: the rays only appear to spread out from a point. It cannot be projected, and it is upright. It forms when the object is between the lens and F, as in a magnifying glass.\n\nUses:\n- <strong>magnifying glass</strong>: virtual, magnified\n- <strong>camera</strong>: real, diminished\n- <strong>projector</strong>: real, magnified\n- <strong>glasses for long-sight</strong>: a converging lens bends rays so they focus on the retina",
+      "heading": "Lenses, ray diagrams and magnification",
+      "content": "A lens forms an image by refracting light.\n\nA <strong>convex lens</strong> is thicker in the middle. It refracts parallel rays so they meet at the <strong>principal focus</strong> (F) on the other side. The distance from the lens to the principal focus is the <strong>focal length</strong>.\n\nRay diagrams for a convex lens use three standard rays:\n(1) a ray parallel to the principal axis → refracts through the principal focus\n(2) a ray through the centre of the lens → passes straight through without bending\n(3) a ray through the principal focus on the near side → refracts parallel to the axis\n\nWhere these rays meet, an image forms.\n\n<strong>Real image</strong>: the rays really do converge. It can be projected onto a screen, and it is inverted (upside down). It forms when the object is beyond F.\n\n<strong>Virtual image</strong>: the rays only appear to spread out from a point. It cannot be projected, and it is upright. It forms when the object is between the lens and F, as in a magnifying glass.\n\nA <strong>concave lens</strong> is thinner in the middle. It makes parallel rays spread out. They seem to come from a principal focus on the same side as the object. Ray diagrams for a concave lens use two standard rays:\n(1) a ray parallel to the principal axis → spreads out, as if from the principal focus on the near side\n(2) a ray through the centre of the lens → passes straight through\nThe image produced by a concave lens is always virtual. It is upright and smaller than the object.\n\n<strong>Similarities and differences.</strong> Both lenses form images by refracting light, and both have a principal focus and a focal length. A convex lens brings parallel rays together. A concave lens spreads them apart. A convex lens can make a real or a virtual image. A concave lens only ever makes a virtual image.\n\n<strong>Magnification.</strong> magnification = image height ÷ object height. Magnification is a ratio, so it has no units. Measure both heights in the same unit, either mm or cm. Example: an object is 2 cm tall and its image is 6 cm tall. Magnification = 6 ÷ 2 = 3. To find an image height, multiply: image height = magnification × object height.\n\n<strong>Investigating magnification.</strong> Put a lit object in front of a convex lens. Move a screen until the image on it is sharp. Measure the image height and the object height with a ruler, and work out the magnification. Repeat with several convex lenses of different focal lengths.\n\nUses:\n- <strong>magnifying glass</strong>: virtual, magnified\n- <strong>camera</strong>: real, diminished\n- <strong>projector</strong>: real, magnified",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Converging (convex) lens — thicker in the middle. Parallel rays refract through the focal point",
-        "Focal point (F) — where parallel rays meet after passing through a converging lens",
-        "Real image — rays really converge. Can be projected on a screen. Inverted. Object beyond F",
-        "Virtual image — rays only appear to diverge. Cannot be projected. Upright. Object between lens and F",
-        "Three standard rays: parallel→through F; through the centre→straight on; through the near F→parallel"
+        "Convex lens — thicker in the middle. Parallel rays refract through the principal focus",
+        "Concave lens — thinner in the middle. Parallel rays spread out. Always a virtual image",
+        "Real image — rays really converge. Can be projected. Inverted. Object beyond F",
+        "Virtual image — rays only appear to diverge. Cannot be projected. Upright",
+        "Magnification = image height ÷ object height. A ratio, so no units"
       ],
       "keyTerms": [
         {
-          "term": "converging lens",
-          "def": "A convex lens, thicker in the middle, that refracts parallel rays to meet at the focal point"
+          "term": "convex lens",
+          "def": "A lens thicker in the middle that refracts parallel rays to meet at the principal focus"
         },
         {
-          "term": "focal point (F)",
-          "def": "The point where parallel rays converge after passing through a converging lens"
+          "term": "concave lens",
+          "def": "A lens thinner in the middle that makes parallel rays spread out; its image is always virtual"
+        },
+        {
+          "term": "principal focus (F)",
+          "def": "The point where parallel rays meet after passing through a convex lens (or appear to come from, for a concave lens)"
         },
         {
           "term": "focal length",
-          "def": "Distance from the lens centre to the focal point"
+          "def": "Distance from the lens to the principal focus"
         },
         {
           "term": "real image",
@@ -135,10 +154,67 @@
         {
           "term": "virtual image",
           "def": "An image from which rays appear to diverge; cannot be projected; always upright"
+        },
+        {
+          "term": "magnification",
+          "def": "Image height ÷ object height; a ratio, so it has no units"
         }
       ],
       "memTip": "Real image = rays REALLY meet. It can be projected and is inverted. Virtual = rays only VIRTUALLY meet. It is upright and cannot be projected.",
-      "tutor_note": "Ray diagrams are often examined. Practise drawing all three standard rays for different object distances. Then predict the image: real or virtual, magnified or diminished, upright or inverted."
+      "tutor_note": "Ray diagrams are often asked for. Practise the standard rays for a convex lens at different object distances, and for a concave lens. Then describe the image: real or virtual, magnified or diminished, upright or inverted.",
+      "workedExamples": [
+        {
+          "question": "An object is 2 cm tall. A convex lens makes an image 6 cm tall. What is the magnification?",
+          "given": {
+            "image": 6,
+            "object": 2
+          },
+          "find": "magnification",
+          "steps": [
+            {
+              "text": "Start from magnification = image height ÷ object height."
+            },
+            {
+              "text": "Both heights are in cm, so no conversion is needed."
+            },
+            {
+              "text": "Put the numbers in: magnification = 6 ÷ 2 = 3",
+              "calc": "6/2",
+              "value": 3
+            },
+            {
+              "text": "The magnification is 3. It has no units, because it is a ratio."
+            }
+          ],
+          "answer": {
+            "value": 3,
+            "unit": ""
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Required practical: reflection and refraction",
+      "content": "This practical investigates how light reflects off different surfaces and refracts through different substances.\n\n<strong>Apparatus.</strong> A <dfn>ray box</dfn> makes a thin beam of light. You also need a protractor, a ruler, a pencil, paper and a plane mirror. You need blocks of different transparent materials too, such as glass and clear plastic.\n\n<strong>Reflection.</strong> Draw a straight line on the paper and stand the mirror on it. Draw a normal at right angles to the line. Shine the ray at the mirror where the normal meets it. Mark the incident and reflected rays with small crosses. Remove the mirror and join the crosses with a ruler. Measure the angle of incidence and the angle of reflection from the normal. Repeat for several angles. Then try other surfaces. A smooth, shiny surface gives one clear reflected ray. A rough surface scatters the light.\n\n<strong>Refraction.</strong> Draw round a block on the paper. Draw a normal where the ray will enter. Shine the ray into the block at an angle, and mark where it goes in and where it comes out. Remove the block and join the points, to show the ray's path through it. Measure the angle of incidence and the angle of refraction from the normal. Repeat for a range of angles. Then repeat with a block of a different material.\n\n<strong>What the results show.</strong> For reflection, the angle of incidence always equals the angle of reflection. For refraction, the ray bends toward the normal as it enters the block. Different materials bend the light by different amounts. A graph of angle of refraction against angle of incidence is a curve, not a straight line.\n\n<strong>Getting good results.</strong> Use a thin ray, because it is easier to mark its centre accurately. Work in a dim room, so the ray is easy to see.",
+      "examFlag": true,
+      "cardFlag": true,
+      "diagram": null,
+      "writeBullets": [
+        "Ray box, protractor, mirror, and blocks of different materials",
+        "Mark the ray with crosses, remove the mirror or block, then join the crosses",
+        "Measure every angle from the normal",
+        "Reflection: angle of incidence = angle of reflection",
+        "Refraction: the ray bends toward the normal entering a block. Different materials bend it by different amounts",
+        "Use a thin ray in a dim room for accurate marks"
+      ],
+      "keyTerms": [
+        {
+          "term": "ray box",
+          "def": "A lamp in a box with a narrow slit, which makes a thin beam (ray) of light"
+        }
+      ],
+      "memTip": "Normal first, crosses on the ray, remove the block, join up, measure from the normal.",
+      "tutor_note": "Students often describe reflection when refraction is asked, or forget to mark the ray's path through the block. Always say how the path is marked and that angles are measured from the normal."
     }
   ],
   "tables": [],
@@ -158,29 +234,29 @@
     "1": {
       "question": "Light passes from air into glass at an angle. What happens to it?",
       "options": [
-        "It slows down and bends toward the normal",
-        "It speeds up and bends away from the normal",
-        "It slows down and bends away from the normal",
-        "It speeds up and bends toward the normal"
+        "It bends toward the normal",
+        "It bends away from the normal",
+        "It carries straight on",
+        "It reflects back into the air"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Light travels more slowly in glass than in air. Light that slows down bends toward the normal.",
-      "wrongFeedback": "Light slows down when it passes from air into glass. When it slows down, it bends toward the normal."
+      "correctFeedback": "Correct! Light passing from air into glass at an angle bends toward the normal.",
+      "wrongFeedback": "Light passing from air into glass at an angle bends toward the normal. The angle of refraction is smaller than the angle of incidence."
     },
     "2": {
-      "question": "Light in glass hits the glass-air boundary at more than the critical angle. What happens?",
+      "question": "White light shines on a green leaf. Why does the leaf look green?",
       "options": [
-        "All the light reflects back into the glass",
-        "All the light refracts out into the air",
-        "The light passes straight on into the air",
-        "Half the light reflects and half refracts"
+        "It reflects green light and absorbs the other colours",
+        "It absorbs green light and reflects the other colours",
+        "It adds green to the white light that hits it",
+        "It transmits all the colours except green"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! This is total internal reflection. Above the critical angle, no light refracts out. It all reflects back inside the glass.",
-      "wrongFeedback": "Above the critical angle, total internal reflection happens. No light refracts out into the air. It all reflects back inside the glass."
+      "correctFeedback": "Correct! An opaque object's colour comes from the wavelengths it reflects. The leaf reflects green and absorbs the rest.",
+      "wrongFeedback": "White light is a mix of colours. The leaf reflects green light into your eye, and absorbs the other colours."
     },
     "3": {
-      "question": "A converging lens is used as a magnifying glass. The object is between the lens and the focal point. What kind of image does it make?",
+      "question": "A convex lens is used as a magnifying glass. The object is between the lens and the principal focus. What kind of image does it make?",
       "options": [
         "Virtual, upright, and magnified",
         "Real, inverted, and diminished",
@@ -190,21 +266,33 @@
       "correct": 0,
       "correctFeedback": "Correct! With the object between the lens and F, a magnifying glass makes a virtual image. It cannot be projected, and it is upright and magnified.",
       "wrongFeedback": "A magnifying glass (object between the lens and F) makes a virtual image. The rays don't really cross; they only appear to. The image is upright and magnified."
+    },
+    "4": {
+      "question": "In the refraction practical, why do you use a thin ray of light?",
+      "options": [
+        "It is easier to mark its centre accurately",
+        "It makes the light travel more slowly",
+        "It stops the light reflecting off the block",
+        "It makes the angle of refraction bigger"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct! A thin ray lets you mark exactly where the light goes. Your angles are then more accurate.",
+      "wrongFeedback": "A wide ray makes it hard to see where its centre is. A thin ray is easier to mark accurately."
     }
   },
   "commonMistakes": [
     "Measuring angles of incidence and reflection from the surface instead of the normal. Always use the normal (the dashed line at right angles) as your reference.",
     "Saying light bends away from the normal when it slows down. It bends toward the normal when it slows (entering an optically denser medium). It bends away when it speeds up.",
-    "Thinking total internal reflection can happen going from an optically less dense to an optically denser medium. It only happens going from optically denser to optically less dense (for example, glass to air).",
+    "Thinking a colour filter adds its colour to light. A filter absorbs the other colours and transmits only its own.",
     "Mixing up real and virtual images. Real images can be projected onto a screen, because the rays really converge. Virtual images cannot. Their rays only appear to converge when traced backwards.",
     "Forgetting that frequency stays the same during refraction. The wavelength changes because the speed changes, but the frequency stays constant."
   ],
   "examTips": [
     "On ray diagrams, always draw the normal first as a dashed line, before adding rays. Without it, it is easy to mark angles wrongly.",
     "For refraction questions, say whether the medium is optically denser or optically less dense. Say whether the speed goes up or down. Then say which way it bends: toward or away from the normal.",
-    "For TIR questions, always give two conditions. Light must go from optically denser to optically less dense. The angle must also be more than the critical angle.",
+    "For colour questions, use the words reflect, absorb and transmit. Say which wavelengths are absorbed.",
     "When asked to describe an image in a lens question, give all three properties. Real or virtual? Magnified or diminished? Upright or inverted?",
-    "Optical fibre questions often ask why TIR is useful. Say that light stays inside the fibre, with no energy lost through the sides. So data travels long distances efficiently."
+    "Remember that white light is a mix of colours. A white object reflects all wavelengths equally. A black object absorbs them all."
   ],
   "revisionCardBullets": [
     "Law of reflection: angle of incidence = angle of reflection (both measured from the normal)",
@@ -213,12 +301,14 @@
     "Optically denser medium → slower → bends toward the normal",
     "Optically less dense medium → faster → bends away from the normal",
     "Frequency is unchanged in refraction. Wavelength changes",
-    "Total internal reflection — angle > critical angle, at an optically denser-to-less-dense boundary",
-    "Critical angle — at exactly this angle, the refracted ray travels along the boundary",
-    "Optical fibre — uses TIR to carry light data. Used in broadband and endoscopes",
-    "Converging (convex) lens — parallel rays refract through the focal point",
+    "White light is a mix of colours. Each colour has its own band of wavelength and frequency",
+    "Opaque object: colour = wavelengths reflected most. White reflects all; black absorbs all",
+    "Colour filter: absorbs some wavelengths, transmits others",
+    "Convex lens — parallel rays refract through the principal focus. Concave lens — rays spread out; image always virtual",
     "Real image — rays really converge. Can be projected. Inverted (object beyond F)",
-    "Virtual image — rays only appear to diverge. Cannot be projected. Upright (object between lens and F)"
+    "Virtual image — rays only appear to diverge. Cannot be projected. Upright (object between lens and F)",
+    "Magnification = image height ÷ object height (a ratio, no units)",
+    "Required practical: mark the ray, measure angles from the normal, for different surfaces and blocks"
   ],
   "videos": [
     {
@@ -243,11 +333,11 @@
       "url": "https://www.youtube.com/results?search_query=reflection+refraction+lenses+AQA+GCSE+physics+free+science+lessons"
     },
     {
-      "searchQuery": "total internal reflection optical fibres GCSE physics bitesize",
-      "label": "Total Internal Reflection",
+      "searchQuery": "colour filters opaque objects GCSE physics bitesize",
+      "label": "Colour and Filters",
       "source": "BBC Bitesize",
       "icon": "▶",
-      "url": "https://www.bbc.co.uk/bitesize/search?q=total+internal+reflection+gcse+physics"
+      "url": "https://www.bbc.co.uk/bitesize/search?q=colour+filters+gcse+physics"
     },
     {
       "searchQuery": "lenses ray diagrams GCSE physics cognito",

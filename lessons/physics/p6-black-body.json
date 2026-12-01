@@ -59,7 +59,7 @@
     {
       "heading": "Temperature and the balance of radiation",
       "higherOnly": true,
-      "content": "A body at <strong>constant temperature</strong> absorbs radiation at the same rate as it emits radiation.\n\n- If a body absorbs radiation faster than it emits radiation, its temperature <strong>increases</strong>.\n- If a body emits radiation faster than it absorbs radiation, its temperature <strong>decreases</strong>.\n\nEveryday example: a hot drink in a room emits radiation faster than it absorbs it. This is one reason it cools down. When it reaches room temperature, the two rates are equal. Its temperature then stays the same.\n\n<strong>The Earth</strong>: the temperature of the Earth depends on many factors. These include the rates of absorption and emission of radiation. They also include the reflection of radiation into space.\n- Radiation from the Sun reaches the Earth. Some is reflected back into space, by clouds and the ground.\n- The rest is absorbed. It warms the Earth's surface and atmosphere.\n- The Earth's surface and atmosphere emit infrared radiation. Some of it goes back into space.\n\nIf the Earth absorbs radiation at the same rate as it emits it, its temperature stays constant.",
+      "content": "A body at <strong>constant temperature</strong> absorbs radiation at the same rate as it emits radiation.\n\n- If a body absorbs radiation faster than it emits radiation, its temperature <strong>increases</strong>.\n- If a body emits radiation faster than it absorbs radiation, its temperature <strong>decreases</strong>.\n\nEveryday example: a hot drink in a room emits radiation faster than it absorbs it. This is one reason it cools down. When it reaches room temperature, the two rates are equal. Its temperature then stays the same.\n\n<strong>The Earth</strong>: the temperature of the Earth depends on many factors. These include the rates of absorption and emission of radiation. They also include the reflection of radiation into space.\n- Radiation from the Sun reaches the Earth. Some is reflected back into space, by clouds and the ground.\n- The rest is absorbed. It warms the Earth's surface and atmosphere.\n- The Earth's surface and atmosphere emit infrared radiation. Some of it goes back into space.\n\nIf the Earth absorbs radiation at the same rate as it emits it, its temperature stays constant.\n\n<strong>Reading a diagram of the Earth's radiation.</strong> A diagram of the Earth often shows an arrow for each flow of radiation. Radiation arrives from the Sun. Some is reflected by clouds and the ground. The rest is absorbed by the surface and the atmosphere. The surface and atmosphere emit infrared back towards space. To use a diagram like this:\n- compare the radiation absorbed with the radiation emitted\n- if more is absorbed than emitted, the temperature rises\n- if more is emitted than absorbed, the temperature falls\n\nFor example, if more of the Sun's radiation is reflected into space, less is absorbed. So the Earth's temperature falls. If the atmosphere stops more of the emitted infrared from escaping, less radiation leaves. So the temperature rises until the rates balance again.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
@@ -69,7 +69,8 @@
         "Emits faster than it absorbs → temperature decreases",
         "Earth's temperature depends on rates of absorption and emission, and on reflection of radiation into space",
         "Some of the Sun's radiation is reflected into space; the rest warms the surface and atmosphere",
-        "Earth's surface and atmosphere emit infrared radiation back towards space"
+        "Earth's surface and atmosphere emit infrared radiation back towards space",
+        "On a diagram, compare radiation absorbed with radiation emitted to say if the temperature rises or falls"
       ],
       "keyTerms": [
         {
@@ -79,6 +80,28 @@
       ],
       "memTip": "In faster than out = warms up. Out faster than in = cools down. Equal = steady.",
       "tutor_note": "Use the hot drink example first. Then ask the student to apply the same idea to the Earth."
+    },
+    {
+      "heading": "Required practical: infrared and surfaces",
+      "content": "This practical investigates how the amount of infrared radiation a surface emits or absorbs depends on the type of surface.\n\n<strong>Emitting.</strong> Use a hollow metal cube whose faces have different surfaces, for example matt black, shiny silver and white. Fill the cube with hot water, so every face is at the same temperature. Point an <dfn>infrared detector</dfn> at each face in turn. Keep the detector the same distance from each face. Record the reading for each face.\n\n<strong>Result.</strong> The matt black face emits the most infrared. The shiny silver face emits the least.\n\n<strong>Absorbing.</strong> Surfaces absorb infrared in the same order. A matt black surface is the best absorber. A shiny silver surface is the worst, because it reflects most of the radiation. To test this, put containers with different surfaces the same distance from a heater. Measure the temperature rise of each.\n\n<strong>A fair test.</strong> The independent variable is the type of surface. The dependent variable is the infrared detector reading, or the temperature change. Keep the water temperature, the distance and the detector the same.\n\n<strong>Safety.</strong> The hot water and the hot cube can scald or burn you, so handle them with care.",
+      "examFlag": true,
+      "cardFlag": true,
+      "diagram": null,
+      "writeBullets": [
+        "A hollow cube of hot water has faces with different surfaces",
+        "Measure each face with an infrared detector, at the same distance",
+        "Matt black emits the most infrared; shiny silver emits the least",
+        "Absorbing follows the same order: matt black best, shiny silver worst",
+        "Dependent variable: the detector reading (or the temperature change)"
+      ],
+      "keyTerms": [
+        {
+          "term": "infrared detector",
+          "def": "A device that measures how much infrared radiation reaches it"
+        }
+      ],
+      "memTip": "Matt black: best emitter and best absorber. Shiny silver: worst at both.",
+      "tutor_note": "Students often say matt black 'attracts' infrared, or answer about reflection when absorption is asked. Use the words emit, absorb and reflect exactly."
     }
   ],
   "tables": [
@@ -136,11 +159,23 @@
         "It increases",
         "It decreases",
         "It stays the same",
-        "It falls to zero"
+        "It rises, then falls back"
       ],
       "correct": 0,
       "correctFeedback": "Correct. More radiation is absorbed than emitted each second, so the temperature increases.",
       "wrongFeedback": "If a body absorbs radiation faster than it emits it, its temperature increases. It stays constant only when the two rates are equal."
+    },
+    "3": {
+      "question": "A hollow cube of hot water has a matt black face and a shiny silver face. Which face gives the higher infrared reading?",
+      "options": [
+        "The matt black face",
+        "The shiny silver face",
+        "Both faces give the same reading",
+        "Neither, as the metal blocks infrared"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct! Both faces are at the same temperature, but matt black is the better emitter.",
+      "wrongFeedback": "Both faces are equally hot. A matt black surface emits more infrared than a shiny silver one, so its reading is higher."
     }
   },
   "commonMistakes": [
@@ -151,7 +186,8 @@
   "examTips": [
     "For a temperature question, compare the rate of absorbing with the rate of emitting. Say which is bigger.",
     "For the Earth, mention absorption, emission and reflection of radiation into space.",
-    "When you describe a perfect black body, say it absorbs all the radiation incident on it."
+    "When you describe a perfect black body, say it absorbs all the radiation incident on it.",
+    "In the infrared practical, the dependent variable is the detector reading (or the temperature change), not the type of surface."
   ],
   "revisionCardBullets": [
     "All bodies emit and absorb infrared radiation, whatever their temperature",
@@ -160,7 +196,8 @@
     "Good absorber = good emitter, so a perfect black body is the best possible emitter",
     "Constant temperature: absorbing and emitting at the same rate",
     "Absorbs faster than emits → temperature rises",
-    "Earth's temperature: rates of absorption and emission, and reflection into space"
+    "Earth's temperature: rates of absorption and emission, and reflection into space",
+    "Required practical: matt black emits and absorbs the most infrared; shiny silver the least"
   ],
   "videos": [
     {

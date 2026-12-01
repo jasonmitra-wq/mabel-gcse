@@ -1,9 +1,9 @@
 {
   "lesson": "p6-light",
   "source_file": "lessons/physics/p6-light.json",
-  "lesson_md5": "0081545421194057762b1c016492605e",
+  "lesson_md5": "86cf7656343392c19e2cc18126aca148",
   "model": "claude-opus-5-5",
-  "date": "2026-11-29T09:28:08.764Z",
+  "date": "2026-12-01T19:23:38.186Z",
   "specRefs_sent": [
     "4.6.1.3",
     "4.6.2.2",
@@ -15,174 +15,50 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 7980,
-    "output_tokens": 6514
+    "input_tokens": 11442,
+    "output_tokens": 5799
   },
-  "cost_usd": 0.1622,
+  "cost_usd": 0.161748,
   "status": "OK",
   "result": {
     "lesson": "p6-light",
     "missing_spec_content": [
       {
-        "specRef": "4.6.1.3",
-        "spec_text": "Waves can be absorbed or transmitted at the boundary between two different materials.",
-        "why": "The lesson covers reflection and refraction only. It never teaches that waves can be absorbed or transmitted at a boundary."
-      },
-      {
-        "specRef": "4.6.1.3",
-        "spec_text": "Students should be able to describe the effects of reflection, transmission and absorption of waves at material interfaces.",
-        "why": "Transmission and absorption at interfaces are not described anywhere in the lesson."
-      },
-      {
-        "specRef": "4.6.1.3",
-        "spec_text": "Required practical activity 9 (physics only): investigate the reflection of light by different types of surface and the refraction of light by different substances.",
-        "why": "The lesson gives no method, apparatus or results for this required practical."
+        "specRef": "4.6.2.2",
+        "spec_text": "Required practical activity 10: investigate how the amount of infrared radiation absorbed or radiated by a surface depends on the nature of that surface.",
+        "why": "This required practical is part of a specification section the lesson covers, but the lesson does not mention it. The only practical taught is Required practical 9 (reflection and refraction)."
       },
       {
         "specRef": "4.6.2.2",
         "spec_text": "(HT only) Different substances may absorb, transmit, refract or reflect electromagnetic waves in ways that vary with wavelength.",
-        "why": "The lesson never mentions that the behaviour depends on wavelength."
+        "why": "The colour key point shows that reflection, absorption and transmission vary with wavelength, but only for visible light. The lesson never says this applies to electromagnetic waves in general. It never says that refraction also varies with wavelength."
       },
       {
-        "specRef": "4.6.2.2",
-        "spec_text": "(HT only) Students should be able to use wave front diagrams to explain refraction in terms of the change of speed that happens when a wave travels from one medium to a different medium.",
-        "why": "Wave front diagrams are not taught. The lesson only states the rule 'slower = toward the normal' and does not explain why the wave changes direction."
-      },
-      {
-        "specRef": "4.6.2.2",
-        "spec_text": "Required practical activity 10: investigate how the amount of infrared radiation absorbed or radiated by a surface depends on the nature of that surface.",
-        "why": "Infrared absorption and emission by surfaces is not covered."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "Ray diagrams are used to show the formation of images by convex and concave lenses.",
-        "why": "Concave lenses are not taught at all. Only the convex (converging) lens is covered."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "The image produced by a concave lens is always virtual.",
-        "why": "This statement is absent from the lesson."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "Students should be able to construct ray diagrams to illustrate the similarities and differences between convex and concave lenses.",
-        "why": "There is no comparison of convex and concave lenses and no concave lens ray diagram."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "magnification = (image height)/(object height)",
-        "why": "The magnification equation is not taught. The lesson uses 'magnified' and 'diminished' only as descriptions."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "Magnification is a ratio and so has no units. Image height and object height should both be measured in either mm or cm.",
-        "why": "The lesson does not say that magnification has no units, and does not give the rule that both heights use the same unit."
-      },
-      {
-        "specRef": "4.6.2.5",
-        "spec_text": "Investigate the magnification produced by a range of convex lenses.",
-        "why": "This investigation is not covered."
-      },
-      {
-        "specRef": "4.6.2.6",
-        "spec_text": "Each colour within the visible light spectrum has its own narrow band of wavelength and frequency.",
-        "why": "Visible spectrum colours and their wavelength and frequency bands are not taught."
-      },
-      {
-        "specRef": "4.6.2.6",
-        "spec_text": "Colour filters work by absorbing certain wavelengths (and colour) and transmitting other wavelengths (and colour).",
-        "why": "Colour filters are not covered."
-      },
-      {
-        "specRef": "4.6.2.6",
-        "spec_text": "The colour of an opaque object is determined by which wavelengths of light are more strongly reflected. Wavelengths that are not reflected are absorbed. If all wavelengths are reflected equally the object appears white. If all wavelengths are absorbed the objects appears black.",
-        "why": "The colour of opaque objects, and why objects appear white or black, are not covered."
-      },
-      {
-        "specRef": "4.6.2.6",
-        "spec_text": "Objects that transmit light are either transparent or translucent.",
-        "why": "The terms transparent and translucent do not appear in the lesson."
-      },
-      {
-        "specRef": "4.6.2.6",
-        "spec_text": "how the colour of an object is related to the differential absorption, transmission and reflection of different wavelengths of light by the object; the effect of viewing objects through filters or the effect on light of passing through filters; why an opaque object has a particular colour.",
-        "why": "None of these required explanations are taught."
+        "specRef": "4.6.1.3",
+        "spec_text": "Students should be able to describe the effects of reflection, transmission and absorption of waves at material interfaces.",
+        "why": "Transmission and absorption at a boundary get one passing sentence, which points to another lesson: \"At any boundary, light can also be absorbed or transmitted, as you saw in the lesson on wave properties.\" (keyPoints[0].content). The lesson does not describe their effects at material interfaces in general, beyond the colour examples."
       }
     ],
-    "above_gcse": [
-      {
-        "field": "keyPoints[2].content",
-        "text": "<strong>Total internal reflection (TIR)</strong> can happen when light in a denser medium meets a less dense medium. If the angle is <strong>greater than the critical angle</strong>, the light does not refract out.",
-        "why": "Total internal reflection and the critical angle are not in any of the specification sections given. A whole key point, plus checkpoint 2, introTips[2], commonMistakes[2], examTips[2] and examTips[4], is spent on content the spec does not require. Meanwhile required content such as concave lenses, magnification and colour is missing."
-      },
-      {
-        "field": "keyPoints[2].content",
-        "text": "TIR is the basis of <strong>optical fibres</strong>. Light pulses bounce along a glass fibre by TIR. This lets data travel long distances, losing very little energy. Optical fibres are used for broadband internet and medical endoscopes. TIR is also used in reflective road signs and bicycle reflectors.",
-        "why": "Optical fibres, endoscopes and reflectors are not in the specification sections given."
-      },
-      {
-        "field": "keyPoints[1].content",
-        "text": "This is Snell's law described in words. At GCSE you don't need to calculate the exact angle.",
-        "why": "Snell's law is not in the specification and is not needed. Naming it may make the student think they need to know it."
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "<strong>glasses for long-sight</strong>: a converging lens bends rays so they focus on the retina",
-        "why": "Correcting sight defects and the retina are not part of the specification sections given."
-      }
-    ],
+    "above_gcse": [],
     "factual_errors": [
       {
-        "field": "keyPoints[1].content",
-        "text": "The media have different densities, and so different wave speeds.",
-        "correction": "Refraction happens because the wave travels at a different speed in different substances. That speed is not set by the material's physical (mass) density. For example, some oils are less dense than water, yet light travels more slowly in them. The spec gives the cause as the difference in velocity: 'Some effects, for example refraction, are due to the difference in velocity of the waves in different substances.' The same density-based reasoning runs through keyPoints[1].writeBullets[1] and [2], keyPoints[2], introTips[2], commonMistakes[1] and revisionCardBullets[3] and [4]. If 'denser' is used at all, it should be described as optical density, not mass density.",
+        "field": "keyPoints[1].higherOnly",
+        "text": "\"When light enters an <strong>optically denser medium</strong> (for example, glass or water), it <strong>slows down</strong>. It bends <strong>toward the normal</strong>...\", \"If light hits the boundary <strong>along the normal</strong> (0° incidence), it does not change direction. Only its speed changes.\", \"Enters an optically denser medium (for example, air → glass) → slows down → bends toward the normal\"",
+        "correction": "The specification marks only two things as HT only: the speed explanation (\"(HT only) Some effects, for example refraction, are due to the difference in velocity of the waves in different substances\") and wave front diagrams. Constructing refraction ray diagrams is required of all students: \"Students should be able to construct ray diagrams to illustrate the refraction of a wave at the boundary between two different media.\" Those diagrams need the direction of bending (toward or away from the normal, and no deviation along the normal). That direction content should not be tagged higher-only. Only the speed and wave-front explanation should be. This tagging also leaves checkpoint 1 relying on text that is hidden from foundation students.",
         "basis": "spec"
       },
       {
-        "field": "keyPoints[1].content",
-        "text": "This is Snell's law described in words.",
-        "correction": "Snell's law is a quantitative relationship: n₁ sin θ₁ = n₂ sin θ₂. The qualitative rule 'slower = bends toward the normal' is not Snell's law.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[1].writeBullets[3]",
-        "text": "Hits the boundary at 90° (along the normal) → no change in direction. Only the speed changes",
-        "correction": "A ray along the normal has an angle of incidence of 0°. It is at 90° to the surface, not at 90° incidence. The lesson's own rule is to measure angles from the normal, and keyPoints[1].content correctly says '0° incidence'. Saying '90°' here contradicts that rule and may lead students to measure from the surface.",
-        "basis": "own knowledge"
+        "field": "keyPoints[0].writeBullets[3]",
+        "text": "Specular reflection — smooth surface → all rays reflect at the same angle → clear image (mirror)",
+        "correction": "Specular reflection is reflection from a smooth surface \"in a single direction\". Parallel incident rays stay parallel after reflection. Rays arriving at different angles do not all reflect at the same angle. The lesson's own key term correctly says \"all parallel rays\".",
+        "basis": "spec"
       }
     ],
-    "wrong_terms": [
-      {
-        "field": "keyPoints[3].content",
-        "text": "It refracts parallel rays so they meet at the <strong>focal point</strong> (F) on the other side. The distance from the lens to the focal point is the <strong>focal length</strong>.",
-        "spec_term": "principal focus"
-      },
-      {
-        "field": "keyPoints[3].keyTerms[1].term",
-        "text": "focal point (F)",
-        "spec_term": "principal focus"
-      },
-      {
-        "field": "keyPoints[3].writeBullets[1]",
-        "text": "Focal point (F) — where parallel rays meet after passing through a converging lens",
-        "spec_term": "principal focus"
-      },
-      {
-        "field": "revisionCardBullets[9]",
-        "text": "Converging (convex) lens — parallel rays refract through the focal point",
-        "spec_term": "convex lens; principal focus"
-      },
-      {
-        "field": "keyPoints[3].keyTerms[0].term",
-        "text": "converging lens",
-        "spec_term": "convex lens"
-      }
-    ],
+    "wrong_terms": [],
     "checkpoint_mismatch": [],
     "not_checked": [
-      "All keyPoints have \"diagram\": null, so no ray diagrams could be checked. The spec requires students to construct ray diagrams for reflection, refraction and convex/concave lenses.",
-      "Spec 4.6.2.5 says 'In ray diagrams a convex lens will be represented by:' and 'A concave lens will be represented by:', but the lens symbols are images that were not supplied. I could not check whether the lesson uses the specified symbols. The lesson describes none.",
-      "The skills references (AT 1, 4, 8; MS 3b, 3c, 5a, 5c; WS 1.2; 'page 98') point to content not supplied, so coverage of these skills could not be checked."
+      "Lens symbols: the specification text \"In ray diagrams a convex lens will be represented by:\" and \"A concave lens will be represented by:\" refers to images that were not supplied. I could not check whether the lesson uses the specified symbols.",
+      "Every key point has \"diagram\": null. I could not check any ray diagrams for reflection, refraction, wave fronts or convex and concave lenses, although the specification requires students to construct them."
     ]
   }
 }

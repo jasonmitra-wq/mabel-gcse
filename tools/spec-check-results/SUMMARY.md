@@ -279,3 +279,9 @@ One line per real call: date | lesson | status | findings | tokens in/out | cost
 - 2026-11-29 | p6-sound | OK | missing_spec_content 8, above_gcse 5, factual_errors 3, wrong_terms 2, checkpoint_mismatch 0, not_checked 2 | 8775/4370 | $0.1225
 - 2026-11-29 | p6-black-body | OK | missing_spec_content 1, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 1 | 4648/1680 | $0.0522
 - 2026-11-29 | p6-light | OK | missing_spec_content 17, above_gcse 4, factual_errors 3, wrong_terms 5, checkpoint_mismatch 0, not_checked 3 | 7980/6514 | $0.1622
+- 2026-12-01 | p6-wave-properties | OK | missing_spec_content 2, above_gcse 0, factual_errors 0, wrong_terms 1, checkpoint_mismatch 0, not_checked 2 | 9581/2174 | $0.0818
+- 2026-12-01 | p6-em-spectrum | OK | missing_spec_content 4, above_gcse 2, factual_errors 1, wrong_terms 2, checkpoint_mismatch 1, not_checked 2 | 10062/4486 | $0.1300
+- 2026-12-01 | p6-light | OK | missing_spec_content 3, above_gcse 0, factual_errors 2, wrong_terms 0, checkpoint_mismatch 0, not_checked 2 | 11442/5799 | $0.1617
+- 2026-12-01 | p6-sound | OK | missing_spec_content 2, above_gcse 3, factual_errors 1, wrong_terms 0, checkpoint_mismatch 2, not_checked 2 | 9474/5817 | $0.1542
+- 2026-12-01 | p6-black-body | FAILED | fetch failed | – | –
+- 2026-12-01 | p6-black-body | OK | missing_spec_content 5, above_gcse 0, factual_errors 0, wrong_terms 1, checkpoint_mismatch 0, not_checked 2 | 6379/2717 | $0.0799

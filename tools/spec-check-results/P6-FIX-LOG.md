@@ -400,3 +400,18 @@ All 5 lessons fail, as expected after a rewrite; 139 failure lines, every one ma
 | p6-wave-properties | keyPoints[3].content | bold term "Diffraction" lost | p6-wave-properties A0, A1, M7, M8 |
 | p6-wave-properties | keyPoints[3].content | bold term "gap size is similar to the wavelength" lost | p6-wave-properties A0, A1, M7, M8 |
 | p6-wave-properties | keyPoints[3].content | key term "diffraction" lost | p6-wave-properties A0, A1, M7, M8 |
+
+
+## 2026-12-01 before B3 (brief docs/briefs/2026-12-01-p6-continue-b3.md step 1; base ccac19c)
+
+- p6-sound | keyPoints.4.content | brief 2026-12-01-p6-continue-b3 step 1 (absorption used for detection and exploration, spec 4.6.1.5) | old «So part of the Earth's core must be liquid.» | new «So part of the Earth's core must be liquid. S-waves are absorbed by the liquid outer core and cannot travel through it. This absorption is evidence that the outer core is liquid.»
+- p6-wave-properties | keyPoints.4.content | brief 2026-12-01-p6-continue-b3 step 1 (spec term: waves in a solid) | old «<strong>Waves on a string.</strong>» | new «<strong>Waves in a solid (a stretched string).</strong>»
+- p6-wave-properties | keyPoints.4.writeBullets.3 | brief 2026-12-01-p6-continue-b3 step 1 (spec term) | old «String: f from the signal generator; one wavelength = two loops» | new «Waves in a solid (a stretched string): f from the signal generator; one wavelength = two loops»
+- p6-em-spectrum | introTips.0 | brief 2026-12-01-p6-continue-b3 step 1 (spec term: velocity) | old «They all travel at the same speed in a vacuum» | new «They all travel at the same velocity in a vacuum»
+- p6-em-spectrum | keyPoints.2.content | brief 2026-12-01-p6-continue-b3 step 1 (spec term: induce oscillations) | old «So radio waves can make a circuit oscillate too.» | new «So radio waves can induce oscillations in a circuit too.»
+- p6-em-spectrum | keyPoints.2.higherOnly.0 | brief 2026-12-01-p6-continue-b3 step 1 (same text in higherOnly) | old «So radio waves can make a circuit oscillate too.» | new «So radio waves can induce oscillations in a circuit too.»
+- p6-black-body | keyPoints.3.content | brief 2026-12-01-p6-continue-b3 step 1 (spec term: nature of the surface) | old «depends on the type of surface.» | new «depends on the nature of the surface.»
+- p6-black-body | keyPoints.3.content | brief 2026-12-01-p6-continue-b3 step 1 (spec term) | old «The independent variable is the type of surface.» | new «The independent variable is the nature of the surface.»
+- p6-black-body | keyPoints.3.content | brief 2026-12-01-p6-continue-b3 step 1 (self-check: sentence over 20 words after the reword) | old «This practical investigates how the amount of infrared radiation a surface emits or absorbs depends on the nature of the surface.» | new «This practical investigates how the nature of a surface affects how much infrared radiation it emits or absorbs.»
+
+check-rewrite ccac19c: 4 lessons checked, 1 failed, on one line only: p6-wave-properties keyPoints[4].content bold term "Waves on a string." lost, which is the logged reword to "Waves in a solid (a stretched string)." above.

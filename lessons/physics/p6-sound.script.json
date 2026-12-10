@@ -1,0 +1,840 @@
+{
+ "lesson": "p6-sound",
+ "version": 1,
+ "about": "The scripted AI lesson for p6-sound (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage: no infrasound, decibels or hearing-with-age figures, no steel or water speeds, air 330 m/s, echo sounding and industrial imaging. The ear, ultrasound and seismic waves are Higher content, taught as in the lesson. It opens with two recall questions from p6-wave-properties and p6-light.",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "Sound as a longitudinal wave",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about sound: what it is, how fast it travels, how we hear it, and how waves help us find things we cannot see."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, two quick questions from earlier lessons. A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?",
+     "options": [
+      {
+       "text": "330 m/s",
+       "branch": "right"
+      },
+      {
+       "text": "37 m/s",
+       "branch": "divide"
+      },
+      {
+       "text": "113 m/s",
+       "branch": "add"
+      }
+     ],
+     "right": "Yes: v = f λ = 110 × 3 = 330 m/s.",
+     "wrong": {
+      "other": "Not quite: 330 m/s.",
+      "divide": "Not quite: multiply the frequency by the wavelength: 110 × 3 = 330 m/s.",
+      "add": "Not quite: multiply, do not add: 110 × 3 = 330 m/s."
+     },
+     "idk": [
+      {
+       "hint": "Use v = f λ."
+      }
+     ],
+     "answerWhy": "v = f λ = 110 × 3 = 330 m/s."
+    },
+    {
+     "id": "1.1b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Second: light passes from air into glass at an angle. Which way does it bend?",
+     "options": [
+      {
+       "text": "Toward the normal",
+       "branch": "right"
+      },
+      {
+       "text": "Away from the normal",
+       "branch": "away"
+      },
+      {
+       "text": "It does not bend",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: going into glass, light bends toward the normal.",
+     "wrong": {
+      "other": "Not quite: toward the normal.",
+      "away": "Not quite: away from the normal is when light comes out into air. Going into glass it bends toward the normal.",
+      "none": "Not quite: at an angle, light changes direction at the boundary. Into glass, it bends toward the normal."
+     },
+     "idk": [
+      {
+       "hint": "The normal is the line at right angles to the surface."
+      }
+     ],
+     "answerWhy": "From air into glass, light bends toward the normal."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Now this lesson. Sound is made by vibrating objects, such as a loudspeaker cone, your vocal cords or a drum skin."
+    },
+    {
+     "id": "1.3",
+     "type": "say",
+     "text": "The vibrating object pushes and pulls on the particles around it, again and again. Sound is a mechanical wave: a wave that needs a medium of particles to travel."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "Sound is a longitudinal wave: the particles oscillate parallel to the direction the sound travels."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "Where the particles are pushed together there is a compression, a region of high pressure."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "Where the particles are spread apart there is a rarefaction, a region of low pressure."
+    },
+    {
+     "id": "1.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Why can sound not travel through a vacuum, such as space?",
+     "options": [
+      {
+       "text": "There are no particles to pass it on",
+       "branch": "right"
+      },
+      {
+       "text": "It is too slow to cross space",
+       "branch": "slow"
+      },
+      {
+       "text": "It is a transverse wave",
+       "branch": "transverse"
+      }
+     ],
+     "right": "Yes: sound needs particles to vibrate, and a vacuum has none.",
+     "wrong": {
+      "other": "Not quite: there are no particles to pass it on.",
+      "slow": "Not quite: speed is not the problem. A vacuum has no particles, so nothing can pass the vibrations on.",
+      "transverse": "Not quite: sound is longitudinal. It cannot cross a vacuum because there are no particles to pass it on."
+     },
+     "idk": [
+      {
+       "hint": "What does sound need to travel through?"
+      }
+     ],
+     "answerWhy": "Sound is a mechanical wave: it needs particles to vibrate, and a vacuum has no particles."
+    },
+    {
+     "id": "1.8",
+     "type": "say",
+     "text": "Space has no particles, so there is no sound there. You could not hear an explosion on the Moon."
+    },
+    {
+     "id": "1.9",
+     "type": "own",
+     "prompt": "In one line: why can sound not travel through a vacuum?",
+     "points": [
+      "Sound needs particles to vibrate",
+      "A vacuum has no particles"
+     ],
+     "idk": "No problem. A good line would be: sound needs particles to vibrate and pass it on, and a vacuum has no particles."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Speed of sound in different media",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "The speed of sound depends on the medium it travels through. It does not depend on the frequency or the amplitude."
+    },
+    {
+     "id": "2.2",
+     "type": "say",
+     "text": "As a general rule, sound travels fastest through solids, slower through liquids and slowest through gases."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "In solids, the particles are held by the strongest forces, so they pass vibrations on quickly. In gases, the particles are far apart and interact weakly, so vibrations pass on more slowly."
+    },
+    {
+     "id": "2.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Sound travels through steel, water and air. Which order is fastest to slowest?",
+     "options": [
+      {
+       "text": "Steel, water, air",
+       "branch": "right"
+      },
+      {
+       "text": "Air, water, steel",
+       "branch": "reverse"
+      },
+      {
+       "text": "Water, steel, air",
+       "branch": "water"
+      }
+     ],
+     "right": "Yes: solid, then liquid, then gas.",
+     "wrong": {
+      "other": "Not quite: steel, water, air.",
+      "reverse": "Not quite: that is slowest to fastest. Sound is fastest in the solid: steel, water, air.",
+      "water": "Not quite: steel is a solid, so sound is fastest there: steel, water, air."
+     },
+     "idk": [
+      {
+       "hint": "Which one is a solid?"
+      }
+     ],
+     "answerWhy": "Sound is fastest in solids, slower in liquids and slowest in gases: steel, water, air."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "A typical value for the speed of sound in air is 330 m/s. Light travels at about 3 × 10⁸ m/s, far faster."
+    },
+    {
+     "id": "2.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "In a storm, why do you see lightning before you hear its thunder?",
+     "options": [
+      {
+       "text": "Light travels much faster than sound",
+       "branch": "right"
+      },
+      {
+       "text": "The thunder is made later",
+       "branch": "later"
+      },
+      {
+       "text": "Rain slows the sound down",
+       "branch": "rain"
+      }
+     ],
+     "right": "Yes: the light reaches you almost at once, and the sound takes longer.",
+     "wrong": {
+      "other": "Not quite: light travels much faster than sound.",
+      "later": "Not quite: the flash and the thunder happen together. Light travels much faster, so it arrives first.",
+      "rain": "Not quite: rain is not the reason. Light travels much faster than sound, so it arrives first."
+     },
+     "idk": [
+      {
+       "hint": "Compare 330 m/s with 3 × 10⁸ m/s."
+      }
+     ],
+     "answerWhy": "Light travels at about 3 × 10⁸ m/s and sound at about 330 m/s, so the flash arrives first."
+    },
+    {
+     "id": "2.7",
+     "type": "say",
+     "text": "Sound can be reflected and refracted, just like other waves."
+    },
+    {
+     "id": "2.8",
+     "type": "own",
+     "prompt": "In one line: where does sound travel fastest, and where slowest?",
+     "points": [
+      "Sound travels fastest in solids",
+      "Sound travels slowest in gases"
+     ],
+     "idk": "No problem. A good line would be: sound travels fastest in solids and slowest in gases."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "Frequency, amplitude, pitch and loudness",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Two properties of a sound wave decide how it sounds. How high or low a sound is, is called the pitch. A higher frequency gives a higher pitch: a piccolo makes high-frequency sound, and a bass guitar low-frequency sound."
+    },
+    {
+     "id": "3.2",
+     "type": "say",
+     "text": "How loud a sound is, is called the loudness. A larger amplitude gives a louder sound: a shout has a bigger amplitude than a whisper."
+    },
+    {
+     "id": "3.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A sound's frequency goes up, but its amplitude stays the same. How does the sound change?",
+     "options": [
+      {
+       "text": "Higher pitch, same loudness",
+       "branch": "right"
+      },
+      {
+       "text": "Higher pitch, louder sound",
+       "branch": "both"
+      },
+      {
+       "text": "Same pitch, louder sound",
+       "branch": "swap"
+      }
+     ],
+     "right": "Yes: frequency sets the pitch and amplitude sets the loudness.",
+     "wrong": {
+      "other": "Not quite: higher pitch, same loudness.",
+      "both": "Not quite: loudness depends on amplitude, which has not changed. Only the pitch goes up.",
+      "swap": "Not quite: frequency sets the pitch, not the loudness. The pitch goes up; the loudness stays the same."
+     },
+     "idk": [
+      {
+       "hint": "Which property changed: frequency or amplitude?"
+      }
+     ],
+     "answerWhy": "Frequency sets the pitch and amplitude sets the loudness, so only the pitch changes: it gets higher."
+    },
+    {
+     "id": "3.4",
+     "type": "say",
+     "text": "Sound waves can travel through solids, making the solid vibrate. Inside your ear, sound waves make a thin sheet of skin vibrate. This is the ear drum."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "The ear drum passes the vibrations on to other small parts of the ear. This causes the sensation of sound."
+    },
+    {
+     "id": "3.6",
+     "type": "say",
+     "text": "The change can go the other way too. In a loudspeaker, a vibrating cone makes sound waves. In a microphone, incoming sound makes a small part inside move back and forth."
+    },
+    {
+     "id": "3.7",
+     "type": "say",
+     "text": "Turning sound waves into vibrations in solids only works over a limited range of frequencies. That is why human hearing has limits: normal human hearing runs from 20 Hz to 20 kHz, which is 20,000 Hz."
+    },
+    {
+     "id": "3.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A sound has a frequency of 25 kHz. Can a person with normal hearing hear it?",
+     "options": [
+      {
+       "text": "No: it is above 20 kHz",
+       "branch": "right"
+      },
+      {
+       "text": "Yes, if it is loud enough",
+       "branch": "loud"
+      },
+      {
+       "text": "Yes: it is above 20 Hz",
+       "branch": "hz"
+      }
+     ],
+     "right": "Yes: 25 kHz is above the upper limit of human hearing.",
+     "wrong": {
+      "other": "Not quite: no: it is above 20 kHz.",
+      "loud": "Not quite: loudness does not help. The ear only responds up to 20 kHz, and 25 kHz is above that.",
+      "hz": "Not quite: the range runs from 20 Hz up to 20 kHz. 25 kHz is above the top of the range."
+     },
+     "idk": [
+      {
+       "hint": "Is 25 kHz inside 20 Hz to 20 kHz?"
+      }
+     ],
+     "answerWhy": "Normal hearing runs from 20 Hz to 20 kHz, so 25 kHz is too high to hear."
+    },
+    {
+     "id": "3.9",
+     "type": "say",
+     "text": "Sound above 20 kHz, too high for humans to hear, is called ultrasound."
+    },
+    {
+     "id": "3.10",
+     "type": "own",
+     "prompt": "In one line: what sets the pitch of a sound, and what sets its loudness?",
+     "points": [
+      "Frequency sets the pitch",
+      "Amplitude sets the loudness"
+     ],
+     "idk": "No problem. A good line would be: the frequency sets the pitch, and the amplitude sets the loudness."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "Echoes and ultrasound",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "An echo is a sound wave reflecting off a hard surface."
+    },
+    {
+     "id": "4.2",
+     "type": "say",
+     "text": "Echo timing gives distances: distance = speed × time. The sound travels there and back, so the distance to the reflecting surface = (speed × time) ÷ 2."
+    },
+    {
+     "id": "4.3",
+     "type": "worked",
+     "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+     "question": "An echo returns after 0.4 s. The speed of sound in air is 330 m/s. How far away is the wall?",
+     "steps": [
+      "Total distance there and back = speed × time = 330 × 0.4 = 132 m.",
+      "The sound went there and back, so halve it: 132 ÷ 2.",
+      "The wall is 66 m away."
+     ],
+     "answer": {
+      "value": 66,
+      "unit": "m"
+     }
+    },
+    {
+     "id": "4.4",
+     "type": "ask",
+     "kind": "number",
+     "question": "Your turn. You shout at a cliff and hear the echo 2.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?",
+     "answer": {
+      "value": 330,
+      "unit": "m",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 660,
+       "branch": "nohalf"
+      },
+      {
+       "value": 165,
+       "branch": "quarter"
+      }
+     ],
+     "right": "Yes: 330 × 2.0 = 660 m there and back, so the cliff is 660 ÷ 2 = 330 m away.",
+     "wrong": {
+      "other": "Not quite: 330 m. 330 × 2.0 = 660 m there and back; halve it: 330 m.",
+      "nohalf": "Not quite: 660 m is there and back. Halve it: the cliff is 330 m away.",
+      "quarter": "Not quite: halve only once: 330 × 2.0 = 660, then 660 ÷ 2 = 330 m."
+     },
+     "idk": [
+      {
+       "hint": "Multiply the speed by the time, then halve it for the return trip."
+      }
+     ],
+     "answerWhy": "330 × 2.0 = 660 m there and back, so the cliff is 330 m away."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "Ultrasound waves are partially reflected when they meet a boundary between two different media. Partial reflection means some of the wave reflects back, and the rest carries on to deeper boundaries."
+    },
+    {
+     "id": "4.6",
+     "type": "say",
+     "text": "The time taken for each reflection to reach a detector shows how far away that boundary is."
+    },
+    {
+     "id": "4.7",
+     "type": "say",
+     "text": "In medical imaging, ultrasound pulses reflect off boundaries between tissues, such as between a baby and the fluid around it. The reflections build up a picture. This is called ultrasound imaging."
+    },
+    {
+     "id": "4.8",
+     "type": "say",
+     "text": "In industrial imaging, ultrasound finds hidden flaws, such as cracks, inside materials. A crack reflects part of the pulse back early."
+    },
+    {
+     "id": "4.9",
+     "type": "say",
+     "text": "Echo sounding uses pulses of high-frequency sound from a ship to measure the water depth: the echo from the seabed is timed."
+    },
+    {
+     "id": "4.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Why is ultrasound used instead of X-rays to scan a baby in the womb?",
+     "options": [
+      {
+       "text": "Ultrasound is not ionising",
+       "branch": "right"
+      },
+      {
+       "text": "Ultrasound travels faster",
+       "branch": "faster"
+      },
+      {
+       "text": "X-rays cannot reach the baby",
+       "branch": "reach"
+      }
+     ],
+     "right": "Yes: ultrasound does not ionise tissue, so it is safe for the baby.",
+     "wrong": {
+      "other": "Not quite: ultrasound is not ionising.",
+      "faster": "Not quite: speed is not the reason. Ultrasound is not ionising, so it is safe for the baby.",
+      "reach": "Not quite: X-rays could pass through, but they are ionising. Ultrasound is not, so it is safe."
+     },
+     "idk": [
+      {
+       "hint": "Which kind of radiation can cause mutation of genes?"
+      }
+     ],
+     "answerWhy": "Ultrasound does not ionise tissue, so it is safe for a baby; X-rays are ionising."
+    },
+    {
+     "id": "4.11",
+     "type": "own",
+     "prompt": "In one line: why does one pulse of ultrasound give echoes from several depths?",
+     "points": [
+      "It is partially reflected at each boundary",
+      "The rest carries on to deeper boundaries"
+     ],
+     "idk": "No problem. A good line would be: ultrasound is partially reflected at each boundary, and the rest carries on to deeper boundaries."
+    }
+   ]
+  },
+  {
+   "kp": 4,
+   "heading": "Seismic waves and the Earth's core",
+   "steps": [
+    {
+     "id": "5.1",
+     "type": "say",
+     "text": "Scientists use waves to explore structures they cannot see directly, such as the inside of the Earth. Waves can be absorbed or reflected at boundaries, and they change speed from one material to another."
+    },
+    {
+     "id": "5.2",
+     "type": "say",
+     "text": "Earthquakes produce seismic waves, which travel through the Earth."
+    },
+    {
+     "id": "5.3",
+     "type": "say",
+     "text": "P-waves are longitudinal seismic waves. Their speed is different in solids and in liquids."
+    },
+    {
+     "id": "5.4",
+     "type": "say",
+     "text": "S-waves are transverse seismic waves. They cannot travel through a liquid."
+    },
+    {
+     "id": "5.5",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which kind of seismic wave cannot travel through a liquid?",
+     "options": [
+      {
+       "text": "S-waves",
+       "branch": "right"
+      },
+      {
+       "text": "P-waves",
+       "branch": "p"
+      },
+      {
+       "text": "Both kinds",
+       "branch": "both"
+      }
+     ],
+     "right": "Yes: S-waves are transverse, and they cannot travel through a liquid.",
+     "wrong": {
+      "other": "Not quite: s-waves.",
+      "p": "Not quite: P-waves travel through solids and liquids. S-waves cannot pass through a liquid.",
+      "both": "Not quite: P-waves can travel through liquids. Only S-waves cannot."
+     },
+     "idk": [
+      {
+       "hint": "S for Stopped by liquid."
+      }
+     ],
+     "answerWhy": "S-waves cannot travel through a liquid; P-waves can."
+    },
+    {
+     "id": "5.6",
+     "type": "say",
+     "text": "Detectors around the world record the waves from an earthquake. S-waves are not detected on the far side of the Earth."
+    },
+    {
+     "id": "5.7",
+     "type": "say",
+     "text": "S-waves are absorbed by the liquid outer core and cannot travel through it. This absorption is evidence that the outer core is liquid."
+    },
+    {
+     "id": "5.8",
+     "type": "say",
+     "text": "P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core."
+    },
+    {
+     "id": "5.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What does the missing S-wave signal on the far side tell scientists?",
+     "options": [
+      {
+       "text": "Part of the Earth's core is liquid",
+       "branch": "right"
+      },
+      {
+       "text": "The core is hotter than the surface",
+       "branch": "hot"
+      },
+      {
+       "text": "S-waves are longitudinal",
+       "branch": "long"
+      }
+     ],
+     "right": "Yes: S-waves cannot travel through a liquid, so part of the core must be liquid.",
+     "wrong": {
+      "other": "Not quite: part of the Earth's core is liquid.",
+      "hot": "Not quite: the evidence is about liquid, not heat. S-waves cannot cross a liquid, so part of the core is liquid.",
+      "long": "Not quite: S-waves are transverse. They are stopped by a liquid, so part of the core is liquid."
+     },
+     "idk": [
+      {
+       "hint": "What stops S-waves?"
+      }
+     ],
+     "answerWhy": "S-waves cannot travel through a liquid, and they are stopped inside the Earth, so part of the core is liquid."
+    },
+    {
+     "id": "5.10",
+     "type": "say",
+     "text": "The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly."
+    },
+    {
+     "id": "5.11",
+     "type": "own",
+     "prompt": "In one line: how do S-waves show that the Earth's outer core is liquid?",
+     "points": [
+      "S-waves cannot travel through a liquid",
+      "S-waves are not detected on the far side of the Earth"
+     ],
+     "idk": "No problem. A good line would be: S-waves cannot travel through a liquid, and they are not detected on the far side of the Earth, so the outer core must be liquid."
+    },
+    {
+     "id": "5.12",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "5.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: which of these can sound not travel through?",
+     "options": [
+      {
+       "text": "A vacuum",
+       "branch": "right"
+      },
+      {
+       "text": "Water",
+       "branch": "water"
+      },
+      {
+       "text": "Steel",
+       "branch": "steel"
+      }
+     ],
+     "right": "Yes: a vacuum has no particles to pass the sound on.",
+     "wrong": {
+      "other": "Not quite: a vacuum.",
+      "water": "Not quite: sound travels well through water. It cannot cross a vacuum.",
+      "steel": "Not quite: sound travels fastest through solids like steel. It cannot cross a vacuum."
+     },
+     "idk": [
+      {
+       "hint": "Where are there no particles at all?"
+      }
+     ],
+     "answerWhy": "Sound needs particles, so it cannot travel through a vacuum.",
+     "quiz": true
+    },
+    {
+     "id": "5.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: what is a typical speed of sound in air?",
+     "options": [
+      {
+       "text": "330 m/s",
+       "branch": "right"
+      },
+      {
+       "text": "3 × 10⁸ m/s",
+       "branch": "light"
+      },
+      {
+       "text": "33 m/s",
+       "branch": "slow"
+      }
+     ],
+     "right": "Yes: a typical value is 330 m/s.",
+     "wrong": {
+      "other": "Not quite: 330 m/s.",
+      "light": "Not quite: that is the speed of EM waves in a vacuum. Sound in air is about 330 m/s.",
+      "slow": "Not quite: sound is faster than that: about 330 m/s in air."
+     },
+     "idk": [
+      {
+       "hint": "The value is in the hundreds of metres per second."
+      }
+     ],
+     "answerWhy": "A typical value for the speed of sound in air is 330 m/s.",
+     "quiz": true
+    },
+    {
+     "id": "5.15",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: what makes a sound louder?",
+     "options": [
+      {
+       "text": "A larger amplitude",
+       "branch": "right"
+      },
+      {
+       "text": "A higher frequency",
+       "branch": "freq"
+      },
+      {
+       "text": "A longer wavelength",
+       "branch": "wavelength"
+      }
+     ],
+     "right": "Yes: a larger amplitude gives a louder sound.",
+     "wrong": {
+      "other": "Not quite: a larger amplitude.",
+      "freq": "Not quite: a higher frequency gives a higher pitch. A larger amplitude makes it louder.",
+      "wavelength": "Not quite: loudness is set by the amplitude. A larger amplitude makes it louder."
+     },
+     "idk": [
+      {
+       "hint": "A shout and a whisper differ in this."
+      }
+     ],
+     "answerWhy": "Loudness is set by the amplitude: a larger amplitude gives a louder sound.",
+     "quiz": true
+    },
+    {
+     "id": "5.16",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: what is the upper limit of normal human hearing?",
+     "options": [
+      {
+       "text": "20 kHz",
+       "branch": "right"
+      },
+      {
+       "text": "20 Hz",
+       "branch": "lower"
+      },
+      {
+       "text": "200 kHz",
+       "branch": "high"
+      }
+     ],
+     "right": "Yes: normal hearing runs from 20 Hz to 20 kHz.",
+     "wrong": {
+      "other": "Not quite: 20 kHz.",
+      "lower": "Not quite: 20 Hz is the lower limit. The upper limit is 20 kHz.",
+      "high": "Not quite: the upper limit is 20 kHz, or 20,000 Hz."
+     },
+     "idk": [
+      {
+       "hint": "Ultrasound starts just above it."
+      }
+     ],
+     "answerWhy": "Normal human hearing runs from 20 Hz to 20 kHz.",
+     "quiz": true
+    },
+    {
+     "id": "5.17",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: an echo returns 1.0 s after a shout. Sound travels at 330 m/s. How far away is the wall?",
+     "options": [
+      {
+       "text": "165 m",
+       "branch": "right"
+      },
+      {
+       "text": "330 m",
+       "branch": "nohalf"
+      },
+      {
+       "text": "660 m",
+       "branch": "double"
+      }
+     ],
+     "right": "Yes: 330 × 1.0 = 330 m there and back; halved, 165 m.",
+     "wrong": {
+      "other": "Not quite: 165 m.",
+      "nohalf": "Not quite: 330 m is there and back. Halve it: 165 m.",
+      "double": "Not quite: halve the distance, do not double it: 330 ÷ 2 = 165 m."
+     },
+     "idk": [
+      {
+       "hint": "Remember the sound goes there and back."
+      }
+     ],
+     "answerWhy": "330 × 1.0 = 330 m there and back, so the wall is 165 m away.",
+     "quiz": true
+    },
+    {
+     "id": "5.18",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: what type of wave is a P-wave?",
+     "options": [
+      {
+       "text": "Longitudinal",
+       "branch": "right"
+      },
+      {
+       "text": "Transverse",
+       "branch": "transverse"
+      },
+      {
+       "text": "Electromagnetic",
+       "branch": "em"
+      }
+     ],
+     "right": "Yes: P-waves are longitudinal seismic waves.",
+     "wrong": {
+      "other": "Not quite: longitudinal.",
+      "transverse": "Not quite: S-waves are transverse. P-waves are longitudinal.",
+      "em": "Not quite: seismic waves are not EM waves. P-waves are longitudinal."
+     },
+     "idk": [
+      {
+       "hint": "P-waves travel through solids and liquids."
+      }
+     ],
+     "answerWhy": "P-waves are longitudinal seismic waves; S-waves are transverse.",
+     "quiz": true
+    },
+    {
+     "id": "5.19",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

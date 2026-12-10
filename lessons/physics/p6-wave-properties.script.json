@@ -1,0 +1,1098 @@
+{
+ "lesson": "p6-wave-properties",
+ "version": 1,
+ "about": "The scripted AI lesson for p6-wave-properties (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage (no diffraction, no refraction beyond naming it). It opens with two recall questions from P5. The AI only marks her typed answers, answers her own questions and sorts her messages.",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "Transverse and longitudinal waves",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about waves: what they are, how we describe them and how we measure them."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, two quick questions from earlier lessons. A diver swims deeper under water. What happens to the water pressure on them?",
+     "options": [
+      {
+       "text": "It increases",
+       "branch": "right"
+      },
+      {
+       "text": "It decreases",
+       "branch": "less"
+      },
+      {
+       "text": "It stays the same",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: deeper down there is more water above, so the pressure is bigger.",
+     "wrong": {
+      "other": "Not quite: it increases.",
+      "less": "Not quite: deeper down there is more water above pushing down, so the pressure increases.",
+      "same": "Not quite: pressure in a liquid grows with depth, so it increases."
+     },
+     "idk": [
+      {
+       "hint": "Is there more water above the diver, or less, when they go deeper?"
+      }
+     ],
+     "answerWhy": "Pressure in a liquid increases with depth, because there is more liquid above."
+    },
+    {
+     "id": "1.1b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Second: a runner covers 100 m in 20 s. What is their average speed?",
+     "options": [
+      {
+       "text": "5 m/s",
+       "branch": "right"
+      },
+      {
+       "text": "2000 m/s",
+       "branch": "multiply"
+      },
+      {
+       "text": "0.2 m/s",
+       "branch": "flip"
+      }
+     ],
+     "right": "Yes: speed = distance ÷ time = 100 ÷ 20 = 5 m/s.",
+     "wrong": {
+      "other": "Not quite: 5 m/s.",
+      "multiply": "Not quite: divide the distance by the time: 100 ÷ 20 = 5 m/s.",
+      "flip": "Not quite: it is distance ÷ time, not time ÷ distance: 100 ÷ 20 = 5 m/s."
+     },
+     "idk": [
+      {
+       "hint": "Speed = distance ÷ time."
+      }
+     ],
+     "answerWhy": "Speed = distance ÷ time = 100 ÷ 20 = 5 m/s."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Now this lesson. A wave carries energy from one place to another. It does this without carrying any material along with it."
+    },
+    {
+     "id": "1.3",
+     "type": "say",
+     "text": "The material a wave travels through, such as water or air, is called the medium."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "As a wave passes, each bit of the medium moves back and forth about one place. This back-and-forth movement is called an oscillation."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "There are two types of wave. In a transverse wave, the oscillation is at right angles to the direction the wave travels. At right angles is also called perpendicular."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "Ripples on water are transverse waves. So are waves on a string, and light."
+    },
+    {
+     "id": "1.7",
+     "type": "say",
+     "text": "In a longitudinal wave, the oscillation is along the same line as the direction the wave travels. Along the same line is also called parallel."
+    },
+    {
+     "id": "1.8",
+     "type": "say",
+     "text": "A longitudinal wave has places where the particles are pushed close together. These places are called compressions."
+    },
+    {
+     "id": "1.9",
+     "type": "say",
+     "text": "A longitudinal wave also has places where the particles are spread apart. These places are called rarefactions."
+    },
+    {
+     "id": "1.10",
+     "type": "say",
+     "text": "Sound travelling through air is a longitudinal wave."
+    },
+    {
+     "id": "1.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "In a longitudinal wave, which way do the particles oscillate?",
+     "options": [
+      {
+       "text": "Along the direction the wave travels",
+       "branch": "right"
+      },
+      {
+       "text": "At right angles to the direction of travel",
+       "branch": "swap"
+      },
+      {
+       "text": "All the way along with the wave",
+       "branch": "carry"
+      }
+     ],
+     "right": "Yes: in a longitudinal wave the oscillation is parallel to the direction of travel.",
+     "wrong": {
+      "other": "Not quite: along the direction the wave travels.",
+      "swap": "Not quite: that is a transverse wave. In a longitudinal wave the particles oscillate along the direction of travel.",
+      "carry": "Not quite: the particles only move back and forth about one place. They oscillate along the direction of travel, but do not travel with the wave."
+     },
+     "idk": [
+      {
+       "hint": "L for longitudinal, L for along the line."
+      }
+     ],
+     "answerWhy": "In a longitudinal wave the particles oscillate back and forth along the direction the wave travels."
+    },
+    {
+     "id": "1.12",
+     "type": "say",
+     "text": "How do we know the wave moves, and not the water or air? Put a small floating cork on a pond. As ripples pass, the cork bobs up and down in the same place. It is not carried along."
+    },
+    {
+     "id": "1.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A loudspeaker plays loudly, but the air in front of it is not blown away. What does this show?",
+     "options": [
+      {
+       "text": "The sound travels, not the air",
+       "branch": "right"
+      },
+      {
+       "text": "The air travels with the sound",
+       "branch": "carry"
+      },
+      {
+       "text": "Sound travels without any air",
+       "branch": "noair"
+      }
+     ],
+     "right": "Yes: the air particles only vibrate back and forth, while the sound travels on.",
+     "wrong": {
+      "other": "Not quite: the sound travels, not the air.",
+      "carry": "Not quite: if the air travelled with the sound, it would be blown away. Only the sound travels; the air vibrates in place.",
+      "noair": "Not quite: sound does need the air to pass it on. The air vibrates in place while the sound travels on."
+     },
+     "idk": [
+      {
+       "hint": "Think of the cork on the pond: does it get carried along?"
+      }
+     ],
+     "answerWhy": "The air particles vibrate back and forth in place. The wave, carrying energy, is what travels."
+    },
+    {
+     "id": "1.14",
+     "type": "own",
+     "prompt": "In one line: what is the difference between a transverse wave and a longitudinal wave?",
+     "points": [
+      "In a transverse wave the oscillation is at right angles to the direction of travel",
+      "In a longitudinal wave the oscillation is parallel to the direction of travel"
+     ],
+     "idk": "No problem. A good line would be: in a transverse wave the oscillation is at right angles to the direction of travel, but in a longitudinal wave it is parallel to it."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Amplitude, wavelength, frequency and period",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "Now, how we describe a wave. Picture a transverse wave as a row of hills and valleys. The top of each hill is called a crest."
+    },
+    {
+     "id": "2.2",
+     "type": "say",
+     "text": "The bottom of each valley is called a trough."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "The undisturbed position is where a point on the wave would be if there were no wave. On a picture of the wave, it is the middle line."
+    },
+    {
+     "id": "2.4",
+     "type": "say",
+     "text": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position. Displacement means how far it has moved from that position."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "On a diagram, the amplitude is the height from the middle line up to a crest. A bigger amplitude means the wave carries more energy."
+    },
+    {
+     "id": "2.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "On a wave diagram, the height from a trough up to a crest is 8 cm. What is the amplitude?",
+     "options": [
+      {
+       "text": "4 cm",
+       "branch": "right"
+      },
+      {
+       "text": "8 cm",
+       "branch": "double"
+      },
+      {
+       "text": "16 cm",
+       "branch": "times"
+      }
+     ],
+     "right": "Yes: from a trough to a crest is twice the amplitude, so the amplitude is 8 ÷ 2 = 4 cm.",
+     "wrong": {
+      "other": "Not quite: 4 cm.",
+      "double": "Not quite: 8 cm goes from a trough to a crest, which is twice the amplitude. Measure from the middle line: 4 cm.",
+      "times": "Not quite: the amplitude is half the trough-to-crest height: 8 ÷ 2 = 4 cm."
+     },
+     "idk": [
+      {
+       "hint": "The middle line is halfway between a trough and a crest."
+      }
+     ],
+     "answerWhy": "The amplitude is measured from the middle line to a crest, so it is half of 8 cm: 4 cm."
+    },
+    {
+     "id": "2.7",
+     "type": "say",
+     "text": "The wavelength is the distance from a point on one wave to the equivalent point on the next wave, for example from one crest to the next crest."
+    },
+    {
+     "id": "2.8",
+     "type": "say",
+     "text": "Wavelength is measured in metres (m). It is written λ, the Greek letter lambda."
+    },
+    {
+     "id": "2.9",
+     "type": "say",
+     "text": "The frequency is the number of waves passing a point each second. It is measured in hertz (Hz). 1 Hz means one wave each second."
+    },
+    {
+     "id": "2.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Ten waves pass a point every second. What is the frequency?",
+     "options": [
+      {
+       "text": "10 Hz",
+       "branch": "right"
+      },
+      {
+       "text": "0.1 Hz",
+       "branch": "flip"
+      },
+      {
+       "text": "10 m",
+       "branch": "unit"
+      }
+     ],
+     "right": "Yes: ten waves each second is 10 Hz.",
+     "wrong": {
+      "other": "Not quite: 10 Hz.",
+      "flip": "Not quite: frequency is the number of waves each second: 10 Hz.",
+      "unit": "Not quite: metres measure a distance. Waves each second is a frequency, in hertz: 10 Hz."
+     },
+     "idk": [
+      {
+       "hint": "How many waves pass each second?"
+      }
+     ],
+     "answerWhy": "Frequency is the number of waves passing each second: 10 waves each second is 10 Hz."
+    },
+    {
+     "id": "2.11",
+     "type": "say",
+     "text": "The period is the time for one complete wave to pass a point. It is measured in seconds (s)."
+    },
+    {
+     "id": "2.12",
+     "type": "say",
+     "text": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). So doubling the frequency halves the period."
+    },
+    {
+     "id": "2.13",
+     "type": "worked",
+     "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+     "question": "A wave has a frequency of 5 Hz. What is its period?",
+     "steps": [
+      "Write the equation: T = 1/f.",
+      "Put in the number: T = 1 ÷ 5.",
+      "T = 0.2 s."
+     ],
+     "answer": {
+      "value": 0.2,
+      "unit": "s"
+     }
+    },
+    {
+     "id": "2.14",
+     "type": "ask",
+     "kind": "number",
+     "question": "Your turn. A wave has a frequency of 20 Hz. What is its period, in s?",
+     "answer": {
+      "value": 0.05,
+      "unit": "s",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 20,
+       "branch": "same"
+      },
+      {
+       "value": 0.5,
+       "branch": "tenth"
+      }
+     ],
+     "right": "Yes: T = 1/f = 1 ÷ 20 = 0.05 s.",
+     "wrong": {
+      "other": "Not quite: 0.05 s. T = 1/f = 1 ÷ 20 = 0.05 s.",
+      "same": "Not quite: 20 is the frequency. The period is 1 ÷ 20 = 0.05 s.",
+      "tenth": "Not quite: check the division: 1 ÷ 20 = 0.05 s."
+     },
+     "idk": [
+      {
+       "hint": "T = 1/f. Work out 1 ÷ 20."
+      }
+     ],
+     "answerWhy": "T = 1/f = 1 ÷ 20 = 0.05 s."
+    },
+    {
+     "id": "2.15",
+     "type": "own",
+     "prompt": "In one line: what are the amplitude and the wavelength of a wave?",
+     "points": [
+      "Amplitude is the maximum displacement from the undisturbed position",
+      "Wavelength is the distance from a point on one wave to the same point on the next"
+     ],
+     "idk": "No problem. A good line would be: the amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "The wave equation",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "The wave speed is the speed at which the energy is transferred, or the wave moves, through the medium. It is measured in metres per second (m/s)."
+    },
+    {
+     "id": "3.2",
+     "type": "say",
+     "text": "All waves obey the wave equation: v = f λ, which means wave speed = frequency × wavelength. v is the wave speed in m/s, f is the frequency in Hz and λ is the wavelength in m."
+    },
+    {
+     "id": "3.3",
+     "type": "worked",
+     "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+     "question": "A wave has a frequency of 200 Hz and a wavelength of 1.5 m. What is its speed?",
+     "steps": [
+      "Write the equation: v = f λ.",
+      "Put in the numbers: v = 200 × 1.5.",
+      "v = 300 m/s."
+     ],
+     "answer": {
+      "value": 300,
+      "unit": "m/s"
+     }
+    },
+    {
+     "id": "3.4",
+     "type": "ask",
+     "kind": "number",
+     "question": "Your turn. A water wave has a frequency of 2 Hz and a wavelength of 3 m. What is its speed, in m/s?",
+     "answer": {
+      "value": 6,
+      "unit": "m/s",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 1.5,
+       "branch": "divide"
+      },
+      {
+       "value": 5,
+       "branch": "add"
+      }
+     ],
+     "right": "Yes: v = f λ = 2 × 3 = 6 m/s.",
+     "wrong": {
+      "other": "Not quite: 6 m/s. v = f λ = 2 × 3 = 6 m/s.",
+      "divide": "Not quite: multiply the frequency by the wavelength: 2 × 3 = 6 m/s.",
+      "add": "Not quite: multiply, do not add: 2 × 3 = 6 m/s."
+     },
+     "idk": [
+      {
+       "hint": "v = f λ. Multiply 2 by 3."
+      }
+     ],
+     "answerWhy": "v = f λ = 2 × 3 = 6 m/s."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "To find a frequency or a wavelength, rearrange the equation: f = v ÷ λ, and λ = v ÷ f."
+    },
+    {
+     "id": "3.6",
+     "type": "worked",
+     "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+     "question": "A wave travels at 340 m/s and has a wavelength of 0.17 m. What is its frequency?",
+     "steps": [
+      "You want f, so use f = v ÷ λ.",
+      "Put in the numbers: f = 340 ÷ 0.17.",
+      "f = 2000 Hz."
+     ],
+     "answer": {
+      "value": 2000,
+      "unit": "Hz"
+     }
+    },
+    {
+     "id": "3.7",
+     "type": "ask",
+     "kind": "number",
+     "question": "Your turn. A wave travels at 300 m/s and has a frequency of 100 Hz. What is its wavelength, in m?",
+     "answer": {
+      "value": 3,
+      "unit": "m",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 30000,
+       "branch": "multiply"
+      },
+      {
+       "value": 0.33,
+       "branch": "flip"
+      }
+     ],
+     "right": "Yes: λ = v ÷ f = 300 ÷ 100 = 3 m.",
+     "wrong": {
+      "other": "Not quite: 3 m. λ = v ÷ f = 300 ÷ 100 = 3 m.",
+      "multiply": "Not quite: to find the wavelength, divide the speed by the frequency: 300 ÷ 100 = 3 m.",
+      "flip": "Not quite: it is speed ÷ frequency, not the other way round: 300 ÷ 100 = 3 m."
+     },
+     "idk": [
+      {
+       "hint": "λ = v ÷ f. Divide 300 by 100."
+      }
+     ],
+     "answerWhy": "λ = v ÷ f = 300 ÷ 100 = 3 m."
+    },
+    {
+     "id": "3.8",
+     "type": "say",
+     "text": "Here is how to measure the speed of sound in air. Two people stand a long, measured distance apart. One bangs two wooden blocks together, so the sound can be seen being made as well as heard."
+    },
+    {
+     "id": "3.9",
+     "type": "say",
+     "text": "The other person starts a stopwatch when they see the blocks hit, and stops it when they hear the bang. Then speed = distance ÷ time."
+    },
+    {
+     "id": "3.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "In this method, why is the time measured several times and a mean taken?",
+     "options": [
+      {
+       "text": "The time is very short, so it is hard to measure",
+       "branch": "right"
+      },
+      {
+       "text": "The sound gets faster each time",
+       "branch": "faster"
+      },
+      {
+       "text": "The distance changes each time",
+       "branch": "distance"
+      }
+     ],
+     "right": "Yes: sound crosses the distance in a very short time, so repeating and taking a mean makes the result more reliable.",
+     "wrong": {
+      "other": "Not quite: the time is very short, so it is hard to measure.",
+      "faster": "Not quite: the speed of sound stays the same. The time is very short and hard to measure, so a mean is more reliable.",
+      "distance": "Not quite: the distance is measured once and stays the same. The time is short and hard to measure, so a mean helps."
+     },
+     "idk": [
+      {
+       "hint": "Is it easy to start and stop a stopwatch in a fraction of a second?"
+      }
+     ],
+     "answerWhy": "The sound takes a very short time to cross the distance, so one reading may be off. A mean of several readings is more reliable."
+    },
+    {
+     "id": "3.11",
+     "type": "say",
+     "text": "To measure the speed of ripples on water, time one ripple across a measured distance and use speed = distance ÷ time. Or measure the frequency and the wavelength, and use v = f λ."
+    },
+    {
+     "id": "3.12",
+     "type": "say",
+     "text": "When sound passes from air into water, its frequency stays the same. Sound travels faster in water than in air, so, as v = f λ shows, its wavelength gets longer."
+    },
+    {
+     "id": "3.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Sound goes from air into water. Its frequency stays the same and its speed goes up. What happens to its wavelength?",
+     "options": [
+      {
+       "text": "It gets longer",
+       "branch": "right"
+      },
+      {
+       "text": "It gets shorter",
+       "branch": "shorter"
+      },
+      {
+       "text": "It stays the same",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: v = f λ, so with f the same, a bigger v means a bigger λ.",
+     "wrong": {
+      "other": "Not quite: it gets longer.",
+      "shorter": "Not quite: with the frequency the same, a bigger speed needs a bigger wavelength, as v = f λ. It gets longer.",
+      "same": "Not quite: the speed has changed and the frequency has not, so the wavelength must change. It gets longer."
+     },
+     "idk": [
+      {
+       "hint": "Use v = f λ. If v goes up and f stays the same, what must λ do?"
+      }
+     ],
+     "answerWhy": "v = f λ. The frequency stays the same, so if the speed goes up, the wavelength goes up too."
+    },
+    {
+     "id": "3.14",
+     "type": "own",
+     "prompt": "In one line: what does the wave equation say?",
+     "points": [
+      "Wave speed equals frequency multiplied by wavelength"
+     ],
+     "idk": "No problem. A good line would be: the wave equation says wave speed equals frequency multiplied by wavelength, v = f λ."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "At a boundary: reflection, absorption and transmission",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "When a wave reaches the boundary between two different materials, three things can happen. Often more than one happens at once."
+    },
+    {
+     "id": "4.2",
+     "type": "say",
+     "text": "The first is reflection: the wave bounces back off the boundary."
+    },
+    {
+     "id": "4.3",
+     "type": "say",
+     "text": "Angles at a boundary are measured from a line drawn at right angles to the surface, where the wave hits. This line is called the normal."
+    },
+    {
+     "id": "4.4",
+     "type": "say",
+     "text": "The angle between the incoming wave and the normal is called the angle of incidence."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "The angle between the reflected wave and the normal is called the angle of reflection."
+    },
+    {
+     "id": "4.6",
+     "type": "say",
+     "text": "For reflection, the angle of incidence equals the angle of reflection."
+    },
+    {
+     "id": "4.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A wave hits a flat wall with an angle of incidence of 30°. What is the angle of reflection?",
+     "options": [
+      {
+       "text": "30°",
+       "branch": "right"
+      },
+      {
+       "text": "60°",
+       "branch": "surface"
+      },
+      {
+       "text": "90°",
+       "branch": "rightangle"
+      }
+     ],
+     "right": "Yes: the angle of incidence equals the angle of reflection, both measured from the normal.",
+     "wrong": {
+      "other": "Not quite: 30°.",
+      "surface": "Not quite: 60° would be measured from the surface. From the normal, the angle of reflection equals the angle of incidence: 30°.",
+      "rightangle": "Not quite: 90° is the angle between the normal and the surface. The angle of reflection equals the angle of incidence: 30°."
+     },
+     "idk": [
+      {
+       "hint": "For reflection, the two angles are equal."
+      }
+     ],
+     "answerWhy": "The angle of reflection equals the angle of incidence, 30°, both measured from the normal."
+    },
+    {
+     "id": "4.8",
+     "type": "say",
+     "text": "The second is absorption: the material takes in the wave's energy. The energy is transferred to the material, so that part of the wave goes no further."
+    },
+    {
+     "id": "4.9",
+     "type": "say",
+     "text": "The third is transmission: the wave passes through into the new material and carries on."
+    },
+    {
+     "id": "4.10",
+     "type": "say",
+     "text": "A window transmits most light, but reflects a little. A dark cloth absorbs most of the light that hits it."
+    },
+    {
+     "id": "4.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A hard, smooth wall gives an echo, but soft curtains do not. What do the soft curtains do to most of the sound?",
+     "options": [
+      {
+       "text": "Absorb it",
+       "branch": "right"
+      },
+      {
+       "text": "Reflect it",
+       "branch": "reflect"
+      },
+      {
+       "text": "Speed it up",
+       "branch": "speed"
+      }
+     ],
+     "right": "Yes: the soft curtains take in the sound's energy, so little of it comes back.",
+     "wrong": {
+      "other": "Not quite: absorb it.",
+      "reflect": "Not quite: the hard wall reflects sound, which is why you hear an echo. Soft curtains absorb most of it.",
+      "speed": "Not quite: curtains do not make sound faster. They absorb most of the sound's energy."
+     },
+     "idk": [
+      {
+       "hint": "An echo is sound coming back. Do the curtains send it back, or take it in?"
+      }
+     ],
+     "answerWhy": "Soft curtains absorb most of the sound's energy, so there is little echo. A hard, smooth wall reflects sound."
+    },
+    {
+     "id": "4.12",
+     "type": "say",
+     "text": "A transmitted wave can also change direction at the boundary. This is called refraction. You will meet it in the lesson on light."
+    },
+    {
+     "id": "4.13",
+     "type": "own",
+     "prompt": "In one line: what three things can happen when a wave reaches a boundary?",
+     "points": [
+      "It can be reflected",
+      "It can be absorbed",
+      "It can be transmitted"
+     ],
+     "idk": "No problem. A good line would be: at a boundary a wave can be reflected, absorbed or transmitted, and often more than one happens at once."
+    }
+   ]
+  },
+  {
+   "kp": 4,
+   "heading": "Required practical: measuring waves",
+   "steps": [
+    {
+     "id": "5.1",
+     "type": "say",
+     "text": "Last, a required practical: measuring waves. The aim is to choose apparatus that suits each measurement, then measure frequency, wavelength and speed."
+    },
+    {
+     "id": "5.2",
+     "type": "say",
+     "text": "A ripple tank is a shallow tray of water with a lamp above it. A paddle driven by a motor makes ripples, and their shadows show on a sheet of paper below."
+    },
+    {
+     "id": "5.3",
+     "type": "say",
+     "text": "The ripples move too fast to measure by eye. A strobe light is a light that flashes at a set rate, so the ripples seem to stand still. A photo does the same job."
+    },
+    {
+     "id": "5.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "To find the wavelength, you measure across 10 waves, not just 1. Why?",
+     "options": [
+      {
+       "text": "It gives a more accurate wavelength",
+       "branch": "right"
+      },
+      {
+       "text": "It makes the waves move more slowly",
+       "branch": "slower"
+      },
+      {
+       "text": "It changes the frequency",
+       "branch": "freq"
+      }
+     ],
+     "right": "Yes: one wavelength is short and hard to measure. Measuring across ten and dividing by ten is more accurate.",
+     "wrong": {
+      "other": "Not quite: it gives a more accurate wavelength.",
+      "slower": "Not quite: measuring does not change the waves. Measuring across many waves, then dividing, gives a more accurate wavelength.",
+      "freq": "Not quite: the frequency is set by the paddle, not by how you measure. Measuring across many waves gives a more accurate wavelength."
+     },
+     "idk": [
+      {
+       "hint": "Is it easier to measure one short length, or one long length?"
+      }
+     ],
+     "answerWhy": "A small length is hard to measure accurately. Measuring across many waves and dividing by the number of waves gives a more accurate wavelength."
+    },
+    {
+     "id": "5.5",
+     "type": "say",
+     "text": "To find the wavelength, measure across several waves with a ruler, then divide by the number of waves."
+    },
+    {
+     "id": "5.6",
+     "type": "say",
+     "text": "For the frequency, count the waves passing a point in a set time, such as 10 seconds. Then divide the number of waves by the time."
+    },
+    {
+     "id": "5.7",
+     "type": "ask",
+     "kind": "number",
+     "question": "You count 12 waves going past a mark in 4 seconds. What is the frequency, in Hz?",
+     "answer": {
+      "value": 3,
+      "unit": "Hz",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 48,
+       "branch": "multiply"
+      },
+      {
+       "value": 0.33,
+       "branch": "flip"
+      }
+     ],
+     "right": "Yes: 12 waves ÷ 4 s = 3 Hz.",
+     "wrong": {
+      "other": "Not quite: 3 Hz. 12 ÷ 4 = 3 waves each second.",
+      "multiply": "Not quite: divide the number of waves by the time: 12 ÷ 4 = 3 Hz.",
+      "flip": "Not quite: it is waves ÷ time: 12 ÷ 4 = 3 Hz."
+     },
+     "idk": [
+      {
+       "hint": "Frequency is waves each second. Share 12 waves over 4 seconds."
+      }
+     ],
+     "answerWhy": "12 waves in 4 s is 12 ÷ 4 = 3 waves each second: 3 Hz."
+    },
+    {
+     "id": "5.8",
+     "type": "say",
+     "text": "Then the speed comes from v = f λ."
+    },
+    {
+     "id": "5.9",
+     "type": "say",
+     "text": "Waves in a solid can be studied with a stretched string. The string runs over a pulley, a small wheel at the edge of the bench, with a mass hanging on the end to keep it tight."
+    },
+    {
+     "id": "5.10",
+     "type": "say",
+     "text": "A vibration generator shakes the other end of the string. A signal generator, a box with a dial, controls how fast it shakes and shows that frequency."
+    },
+    {
+     "id": "5.11",
+     "type": "say",
+     "text": "You change the frequency until the string shows a still pattern of loops. One wavelength is two loops. Measure across several loops with a metre ruler, then work out one wavelength."
+    },
+    {
+     "id": "5.12",
+     "type": "ask",
+     "kind": "number",
+     "question": "Six loops on the string measure 1.5 m. What is one wavelength, in m?",
+     "answer": {
+      "value": 0.5,
+      "unit": "m",
+      "tolerance": 0.01
+     },
+     "wrongValues": [
+      {
+       "value": 0.25,
+       "branch": "loop"
+      },
+      {
+       "value": 1.5,
+       "branch": "all"
+      }
+     ],
+     "right": "Yes: six loops are three wavelengths, so one wavelength is 1.5 ÷ 3 = 0.5 m.",
+     "wrong": {
+      "other": "Not quite: 0.5 m. Six loops are 3 wavelengths: 1.5 ÷ 3 = 0.5 m.",
+      "loop": "Not quite: 0.25 m is one loop. One wavelength is two loops: 0.5 m.",
+      "all": "Not quite: 1.5 m is six loops, which is three wavelengths. One wavelength is 1.5 ÷ 3 = 0.5 m."
+     },
+     "idk": [
+      {
+       "hint": "One wavelength is two loops. How many wavelengths are in six loops?"
+      }
+     ],
+     "answerWhy": "Six loops make three wavelengths, so one wavelength is 1.5 ÷ 3 = 0.5 m."
+    },
+    {
+     "id": "5.13",
+     "type": "own",
+     "prompt": "In one line: why do you measure across several waves in a ripple tank?",
+     "points": [
+      "Measuring across many waves and dividing gives a more accurate wavelength"
+     ],
+     "idk": "No problem. A good line would be: measuring across several waves, then dividing by the number of waves, gives a more accurate wavelength."
+    },
+    {
+     "id": "5.14",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "5.15",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: which of these is a longitudinal wave?",
+     "options": [
+      {
+       "text": "Sound in air",
+       "branch": "right"
+      },
+      {
+       "text": "Ripples on water",
+       "branch": "ripple"
+      },
+      {
+       "text": "Light",
+       "branch": "light"
+      }
+     ],
+     "right": "Yes: in sound, the air particles oscillate along the direction of travel.",
+     "wrong": {
+      "other": "Not quite: sound in air.",
+      "ripple": "Not quite: ripples on water are transverse. Sound in air is longitudinal.",
+      "light": "Not quite: light is a transverse wave. Sound in air is longitudinal."
+     },
+     "idk": [
+      {
+       "hint": "Which one has compressions and rarefactions?"
+      }
+     ],
+     "answerWhy": "Sound in air is longitudinal: the particles oscillate along the direction the wave travels.",
+     "quiz": true
+    },
+    {
+     "id": "5.16",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: which unit is frequency measured in?",
+     "options": [
+      {
+       "text": "Hertz",
+       "branch": "right"
+      },
+      {
+       "text": "Seconds",
+       "branch": "seconds"
+      },
+      {
+       "text": "Metres",
+       "branch": "metres"
+      }
+     ],
+     "right": "Yes: frequency is measured in hertz (Hz), waves each second.",
+     "wrong": {
+      "other": "Not quite: hertz.",
+      "seconds": "Not quite: seconds measure the period. Frequency is in hertz.",
+      "metres": "Not quite: metres measure the wavelength. Frequency is in hertz."
+     },
+     "idk": [
+      {
+       "hint": "1 Hz is one wave each second."
+      }
+     ],
+     "answerWhy": "Frequency is measured in hertz (Hz): the number of waves each second.",
+     "quiz": true
+    },
+    {
+     "id": "5.17",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: a wave has a frequency of 50 Hz and a wavelength of 2 m. What is its speed?",
+     "options": [
+      {
+       "text": "100 m/s",
+       "branch": "right"
+      },
+      {
+       "text": "25 m/s",
+       "branch": "divide"
+      },
+      {
+       "text": "52 m/s",
+       "branch": "add"
+      }
+     ],
+     "right": "Yes: v = f λ = 50 × 2 = 100 m/s.",
+     "wrong": {
+      "other": "Not quite: 100 m/s.",
+      "divide": "Not quite: multiply: v = f λ = 50 × 2 = 100 m/s.",
+      "add": "Not quite: multiply, do not add: 50 × 2 = 100 m/s."
+     },
+     "idk": [
+      {
+       "hint": "Use v = f λ."
+      }
+     ],
+     "answerWhy": "v = f λ = 50 × 2 = 100 m/s.",
+     "quiz": true
+    },
+    {
+     "id": "5.18",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: on a wave diagram, which distance is the amplitude?",
+     "options": [
+      {
+       "text": "The middle line up to a crest",
+       "branch": "right"
+      },
+      {
+       "text": "A trough up to a crest",
+       "branch": "double"
+      },
+      {
+       "text": "One crest to the next crest",
+       "branch": "wavelength"
+      }
+     ],
+     "right": "Yes: amplitude is the maximum displacement from the undisturbed position.",
+     "wrong": {
+      "other": "Not quite: the middle line up to a crest.",
+      "double": "Not quite: a trough to a crest is twice the amplitude. Measure from the middle line to a crest.",
+      "wavelength": "Not quite: crest to crest is the wavelength. The amplitude is from the middle line up to a crest."
+     },
+     "idk": [
+      {
+       "hint": "Amplitude starts at the undisturbed position."
+      }
+     ],
+     "answerWhy": "The amplitude is from the undisturbed position, the middle line, up to a crest.",
+     "quiz": true
+    },
+    {
+     "id": "5.19",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: light hits a window and most of it passes through. What is this called?",
+     "options": [
+      {
+       "text": "Transmission",
+       "branch": "right"
+      },
+      {
+       "text": "Absorption",
+       "branch": "absorb"
+      },
+      {
+       "text": "Reflection",
+       "branch": "reflect"
+      }
+     ],
+     "right": "Yes: the light passes through into the glass and carries on.",
+     "wrong": {
+      "other": "Not quite: transmission.",
+      "absorb": "Not quite: absorption is when the material takes in the energy. Passing through is transmission.",
+      "reflect": "Not quite: reflection is bouncing back. Passing through is transmission."
+     },
+     "idk": [
+      {
+       "hint": "The light goes through the window."
+      }
+     ],
+     "answerWhy": "When a wave passes through into a new material and carries on, it is transmitted.",
+     "quiz": true
+    },
+    {
+     "id": "5.20",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: in a ripple tank, what does a strobe light do?",
+     "options": [
+      {
+       "text": "Makes the ripples seem to stand still",
+       "branch": "right"
+      },
+      {
+       "text": "Makes the ripples move faster",
+       "branch": "faster"
+      },
+      {
+       "text": "Makes more ripples",
+       "branch": "more"
+      }
+     ],
+     "right": "Yes: it flashes at a set rate, so you can measure the waves.",
+     "wrong": {
+      "other": "Not quite: makes the ripples seem to stand still.",
+      "faster": "Not quite: it does not change the ripples. It flashes so they seem to stand still.",
+      "more": "Not quite: the paddle makes the ripples. The strobe makes them seem to stand still."
+     },
+     "idk": [
+      {
+       "hint": "A strobe light helps you measure waves that move too fast to see."
+      }
+     ],
+     "answerWhy": "A strobe light flashes at a set rate, so the moving ripples seem to stand still and can be measured.",
+     "quiz": true
+    },
+    {
+     "id": "5.21",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

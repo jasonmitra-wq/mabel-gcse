@@ -33,7 +33,7 @@ const CODE_MSG = /^\W*(summary, point \d+ of \d+|quick question|quiz, question|b
 // Feedback on her answer: it may say the rule again (that is the correction), so it is not a repeated fact.
 const FEEDBACK = /^\W*(yes|not quite|right|that'?s fine|no problem|partly right|now back to the question)\b/i;
 const MC_FEEDBACK = /^\W*(yes, that'?s right[.:]|not quite: it'?s|yes, that step is right|yes, that'?s the way)/i;
-const STOCK = /\b(good prediction|great prediction|great question|good question|great job|good job|well done|nice one|brilliant|excellent|awesome|perfect|fantastic|amazing)\b/i;
+const STOCK = /\b(good prediction|great prediction|great question|good question|great job|good job|well done|nice one|brilliant|excellent|awesome|perfect(?! black bod)|fantastic|amazing)\b/i;
 const REVISION = /\brevis(?:e|es|ed|ing|ion)\b(?!\s+cards?)/i;
 const IDK = /\b(i\s+)?(don'?t|dont|do not) know\b|\bidk\b|\bdunno\b|\bno idea\b|\bno clue\b/i;
 const RESULT = /\b(dim|dims|dimmer|bright|brighter|bigger|smaller|larger|more|less|fewer|increase[sd]?|decrease[sd]?|goes up|goes down|rises?|falls?|stops?|same|double[sd]?|halve[sd]?|zero)\b/i;

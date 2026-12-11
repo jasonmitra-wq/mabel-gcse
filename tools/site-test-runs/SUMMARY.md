@@ -171,3 +171,8 @@ One line per run: date | id | mode | result | broken | looks wrong | would quit 
 - 2026-11-28 | p5-newtons-laws | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-11-28/p5-newtons-laws-2 | $0.0804
 - 2026-11-28 | p5-forces-motion | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-11-28/p5-forces-motion-2 | $0.0544
 - 2026-11-28 | p5-gravity | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-11-28/p5-gravity-2 | $0.0392
+- 2026-12-11 | p6-wave-properties | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-11/p6-wave-properties | $0.0702
+- 2026-12-11 | p6-em-spectrum | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-11/p6-em-spectrum | $0.0744
+- 2026-12-11 | p6-light | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-11/p6-light | $0.0781
+- 2026-12-11 | p6-sound | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-11/p6-sound | $0.0562
+- 2026-12-11 | p6-black-body | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-11/p6-black-body | $0.0508

@@ -16,7 +16,7 @@
      "id": "1.1a",
      "type": "ask",
      "kind": "tap",
-     "question": "First, two quick questions from earlier lessons. A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?",
+     "question": "First, two quick questions from earlier lessons. A sound wave has a frequency of 110 Hz and a wavelength of 3 m (you met both in the waves lesson). What is its speed?",
      "options": [
       {
        "text": "330 m/s",
@@ -39,7 +39,7 @@
      },
      "idk": [
       {
-       "hint": "Wave speed = frequency × wavelength."
+       "hint": "Wave speed (m/s) = frequency (Hz) × wavelength (m). Multiply 110 by 3."
       }
      ],
      "answerWhy": "Wave speed = frequency × wavelength = 110 × 3 = 330 m/s."
@@ -48,7 +48,7 @@
      "id": "1.1b",
      "type": "ask",
      "kind": "tap",
-     "question": "Second: in a transverse wave, how does the oscillation compare with the direction the wave travels?",
+     "question": "Second: in a transverse wave, how does the oscillation, the back-and-forth movement, compare with the direction the wave travels?",
      "options": [
       {
        "text": "At right angles to it",
@@ -66,7 +66,7 @@
      "right": "Yes: in a transverse wave, like ripples on water, the oscillation is at right angles to the direction of travel.",
      "wrong": {
       "other": "Not quite: at right angles to it.",
-      "parallel": "Not quite: parallel is a longitudinal wave. In a transverse wave the oscillation is at right angles to the direction of travel.",
+      "parallel": "Not quite: parallel is a longitudinal wave, which this lesson is about. In a transverse wave the oscillation is at right angles to the direction of travel.",
       "none": "Not quite: every wave has an oscillation. In a transverse wave it is at right angles to the direction of travel."
      },
      "idk": [
@@ -97,6 +97,38 @@
      "text": "Sound is a longitudinal wave: the particles oscillate, moving back and forth, parallel to the direction the sound travels."
     },
     {
+     "id": "1.4b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A loudspeaker cone pushes forward. What do you think happens to the air particles just in front of it?",
+     "options": [
+      {
+       "text": "They are pushed closer together",
+       "branch": "right"
+      },
+      {
+       "text": "They spread further apart",
+       "branch": "apart"
+      },
+      {
+       "text": "They are blown away for good",
+       "branch": "blown"
+      }
+     ],
+     "right": "Yes: the cone squashes the air in front of it, pushing the particles closer together.",
+     "wrong": {
+      "other": "Not quite: they are pushed closer together.",
+      "apart": "Not quite: pushing forward squashes the air in front: the particles are pushed closer together. They spread apart when the cone moves back.",
+      "blown": "Not quite: the particles only move back and forth about one place. Pushed forward, they are squashed closer together."
+     },
+     "idk": [
+      {
+       "hint": "Think of pushing into a crowd: what happens to the people just in front?"
+      }
+     ],
+     "answerWhy": "The forward push squashes the air, so the particles in front are pushed closer together."
+    },
+    {
      "id": "1.5",
      "type": "say",
      "text": "Where the particles are pushed together there is a compression, a region of high pressure."
@@ -115,38 +147,38 @@
      "id": "1.7",
      "type": "ask",
      "kind": "tap",
-     "question": "Space is a vacuum: completely empty, with no particles. Do you think sound can travel through it?",
+     "question": "On the Moon there is no air. Astronauts standing side by side still talk by radio. Why?",
      "options": [
       {
-       "text": "No: there are no particles to pass it on",
+       "text": "Sound cannot travel without air",
        "branch": "right"
       },
       {
-       "text": "Yes, but very slowly",
-       "branch": "slow"
+       "text": "Their helmets block all sound",
+       "branch": "helmet"
       },
       {
-       "text": "Yes, as easily as through air",
-       "branch": "easy"
+       "text": "The Moon is too cold for sound",
+       "branch": "cold"
       }
      ],
-     "right": "Yes: sound needs particles to vibrate, and a vacuum has none.",
+     "right": "Yes: sound needs particles to pass it on, and the Moon has no air.",
      "wrong": {
-      "other": "Not quite: no: there are no particles to pass it on.",
-      "slow": "Not quite: speed is not the problem. A vacuum has no particles, so nothing can pass the vibrations on.",
-      "easy": "Not quite: sound needs particles to pass it on, and a vacuum has none. It cannot travel at all."
+      "other": "Not quite: sound cannot travel without air.",
+      "helmet": "Not quite: helmets are not the reason. With no air between them, there are no particles to carry the sound.",
+      "cold": "Not quite: temperature is not the problem. With no air, there are no particles to carry the sound."
      },
      "idk": [
       {
        "hint": "What does sound need to travel through?"
       }
      ],
-     "answerWhy": "Sound is a mechanical wave: it needs particles to vibrate, and a vacuum has no particles."
+     "answerWhy": "Sound is a mechanical wave: it needs particles to vibrate, and there is no air on the Moon."
     },
     {
      "id": "1.8",
      "type": "say",
-     "text": "You could not hear an explosion on the Moon, because the Moon has no air."
+     "text": "Space is a vacuum: completely empty, with no particles. Sound cannot travel through a vacuum at all."
     },
     {
      "id": "1.9",
@@ -167,7 +199,7 @@
     {
      "id": "2.1",
      "type": "say",
-     "text": "The speed of sound depends on the medium it travels through. It does not depend on the frequency or the amplitude, which you met in the waves lesson."
+     "text": "The speed of sound depends on the medium it travels through. It does not depend on the frequency or the amplitude of the sound."
     },
     {
      "id": "2.2",
@@ -177,7 +209,7 @@
     {
      "id": "2.3",
      "type": "say",
-     "text": "In solids, the particles are held by the strongest forces, so they pass vibrations on quickly. In gases, the particles are far apart and interact weakly, so vibrations pass on more slowly."
+     "text": "In a solid, the particles are close together and held by strong forces, so they pass vibrations on quickly. Liquids come in between. In a gas, the particles are far apart with only weak forces between them, so vibrations pass on more slowly."
     },
     {
      "id": "2.4",
@@ -212,11 +244,6 @@
      "answerWhy": "Sound is faster in liquids than in gases, so the whale's call through water travels faster."
     },
     {
-     "id": "2.5",
-     "type": "say",
-     "text": "A typical value for the speed of sound in air is 330 m/s."
-    },
-    {
      "id": "2.6",
      "type": "ask",
      "kind": "tap",
@@ -235,7 +262,7 @@
        "branch": "rain"
       }
      ],
-     "right": "Yes: light travels at about 3 × 10⁸ m/s, far faster than 330 m/s, so the flash arrives almost at once.",
+     "right": "Yes: light travels at about 3 × 10⁸ m/s. A typical speed of sound in air is 330 m/s, so the flash arrives almost at once.",
      "wrong": {
       "other": "Not quite: light travels much faster than sound.",
       "later": "Not quite: they are made together. Light travels much faster than sound, so it arrives first.",
@@ -243,7 +270,7 @@
      },
      "idk": [
       {
-       "hint": "Compare the speed of light with 330 m/s."
+       "hint": "Light travels at about 3 × 10⁸ m/s. Sound in air travels at about 330 m/s."
       }
      ],
      "answerWhy": "Light travels at about 3 × 10⁸ m/s and sound at about 330 m/s, so the flash arrives first."
@@ -251,7 +278,12 @@
     {
      "id": "2.7",
      "type": "say",
-     "text": "Sound can be reflected off surfaces. It can also be refracted: it changes direction as it passes into a new medium at an angle."
+     "text": "Sound can be reflected off hard surfaces, as you will see later in this lesson."
+    },
+    {
+     "id": "2.7b",
+     "type": "say",
+     "text": "Sound can also be refracted: it changes direction when it passes into a new medium at an angle."
     },
     {
      "id": "2.8",
@@ -282,7 +314,12 @@
     {
      "id": "3.2",
      "type": "say",
-     "text": "The second is amplitude: how far the particles move from their rest position. The loudness, how loud a sound is, depends on amplitude: a shout has a bigger amplitude than a whisper."
+     "text": "The second property is amplitude: the furthest the particles move from their undisturbed position."
+    },
+    {
+     "id": "3.2b",
+     "type": "say",
+     "text": "The loudness, how loud a sound is, depends on the amplitude. A bigger amplitude means a louder sound: a shout has a bigger amplitude than a whisper."
     },
     {
      "id": "3.3",
@@ -334,7 +371,12 @@
     {
      "id": "3.7",
      "type": "say",
-     "text": "Turning sound waves into vibrations in solids only works over a limited range of frequencies. That is why human hearing has limits: normal human hearing runs from 20 Hz to 20 kHz, which is 20,000 Hz."
+     "text": "Turning sound waves into vibrations in solids only works over a limited range of frequencies. The ear only responds to vibrations within a certain range of frequencies. That is why human hearing has limits."
+    },
+    {
+     "id": "3.7b",
+     "type": "say",
+     "text": "Normal human hearing runs from 20 Hz to 20 kHz. A kilohertz (kHz) is 1000 Hz, so 20 kHz is 20,000 Hz."
     },
     {
      "id": "3.8",
@@ -376,12 +418,12 @@
     {
      "id": "3.10",
      "type": "own",
-     "prompt": "In one line: what sets the pitch of a sound, and what sets its loudness?",
+     "prompt": "In one line: how is a high, quiet sound different from a low, loud sound?",
      "points": [
-      "Frequency sets the pitch",
-      "Amplitude sets the loudness"
+      "The high sound has a higher frequency",
+      "The loud sound has a bigger amplitude"
      ],
-     "idk": "No problem. A good line would be: the frequency sets the pitch, and the amplitude sets the loudness."
+     "idk": "No problem. A good line would be: the high sound has a higher frequency, because frequency sets the pitch, and the loud sound has a bigger amplitude, because amplitude sets the loudness."
     }
    ]
   },
@@ -397,7 +439,7 @@
     {
      "id": "4.2",
      "type": "say",
-     "text": "To find how far away the surface is, time from making the sound to hearing the echo. Distance travelled = speed × time, with speed in m/s and time in s."
+     "text": "To find how far away the surface is, measure the time between making the sound and hearing the echo. Distance travelled (m) = speed (m/s) × time (s)."
     },
     {
      "id": "4.2b",
@@ -455,7 +497,7 @@
     {
      "id": "4.5",
      "type": "say",
-     "text": "Ultrasound is often used inside the body, or inside materials. There, it meets boundaries between different media, such as between two kinds of tissue."
+     "text": "Ultrasound is often used inside the body, or inside materials. Inside the body, it meets boundaries between different kinds of tissue, the materials the body is made of, such as fat and muscle."
     },
     {
      "id": "4.5b",
@@ -484,7 +526,7 @@
      "right": "Yes: the time taken for each echo shows how far away its boundary is.",
      "wrong": {
       "other": "Not quite: it has further to travel there and back.",
-      "slow": "Not quite: the main reason is distance: a deeper boundary is further away, so its echo takes longer.",
+      "slow": "Not quite: the speed is not what makes the echo late. A deeper boundary is further away, so its echo has further to travel.",
       "quiet": "Not quite: how loud it is does not change the time. A deeper boundary is further away, so its echo takes longer."
      },
      "idk": [
@@ -513,10 +555,10 @@
      "id": "4.10",
      "type": "ask",
      "kind": "tap",
-     "question": "In the EM spectrum lesson you saw that X-rays are ionising, so they can harm cells. Why do you think ultrasound, not X-rays, is used to scan a baby in the womb?",
+     "question": "Why do you think ultrasound, not X-rays, is used to scan a baby in the womb?",
      "options": [
       {
-       "text": "Ultrasound is not ionising",
+       "text": "Ultrasound does not harm the baby's cells",
        "branch": "right"
       },
       {
@@ -528,18 +570,18 @@
        "branch": "reach"
       }
      ],
-     "right": "Yes: ultrasound is a sound wave and does not ionise tissue, so it is safe for the baby.",
+     "right": "Yes: X-rays are ionising, as you saw in the EM spectrum lesson, so they can harm cells. Ultrasound is a sound wave and is not ionising.",
      "wrong": {
-      "other": "Not quite: ultrasound is not ionising.",
-      "faster": "Not quite: speed is not the reason. Ultrasound is not ionising, so it is safe for the baby.",
-      "reach": "Not quite: X-rays could pass through, but they are ionising. Ultrasound is not, so it is safe."
+      "other": "Not quite: ultrasound does not harm the baby's cells.",
+      "faster": "Not quite: speed is not the reason. X-rays are ionising and can harm cells; ultrasound is not ionising, so it is safe for the baby.",
+      "reach": "Not quite: X-rays could pass through, but they are ionising and can harm cells. Ultrasound is not, so it is safe."
      },
      "idk": [
       {
-       "hint": "Is ultrasound a kind of ionising radiation, or a sound wave?"
+       "hint": "Which of the two can harm cells, as you saw in the EM spectrum lesson?"
       }
      ],
-     "answerWhy": "Ultrasound does not ionise tissue, so it is safe for a baby; X-rays are ionising."
+     "answerWhy": "Ultrasound does not ionise tissue, so it is safe for a baby; X-rays are ionising and can harm cells."
     },
     {
      "id": "4.11",
@@ -565,7 +607,7 @@
     {
      "id": "5.1b",
      "type": "say",
-     "text": "Deep beneath the rock we live on, at the centre of the Earth, is the core. Nobody can dig down to it, so waves are the way to find out about it."
+     "text": "Deep beneath the rock we live on, at the centre of the Earth, is the core. It has two parts: an outer core and an inner core. Nobody can dig down to it, so waves are the way to find out about it."
     },
     {
      "id": "5.2",
@@ -602,15 +644,15 @@
        "branch": "hot"
       },
       {
-       "text": "S-waves are longitudinal",
-       "branch": "long"
+       "text": "The core is made of solid rock",
+       "branch": "solid"
       }
      ],
      "right": "Yes: S-waves cannot travel through a liquid, so part of the core must be liquid.",
      "wrong": {
       "other": "Not quite: part of the Earth's core is liquid.",
       "hot": "Not quite: the evidence is about liquid, not heat. S-waves cannot cross a liquid, so part of the core is liquid.",
-      "long": "Not quite: S-waves are transverse. Something stops them, and they cannot cross a liquid, so part of the core is liquid."
+      "solid": "Not quite: S-waves can travel through solids, so solid rock would not stop them. They are stopped, so part of the core is liquid."
      },
      "idk": [
       {
@@ -625,15 +667,10 @@
      "text": "The S-waves are absorbed by the liquid outer core. Scientists use this absorption, together with where the S-waves stop arriving, to work out that the outer core is liquid."
     },
     {
-     "id": "5.8",
-     "type": "say",
-     "text": "P-waves do pass through the liquid core, but they change speed at its boundary, so their paths bend, just as light bends at the edge of a glass block. Where they arrive around the world shows how big the core is."
-    },
-    {
      "id": "5.8b",
      "type": "ask",
      "kind": "tap",
-     "question": "Which kind of seismic wave can pass through the liquid outer core?",
+     "question": "Which kind of seismic wave do you think can pass through the liquid outer core?",
      "options": [
       {
        "text": "P-waves",
@@ -662,12 +699,23 @@
      "answerWhy": "P-waves travel through solids and liquids, so they can pass through the liquid outer core."
     },
     {
+     "id": "5.8",
+     "type": "say",
+     "text": "P-waves change speed at the boundary of the core, so their paths bend: they are refracted, as you met earlier in this lesson."
+    },
+    {
+     "id": "5.8c",
+     "type": "say",
+     "text": "Where the P-waves arrive around the world shows how big the core is."
+    },
+    {
      "id": "5.11",
      "type": "own",
      "prompt": "In one line: how do S-waves show that the Earth's outer core is liquid?",
      "points": [
       "S-waves cannot travel through a liquid",
-      "S-waves are not detected on the far side of the Earth"
+      "S-waves are not detected on the far side of the Earth",
+      "So the outer core must be liquid"
      ],
      "idk": "No problem. A good line would be: S-waves cannot travel through a liquid, and they are not detected on the far side of the Earth, so the outer core must be liquid."
     },
@@ -680,7 +728,7 @@
      "id": "5.13",
      "type": "ask",
      "kind": "tap",
-     "question": "Quiz, question 1 of 6: which of these can sound not travel through?",
+     "question": "Quiz, question 1 of 6: which of these is sound unable to travel through?",
      "options": [
       {
        "text": "A vacuum",
@@ -864,7 +912,7 @@
      "wrong": {
       "other": "Not quite: longitudinal.",
       "transverse": "Not quite: S-waves are transverse. P-waves are longitudinal.",
-      "neither": "Not quite: every seismic wave is one or the other. P-waves are longitudinal."
+      "neither": "Not quite: P-waves are longitudinal, like sound; S-waves are transverse."
      },
      "idk": [
       {

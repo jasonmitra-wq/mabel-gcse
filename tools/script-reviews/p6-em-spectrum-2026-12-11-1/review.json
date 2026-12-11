@@ -1,0 +1,329 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 20911,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 14126,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 9793
+    },
+    "iterations": [
+      {
+        "input_tokens": 20911,
+        "output_tokens": 14126,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.7323280000000001,
+  "seconds": 130,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"1.14\",\"quote\":\"Your phone picks up a radio signal indoors, but you cannot see through the walls.\",\"what\":\"Step 3.2 later tells her \\\"Microwaves are used for satellite communications and mobile phone signals\\\". The lesson says her phone uses radio waves here and microwaves there, and she will notice the clash.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F8\",\"turn\":\"1.14\",\"quote\":\"Walls treat different wavelengths differently\",\"what\":\"The message just before (1.13) ends \\\"Which one happens depends on the wavelength\\\", so the right option is handed to her. The other two options are plainly silly, so there is nothing to work out.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.14 right answer\",\"quote\":\"transmit radio waves, which have a much longer wavelength\",\"what\":\"She has not yet been told that radio waves have a longer wavelength than light; that comes in key point 2. The reply leans on a fact she has not met.\",\"severity\":\"minor\"},{\"fault\":\"F10\",\"turn\":\"1.1a right answer\",\"quote\":\"Yes: v = f λ = 4 × 2 = 8 m/s.\",\"what\":\"The symbol equation is used here, but v, f and λ are not named with their units until 1.9b. Give the word equation here, or name the symbols at once.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.3\",\"quote\":\"from the source of the waves, where they start, to an absorber, which takes the energy in\",\"what\":\"Two new terms, source and absorber, are introduced in one message.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.5\",\"quote\":\"do not need a medium, a material such as air or water, to travel through. They can travel through a vacuum, which is completely empty space.\",\"what\":\"Medium and vacuum are both defined in the same message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.7\",\"quote\":\"Both travel from a satellite to Earth.\",\"what\":\"Light from a satellite is an odd picture, and 3.2 and 3.13b later say satellites use microwaves. A cleaner example, such as light and radio waves from the Sun or a star, would avoid the clash.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.7 don't know (first time)\",\"quote\":\"Radio waves and light are both members of the same family.\",\"what\":\"This hint gives her nothing to reason from: being in the same family does not tell her the speeds are equal. She can only guess again.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.7 right answer\",\"quote\":\"all EM waves travel at the same velocity through a vacuum or air\",\"what\":\"\\\"Velocity\\\" is used in every reply to a question that asked about \\\"speeds\\\". She is only told in the next message (1.6) that velocity and speed mean the same thing here.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.6\",\"quote\":\"The velocity of every EM wave is about 3 × 10⁸ m/s\",\"what\":\"The \\\"through a vacuum or air\\\" condition is dropped. Stated flat like this it is not true in glass or water.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9b\",\"quote\":\"For EM waves v is always the same\",\"what\":\"It is not always the same, only in a vacuum or air. EM waves slow down in glass, which is why they refract (mentioned in 1.13). A teacher would say \\\"in a vacuum or air\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.10\",\"quote\":\"Divide the powers of ten: 10⁸ ÷ 10⁹ = 10⁻¹, which is 0.1.\",\"what\":\"The rearrangement to λ = v ÷ f is given with no reason, and then a negative power of ten appears with no explanation. A first-time learner who is shaky on standard form will be lost at this step.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"1.12b\",\"quote\":\"Changes in atoms and nuclei make or absorb EM waves over a wide range of frequencies.\",\"what\":\"This repeats what 1.12 said one message earlier (\\\"Changes in atoms can make EM waves, or absorb them. So can changes in the nuclei\\\"). Only \\\"a wide range of frequencies\\\" is new.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.13\",\"quote\":\"the substance may absorb it, transmit it (let it through), reflect it, or refract it (bend it as it crosses in)\",\"what\":\"Four processes are named in one message, two of them defined in brackets. That is too many terms at once for a first meeting.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.13\",\"quote\":\"bend it as it crosses in\",\"what\":\"The wording is muddled: crosses into what? Say \\\"change its direction as it passes into the substance\\\".\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.15\",\"quote\":\"Yes: your line makes every point. You have this: They are transverse waves. You have this: They all travel at the same velocity in a vacuum.\",\"what\":\"The own-words feedback reads like a machine checklist, with \\\"You have this:\\\" said twice. The same pattern recurs at 2.9, 3.16 and 4.15. A teacher would just say \\\"Yes: transverse, and all at the same speed in a vacuum.\\\"\",\"severity\":\"minor\"},{\"fault\":\"M1\",\"turn\":\"2.1 to 2.3\",\"quote\":\"Next is infrared, which you feel as warmth from a fire.\",\"what\":\"Seven tell-and-tap-Next messages run in a row before she is asked anything, and the script has no picture of the spectrum being built up. The order of the spectrum is the part that most needs a diagram or something to do.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.4 don't know (first time)\",\"quote\":\"Say the Martians backwards.\",\"what\":\"The hint is cryptic. It does not say that the mnemonic runs from lowest to highest frequency, so she may not see why reversing it helps.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"3.4\",\"quote\":\"Which of these is a use of infrared?\",\"what\":\"The message immediately before (3.3) says \\\"Infrared is used in electrical heaters\\\". She only has to copy it back.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"3.8\",\"quote\":\"Gamma scans can find tumours\",\"what\":\"\\\"Tumours\\\" and \\\"gamma scans\\\" are not explained, although the script takes care to explain \\\"medical imaging\\\" and \\\"soft tissue\\\".\",\"severity\":\"minor\"},{\"fault\":\"P16\",\"turn\":\"3.9 wrong answer (Radio waves and microwaves)\",\"quote\":\"Not quite: those carry signals and cook food.\",\"what\":\"The lesson's own key point lists MRI scanners as a use of radio waves, so radio waves are used in medical imaging. The script left MRI out and then marks this option flatly wrong.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"3.11\",\"quote\":\"they make the electrons in it move back and forth\",\"what\":\"Electrons are used here but only explained later, at 4.4 (\\\"Electrons are the tiny particles around the nucleus\\\"). Explain them at first use or not at all.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"3.14\",\"quote\":\"Why do you think electrical heaters use infrared?\",\"what\":\"If she got 3.4 right she has already been told \\\"electrical heaters give out infrared, which warms the things it hits\\\". The \\\"do you think\\\" prediction is then just recall.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"4.2\",\"quote\":\"it is the heat you feel from a fire and the Sun\",\"what\":\"Infrared as the warmth from a fire was already said at 2.1a, and again in the hints at 3.4 and 3.14.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"4.4\",\"quote\":\"ionising radiation: radiation with enough energy to remove electrons from atoms. Electrons are the tiny particles around the nucleus.\",\"what\":\"Two terms, ionising radiation and electrons, are defined in one message. It also leans on her remembering the atoms lessons.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.6 don't know (first time)\",\"quote\":\"Ionising radiation carries a lot of energy. Which end of the spectrum is that?\",\"what\":\"She has never been told that higher frequency means more energy, so she cannot answer this from the lesson. The hint asks a new question instead of making the first one easier.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P16\",\"turn\":\"4.6 wrong answer (Radio waves and microwaves)\",\"quote\":\"radio waves and microwaves carry little energy and are not ionising\",\"what\":\"\\\"Carry little energy\\\" is not in the lesson and is loose physics: a microwave oven or a radio transmitter transfers plenty of energy. The lesson only says they are not ionising.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P16\",\"turn\":\"4.7\",\"quote\":\"Ultraviolet is not one of the ionising types\",\"what\":\"The lesson file does not say this, and it is not strictly true, because higher-frequency ultraviolet can ionise. Say only that X-rays and gamma rays are the ionising radiations she needs to know.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.7\",\"quote\":\"Radio waves, microwaves, infrared and visible light are safe at normal levels, although too much microwave or infrared can cause heating damage.\",\"what\":\"One message carries three ideas: UV is not ionising but harmful, four types are safe, and there is an exception for heating damage. It should be split.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.13c\",\"quote\":\"the risk is 50 times bigger: 200 000 ÷ 50 = 4000, so about 1 in 4000\",\"what\":\"She is told the risk is bigger and then shown a division, with no word on why. A bigger risk means a smaller \\\"1 in …\\\" number, and without that step she will not follow the sum.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F2\",\"turn\":\"4.13c\",\"quote\":\"For the larger dose\",\"what\":\"\\\"The larger dose\\\" refers to the digestive-system X-ray from two messages earlier, and \\\"50 times\\\" to an answer from three messages earlier. Name the X-ray and its 5.0 mSv in this message.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"4.14\",\"quote\":\"Each dose adds a small risk of cancer\",\"what\":\"The three messages before it are all about the cancer risk per mSv of X-ray dose, and the other two options are throwaways. She can pick the answer without thinking.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"4.17 don't know (first time)\",\"quote\":\"Radio waves and light shared it.\",\"what\":\"\\\"It\\\" has no referent in the message, and the hint points back to a question some seventy messages earlier. She is unlikely to see what is meant.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.21\",\"quote\":\"Make it age early and cause skin cancer\",\"what\":\"The lesson taught that UV \\\"increases the risk of skin cancer\\\". The option and the wrong-answer replies say it causes it; keep the wording about risk.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary, point 3 of 4\",\"quote\":\"Microwaves are used for satellite communications and cooking, and X-rays are used for medical imaging.\",\"what\":\"The whole of key point 3 (seven types, their uses, aerials, and why each suits its use) is summed up by two examples. The summary does not reflect what was taught.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"new\",\"instances\":13},{\"fault\":\"F8\",\"instances\":4},{\"fault\":\"F3\",\"instances\":4},{\"fault\":\"F5\",\"instances\":4},{\"fault\":\"P16\",\"instances\":3},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"F2\",\"instances\":2},{\"fault\":\"F10\",\"instances\":1},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"P6\",\"instances\":1}],\"overall\":\"Not quite as it is. The order of topics and most of the physics are sound, but a few things would trip a first-time learner: her phone uses \\\"radio\\\" at 1.14 and \\\"microwaves\\\" at 3.2, the 4.6 hint relies on a frequency–energy link never taught, and the risk sum at 4.13c divides with no explanation. The script also adds science the lesson file does not contain (\\\"Ultraviolet is not one of the ionising types\\\", \\\"carry little energy\\\") and states \\\"v is always the same\\\" without the vacuum-or-air condition. Several questions simply ask back what the previous message said, and key point 2 is a long run of Next taps with no picture of the spectrum. I would fix those and then let her use it.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "1.14",
+      "quote": "Your phone picks up a radio signal indoors, but you cannot see through the walls.",
+      "what": "Step 3.2 later tells her \"Microwaves are used for satellite communications and mobile phone signals\". The lesson says her phone uses radio waves here and microwaves there, and she will notice the clash.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.14",
+      "quote": "Walls treat different wavelengths differently",
+      "what": "The message just before (1.13) ends \"Which one happens depends on the wavelength\", so the right option is handed to her. The other two options are plainly silly, so there is nothing to work out.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.14 right answer",
+      "quote": "transmit radio waves, which have a much longer wavelength",
+      "what": "She has not yet been told that radio waves have a longer wavelength than light; that comes in key point 2. The reply leans on a fact she has not met.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F10",
+      "turn": "1.1a right answer",
+      "quote": "Yes: v = f λ = 4 × 2 = 8 m/s.",
+      "what": "The symbol equation is used here, but v, f and λ are not named with their units until 1.9b. Give the word equation here, or name the symbols at once.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.3",
+      "quote": "from the source of the waves, where they start, to an absorber, which takes the energy in",
+      "what": "Two new terms, source and absorber, are introduced in one message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.5",
+      "quote": "do not need a medium, a material such as air or water, to travel through. They can travel through a vacuum, which is completely empty space.",
+      "what": "Medium and vacuum are both defined in the same message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.7",
+      "quote": "Both travel from a satellite to Earth.",
+      "what": "Light from a satellite is an odd picture, and 3.2 and 3.13b later say satellites use microwaves. A cleaner example, such as light and radio waves from the Sun or a star, would avoid the clash.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.7 don't know (first time)",
+      "quote": "Radio waves and light are both members of the same family.",
+      "what": "This hint gives her nothing to reason from: being in the same family does not tell her the speeds are equal. She can only guess again.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.7 right answer",
+      "quote": "all EM waves travel at the same velocity through a vacuum or air",
+      "what": "\"Velocity\" is used in every reply to a question that asked about \"speeds\". She is only told in the next message (1.6) that velocity and speed mean the same thing here.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.6",
+      "quote": "The velocity of every EM wave is about 3 × 10⁸ m/s",
+      "what": "The \"through a vacuum or air\" condition is dropped. Stated flat like this it is not true in glass or water.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9b",
+      "quote": "For EM waves v is always the same",
+      "what": "It is not always the same, only in a vacuum or air. EM waves slow down in glass, which is why they refract (mentioned in 1.13). A teacher would say \"in a vacuum or air\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.10",
+      "quote": "Divide the powers of ten: 10⁸ ÷ 10⁹ = 10⁻¹, which is 0.1.",
+      "what": "The rearrangement to λ = v ÷ f is given with no reason, and then a negative power of ten appears with no explanation. A first-time learner who is shaky on standard form will be lost at this step.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.12b",
+      "quote": "Changes in atoms and nuclei make or absorb EM waves over a wide range of frequencies.",
+      "what": "This repeats what 1.12 said one message earlier (\"Changes in atoms can make EM waves, or absorb them. So can changes in the nuclei\"). Only \"a wide range of frequencies\" is new.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.13",
+      "quote": "the substance may absorb it, transmit it (let it through), reflect it, or refract it (bend it as it crosses in)",
+      "what": "Four processes are named in one message, two of them defined in brackets. That is too many terms at once for a first meeting.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.13",
+      "quote": "bend it as it crosses in",
+      "what": "The wording is muddled: crosses into what? Say \"change its direction as it passes into the substance\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.15",
+      "quote": "Yes: your line makes every point. You have this: They are transverse waves. You have this: They all travel at the same velocity in a vacuum.",
+      "what": "The own-words feedback reads like a machine checklist, with \"You have this:\" said twice. The same pattern recurs at 2.9, 3.16 and 4.15. A teacher would just say \"Yes: transverse, and all at the same speed in a vacuum.\"",
+      "severity": "minor"
+    },
+    {
+      "fault": "M1",
+      "turn": "2.1 to 2.3",
+      "quote": "Next is infrared, which you feel as warmth from a fire.",
+      "what": "Seven tell-and-tap-Next messages run in a row before she is asked anything, and the script has no picture of the spectrum being built up. The order of the spectrum is the part that most needs a diagram or something to do.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.4 don't know (first time)",
+      "quote": "Say the Martians backwards.",
+      "what": "The hint is cryptic. It does not say that the mnemonic runs from lowest to highest frequency, so she may not see why reversing it helps.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.4",
+      "quote": "Which of these is a use of infrared?",
+      "what": "The message immediately before (3.3) says \"Infrared is used in electrical heaters\". She only has to copy it back.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.8",
+      "quote": "Gamma scans can find tumours",
+      "what": "\"Tumours\" and \"gamma scans\" are not explained, although the script takes care to explain \"medical imaging\" and \"soft tissue\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "P16",
+      "turn": "3.9 wrong answer (Radio waves and microwaves)",
+      "quote": "Not quite: those carry signals and cook food.",
+      "what": "The lesson's own key point lists MRI scanners as a use of radio waves, so radio waves are used in medical imaging. The script left MRI out and then marks this option flatly wrong.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.11",
+      "quote": "they make the electrons in it move back and forth",
+      "what": "Electrons are used here but only explained later, at 4.4 (\"Electrons are the tiny particles around the nucleus\"). Explain them at first use or not at all.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.14",
+      "quote": "Why do you think electrical heaters use infrared?",
+      "what": "If she got 3.4 right she has already been told \"electrical heaters give out infrared, which warms the things it hits\". The \"do you think\" prediction is then just recall.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "4.2",
+      "quote": "it is the heat you feel from a fire and the Sun",
+      "what": "Infrared as the warmth from a fire was already said at 2.1a, and again in the hints at 3.4 and 3.14.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "4.4",
+      "quote": "ionising radiation: radiation with enough energy to remove electrons from atoms. Electrons are the tiny particles around the nucleus.",
+      "what": "Two terms, ionising radiation and electrons, are defined in one message. It also leans on her remembering the atoms lessons.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.6 don't know (first time)",
+      "quote": "Ionising radiation carries a lot of energy. Which end of the spectrum is that?",
+      "what": "She has never been told that higher frequency means more energy, so she cannot answer this from the lesson. The hint asks a new question instead of making the first one easier.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P16",
+      "turn": "4.6 wrong answer (Radio waves and microwaves)",
+      "quote": "radio waves and microwaves carry little energy and are not ionising",
+      "what": "\"Carry little energy\" is not in the lesson and is loose physics: a microwave oven or a radio transmitter transfers plenty of energy. The lesson only says they are not ionising.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P16",
+      "turn": "4.7",
+      "quote": "Ultraviolet is not one of the ionising types",
+      "what": "The lesson file does not say this, and it is not strictly true, because higher-frequency ultraviolet can ionise. Say only that X-rays and gamma rays are the ionising radiations she needs to know.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.7",
+      "quote": "Radio waves, microwaves, infrared and visible light are safe at normal levels, although too much microwave or infrared can cause heating damage.",
+      "what": "One message carries three ideas: UV is not ionising but harmful, four types are safe, and there is an exception for heating damage. It should be split.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.13c",
+      "quote": "the risk is 50 times bigger: 200 000 ÷ 50 = 4000, so about 1 in 4000",
+      "what": "She is told the risk is bigger and then shown a division, with no word on why. A bigger risk means a smaller \"1 in …\" number, and without that step she will not follow the sum.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F2",
+      "turn": "4.13c",
+      "quote": "For the larger dose",
+      "what": "\"The larger dose\" refers to the digestive-system X-ray from two messages earlier, and \"50 times\" to an answer from three messages earlier. Name the X-ray and its 5.0 mSv in this message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.14",
+      "quote": "Each dose adds a small risk of cancer",
+      "what": "The three messages before it are all about the cancer risk per mSv of X-ray dose, and the other two options are throwaways. She can pick the answer without thinking.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "4.17 don't know (first time)",
+      "quote": "Radio waves and light shared it.",
+      "what": "\"It\" has no referent in the message, and the hint points back to a question some seventy messages earlier. She is unlikely to see what is meant.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.21",
+      "quote": "Make it age early and cause skin cancer",
+      "what": "The lesson taught that UV \"increases the risk of skin cancer\". The option and the wrong-answer replies say it causes it; keep the wording about risk.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 3 of 4",
+      "quote": "Microwaves are used for satellite communications and cooking, and X-rays are used for medical imaging.",
+      "what": "The whole of key point 3 (seven types, their uses, aerials, and why each suits its use) is summed up by two examples. The summary does not reflect what was taught.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 13
+    },
+    {
+      "fault": "F8",
+      "instances": 4
+    },
+    {
+      "fault": "F3",
+      "instances": 4
+    },
+    {
+      "fault": "F5",
+      "instances": 4
+    },
+    {
+      "fault": "P16",
+      "instances": 3
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F2",
+      "instances": 2
+    },
+    {
+      "fault": "F10",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    },
+    {
+      "fault": "P6",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it is. The order of topics and most of the physics are sound, but a few things would trip a first-time learner: her phone uses \"radio\" at 1.14 and \"microwaves\" at 3.2, the 4.6 hint relies on a frequency–energy link never taught, and the risk sum at 4.13c divides with no explanation. The script also adds science the lesson file does not contain (\"Ultraviolet is not one of the ionising types\", \"carry little energy\") and states \"v is always the same\" without the vacuum-or-air condition. Several questions simply ask back what the previous message said, and key point 2 is a long run of Next taps with no picture of the spectrum. I would fix those and then let her use it."
+}

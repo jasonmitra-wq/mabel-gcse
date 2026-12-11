@@ -1,0 +1,378 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 21574,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 15269,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 10002
+    },
+    "iterations": [
+      {
+        "input_tokens": 21574,
+        "output_tokens": 15269,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.783352,
+  "seconds": 144,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"Which type of EM wave can our eyes detect?\",\"what\":\"\\\"EM\\\" is an unexplained abbreviation in the very first question. It leans on her remembering an earlier lesson's shorthand; write \\\"electromagnetic\\\" or just ask which kind of light.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.2\",\"quote\":\"Reflection is light bouncing off a surface. We draw the path of light as a ray: a straight line with an arrow.\",\"what\":\"Two new terms, reflection and ray, are introduced in one message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.3\",\"quote\":\"Angles are measured from the normal, a line at right angles to the surface where the light hits.\",\"what\":\"It says \\\"Angles\\\" before any angle has been mentioned, and the normal is introduced only in passing. She is not told it is an imaginary line we draw ourselves, and with no picture she cannot see where it goes.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.7\",\"quote\":\"Light is a wave. During reflection its speed, frequency and wavelength do not change.\",\"what\":\"Frequency and wavelength are used cold; they are not recalled until 2.8. The fact is also dropped between drawing a diagram and types of surface, with nothing to connect it to.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.8\",\"quote\":\"so you see a clear image\",\"what\":\"\\\"Image\\\" is used here (and in 1.9) but is not explained until 4.0, three key points later.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"1.11\",\"quote\":\"At any boundary, light can also be absorbed or transmitted, as you saw in the lesson on wave properties.\",\"what\":\"This repeats the recap she was quizzed on at 1.1b a few minutes earlier, and nothing is done with it.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.12\",\"quote\":\"Partly there. You have this: The angle of incidence equals the angle of reflection. Still needed: Both angles are measured from the normal.\",\"what\":\"The question asks only for the law, and 1.3c gave the law as exactly the sentence she would write. A correct answer is marked \\\"Partly there\\\" for leaving out something she was not asked for.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.12\",\"quote\":\"Yes: your line makes every point. You have this: The angle of incidence equals the angle of reflection. You have this: Both angles are measured from the normal.\",\"what\":\"The feedback is stilted and mechanical, with \\\"You have this:\\\" twice; a teacher would simply say \\\"Yes: equal angles, both measured from the normal.\\\"\",\"severity\":\"minor\"},{\"fault\":\"P4\",\"turn\":\"2.7\",\"quote\":\"Light slows down when it enters an optically denser medium, such as glass, and it bends toward the normal.\",\"what\":\"The other half of the key point is never told: light speeds up entering a less dense medium, which is why it bends away. Nor is she told that along the normal only the speed changes. At 2.4 she only hears \\\"bends the other way\\\", with no reason.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.7\",\"quote\":\"You will see why in a moment.\",\"what\":\"The why does not come in a moment. Next come v = f λ, a wavelength question, drawing a ray diagram and an angles question; the wave-front explanation only arrives at 2.13 to 2.14. She will take the wavelength step for the promised reason.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"2.7\",\"quote\":\"and it bends toward the normal\",\"what\":\"This is the third telling of bending toward the normal going into glass (2.2, 2.2b, 2.7) within a few steps.\",\"severity\":\"minor\"},{\"fault\":\"F10\",\"turn\":\"2.8\",\"quote\":\"Remember v = f λ from the waves lesson: v is the wave speed, f the frequency and λ the wavelength. When light goes into glass, its frequency stays the same, but its speed falls.\",\"what\":\"The symbols are named but no units are given, and the message carries two ideas (the equation, and what happens in glass). The frequency staying the same is asserted with no reason.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.9 don't know (first time)\",\"quote\":\"does the wavelength go up or down?\",\"what\":\"The hint asks \\\"up or down\\\" but the buttons say \\\"shorter\\\", \\\"longer\\\" and \\\"stays the same\\\"; the words should match.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.11\",\"quote\":\"draw another normal, and bend the ray the other way\",\"what\":\"\\\"The other way\\\" is vague. Say \\\"away from the normal\\\", which is the phrase she needs for the diagram and the exam.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.12 don't know (first time)\",\"quote\":\"Think of the dashed line you draw first.\",\"what\":\"In 2.10 the first thing drawn is the edge of the block, not the dashed line, so the hint is slightly wrong.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"2.13\",\"quote\":\"a line joining the points along the crest of one wave, like one line of ripples on a pond\",\"what\":\"\\\"Crest\\\" is not explained here, and \\\"one line of ripples\\\" is muddled, because one ripple is itself the line. Two ideas (what rays show, what a wave front is) are in one message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.14\",\"quote\":\"Because one end is slowed first, the wave front turns, and the wave changes direction.\",\"what\":\"It never says which way the wave front turns or why that means toward the normal. Without a picture she cannot get from \\\"turns\\\" to the rule, so the promised \\\"why\\\" is not really delivered. A second idea, wave fronts closer together, is added in the same message.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.16\",\"quote\":\"Yes: your line makes every point. You have this: It bends toward the normal. You have this: It slows down in the glass.\",\"what\":\"The same mechanical \\\"You have this: … You have this: …\\\" feedback as at 1.12.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.10\",\"quote\":\"Now look at a blue object through the same red filter.\",\"what\":\"A whole step with a Next button that says nothing; it should simply be part of the question at 3.11.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.11\",\"quote\":\"What colour does the blue object look through the red filter?\",\"what\":\"The question does not say the object is in white light or that it reflects only blue; both appear only in the answer. A thoughtful girl may reasonably pick \\\"Purple\\\" or wonder what light is on it.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.12\",\"quote\":\"Yes: your line makes every point. You have this: It reflects green light. You have this: It absorbs the other colours.\",\"what\":\"The same mechanical feedback wording again.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"4.0\",\"quote\":\"A lens is a shaped piece of glass or clear plastic. It refracts light to form an image: a picture of an object, like the picture a camera makes.\",\"what\":\"Two new terms, lens and image, in one message. \\\"Image\\\" is only now defined, although it has been in use since 1.8.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.2\",\"quote\":\"A convex lens refracts parallel rays so they meet at a point on the other side.\",\"what\":\"Parallel to what? It should say parallel to the principal axis, but that term is not introduced until 4.4, so the order is the wrong way round.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"4.5b\",\"quote\":\"A ray through the principal focus on the object's side leaves the lens parallel to the axis. Where the rays meet, an image forms.\",\"what\":\"\\\"The object\\\" has never been explained as the thing the lens is looking at. The key idea of where an image forms is tacked onto the end of the third ray rule.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.6\",\"quote\":\"If the rays really meet, the image is a real image. It can be projected onto a screen, and it is upside down. It forms when the object is further from the lens than the principal focus.\",\"what\":\"Four ideas in one message: what real means, that it can be projected, that it is upside down, and where the object must be. \\\"Projected\\\" is not explained.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.7\",\"quote\":\"If the rays leaving the lens spread apart, they never meet. Traced back, they seem to come from one point, and the image there is a virtual image. It cannot be projected, and it is upright.\",\"what\":\"Several ideas at once, and the hardest in the lesson (tracing rays back). With no picture a first-timer will not follow this.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"4.8\",\"quote\":\"A camera lens makes an upside-down image on its sensor screen.\",\"what\":\"\\\"Sensor screen\\\" is an odd made-up phrase; say \\\"on the sensor at the back of the camera\\\".\",\"severity\":\"minor\"},{\"fault\":\"P4\",\"turn\":\"4.11\",\"quote\":\"It is also upright and smaller than the object.\",\"what\":\"This fact from the key point appears only in the reply to a right answer. A girl who answers wrongly or says \\\"don't know\\\" is never told it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P4\",\"turn\":\"4.12\",\"quote\":\"The difference: a convex lens brings parallel rays together, and a concave lens spreads them apart.\",\"what\":\"The key point's other difference (convex can make real or virtual, concave only virtual) is not taught here. The uses (camera, projector, magnifying glass) and the words \\\"magnified\\\" and \\\"diminished\\\" are left out altogether.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"4.13\",\"quote\":\"Magnification = image height ÷ object height. Magnification is a ratio, so it has no units. Measure both heights in the same unit, either mm or cm.\",\"what\":\"Magnification is never explained in plain words (how many times taller the image is than the object) before the equation. Three ideas are in one message, and \\\"ratio\\\" is assumed.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.17\",\"quote\":\"To investigate magnification, put a lit object in front of a convex lens. Move a screen until the image on it is sharp. Measure the image height and the object height with a ruler, then repeat with lenses of different focal lengths.\",\"what\":\"A whole practical method in one message, with no question on it. It also leaves out the point of it, which is to work out the magnification.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.18\",\"quote\":\"Here is what a good line says. A real image can be projected onto a screen. A virtual image cannot be projected.\",\"what\":\"Only the screen point is credited. A girl who writes \\\"in a real image the rays really meet; in a virtual one they only seem to\\\" (4.6 and 4.7) or \\\"real is upside down, virtual is upright\\\" is treated as having made no point.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.18\",\"quote\":\"Yes: your line makes every point. You have this: A real image can be projected onto a screen. You have this: A virtual image cannot be projected.\",\"what\":\"The same mechanical feedback wording again.\",\"severity\":\"minor\"},{\"fault\":\"F9\",\"turn\":\"5.1\",\"quote\":\"Last, a practical you are expected to know\",\"what\":\"This is exam-revision talk to a girl meeting the topic for the first time. Just say \\\"an experiment you will do\\\".\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.5\",\"quote\":\"Why do you mark crosses, then join them with a ruler after removing the mirror?\",\"what\":\"She has not yet been told to remove the mirror or join the crosses; that comes in the next step, 5.4. The question is about a method she has not met, so the steps are in the wrong order.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"5.4\",\"quote\":\"Repeat for several angles, then try other surfaces.\",\"what\":\"She is told to try other surfaces but never told what she would find (one clear ray from a smooth shiny surface, scattered light from a rough one), although the key point includes this.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"5.8\",\"quote\":\"you set an angle of incidence of 35°. What angle of reflection should you measure?\",\"what\":\"The same question as 1.6, with the same pattern of wrong options, and it is asked a third time as quiz question 1 (5.13). Once here or once in the quiz is enough.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"5.7\",\"quote\":\"Remove the block and join the points, to show the ray's path through it. With the protractor, find the angle of refraction as well as the angle of incidence. Repeat for a range of angles, then with a block of a different material.\",\"what\":\"Four steps of method in one message of over 40 words.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"5.9\",\"quote\":\"For refraction, the ray bends toward the normal as it enters the block.\",\"what\":\"The same fact again, already told at 2.2, 2.2b and 2.7 and tested at 2.16. Here it could be asked as a prediction instead of told.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.11\",\"quote\":\"Yes: your line makes every point. You have this: Mark where the ray goes in and comes out. You have this: Remove the block and join the points.\",\"what\":\"The same mechanical feedback wording again.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"The end (summary points 3 and 5)\",\"quote\":\"Summary, point 3 of 5: A green leaf reflects green light and absorbs the other colours.\",\"what\":\"The summary just replays the model one-line answers. Colour is summed up by one example rather than the rule, lenses by one fact, and the practical by one step.\",\"severity\":\"minor\"},{\"fault\":\"P14\",\"turn\":\"whole script (e.g. 1.4, 2.10, 4.4b)\",\"quote\":\"To draw a reflection ray diagram, first draw the mirror as a straight line.\",\"what\":\"Judging only from the script as laid out, there is no picture, built-up diagram or hands-on activity anywhere. Normals, ray diagrams, wave fronts and lens rays are all described in words alone, and a first-timer cannot learn ray diagrams that way; she would also get bored.\",\"severity\":\"would confuse or mislead her\"}],\"counts\":[{\"fault\":\"L3\",\"instances\":1},{\"fault\":\"F5\",\"instances\":2},{\"fault\":\"F3\",\"instances\":5},{\"fault\":\"F1\",\"instances\":4},{\"fault\":\"P4\",\"instances\":4},{\"fault\":\"F10\",\"instances\":1},{\"fault\":\"P6\",\"instances\":4},{\"fault\":\"F9\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"new\",\"instances\":19}],\"overall\":\"Not as it is. The physics is sound and most questions and wrong-answer replies fit, but three things would lose a first-timer: the normal is introduced in passing at 1.3, the real and virtual image steps (4.6, 4.7) pack too much into words alone, and the practical asks at 5.5 about steps she has not yet been told. The lens key point is the weakest part, with several ideas per message and some of its content told only on one branch or not at all. I would also want the own-words marking at 1.12 and 4.18 fixed so correct answers are credited, and diagrams or a ray-box activity alongside the text, before letting her use it.\"}",
+  "findings": [
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "Which type of EM wave can our eyes detect?",
+      "what": "\"EM\" is an unexplained abbreviation in the very first question. It leans on her remembering an earlier lesson's shorthand; write \"electromagnetic\" or just ask which kind of light.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.2",
+      "quote": "Reflection is light bouncing off a surface. We draw the path of light as a ray: a straight line with an arrow.",
+      "what": "Two new terms, reflection and ray, are introduced in one message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.3",
+      "quote": "Angles are measured from the normal, a line at right angles to the surface where the light hits.",
+      "what": "It says \"Angles\" before any angle has been mentioned, and the normal is introduced only in passing. She is not told it is an imaginary line we draw ourselves, and with no picture she cannot see where it goes.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.7",
+      "quote": "Light is a wave. During reflection its speed, frequency and wavelength do not change.",
+      "what": "Frequency and wavelength are used cold; they are not recalled until 2.8. The fact is also dropped between drawing a diagram and types of surface, with nothing to connect it to.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.8",
+      "quote": "so you see a clear image",
+      "what": "\"Image\" is used here (and in 1.9) but is not explained until 4.0, three key points later.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.11",
+      "quote": "At any boundary, light can also be absorbed or transmitted, as you saw in the lesson on wave properties.",
+      "what": "This repeats the recap she was quizzed on at 1.1b a few minutes earlier, and nothing is done with it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.12",
+      "quote": "Partly there. You have this: The angle of incidence equals the angle of reflection. Still needed: Both angles are measured from the normal.",
+      "what": "The question asks only for the law, and 1.3c gave the law as exactly the sentence she would write. A correct answer is marked \"Partly there\" for leaving out something she was not asked for.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.12",
+      "quote": "Yes: your line makes every point. You have this: The angle of incidence equals the angle of reflection. You have this: Both angles are measured from the normal.",
+      "what": "The feedback is stilted and mechanical, with \"You have this:\" twice; a teacher would simply say \"Yes: equal angles, both measured from the normal.\"",
+      "severity": "minor"
+    },
+    {
+      "fault": "P4",
+      "turn": "2.7",
+      "quote": "Light slows down when it enters an optically denser medium, such as glass, and it bends toward the normal.",
+      "what": "The other half of the key point is never told: light speeds up entering a less dense medium, which is why it bends away. Nor is she told that along the normal only the speed changes. At 2.4 she only hears \"bends the other way\", with no reason.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.7",
+      "quote": "You will see why in a moment.",
+      "what": "The why does not come in a moment. Next come v = f λ, a wavelength question, drawing a ray diagram and an angles question; the wave-front explanation only arrives at 2.13 to 2.14. She will take the wavelength step for the promised reason.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "2.7",
+      "quote": "and it bends toward the normal",
+      "what": "This is the third telling of bending toward the normal going into glass (2.2, 2.2b, 2.7) within a few steps.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F10",
+      "turn": "2.8",
+      "quote": "Remember v = f λ from the waves lesson: v is the wave speed, f the frequency and λ the wavelength. When light goes into glass, its frequency stays the same, but its speed falls.",
+      "what": "The symbols are named but no units are given, and the message carries two ideas (the equation, and what happens in glass). The frequency staying the same is asserted with no reason.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.9 don't know (first time)",
+      "quote": "does the wavelength go up or down?",
+      "what": "The hint asks \"up or down\" but the buttons say \"shorter\", \"longer\" and \"stays the same\"; the words should match.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.11",
+      "quote": "draw another normal, and bend the ray the other way",
+      "what": "\"The other way\" is vague. Say \"away from the normal\", which is the phrase she needs for the diagram and the exam.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.12 don't know (first time)",
+      "quote": "Think of the dashed line you draw first.",
+      "what": "In 2.10 the first thing drawn is the edge of the block, not the dashed line, so the hint is slightly wrong.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.13",
+      "quote": "a line joining the points along the crest of one wave, like one line of ripples on a pond",
+      "what": "\"Crest\" is not explained here, and \"one line of ripples\" is muddled, because one ripple is itself the line. Two ideas (what rays show, what a wave front is) are in one message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.14",
+      "quote": "Because one end is slowed first, the wave front turns, and the wave changes direction.",
+      "what": "It never says which way the wave front turns or why that means toward the normal. Without a picture she cannot get from \"turns\" to the rule, so the promised \"why\" is not really delivered. A second idea, wave fronts closer together, is added in the same message.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.16",
+      "quote": "Yes: your line makes every point. You have this: It bends toward the normal. You have this: It slows down in the glass.",
+      "what": "The same mechanical \"You have this: … You have this: …\" feedback as at 1.12.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.10",
+      "quote": "Now look at a blue object through the same red filter.",
+      "what": "A whole step with a Next button that says nothing; it should simply be part of the question at 3.11.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.11",
+      "quote": "What colour does the blue object look through the red filter?",
+      "what": "The question does not say the object is in white light or that it reflects only blue; both appear only in the answer. A thoughtful girl may reasonably pick \"Purple\" or wonder what light is on it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.12",
+      "quote": "Yes: your line makes every point. You have this: It reflects green light. You have this: It absorbs the other colours.",
+      "what": "The same mechanical feedback wording again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "4.0",
+      "quote": "A lens is a shaped piece of glass or clear plastic. It refracts light to form an image: a picture of an object, like the picture a camera makes.",
+      "what": "Two new terms, lens and image, in one message. \"Image\" is only now defined, although it has been in use since 1.8.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.2",
+      "quote": "A convex lens refracts parallel rays so they meet at a point on the other side.",
+      "what": "Parallel to what? It should say parallel to the principal axis, but that term is not introduced until 4.4, so the order is the wrong way round.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.5b",
+      "quote": "A ray through the principal focus on the object's side leaves the lens parallel to the axis. Where the rays meet, an image forms.",
+      "what": "\"The object\" has never been explained as the thing the lens is looking at. The key idea of where an image forms is tacked onto the end of the third ray rule.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.6",
+      "quote": "If the rays really meet, the image is a real image. It can be projected onto a screen, and it is upside down. It forms when the object is further from the lens than the principal focus.",
+      "what": "Four ideas in one message: what real means, that it can be projected, that it is upside down, and where the object must be. \"Projected\" is not explained.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.7",
+      "quote": "If the rays leaving the lens spread apart, they never meet. Traced back, they seem to come from one point, and the image there is a virtual image. It cannot be projected, and it is upright.",
+      "what": "Several ideas at once, and the hardest in the lesson (tracing rays back). With no picture a first-timer will not follow this.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "4.8",
+      "quote": "A camera lens makes an upside-down image on its sensor screen.",
+      "what": "\"Sensor screen\" is an odd made-up phrase; say \"on the sensor at the back of the camera\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "P4",
+      "turn": "4.11",
+      "quote": "It is also upright and smaller than the object.",
+      "what": "This fact from the key point appears only in the reply to a right answer. A girl who answers wrongly or says \"don't know\" is never told it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P4",
+      "turn": "4.12",
+      "quote": "The difference: a convex lens brings parallel rays together, and a concave lens spreads them apart.",
+      "what": "The key point's other difference (convex can make real or virtual, concave only virtual) is not taught here. The uses (camera, projector, magnifying glass) and the words \"magnified\" and \"diminished\" are left out altogether.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.13",
+      "quote": "Magnification = image height ÷ object height. Magnification is a ratio, so it has no units. Measure both heights in the same unit, either mm or cm.",
+      "what": "Magnification is never explained in plain words (how many times taller the image is than the object) before the equation. Three ideas are in one message, and \"ratio\" is assumed.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.17",
+      "quote": "To investigate magnification, put a lit object in front of a convex lens. Move a screen until the image on it is sharp. Measure the image height and the object height with a ruler, then repeat with lenses of different focal lengths.",
+      "what": "A whole practical method in one message, with no question on it. It also leaves out the point of it, which is to work out the magnification.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.18",
+      "quote": "Here is what a good line says. A real image can be projected onto a screen. A virtual image cannot be projected.",
+      "what": "Only the screen point is credited. A girl who writes \"in a real image the rays really meet; in a virtual one they only seem to\" (4.6 and 4.7) or \"real is upside down, virtual is upright\" is treated as having made no point.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.18",
+      "quote": "Yes: your line makes every point. You have this: A real image can be projected onto a screen. You have this: A virtual image cannot be projected.",
+      "what": "The same mechanical feedback wording again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F9",
+      "turn": "5.1",
+      "quote": "Last, a practical you are expected to know",
+      "what": "This is exam-revision talk to a girl meeting the topic for the first time. Just say \"an experiment you will do\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.5",
+      "quote": "Why do you mark crosses, then join them with a ruler after removing the mirror?",
+      "what": "She has not yet been told to remove the mirror or join the crosses; that comes in the next step, 5.4. The question is about a method she has not met, so the steps are in the wrong order.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "5.4",
+      "quote": "Repeat for several angles, then try other surfaces.",
+      "what": "She is told to try other surfaces but never told what she would find (one clear ray from a smooth shiny surface, scattered light from a rough one), although the key point includes this.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "5.8",
+      "quote": "you set an angle of incidence of 35°. What angle of reflection should you measure?",
+      "what": "The same question as 1.6, with the same pattern of wrong options, and it is asked a third time as quiz question 1 (5.13). Once here or once in the quiz is enough.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "5.7",
+      "quote": "Remove the block and join the points, to show the ray's path through it. With the protractor, find the angle of refraction as well as the angle of incidence. Repeat for a range of angles, then with a block of a different material.",
+      "what": "Four steps of method in one message of over 40 words.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "5.9",
+      "quote": "For refraction, the ray bends toward the normal as it enters the block.",
+      "what": "The same fact again, already told at 2.2, 2.2b and 2.7 and tested at 2.16. Here it could be asked as a prediction instead of told.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.11",
+      "quote": "Yes: your line makes every point. You have this: Mark where the ray goes in and comes out. You have this: Remove the block and join the points.",
+      "what": "The same mechanical feedback wording again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "The end (summary points 3 and 5)",
+      "quote": "Summary, point 3 of 5: A green leaf reflects green light and absorbs the other colours.",
+      "what": "The summary just replays the model one-line answers. Colour is summed up by one example rather than the rule, lenses by one fact, and the practical by one step.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script (e.g. 1.4, 2.10, 4.4b)",
+      "quote": "To draw a reflection ray diagram, first draw the mirror as a straight line.",
+      "what": "Judging only from the script as laid out, there is no picture, built-up diagram or hands-on activity anywhere. Normals, ray diagrams, wave fronts and lens rays are all described in words alone, and a first-timer cannot learn ray diagrams that way; she would also get bored.",
+      "severity": "would confuse or mislead her"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 20
+    },
+    {
+      "fault": "F3",
+      "instances": 5
+    },
+    {
+      "fault": "F1",
+      "instances": 4
+    },
+    {
+      "fault": "P6",
+      "instances": 4
+    },
+    {
+      "fault": "P4",
+      "instances": 3
+    },
+    {
+      "fault": "F5",
+      "instances": 2
+    },
+    {
+      "fault": "L3",
+      "instances": 1
+    },
+    {
+      "fault": "F10",
+      "instances": 1
+    },
+    {
+      "fault": "F9",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    }
+  ],
+  "overall": "Not as it is. The physics is sound and most questions and wrong-answer replies fit, but three things would lose a first-timer: the normal is introduced in passing at 1.3, the real and virtual image steps (4.6, 4.7) pack too much into words alone, and the practical asks at 5.5 about steps she has not yet been told. The lens key point is the weakest part, with several ideas per message and some of its content told only on one branch or not at all. I would also want the own-words marking at 1.12 and 4.18 fixed so correct answers are credited, and diagrams or a ray-box activity alongside the text, before letting her use it."
+}

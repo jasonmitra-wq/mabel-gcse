@@ -104,7 +104,7 @@
     {
      "id": "1.6",
      "type": "say",
-     "text": "Ripples on water and waves on a string are transverse waves. Light is transverse too, though it needs no medium: you will meet it in the next lesson."
+     "text": "Ripples on water and waves on a string are transverse waves. Light is a transverse wave too. It is a special case: it needs no medium at all, and the next lesson shows how."
     },
     {
      "id": "1.6b",
@@ -196,11 +196,6 @@
      "answerWhy": "In a longitudinal wave the particles oscillate back and forth along the direction the wave travels."
     },
     {
-     "id": "1.12",
-     "type": "say",
-     "text": "How do we know the wave moves, and not the water or air? Put a small floating cork on a pond. As ripples pass, the cork bobs up and down in the same place. It is not carried along."
-    },
-    {
      "id": "1.13",
      "type": "ask",
      "kind": "tap",
@@ -227,7 +222,7 @@
      },
      "idk": [
       {
-       "hint": "Think of the cork on the pond: does it get carried along?"
+       "hint": "Think of the leaf on the pond: did it get carried along?"
       }
      ],
      "answerWhy": "The air particles oscillate back and forth in place. The wave, carrying energy, is what travels."
@@ -271,7 +266,7 @@
     {
      "id": "2.4",
      "type": "say",
-     "text": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position."
+     "text": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position. It is measured in metres (m)."
     },
     {
      "id": "2.5",
@@ -339,7 +334,7 @@
      "id": "2.10",
      "type": "ask",
      "kind": "tap",
-     "question": "Ripples make a cork bob up and down 30 times in 10 seconds. What is the frequency of the ripples?",
+     "question": "A cork bobs up and down once each time a ripple passes it. It bobs 30 times in 10 seconds. What is the frequency of the ripples?",
      "options": [
       {
        "text": "3 Hz",
@@ -380,7 +375,12 @@
     {
      "id": "2.12",
      "type": "say",
-     "text": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). Double the frequency to 20 Hz, and the period halves to 0.05 s."
+     "text": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz)."
+    },
+    {
+     "id": "2.12b",
+     "type": "say",
+     "text": "A higher frequency means a shorter period: if the frequency doubles from 10 Hz to 20 Hz, the period halves from 0.1 s to 0.05 s."
     },
     {
      "id": "2.13",
@@ -435,8 +435,8 @@
      "type": "own",
      "prompt": "In one line: what are the amplitude and the wavelength of a wave?",
      "points": [
-      "Amplitude is the maximum displacement from the undisturbed position",
-      "Wavelength is the distance from a point on one wave to the same point on the next"
+      "Amplitude is how far a point moves from its undisturbed position at most",
+      "Wavelength is the distance from one crest to the next"
      ],
      "idk": "No problem. A good line would be: the amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next."
     },
@@ -459,7 +459,7 @@
     {
      "id": "3.1",
      "type": "say",
-     "text": "The wave speed is the speed at which the energy is transferred, or the wave moves, through the medium. It is measured in metres per second (m/s)."
+     "text": "The wave speed, how fast the wave travels, is how far a crest moves each second. It is also the speed at which the wave transfers energy. It is measured in metres per second (m/s)."
     },
     {
      "id": "3.2",
@@ -517,7 +517,7 @@
     {
      "id": "3.5",
      "type": "say",
-     "text": "To find a frequency or a wavelength, rearrange the equation: f = v ÷ λ, and λ = v ÷ f."
+     "text": "To find a frequency, divide both sides of v = f λ by λ: f = v ÷ λ. To find a wavelength, divide both sides by f: λ = v ÷ f."
     },
     {
      "id": "3.6",
@@ -575,7 +575,7 @@
     {
      "id": "3.9",
      "type": "say",
-     "text": "The other person starts a stopwatch when they see the blocks hit, and stops it when they hear the bang. Then speed = distance ÷ time."
+     "text": "The other person starts a stopwatch when they see the blocks hit, and stops it when they hear the bang. Light from the blocks reaches them almost at once, so the time measured is the time the sound takes. Then speed = distance ÷ time."
     },
     {
      "id": "3.10",
@@ -612,7 +612,7 @@
     {
      "id": "3.10b",
      "type": "say",
-     "text": "Even so, the time is short, so it is measured several times and a mean is taken."
+     "text": "The time for the sound to cross the field is still short, so the timing is repeated several times and a mean is taken."
     },
     {
      "id": "3.11",
@@ -625,15 +625,10 @@
      "text": "Another way for ripples: measure their frequency and wavelength, and use v = f λ."
     },
     {
-     "id": "3.12",
-     "type": "say",
-     "text": "When sound passes from air into water, its frequency stays the same. Sound travels faster in water than in air."
-    },
-    {
      "id": "3.13",
      "type": "ask",
      "kind": "tap",
-     "question": "Sound goes from air into water. Its frequency stays the same and its speed goes up. What happens to its wavelength?",
+     "question": "Sound goes from air into water. Its frequency stays the same, but it travels faster in water. What happens to its wavelength?",
      "options": [
       {
        "text": "It gets longer",
@@ -703,8 +698,40 @@
     },
     {
      "id": "4.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A wave hits a wall with an angle of incidence of 30°. What do you think the angle of reflection is?",
+     "options": [
+      {
+       "text": "30°",
+       "branch": "right"
+      },
+      {
+       "text": "60°",
+       "branch": "sixty"
+      },
+      {
+       "text": "0°",
+       "branch": "zero"
+      }
+     ],
+     "right": "Yes: for reflection, the angle of incidence equals the angle of reflection.",
+     "wrong": {
+      "other": "Not quite: 30°.",
+      "sixty": "Not quite: for reflection, the angle of reflection equals the angle of incidence: 30°.",
+      "zero": "Not quite: the wave bounces off at the same angle it arrived: the angle of reflection equals the angle of incidence, 30°."
+     },
+     "idk": [
+      {
+       "hint": "Think of a ball bouncing off a wall at an angle."
+      }
+     ],
+     "answerWhy": "For reflection, the angle of incidence equals the angle of reflection: 30°."
+    },
+    {
+     "id": "4.6b",
      "type": "say",
-     "text": "For reflection, the angle of incidence equals the angle of reflection."
+     "text": "Watch out: questions sometimes give the angle to the surface instead. The normal is at 90° to the surface, so take the angle away from 90° first."
     },
     {
      "id": "4.7",
@@ -810,7 +837,7 @@
     {
      "id": "5.1",
      "type": "say",
-     "text": "Last, a required practical: measuring waves. The aim is to choose apparatus that suits each measurement, then measure frequency, wavelength and speed."
+     "text": "Last, an experiment you will do in class, called a required practical: measuring waves. Here you learn the method. The aim is to choose the equipment, or apparatus, that suits each measurement."
     },
     {
      "id": "5.1b",
@@ -847,12 +874,17 @@
     {
      "id": "5.2",
      "type": "say",
-     "text": "A ripple tank is a shallow tray of water with a lamp above it. A paddle driven by a motor makes ripples, and their shadows show on a sheet of paper below."
+     "text": "A ripple tank is a shallow tray of water with a clear glass bottom and a lamp above it. A paddle driven by a motor makes ripples, and their shadows show on a sheet of paper below."
     },
     {
      "id": "5.3",
      "type": "say",
-     "text": "The ripples move too fast to measure by eye. A strobe light, a lamp that flashes on and off quickly, solves this. When it flashes at the same rate as the waves pass, each flash catches the ripples in the same place, so they seem to stand still."
+     "text": "The ripples move too fast to measure by eye. A strobe light, a lamp that flashes on and off quickly, solves this."
+    },
+    {
+     "id": "5.3a",
+     "type": "say",
+     "text": "When the strobe flashes at the same rate as the waves pass, each flash catches the ripples in the same place, so they seem to stand still."
     },
     {
      "id": "5.3b",
@@ -899,7 +931,7 @@
     {
      "id": "5.6",
      "type": "say",
-     "text": "For the frequency, count the waves passing a point in a set time, such as 10 seconds. Then divide the number of waves by the time."
+     "text": "For the frequency, you do not need to measure lengths: just count the waves passing a mark in a set time, such as 10 seconds. If they pass too quickly, count them on a slowed-down video. Then divide the number of waves by the time."
     },
     {
      "id": "5.7",
@@ -947,7 +979,7 @@
     {
      "id": "5.10",
      "type": "say",
-     "text": "A vibration generator, a small motor, shakes the other end of the string."
+     "text": "A vibration generator, a device that shakes back and forth, shakes the other end of the string."
     },
     {
      "id": "5.10b",
@@ -962,7 +994,7 @@
     {
      "id": "5.11b",
      "type": "say",
-     "text": "Each loop is half a wavelength, so one wavelength is two loops. Measure across several loops with a metre ruler, then work out one wavelength."
+     "text": "Each loop is one crest or one trough of the wave, which is half a wavelength. So one wavelength is two loops. Measure across several loops with a metre ruler, then work out one wavelength."
     },
     {
      "id": "5.12",
@@ -996,6 +1028,11 @@
       }
      ],
      "answerWhy": "Six loops make three wavelengths, so one wavelength is 1.5 ÷ 3 = 0.5 m."
+    },
+    {
+     "id": "5.12b",
+     "type": "say",
+     "text": "The speed of the waves on the string is then v = f λ, with f read from the signal generator."
     },
     {
      "id": "5.13",
@@ -1039,7 +1076,7 @@
      },
      "idk": [
       {
-       "hint": "Which one has compressions and rarefactions?"
+       "hint": "Think of sound in air: the air is pushed and pulled along the direction it travels."
       }
      ],
      "answerWhy": "Sound in air is longitudinal: the particles oscillate along the direction the wave travels.",
@@ -1196,7 +1233,7 @@
        "branch": "more"
       }
      ],
-     "right": "Yes: it flashes at a set rate, so you can measure the waves.",
+     "right": "Yes: flashing at the same rate as the waves pass, it makes them seem to stand still, so you can measure them.",
      "wrong": {
       "other": "Not quite: makes the ripples seem to stand still.",
       "faster": "Not quite: it does not change the ripples. It flashes so they seem to stand still.",
@@ -1207,7 +1244,7 @@
        "hint": "A strobe light helps you measure waves that move too fast to see."
       }
      ],
-     "answerWhy": "A strobe light flashes at a set rate, so the moving ripples seem to stand still and can be measured.",
+     "answerWhy": "A strobe light flashing at the same rate as the waves pass makes the moving ripples seem to stand still, so they can be measured.",
      "quiz": true
     },
     {

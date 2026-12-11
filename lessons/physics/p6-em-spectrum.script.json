@@ -31,7 +31,7 @@
        "branch": "add"
       }
      ],
-     "right": "Yes: v = f λ = 4 × 2 = 8 m/s.",
+     "right": "Yes: wave speed = frequency × wavelength = 4 × 2 = 8 m/s.",
      "wrong": {
       "other": "Not quite: 8 m/s.",
       "divide": "Not quite: multiply the frequency by the wavelength: 4 × 2 = 8 m/s.",
@@ -42,7 +42,7 @@
        "hint": "Wave speed = frequency × wavelength."
       }
      ],
-     "answerWhy": "v = f λ = 4 × 2 = 8 m/s."
+     "answerWhy": "Wave speed = frequency × wavelength = 4 × 2 = 8 m/s."
     },
     {
      "id": "1.1b",
@@ -84,7 +84,12 @@
     {
      "id": "1.3",
      "type": "say",
-     "text": "EM waves transfer energy from the source of the waves, where they start, to an absorber, which takes the energy in."
+     "text": "EM waves transfer energy from a source, the place where the waves start."
+    },
+    {
+     "id": "1.3b",
+     "type": "say",
+     "text": "EM waves carry that energy to an absorber, something that takes the energy in."
     },
     {
      "id": "1.4",
@@ -94,13 +99,18 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "EM waves do not need a medium, a material such as air or water, to travel through. They can travel through a vacuum, which is completely empty space."
+     "text": "EM waves do not need a medium, a material such as air or water, to travel through."
+    },
+    {
+     "id": "1.5b",
+     "type": "say",
+     "text": "EM waves can travel through a vacuum, which is completely empty space."
     },
     {
      "id": "1.7",
      "type": "ask",
      "kind": "tap",
-     "question": "Radio waves and light are both EM waves. Both travel from a satellite to Earth. How do you think their speeds compare?",
+     "question": "Radio waves and light are both EM waves. Both reach Earth from distant stars, across empty space. How do you think their speeds compare?",
      "options": [
       {
        "text": "They travel at the same speed",
@@ -115,23 +125,23 @@
        "branch": "radio"
       }
      ],
-     "right": "Yes: all EM waves travel at the same velocity through a vacuum or air.",
+     "right": "Yes: all EM waves travel at the same speed through a vacuum or air.",
      "wrong": {
       "other": "Not quite: they travel at the same speed.",
-      "light": "Not quite: it is easy to think light is faster, but all EM waves travel at the same velocity through a vacuum or air.",
-      "radio": "Not quite: all EM waves, radio and light included, travel at the same velocity through a vacuum or air."
+      "light": "Not quite: it is easy to think light is faster, but all EM waves travel at the same speed through a vacuum or air.",
+      "radio": "Not quite: all EM waves, radio and light included, travel at the same speed through a vacuum or air."
      },
      "idk": [
       {
-       "hint": "Radio waves and light are both members of the same family."
+       "hint": "All members of the EM family share some properties, and their speed through empty space is one of them."
       }
      ],
-     "answerWhy": "All EM waves travel at the same velocity through a vacuum or air, radio waves and light included."
+     "answerWhy": "All EM waves travel at the same speed through a vacuum or air, radio waves and light included."
     },
     {
      "id": "1.6",
      "type": "say",
-     "text": "The velocity of every EM wave is about 3 × 10⁸ m/s, which is 300,000,000 m/s. Here, velocity and speed mean the same thing."
+     "text": "Through a vacuum or air, the velocity of every EM wave is about 3 × 10⁸ m/s, which is 300,000,000 m/s. Here, velocity and speed mean the same thing."
     },
     {
      "id": "1.8",
@@ -146,7 +156,7 @@
     {
      "id": "1.9b",
      "type": "say",
-     "text": "Remember v = f λ: v is the wave speed in m/s, f the frequency in Hz and λ the wavelength in m. For EM waves v is always the same, so a higher frequency means a shorter wavelength."
+     "text": "Remember v = f λ: v is the wave speed in m/s, f the frequency in Hz and λ the wavelength in m. In a vacuum or air, v is the same for every EM wave, so a higher frequency means a shorter wavelength."
     },
     {
      "id": "1.10",
@@ -154,9 +164,9 @@
      "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
      "question": "An EM wave has a frequency of 1 × 10⁹ Hz. What is its wavelength?",
      "steps": [
-      "You want λ, so rearrange v = f λ to λ = v ÷ f.",
+      "You want λ: divide both sides of v = f λ by f, which gives λ = v ÷ f.",
       "Put in the numbers: λ = (3 × 10⁸) ÷ (1 × 10⁹).",
-      "Divide the numbers: 3 ÷ 1 = 3. Divide the powers of ten: 10⁸ ÷ 10⁹ = 10⁻¹, which is 0.1.",
+      "Divide the numbers: 3 ÷ 1 = 3. Divide the powers of ten: 10⁸ ÷ 10⁹ = 1 ÷ 10, which is 0.1.",
       "λ = 3 × 0.1 = 0.3 m."
      ],
      "answer": {
@@ -200,37 +210,42 @@
     {
      "id": "1.12b",
      "type": "say",
-     "text": "Changes in atoms and nuclei make or absorb EM waves over a wide range of frequencies. Gamma rays, the EM waves with the highest frequency, come from changes in the nucleus."
+     "text": "EM waves across a wide range of frequencies are made this way. Gamma rays, the EM waves with the highest frequency, come from changes in the nucleus."
     },
     {
      "id": "1.13",
      "type": "say",
-     "text": "When an EM wave meets a substance, the substance may absorb it, transmit it (let it through), reflect it, or refract it (bend it as it crosses in). Which one happens depends on the wavelength."
+     "text": "When an EM wave meets a substance, it may be absorbed, transmitted (let through) or reflected, as you saw with other waves."
+    },
+    {
+     "id": "1.13b",
+     "type": "say",
+     "text": "An EM wave may also be refracted: its direction changes as it passes into the substance."
     },
     {
      "id": "1.14",
      "type": "ask",
      "kind": "tap",
-     "question": "Your phone picks up a radio signal indoors, but you cannot see through the walls. What does this show?",
+     "question": "A radio indoors still picks up its station, but you cannot see through the walls. What does this show?",
      "options": [
       {
        "text": "Walls treat different wavelengths differently",
        "branch": "right"
       },
       {
-       "text": "Radio waves are not EM waves",
-       "branch": "notem"
+       "text": "Radio waves travel faster than light",
+       "branch": "faster"
       },
       {
-       "text": "Light cannot travel through air",
-       "branch": "air"
+       "text": "Walls let all EM waves through",
+       "branch": "all"
       }
      ],
-     "right": "Yes: the walls absorb or reflect light, but transmit radio waves, which have a much longer wavelength.",
+     "right": "Yes: what a substance does to an EM wave depends on the wavelength. Walls absorb or reflect light, but transmit radio waves, which have a different wavelength.",
      "wrong": {
       "other": "Not quite: walls treat different wavelengths differently.",
-      "notem": "Not quite: radio waves are EM waves. The walls treat their wavelength differently from light's.",
-      "air": "Not quite: light travels through air easily. The walls stop light, but let radio waves through."
+      "faster": "Not quite: all EM waves have the same speed in air. The walls treat the two wavelengths differently: they stop light but transmit radio waves.",
+      "all": "Not quite: walls stop light, or you could see through them. What a substance does depends on the wavelength."
      },
      "idk": [
       {
@@ -276,6 +291,38 @@
      "text": "Ultraviolet, the group just above visible light in frequency, comes next."
     },
     {
+     "id": "2.1x",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which has the higher frequency: infrared or ultraviolet?",
+     "options": [
+      {
+       "text": "Ultraviolet",
+       "branch": "right"
+      },
+      {
+       "text": "Infrared",
+       "branch": "ir"
+      },
+      {
+       "text": "They are the same",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: ultraviolet is above visible light in frequency, and infrared is below it.",
+     "wrong": {
+      "other": "Not quite: ultraviolet.",
+      "ir": "Not quite: infrared is below visible light, and ultraviolet is above it. Ultraviolet has the higher frequency.",
+      "same": "Not quite: they are on opposite sides of visible light. Ultraviolet has the higher frequency."
+     },
+     "idk": [
+      {
+       "hint": "Which one is below visible light, and which is above?"
+      }
+     ],
+     "answerWhy": "Infrared is just below visible light and ultraviolet is just above it, so ultraviolet has the higher frequency."
+    },
+    {
      "id": "2.1d",
      "type": "say",
      "text": "Last come X-rays, which hospitals use to see bones, and then gamma rays."
@@ -317,7 +364,7 @@
      },
      "idk": [
       {
-       "hint": "Say the Martians backwards."
+       "hint": "The Martians list runs from lowest to highest frequency. Read it from the end."
       }
      ],
      "answerWhy": "From highest to lowest frequency: gamma, X-rays, ultraviolet, visible, infrared, microwave, radio."
@@ -468,33 +515,33 @@
      "id": "3.4",
      "type": "ask",
      "kind": "tap",
-     "question": "Which of these is a use of infrared?",
+     "question": "A special camera shows a warm cat in a completely dark room. Which type of EM wave is it detecting?",
      "options": [
       {
-       "text": "Electrical heaters",
+       "text": "Infrared",
        "branch": "right"
       },
       {
-       "text": "Satellite communications",
-       "branch": "micro"
+       "text": "Ultraviolet",
+       "branch": "uv"
       },
       {
-       "text": "Television broadcasting",
-       "branch": "radio"
+       "text": "X-rays",
+       "branch": "xray"
       }
      ],
-     "right": "Yes: electrical heaters give out infrared, which warms the things it hits.",
+     "right": "Yes: warm objects give out infrared, which the camera picks up even in the dark.",
      "wrong": {
-      "other": "Not quite: electrical heaters.",
-      "micro": "Not quite: satellite communications use microwaves. Electrical heaters use infrared.",
-      "radio": "Not quite: television is carried by radio waves. Electrical heaters use infrared."
+      "other": "Not quite: infrared.",
+      "uv": "Not quite: the cat does not give out ultraviolet. Warm objects give out infrared, which the camera detects.",
+      "xray": "Not quite: X-rays are not given out by a warm cat. The camera detects infrared."
      },
      "idk": [
       {
-       "hint": "Infrared is the warmth you feel from a fire."
+       "hint": "Which type of EM wave do warm things give out?"
       }
      ],
-     "answerWhy": "Infrared is used in electrical heaters, cooking, infrared cameras and remote controls."
+     "answerWhy": "Infrared cameras detect the infrared given out by warm objects, even in the dark."
     },
     {
      "id": "3.5",
@@ -519,7 +566,7 @@
     {
      "id": "3.8",
      "type": "say",
-     "text": "Gamma rays are used in medicine too. Gamma scans can find tumours, and carefully aimed gamma rays kill cancer cells. Gamma rays also sterilise medical equipment."
+     "text": "Gamma rays are used in medicine too. A tumour is a lump of cells growing out of control. Gamma scans, pictures made with gamma rays, can find tumours, and carefully aimed gamma rays kill cancer cells. Gamma rays also sterilise medical equipment."
     },
     {
      "id": "3.9",
@@ -532,8 +579,8 @@
        "branch": "right"
       },
       {
-       "text": "Radio waves and microwaves",
-       "branch": "radio"
+       "text": "Microwaves and infrared",
+       "branch": "micro"
       },
       {
        "text": "Infrared and visible light",
@@ -543,7 +590,7 @@
      "right": "Yes: both make medical images, and both are used in treatments.",
      "wrong": {
       "other": "Not quite: x-rays and gamma rays.",
-      "radio": "Not quite: those carry signals and cook food. X-rays and gamma rays are used for medical imaging and treatments.",
+      "micro": "Not quite: those are used for communication, cooking and heating. X-rays and gamma rays are used for medical imaging and treatments.",
       "ir": "Not quite: those are used for heating, cameras and sight. X-rays and gamma rays are used in medicine."
      },
      "idk": [
@@ -603,7 +650,7 @@
     {
      "id": "3.11",
      "type": "say",
-     "text": "We say the radio waves induce oscillations in the circuit: they make the electrons in it move back and forth."
+     "text": "We say the radio waves induce oscillations in the circuit: they make the electrons in it, tiny charged particles in the metal, move back and forth."
     },
     {
      "id": "3.13",
@@ -665,7 +712,7 @@
       "Microwaves are used for communication or cooking",
       "X-rays are used in medicine or airport security"
      ],
-     "idk": "No problem. A good line would be: microwaves are used for satellite communications and cooking, and X-rays are used for medical imaging."
+     "idk": "No problem. A good line would be: each type of EM wave has uses: radio waves for broadcasting, microwaves for satellites and cooking, infrared for heating, visible light for fibre optics, ultraviolet for lamps, and X-rays and gamma rays in medicine."
     }
    ]
   },
@@ -686,7 +733,7 @@
     {
      "id": "4.2",
      "type": "say",
-     "text": "Too much infrared causes skin burns: it is the heat you feel from a fire and the Sun."
+     "text": "Too much infrared causes skin burns."
     },
     {
      "id": "4.3",
@@ -696,7 +743,7 @@
     {
      "id": "4.4",
      "type": "say",
-     "text": "In the atoms lessons you met ionising radiation: radiation with enough energy to remove electrons from atoms. Electrons are the tiny particles around the nucleus."
+     "text": "In the atoms lessons you met ionising radiation: radiation with enough energy to remove electrons from atoms."
     },
     {
      "id": "4.6",
@@ -720,12 +767,12 @@
      "right": "Yes: X-rays and gamma rays are the ionising ones, at the high-frequency end.",
      "wrong": {
       "other": "Not quite: x-rays and gamma rays.",
-      "radio": "Not quite: radio waves and microwaves carry little energy and are not ionising. X-rays and gamma rays are.",
+      "radio": "Not quite: radio waves and microwaves are not ionising. X-rays and gamma rays are.",
       "ir": "Not quite: infrared and visible light are not ionising. X-rays and gamma rays are."
      },
      "idk": [
       {
-       "hint": "Ionising radiation carries a lot of energy. Which end of the spectrum is that?"
+       "hint": "Higher-frequency waves can do more harm to body tissue. Which end of the spectrum is that?"
       }
      ],
      "answerWhy": "X-rays and gamma rays are ionising: they have enough energy to remove electrons from atoms."
@@ -738,7 +785,12 @@
     {
      "id": "4.7",
      "type": "say",
-     "text": "Ultraviolet is not one of the ionising types, but it can still harm skin, as you saw. Radio waves, microwaves, infrared and visible light are safe at normal levels, although too much microwave or infrared can cause heating damage."
+     "text": "The ionising radiations you need to know are X-rays and gamma rays. Ultraviolet can still harm skin, as you saw."
+    },
+    {
+     "id": "4.7b",
+     "type": "say",
+     "text": "Radio waves, microwaves, infrared and visible light are safe at normal levels. Too much microwave or infrared energy can still cause heating damage."
     },
     {
      "id": "4.8",
@@ -828,7 +880,7 @@
     {
      "id": "4.13c",
      "type": "say",
-     "text": "For the larger dose, the risk is 50 times bigger: 200 000 ÷ 50 = 4000, so about 1 in 4000."
+     "text": "The digestive-system X-ray, at 5.0 mSv, gives 50 times the chest dose, so 50 times the risk. A bigger risk means a smaller number after '1 in': 200 000 ÷ 50 = 4000, so about 1 in 4000."
     },
     {
      "id": "4.14",
@@ -841,19 +893,19 @@
        "branch": "right"
       },
       {
-       "text": "X-rays make bones weaker",
-       "branch": "bones"
+       "text": "X-rays make the body radioactive",
+       "branch": "radioactive"
       },
       {
-       "text": "X-rays only work once",
-       "branch": "once"
+       "text": "X-rays slowly weaken the bones",
+       "branch": "bones"
       }
      ],
      "right": "Yes: X-rays are ionising, so every dose carries a small risk. The risk grows with the dose.",
      "wrong": {
       "other": "Not quite: each dose adds a small risk of cancer.",
-      "bones": "Not quite: X-rays are absorbed by bone, but the danger is that they are ionising: each dose adds a small risk of cancer.",
-      "once": "Not quite: X-rays can be used many times, but each dose adds a small risk of cancer."
+      "radioactive": "Not quite: an X-ray does not leave the body radioactive. The danger is that X-rays are ionising: each dose adds a small risk of cancer.",
+      "bones": "Not quite: bones absorb X-rays, but that does not weaken them. The danger is that each dose adds a small risk of cancer."
      },
      "idk": [
       {
@@ -904,7 +956,7 @@
      },
      "idk": [
       {
-       "hint": "Radio waves and light shared it."
+       "hint": "Radio waves and light from a distant star arrive together."
       }
      ],
      "answerWhy": "All EM waves travel at the same velocity in a vacuum; their frequency and wavelength differ.",
@@ -1016,7 +1068,7 @@
      "question": "Quiz, question 5 of 6: what can too much ultraviolet do to skin?",
      "options": [
       {
-       "text": "Make it age early and cause skin cancer",
+       "text": "Age it early and raise the risk of skin cancer",
        "branch": "right"
       },
       {
@@ -1030,9 +1082,9 @@
      ],
      "right": "Yes: UV makes skin age early and increases the risk of skin cancer.",
      "wrong": {
-      "other": "Not quite: make it age early and cause skin cancer.",
-      "radioactive": "Not quite: UV does not make skin radioactive. It makes skin age early and can cause skin cancer.",
-      "nothing": "Not quite: too much UV is harmful: it makes skin age early and can cause skin cancer."
+      "other": "Not quite: age it early and raise the risk of skin cancer.",
+      "radioactive": "Not quite: UV does not make skin radioactive. It makes skin age early and raises the risk of skin cancer.",
+      "nothing": "Not quite: too much UV is harmful: it makes skin age early and raises the risk of skin cancer."
      },
      "idk": [
       {

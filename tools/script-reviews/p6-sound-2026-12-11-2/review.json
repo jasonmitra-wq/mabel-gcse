@@ -1,0 +1,359 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 18116,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 11119,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 6274
+    },
+    "iterations": [
+      {
+        "input_tokens": 18116,
+        "output_tokens": 11119,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.589688,
+  "seconds": 101,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, two quick questions from earlier lessons.\",\"what\":\"The lesson opens by testing her on earlier lessons, as if she were revising. A first-time learner has only everyday life and this lesson, so her very first task is one she cannot do.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.1a\",\"quote\":\"A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?\",\"what\":\"Frequency, Hz and wavelength are used before anything explains them (frequency is not defined until 3.1, wavelength never). She cannot answer this from what she has been told.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F10\",\"turn\":\"1.1a don't know (first time)\",\"quote\":\"Wave speed = frequency × wavelength.\",\"what\":\"The equation is dropped in as the hint with no statement of what each quantity means or its unit. It is not an easier step for someone who does not know the terms.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.1b\",\"quote\":\"in a transverse wave, how does the oscillation compare with the direction the wave travels?\",\"what\":\"\\\"Transverse wave\\\" and \\\"oscillation\\\" are both used unexplained (oscillate is only glossed at 1.4). Two unknown terms in the second question would lose her.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.1b wrong (\\\"Parallel to it\\\")\",\"quote\":\"Not quite: parallel is a longitudinal wave.\",\"what\":\"\\\"Longitudinal wave\\\" is used here before 1.4 explains it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"M1\",\"turn\":\"1.2 to 1.6b\",\"quote\":\"The material a wave travels through is called the medium.\",\"what\":\"Seven told messages in a row (1.2, 1.3, 1.3b, 1.4, 1.5, 1.6, 1.6b) with only a Next button. They are mostly definitions (medium, mechanical, longitudinal, compression, rarefaction) with nothing for her to do, so she will switch off.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P14\",\"turn\":\"1.4\",\"quote\":\"Sound is a longitudinal wave: the particles oscillate, moving back and forth, parallel to the direction the sound travels.\",\"what\":\"The hardest idea in the key point is given in words only. The script shows no picture, slinky or anything to try, here or anywhere else in the lesson.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"1.7\",\"quote\":\"Space is a vacuum: completely empty, with no particles. Do you think sound can travel through it?\",\"what\":\"Step 1.3b has just said sound \\\"needs a medium of particles\\\", and the question itself says a vacuum has \\\"no particles\\\". The answer is handed to her before she is asked.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F12\",\"turn\":\"1.7\",\"quote\":\"No: there are no particles to pass it on\",\"what\":\"The right option is the only one that carries a reason, so it stands out. It also contains the explanation, leaving her nothing to think out.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9 (all of them)\",\"quote\":\"Yes: your line makes every point. You have this: A compression is where particles are pushed close together. You have this: A rarefaction is where particles are spread apart.\",\"what\":\"The feedback is mechanical: \\\"You have this:\\\" twice, repeating the marking points back to her. No teacher would speak like this.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.8 (all of them)\",\"quote\":\"Yes: your line makes every point. You have this: Sound travels fastest in solids. You have this: Sound travels slowest in gases.\",\"what\":\"The same robotic \\\"You have this: … You have this: …\\\" feedback again.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.10 (all of them)\",\"quote\":\"Yes: your line makes every point. You have this: Frequency sets the pitch. You have this: Amplitude sets the loudness.\",\"what\":\"The same robotic feedback a third time.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.11 (all of them)\",\"quote\":\"Yes: your line makes every point. You have this: It is partially reflected at each boundary. You have this: The rest carries on to deeper boundaries.\",\"what\":\"The same robotic feedback a fourth time. \\\"It\\\" in the echoed point also has no referent in the message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.11 (all of them)\",\"quote\":\"Yes: your line makes every point. You have this: S-waves cannot travel through a liquid. You have this: S-waves are not detected on the far side of the Earth.\",\"what\":\"The same robotic feedback a fifth time. The marking points also leave out the conclusion that the outer core is therefore liquid.\",\"severity\":\"minor\"},{\"fault\":\"F7\",\"turn\":\"1.9 don't know\",\"quote\":\"A good line would be: a compression is where the particles are pushed close together, and a rarefaction is where they are spread apart.\",\"what\":\"On \\\"don't know\\\" the own-words questions give the full answer at once, with no smaller question first. The same happens at 2.8, 3.10, 4.11 and 5.11.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"2.1\",\"quote\":\"It does not depend on the frequency or the amplitude, which you met in the waves lesson.\",\"what\":\"This leans on an earlier lesson again. Amplitude is not explained until 3.2 and frequency until 3.1, so the sentence means nothing to a first-time learner.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F1\",\"turn\":\"2.5\",\"quote\":\"A typical value for the speed of sound in air is 330 m/s.\",\"what\":\"She has already seen 330 m/s as the speed of a sound wave in 1.1a and each of its replies. It then comes again in 2.6, 4.3, 4.4 and the quiz.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.3\",\"quote\":\"In solids, the particles are held by the strongest forces, so they pass vibrations on quickly. In gases, the particles are far apart and interact weakly, so vibrations pass on more slowly.\",\"what\":\"The explanation is lopsided. It leaves out that particles in a solid are close together, says nothing about liquids, and \\\"interact weakly\\\" is not a phrase a 15-year-old would follow.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F7\",\"turn\":\"2.6 don't know (first time)\",\"quote\":\"Compare the speed of light with 330 m/s.\",\"what\":\"The lesson has not told her the speed of light, so she has nothing to compare. The hint is no easier than the question.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"2.7\",\"quote\":\"Sound can be reflected off surfaces. It can also be refracted: it changes direction as it passes into a new medium at an angle.\",\"what\":\"Two ideas, reflection and refraction, are dropped into one message between the thunder question and the recap. There is no example and no mention of echoes, and neither idea is ever checked.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F5\",\"turn\":\"3.2\",\"quote\":\"The second is amplitude: how far the particles move from their rest position. The loudness, how loud a sound is, depends on amplitude\",\"what\":\"Two new terms, amplitude and loudness, arrive in one message, along with the unexplained \\\"rest position\\\". It also never says plainly that a bigger amplitude means a louder sound.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"3.2\",\"quote\":\"The second is amplitude\",\"what\":\"\\\"The second\\\" refers to \\\"two properties\\\" from two messages earlier. Read alone, the message does not say second of what.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"3.10\",\"quote\":\"In one line: what sets the pitch of a sound, and what sets its loudness?\",\"what\":\"The exact sentence wanted was already given in the reply to 3.3 (\\\"frequency sets the pitch and amplitude sets the loudness\\\"). It is said again in the 3.3 don't-know reply and in the summary.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.7\",\"quote\":\"Turning sound waves into vibrations in solids only works over a limited range of frequencies.\",\"what\":\"This is abstract and hard to follow for a first-time learner. The same message then adds the hearing range and the new unit kHz, so it carries more than one idea.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F10\",\"turn\":\"4.2\",\"quote\":\"time from making the sound to hearing the echo. Distance travelled = speed × time, with speed in m/s and time in s.\",\"what\":\"The unit of distance (m) is not given with the equation. \\\"Time from making the sound\\\" is clumsy wording for \\\"measure the time between making the sound and hearing the echo\\\".\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"4.5\",\"quote\":\"There, it meets boundaries between different media, such as between two kinds of tissue.\",\"what\":\"She was taught \\\"medium\\\" but never told \\\"media\\\" is its plural. \\\"Tissue\\\" and \\\"boundaries\\\" are also used without explanation.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.6 wrong (\\\"It travels more slowly deep down\\\")\",\"quote\":\"Not quite: the main reason is distance\",\"what\":\"\\\"The main reason\\\" suggests that travelling more slowly deep down is partly right. The reply should say plainly that the speed is not what makes the echo late.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"4.10\",\"quote\":\"In the EM spectrum lesson you saw that X-rays are ionising, so they can harm cells.\",\"what\":\"This again relies on an earlier lesson. \\\"Ionising\\\" is never explained in this lesson, so a first-time learner does not know what it means.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P8\",\"turn\":\"4.10\",\"quote\":\"X-rays are ionising, so they can harm cells. Why do you think ultrasound, not X-rays, is used to scan a baby in the womb?\",\"what\":\"The stem gives the reason (X-rays are ionising and harmful) immediately before asking for it. The right option only has to be matched to the word \\\"ionising\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"4.10 don't know (first time)\",\"quote\":\"Is ultrasound a kind of ionising radiation, or a sound wave?\",\"what\":\"The hint uses \\\"ionising radiation\\\", a term the lesson has not explained, so it is no easier for her.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"5.9\",\"quote\":\"What do you think the missing S-waves tell scientists about the outer part of the core?\",\"what\":\"She has only been told there is a core, not that it has an outer and an inner part. \\\"The outer part of the core\\\" comes from nowhere.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"5.9\",\"quote\":\"S-waves are longitudinal\",\"what\":\"This option is not an answer to the question, which asks about the core. It also contradicts what 5.4 said three messages earlier, so it is not a real distractor.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"5.7\",\"quote\":\"The S-waves are absorbed by the liquid outer core.\",\"what\":\"\\\"Outer core\\\" is used as a known name, though the lesson never says the core has a liquid outer part and a different inner part. \\\"Absorbed\\\" also appears with no explanation.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"5.8\",\"quote\":\"P-waves do pass through the liquid core, but they change speed at its boundary, so their paths bend, just as light bends at the edge of a glass block. Where they arrive around the world shows how big the core is.\",\"what\":\"Four ideas in one message: they pass through, change speed, bend, and where they arrive gives the size of the core. She will not take them all in.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"L3\",\"turn\":\"5.8\",\"quote\":\"just as light bends at the edge of a glass block\",\"what\":\"This comparison assumes she has done refraction of light in a glass block. The lesson has not taught that, and it does not link back to \\\"refracted\\\" in 2.7.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"5.8b\",\"quote\":\"Which kind of seismic wave can pass through the liquid outer core?\",\"what\":\"The message just before says \\\"P-waves do pass through the liquid core\\\". The answer is given immediately before the question that asks for it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"5.13\",\"quote\":\"which of these can sound not travel through?\",\"what\":\"The wording is awkward. \\\"Which of these can sound NOT travel through?\\\" or \\\"Which of these is sound unable to travel through?\\\" would be clearer.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"L3\",\"instances\":4},{\"fault\":\"F3\",\"instances\":7},{\"fault\":\"F10\",\"instances\":2},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"F8\",\"instances\":2},{\"fault\":\"F12\",\"instances\":1},{\"fault\":\"F7\",\"instances\":2},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"P6\",\"instances\":2},{\"fault\":\"F5\",\"instances\":1},{\"fault\":\"F2\",\"instances\":1},{\"fault\":\"P8\",\"instances\":1},{\"fault\":\"new\",\"instances\":10}],\"overall\":\"No, not as it stands. The lesson opens with two questions \\\"from earlier lessons\\\" that use frequency, wavelength, transverse and oscillation before any of them is explained, and it leans on other lessons again at 2.1, 4.10 and 5.8, so it reads as revision rather than a first meeting. Several questions (1.7, 4.10, 5.8b) are answered in or just before the question, key point 1 is a long run of definitions with only a Next button, and the script shows no picture or anything hands-on. The physics is essentially sound, and the echo worked example, the cliff question and the summary are good. I would let her use it once the opening recall questions are removed or taught first, and the unexplained terms (amplitude, ionising, outer core) are introduced before they are used.\"}",
+  "findings": [
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, two quick questions from earlier lessons.",
+      "what": "The lesson opens by testing her on earlier lessons, as if she were revising. A first-time learner has only everyday life and this lesson, so her very first task is one she cannot do.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1a",
+      "quote": "A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?",
+      "what": "Frequency, Hz and wavelength are used before anything explains them (frequency is not defined until 3.1, wavelength never). She cannot answer this from what she has been told.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F10",
+      "turn": "1.1a don't know (first time)",
+      "quote": "Wave speed = frequency × wavelength.",
+      "what": "The equation is dropped in as the hint with no statement of what each quantity means or its unit. It is not an easier step for someone who does not know the terms.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1b",
+      "quote": "in a transverse wave, how does the oscillation compare with the direction the wave travels?",
+      "what": "\"Transverse wave\" and \"oscillation\" are both used unexplained (oscillate is only glossed at 1.4). Two unknown terms in the second question would lose her.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1b wrong (\"Parallel to it\")",
+      "quote": "Not quite: parallel is a longitudinal wave.",
+      "what": "\"Longitudinal wave\" is used here before 1.4 explains it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "M1",
+      "turn": "1.2 to 1.6b",
+      "quote": "The material a wave travels through is called the medium.",
+      "what": "Seven told messages in a row (1.2, 1.3, 1.3b, 1.4, 1.5, 1.6, 1.6b) with only a Next button. They are mostly definitions (medium, mechanical, longitudinal, compression, rarefaction) with nothing for her to do, so she will switch off.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P14",
+      "turn": "1.4",
+      "quote": "Sound is a longitudinal wave: the particles oscillate, moving back and forth, parallel to the direction the sound travels.",
+      "what": "The hardest idea in the key point is given in words only. The script shows no picture, slinky or anything to try, here or anywhere else in the lesson.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.7",
+      "quote": "Space is a vacuum: completely empty, with no particles. Do you think sound can travel through it?",
+      "what": "Step 1.3b has just said sound \"needs a medium of particles\", and the question itself says a vacuum has \"no particles\". The answer is handed to her before she is asked.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F12",
+      "turn": "1.7",
+      "quote": "No: there are no particles to pass it on",
+      "what": "The right option is the only one that carries a reason, so it stands out. It also contains the explanation, leaving her nothing to think out.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 (all of them)",
+      "quote": "Yes: your line makes every point. You have this: A compression is where particles are pushed close together. You have this: A rarefaction is where particles are spread apart.",
+      "what": "The feedback is mechanical: \"You have this:\" twice, repeating the marking points back to her. No teacher would speak like this.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8 (all of them)",
+      "quote": "Yes: your line makes every point. You have this: Sound travels fastest in solids. You have this: Sound travels slowest in gases.",
+      "what": "The same robotic \"You have this: … You have this: …\" feedback again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.10 (all of them)",
+      "quote": "Yes: your line makes every point. You have this: Frequency sets the pitch. You have this: Amplitude sets the loudness.",
+      "what": "The same robotic feedback a third time.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.11 (all of them)",
+      "quote": "Yes: your line makes every point. You have this: It is partially reflected at each boundary. You have this: The rest carries on to deeper boundaries.",
+      "what": "The same robotic feedback a fourth time. \"It\" in the echoed point also has no referent in the message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.11 (all of them)",
+      "quote": "Yes: your line makes every point. You have this: S-waves cannot travel through a liquid. You have this: S-waves are not detected on the far side of the Earth.",
+      "what": "The same robotic feedback a fifth time. The marking points also leave out the conclusion that the outer core is therefore liquid.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F7",
+      "turn": "1.9 don't know",
+      "quote": "A good line would be: a compression is where the particles are pushed close together, and a rarefaction is where they are spread apart.",
+      "what": "On \"don't know\" the own-words questions give the full answer at once, with no smaller question first. The same happens at 2.8, 3.10, 4.11 and 5.11.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "2.1",
+      "quote": "It does not depend on the frequency or the amplitude, which you met in the waves lesson.",
+      "what": "This leans on an earlier lesson again. Amplitude is not explained until 3.2 and frequency until 3.1, so the sentence means nothing to a first-time learner.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F1",
+      "turn": "2.5",
+      "quote": "A typical value for the speed of sound in air is 330 m/s.",
+      "what": "She has already seen 330 m/s as the speed of a sound wave in 1.1a and each of its replies. It then comes again in 2.6, 4.3, 4.4 and the quiz.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3",
+      "quote": "In solids, the particles are held by the strongest forces, so they pass vibrations on quickly. In gases, the particles are far apart and interact weakly, so vibrations pass on more slowly.",
+      "what": "The explanation is lopsided. It leaves out that particles in a solid are close together, says nothing about liquids, and \"interact weakly\" is not a phrase a 15-year-old would follow.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F7",
+      "turn": "2.6 don't know (first time)",
+      "quote": "Compare the speed of light with 330 m/s.",
+      "what": "The lesson has not told her the speed of light, so she has nothing to compare. The hint is no easier than the question.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "2.7",
+      "quote": "Sound can be reflected off surfaces. It can also be refracted: it changes direction as it passes into a new medium at an angle.",
+      "what": "Two ideas, reflection and refraction, are dropped into one message between the thunder question and the recap. There is no example and no mention of echoes, and neither idea is ever checked.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F5",
+      "turn": "3.2",
+      "quote": "The second is amplitude: how far the particles move from their rest position. The loudness, how loud a sound is, depends on amplitude",
+      "what": "Two new terms, amplitude and loudness, arrive in one message, along with the unexplained \"rest position\". It also never says plainly that a bigger amplitude means a louder sound.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.2",
+      "quote": "The second is amplitude",
+      "what": "\"The second\" refers to \"two properties\" from two messages earlier. Read alone, the message does not say second of what.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "3.10",
+      "quote": "In one line: what sets the pitch of a sound, and what sets its loudness?",
+      "what": "The exact sentence wanted was already given in the reply to 3.3 (\"frequency sets the pitch and amplitude sets the loudness\"). It is said again in the 3.3 don't-know reply and in the summary.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.7",
+      "quote": "Turning sound waves into vibrations in solids only works over a limited range of frequencies.",
+      "what": "This is abstract and hard to follow for a first-time learner. The same message then adds the hearing range and the new unit kHz, so it carries more than one idea.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F10",
+      "turn": "4.2",
+      "quote": "time from making the sound to hearing the echo. Distance travelled = speed × time, with speed in m/s and time in s.",
+      "what": "The unit of distance (m) is not given with the equation. \"Time from making the sound\" is clumsy wording for \"measure the time between making the sound and hearing the echo\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.5",
+      "quote": "There, it meets boundaries between different media, such as between two kinds of tissue.",
+      "what": "She was taught \"medium\" but never told \"media\" is its plural. \"Tissue\" and \"boundaries\" are also used without explanation.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.6 wrong (\"It travels more slowly deep down\")",
+      "quote": "Not quite: the main reason is distance",
+      "what": "\"The main reason\" suggests that travelling more slowly deep down is partly right. The reply should say plainly that the speed is not what makes the echo late.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "4.10",
+      "quote": "In the EM spectrum lesson you saw that X-rays are ionising, so they can harm cells.",
+      "what": "This again relies on an earlier lesson. \"Ionising\" is never explained in this lesson, so a first-time learner does not know what it means.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P8",
+      "turn": "4.10",
+      "quote": "X-rays are ionising, so they can harm cells. Why do you think ultrasound, not X-rays, is used to scan a baby in the womb?",
+      "what": "The stem gives the reason (X-rays are ionising and harmful) immediately before asking for it. The right option only has to be matched to the word \"ionising\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.10 don't know (first time)",
+      "quote": "Is ultrasound a kind of ionising radiation, or a sound wave?",
+      "what": "The hint uses \"ionising radiation\", a term the lesson has not explained, so it is no easier for her.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.9",
+      "quote": "What do you think the missing S-waves tell scientists about the outer part of the core?",
+      "what": "She has only been told there is a core, not that it has an outer and an inner part. \"The outer part of the core\" comes from nowhere.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "5.9",
+      "quote": "S-waves are longitudinal",
+      "what": "This option is not an answer to the question, which asks about the core. It also contradicts what 5.4 said three messages earlier, so it is not a real distractor.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.7",
+      "quote": "The S-waves are absorbed by the liquid outer core.",
+      "what": "\"Outer core\" is used as a known name, though the lesson never says the core has a liquid outer part and a different inner part. \"Absorbed\" also appears with no explanation.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "5.8",
+      "quote": "P-waves do pass through the liquid core, but they change speed at its boundary, so their paths bend, just as light bends at the edge of a glass block. Where they arrive around the world shows how big the core is.",
+      "what": "Four ideas in one message: they pass through, change speed, bend, and where they arrive gives the size of the core. She will not take them all in.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "L3",
+      "turn": "5.8",
+      "quote": "just as light bends at the edge of a glass block",
+      "what": "This comparison assumes she has done refraction of light in a glass block. The lesson has not taught that, and it does not link back to \"refracted\" in 2.7.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "5.8b",
+      "quote": "Which kind of seismic wave can pass through the liquid outer core?",
+      "what": "The message just before says \"P-waves do pass through the liquid core\". The answer is given immediately before the question that asks for it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "5.13",
+      "quote": "which of these can sound not travel through?",
+      "what": "The wording is awkward. \"Which of these can sound NOT travel through?\" or \"Which of these is sound unable to travel through?\" would be clearer.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 10
+    },
+    {
+      "fault": "F3",
+      "instances": 7
+    },
+    {
+      "fault": "L3",
+      "instances": 4
+    },
+    {
+      "fault": "F10",
+      "instances": 2
+    },
+    {
+      "fault": "F8",
+      "instances": 2
+    },
+    {
+      "fault": "F7",
+      "instances": 2
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "P6",
+      "instances": 2
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    },
+    {
+      "fault": "F12",
+      "instances": 1
+    },
+    {
+      "fault": "F5",
+      "instances": 1
+    },
+    {
+      "fault": "F2",
+      "instances": 1
+    },
+    {
+      "fault": "P8",
+      "instances": 1
+    }
+  ],
+  "overall": "No, not as it stands. The lesson opens with two questions \"from earlier lessons\" that use frequency, wavelength, transverse and oscillation before any of them is explained, and it leans on other lessons again at 2.1, 4.10 and 5.8, so it reads as revision rather than a first meeting. Several questions (1.7, 4.10, 5.8b) are answered in or just before the question, key point 1 is a long run of definitions with only a Next button, and the script shows no picture or anything hands-on. The physics is essentially sound, and the echo worked example, the cliff question and the summary are good. I would let her use it once the opening recall questions are removed or taught first, and the unexplained terms (amplitude, ionising, outer core) are introduced before they are used."
+}

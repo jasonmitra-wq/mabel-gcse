@@ -16,7 +16,7 @@
      "id": "1.1a",
      "type": "ask",
      "kind": "tap",
-     "question": "First, two quick questions from earlier lessons. Which type of EM wave can our eyes detect?",
+     "question": "First, two quick questions from earlier lessons. Which type of electromagnetic (EM) wave can our eyes detect?",
      "options": [
       {
        "text": "Visible light",
@@ -79,12 +79,17 @@
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. Reflection is light bouncing off a surface. We draw the path of light as a ray: a straight line with an arrow."
+     "text": "Now this lesson. Reflection is light bouncing off a surface."
+    },
+    {
+     "id": "1.2b",
+     "type": "say",
+     "text": "We draw the path of light as a ray: a straight line with an arrow."
     },
     {
      "id": "1.3",
      "type": "say",
-     "text": "Angles are measured from the normal, a line at right angles to the surface where the light hits."
+     "text": "To measure angles, we draw the normal: an imaginary line at right angles to the surface, where the light hits."
     },
     {
      "id": "1.3a",
@@ -151,12 +156,12 @@
     {
      "id": "1.7",
      "type": "say",
-     "text": "Light is a wave. During reflection its speed, frequency and wavelength do not change."
+     "text": "Light is a wave, as you saw in the last lesson. When it reflects, its speed, frequency and wavelength do not change."
     },
     {
      "id": "1.8",
      "type": "say",
-     "text": "A smooth surface, like a mirror, reflects light in a single direction, so you see a clear image. This is called specular reflection."
+     "text": "A smooth surface, like a mirror, reflects light in a single direction, so you see a clear picture, called an image. This is called specular reflection."
     },
     {
      "id": "1.9",
@@ -196,14 +201,9 @@
      "answerWhy": "Specular reflection needs a smooth surface, like the polished tray. The rough paper gives diffuse reflection."
     },
     {
-     "id": "1.11",
-     "type": "say",
-     "text": "At any boundary, light can also be absorbed or transmitted, as you saw in the lesson on wave properties."
-    },
-    {
      "id": "1.12",
      "type": "own",
-     "prompt": "In one line: what is the law of reflection?",
+     "prompt": "In one line: what is the law of reflection, and where are the angles measured from?",
      "points": [
       "The angle of incidence equals the angle of reflection",
       "Both angles are measured from the normal"
@@ -281,12 +281,17 @@
     {
      "id": "2.7",
      "type": "say",
-     "text": "Light slows down when it enters an optically denser medium, such as glass, and it bends toward the normal. You will see why in a moment."
+     "text": "Light slows down when it enters an optically denser medium, such as glass, and speeds up again when it leaves. Along the normal, only its speed changes."
     },
     {
      "id": "2.8",
      "type": "say",
-     "text": "Remember v = f λ from the waves lesson: v is the wave speed, f the frequency and λ the wavelength. When light goes into glass, its frequency stays the same, but its speed falls."
+     "text": "Remember v = f λ from the waves lesson: v is the wave speed in m/s, f the frequency in Hz and λ the wavelength in m."
+    },
+    {
+     "id": "2.8b",
+     "type": "say",
+     "text": "When light goes into glass, the same number of waves still arrive each second, so its frequency stays the same. Its speed falls."
     },
     {
      "id": "2.9",
@@ -315,7 +320,7 @@
      },
      "idk": [
       {
-       "hint": "Speed = frequency × wavelength. If the speed falls and the frequency stays the same, does the wavelength go up or down?"
+       "hint": "Speed = frequency × wavelength. If the speed falls and the frequency stays the same, does the wavelength get shorter or longer?"
       }
      ],
      "answerWhy": "Speed = frequency × wavelength. The frequency stays the same and the speed goes down, so the wavelength gets shorter."
@@ -328,7 +333,7 @@
     {
      "id": "2.11",
      "type": "say",
-     "text": "Inside the glass, draw the ray bending toward the normal. Where it leaves the block, draw another normal, and bend the ray the other way."
+     "text": "Inside the glass, draw the ray bending toward the normal. Where it leaves the block, draw another normal, and bend the ray away from it."
     },
     {
      "id": "2.12",
@@ -357,7 +362,7 @@
      },
      "idk": [
       {
-       "hint": "Think of the dashed line you draw first."
+       "hint": "Think of the dashed line you draw where the ray hits."
       }
      ],
      "answerWhy": "Both angles are measured from the normal."
@@ -370,7 +375,12 @@
     {
      "id": "2.13",
      "type": "say",
-     "text": "Rays show which way a wave travels. Another way to picture a wave uses a wave front: a line joining the points along the crest of one wave, like one line of ripples on a pond."
+     "text": "Rays show which way a wave travels. There is another way to picture a wave."
+    },
+    {
+     "id": "2.13b",
+     "type": "say",
+     "text": "A crest is the top of a wave. Another way to picture a wave uses a wave front: a line joining the crest of one wave all along it, like a single ripple spreading on a pond."
     },
     {
      "id": "2.15",
@@ -407,7 +417,12 @@
     {
      "id": "2.14",
      "type": "say",
-     "text": "Because one end is slowed first, the wave front turns, and the wave changes direction. In the glass the wave fronts are closer together, because the wavelength is shorter there."
+     "text": "The end in the glass moves more slowly, so the wave front swings round, and its direction of travel turns toward the normal."
+    },
+    {
+     "id": "2.14b",
+     "type": "say",
+     "text": "In the glass the wave fronts are closer together, because the wavelength is shorter there."
     },
     {
      "id": "2.16",
@@ -530,15 +545,10 @@
      "answerWhy": "Only red light passes the filter. The white shirt reflects it, so the shirt looks red."
     },
     {
-     "id": "3.10",
-     "type": "say",
-     "text": "Now look at a blue object through the same red filter."
-    },
-    {
      "id": "3.11",
      "type": "ask",
      "kind": "tap",
-     "question": "What colour does the blue object look through the red filter?",
+     "question": "In white light, a blue object reflects only blue light. What colour does it look through the same red filter?",
      "options": [
       {
        "text": "Black",
@@ -574,7 +584,7 @@
       "It reflects green light",
       "It absorbs the other colours"
      ],
-     "idk": "No problem. A good line would be: a green leaf reflects green light and absorbs the other colours."
+     "idk": "No problem. A good line would be: a green leaf reflects green light and absorbs the other colours: an opaque object looks the colour of the light it reflects."
     }
    ]
   },
@@ -585,7 +595,12 @@
     {
      "id": "4.0",
      "type": "say",
-     "text": "A lens is a shaped piece of glass or clear plastic. It refracts light to form an image: a picture of an object, like the picture a camera makes."
+     "text": "A lens is a shaped piece of glass or clear plastic. It refracts light to form an image."
+    },
+    {
+     "id": "4.0b",
+     "type": "say",
+     "text": "The object is the thing the lens forms a picture of, such as a candle or a person."
     },
     {
      "id": "4.1",
@@ -593,19 +608,19 @@
      "text": "A convex lens is thicker in the middle."
     },
     {
+     "id": "4.1b",
+     "type": "say",
+     "text": "The principal axis is the line through the centre of the lens, at right angles to it."
+    },
+    {
      "id": "4.2",
      "type": "say",
-     "text": "A convex lens refracts parallel rays so they meet at a point on the other side. That point is called the principal focus, F."
+     "text": "A convex lens refracts rays parallel to the principal axis so they meet at a point on the other side. That point is called the principal focus, F."
     },
     {
      "id": "4.3",
      "type": "say",
      "text": "The distance from the lens to the principal focus is called the focal length. A convex lens has a principal focus on each side, both the same distance from the lens."
-    },
-    {
-     "id": "4.4",
-     "type": "say",
-     "text": "The principal axis is the line through the centre of the lens, at right angles to it."
     },
     {
      "id": "4.4b",
@@ -620,17 +635,32 @@
     {
      "id": "4.5b",
      "type": "say",
-     "text": "A ray through the principal focus on the object's side leaves the lens parallel to the axis. Where the rays meet, an image forms."
+     "text": "A ray through the principal focus on the object's side leaves the lens parallel to the axis."
+    },
+    {
+     "id": "4.5c",
+     "type": "say",
+     "text": "Where these rays meet after the lens, an image forms."
     },
     {
      "id": "4.6",
      "type": "say",
-     "text": "If the rays really meet, the image is a real image. It can be projected onto a screen, and it is upside down. It forms when the object is further from the lens than the principal focus."
+     "text": "If the rays really meet, the image is a real image. It can be projected: shown on a screen."
+    },
+    {
+     "id": "4.6b",
+     "type": "say",
+     "text": "A real image is upside down. It forms when the object is further from the lens than the principal focus."
     },
     {
      "id": "4.7",
      "type": "say",
-     "text": "If the rays leaving the lens spread apart, they never meet. Traced back, they seem to come from one point, and the image there is a virtual image. It cannot be projected, and it is upright."
+     "text": "Sometimes the rays leaving the lens spread apart, and never meet."
+    },
+    {
+     "id": "4.7a",
+     "type": "say",
+     "text": "If you trace those rays backwards, they seem to come from one point. The image there is a virtual image: it cannot be projected, and it is upright."
     },
     {
      "id": "4.7b",
@@ -641,7 +671,7 @@
      "id": "4.8",
      "type": "ask",
      "kind": "tap",
-     "question": "A camera lens makes an upside-down image on its sensor screen. What kind of image is it?",
+     "question": "A camera lens makes an upside-down image on the sensor at the back of the camera. What kind of image is it?",
      "options": [
       {
        "text": "Real",
@@ -656,7 +686,7 @@
        "branch": "diffuse"
       }
      ],
-     "right": "Yes: the rays really meet on the screen, so the image is real and upside down.",
+     "right": "Yes: the rays really meet on the sensor, so the image is real and upside down.",
      "wrong": {
       "other": "Not quite: real.",
       "virtual": "Not quite: a virtual image cannot be put on a screen and is upright. This one is real.",
@@ -698,7 +728,7 @@
        "branch": "both"
       }
      ],
-     "right": "Yes: the rays never really meet, so the image is always virtual. It is also upright and smaller than the object.",
+     "right": "Yes: the rays never really meet, so the image is always virtual.",
      "wrong": {
       "other": "Not quite: always a virtual image.",
       "real": "Not quite: spreading rays never really meet, so the image is always virtual.",
@@ -712,14 +742,29 @@
      "answerWhy": "Rays that spread apart never meet, so a concave lens always makes a virtual image."
     },
     {
+     "id": "4.11b",
+     "type": "say",
+     "text": "The image from a concave lens is always upright and smaller than the object."
+    },
+    {
      "id": "4.12",
      "type": "say",
-     "text": "The two lenses share a lot: both refract light, and both have a principal focus and a focal length. The difference: a convex lens brings parallel rays together, and a concave lens spreads them apart."
+     "text": "The two lenses share a lot: both refract light, and both have a principal focus and a focal length. The differences: a convex lens brings parallel rays together, and a concave lens spreads them apart. A convex lens can make a real or a virtual image; a concave lens only a virtual one."
+    },
+    {
+     "id": "4.12b",
+     "type": "say",
+     "text": "Uses of a convex lens: a magnifying glass makes a virtual, magnified (bigger) image; a camera makes a real, diminished (smaller) image; a projector makes a real, magnified image."
     },
     {
      "id": "4.13",
      "type": "say",
-     "text": "Magnification = image height ÷ object height. Magnification is a ratio, so it has no units. Measure both heights in the same unit, either mm or cm."
+     "text": "Magnification tells you how many times taller the image is than the object. Magnification = image height ÷ object height."
+    },
+    {
+     "id": "4.13b",
+     "type": "say",
+     "text": "Magnification is one length divided by another, a ratio, so it has no units. Measure both heights in the same unit, either mm or cm."
     },
     {
      "id": "4.14",
@@ -808,15 +853,20 @@
     {
      "id": "4.17",
      "type": "say",
-     "text": "To investigate magnification, put a lit object in front of a convex lens. Move a screen until the image on it is sharp. Measure the image height and the object height with a ruler, then repeat with lenses of different focal lengths."
+     "text": "To investigate magnification, put a lit object in front of a convex lens. Move a screen until the image on it is sharp."
+    },
+    {
+     "id": "4.17b",
+     "type": "say",
+     "text": "Measure the image height and the object height with a ruler, and work out the magnification. Then repeat with lenses of different focal lengths."
     },
     {
      "id": "4.18",
      "type": "own",
      "prompt": "In one line: what is the difference between a real image and a virtual image?",
      "points": [
-      "A real image can be projected onto a screen",
-      "A virtual image cannot be projected"
+      "In a real image the rays really meet, so it can be projected onto a screen",
+      "In a virtual image the rays only seem to meet, so it cannot be projected"
      ],
      "idk": "No problem. A good line would be: a real image can be projected onto a screen, but a virtual image cannot."
     }
@@ -829,7 +879,7 @@
     {
      "id": "5.1",
      "type": "say",
-     "text": "Last, a practical you are expected to know: reflection and refraction. A ray box is a lamp in a box with a narrow slit, which makes a thin beam of light."
+     "text": "Last, an experiment you will do in class, called a required practical: reflection and refraction. A ray box is a lamp in a box with a narrow slit, which makes a thin beam of light."
     },
     {
      "id": "5.2",
@@ -845,6 +895,11 @@
      "id": "5.3b",
      "type": "say",
      "text": "Mark two small crosses along the incoming ray, and two along the reflected ray."
+    },
+    {
+     "id": "5.4",
+     "type": "say",
+     "text": "Remove the mirror and join each pair of crosses with a ruler. Measure the angle of incidence and the angle of reflection. Repeat for several angles."
     },
     {
      "id": "5.5",
@@ -879,41 +934,9 @@
      "answerWhy": "The crosses record where the light went, so you can join them with a ruler and measure the angles accurately."
     },
     {
-     "id": "5.4",
+     "id": "5.4b",
      "type": "say",
-     "text": "Remove the mirror and join each pair of crosses with a ruler. Measure the angle of incidence and the angle of reflection. Repeat for several angles, then try other surfaces."
-    },
-    {
-     "id": "5.8",
-     "type": "ask",
-     "kind": "tap",
-     "question": "In the reflection practical, you set an angle of incidence of 35°. What angle of reflection should you measure?",
-     "options": [
-      {
-       "text": "35°",
-       "branch": "right"
-      },
-      {
-       "text": "55°",
-       "branch": "surface"
-      },
-      {
-       "text": "70°",
-       "branch": "double"
-      }
-     ],
-     "right": "Yes: the angle of reflection equals the angle of incidence.",
-     "wrong": {
-      "other": "Not quite: 35°.",
-      "surface": "Not quite: 55° is measured from the mirror. From the normal it equals the angle of incidence: 35°.",
-      "double": "Not quite: 70° is the angle between the two rays. The angle of reflection is 35°."
-     },
-     "idk": [
-      {
-       "hint": "Angle of incidence and angle of reflection: how do they compare?"
-      }
-     ],
-     "answerWhy": "The angle of reflection should equal the angle of incidence: 35°."
+     "text": "Then try other surfaces. A smooth, shiny surface gives one clear reflected ray; a rough surface scatters the light."
     },
     {
      "id": "5.6",
@@ -923,12 +946,44 @@
     {
      "id": "5.7",
      "type": "say",
-     "text": "Remove the block and join the points, to show the ray's path through it. With the protractor, find the angle of refraction as well as the angle of incidence. Repeat for a range of angles, then with a block of a different material."
+     "text": "Remove the block and join the points, to show the ray's path through it."
     },
     {
-     "id": "5.9",
+     "id": "5.7b",
      "type": "say",
-     "text": "For refraction, the ray bends toward the normal as it enters the block. Different materials bend the light by different amounts."
+     "text": "With the protractor, find the angle of refraction as well as the angle of incidence. Repeat for a range of angles."
+    },
+    {
+     "id": "5.7c",
+     "type": "ask",
+     "kind": "tap",
+     "question": "You repeat the refraction test with a block of a different material, at the same angle of incidence. Will the angle of refraction be the same?",
+     "options": [
+      {
+       "text": "No: materials bend light by different amounts",
+       "branch": "right"
+      },
+      {
+       "text": "Yes: it is always the same",
+       "branch": "same"
+      },
+      {
+       "text": "Only if both blocks are glass",
+       "branch": "glass"
+      }
+     ],
+     "right": "Yes: different materials bend the light by different amounts, so the angle of refraction changes.",
+     "wrong": {
+      "other": "Not quite: no: materials bend light by different amounts.",
+      "same": "Not quite: different materials bend light by different amounts, so the angle of refraction changes.",
+      "glass": "Not quite: even different kinds of glass can differ. Different materials bend light by different amounts."
+     },
+     "idk": [
+      {
+       "hint": "Light travels at a different speed in each material."
+      }
+     ],
+     "answerWhy": "Different materials bend light by different amounts, so the angle of refraction is different."
     },
     {
      "id": "5.9b",

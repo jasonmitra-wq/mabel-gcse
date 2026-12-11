@@ -1,0 +1,268 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 22673,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 11355,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 7228
+    },
+    "iterations": [
+      {
+        "input_tokens": 22673,
+        "output_tokens": 11355,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.635584,
+  "seconds": 110,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"1.6\",\"quote\":\"Light is transverse too, though it needs no medium: you will meet it in the next lesson.\",\"what\":\"She has just been told an oscillation is 'each bit of the medium' moving back and forth, and now a wave with no medium is called transverse with nothing said about what oscillates. This contradicts 1.3 and 1.4 as she understands them, and 'it' is unclear (light or the medium?).\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"1.12\",\"quote\":\"Put a small floating cork on a pond. As ripples pass, the cork bobs up and down in the same place. It is not carried along.\",\"what\":\"This is the same fact she was asked and told in 1.6b with the floating leaf (it moves up and down and the wave carries energy, not the water). It is presented as new, with a cork in place of the leaf.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"1.13\",\"quote\":\"How do we know the wave moves, and not the water or air? ... A loudspeaker plays loudly, but the air in front of it is not blown away. What does this show?\",\"what\":\"The message just before (1.12) opens by saying the wave moves and not the water or air, so the right option, 'The sound travels, not the air', has already been handed to her.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.14\",\"quote\":\"Yes: your line makes every point. You have this: In a transverse wave the oscillation is at right angles to the direction of travel. You have this: In a longitudinal wave the oscillation is parallel to the direction of travel.\",\"what\":\"The praise reads like a mark scheme printed out ('You have this: ... You have this: ...'), not like a teacher talking. The same template recurs at 2.15, 2.16, 3.14 and 5.13.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.13\",\"quote\":\"Partly there. You have this: It can be reflected. Still needed: It can be absorbed. Still needed: It can be transmitted.\",\"what\":\"This is robotic list-reading, with 'You have this' and 'Still needed' repeated for three-word points. The full-marks version, 'You have this: It can be reflected. You have this: It can be absorbed. You have this: It can be transmitted.', is worse.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.5\",\"quote\":\"On a diagram, the amplitude is the height from the middle line up to a crest.\",\"what\":\"Crest, trough, middle line, amplitude and wavelength are all taught in words only ('Picture a transverse wave as a row of hills and valleys'). The script shows no wave diagram at any point, though it keeps saying 'on a diagram'. A first-time learner needs to see the labelled wave.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"2.4\",\"quote\":\"The amplitude is the maximum displacement of a point on the wave away from its undisturbed position.\",\"what\":\"The amplitude is never given its unit (metres), though wavelength, frequency and period each get theirs. The sentence is also dense for a 15-year-old, coming one message after 'displacement' was first defined.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.10\",\"quote\":\"Ripples make a cork bob up and down 30 times in 10 seconds. ... Yes: 30 waves in 10 seconds is 3 waves each second, 3 Hz.\",\"what\":\"She has not been told that one full bob of the cork means one wave has passed. The reply swaps 'bobs' for 'waves' without saying why.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"2.12\",\"quote\":\"Double the frequency to 20 Hz, and the period halves to 0.05 s.\",\"what\":\"'Double ... to 20 Hz' only makes sense if she remembers the 10 waves each second from the previous message. Nothing in this message says what is being doubled from.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"2.12\",\"quote\":\"Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). Double the frequency to 20 Hz, and the period halves to 0.05 s.\",\"what\":\"One message carries the equation, the two symbols with their units, and the doubling and halving idea. The doubling idea should be its own step.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.15\",\"quote\":\"In one line: what are the amplitude and the wavelength of a wave?\",\"what\":\"This asks for two formal definitions in one line. The marking points are in textbook wording ('maximum displacement from the undisturbed position') that a first-timer is unlikely to reproduce; one quantity per question would be fairer. 2.16 has the same problem.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.1\",\"quote\":\"The wave speed is the speed at which the energy is transferred, or the wave moves, through the medium.\",\"what\":\"The sentence is muddled: it defines speed as 'the speed', and the aside 'or the wave moves' breaks it up. Say plainly that it is how fast the wave travels, for example how far a crest moves each second.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.5\",\"quote\":\"To find a frequency or a wavelength, rearrange the equation: f = v ÷ λ, and λ = v ÷ f.\",\"what\":\"Two rearranged equations are dropped in one message with no showing of how they come from v = f λ. A pupil who cannot rearrange is simply given two more things to memorise.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.9\",\"quote\":\"The other person starts a stopwatch when they see the blocks hit, and stops it when they hear the bang.\",\"what\":\"It never says why seeing marks the start: light reaches the watcher almost instantly, so the delay is the sound's travel time. She has been told nothing about the speed of light, so the method is unexplained.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"3.10b\",\"quote\":\"Even so, the time is short, so it is measured several times and a mean is taken.\",\"what\":\"The message opens with 'Even so', which leans on the reply to the previous question. On its own it does not say what time or what experiment.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"3.13\",\"quote\":\"Sound goes from air into water. Its frequency stays the same and its speed goes up.\",\"what\":\"This repeats the whole of the message immediately before it (3.12: 'its frequency stays the same. Sound travels faster in water than in air').\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.7\",\"quote\":\"A wave hits a flat wall with its path at 60° to the wall's surface. What is the angle of reflection, measured from the normal?\",\"what\":\"This is the first question on reflection and it is a trap that needs two steps (90° − 60°, then equal angles). It comes after four word-only messages about the normal and the angles, with no diagram. Most first-time learners would be lost or pick 60°; a straightforward question should come first.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"5.1\",\"quote\":\"Last, a required practical: measuring waves. The aim is to choose apparatus that suits each measurement\",\"what\":\"'Required practical' is exam-course jargon that is not explained to someone meeting the topic for the first time, and 'apparatus' is also unexplained. She is not told whether she will do this experiment or just read about it.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.2\",\"quote\":\"their shadows show on a sheet of paper below\",\"what\":\"It does not say the tray has a clear bottom, so she cannot see how shadows get onto paper underneath a tray of water. There is no picture of the tank.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"5.3\",\"quote\":\"The ripples move too fast to measure by eye. A strobe light, a lamp that flashes on and off quickly, solves this. When it flashes at the same rate as the waves pass, each flash catches the ripples in the same place, so they seem to stand still.\",\"what\":\"One message of nearly 50 words holds the problem, a new piece of equipment and the explanation of how it works. It should be split.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.6\",\"quote\":\"For the frequency, count the waves passing a point in a set time, such as 10 seconds.\",\"what\":\"Three messages earlier she was told 'The ripples move too fast to measure by eye'. Now she is told to count them passing a point by eye, with nothing to reconcile the two.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"5.10\",\"quote\":\"A vibration generator, a small motor, shakes the other end of the string.\",\"what\":\"A vibration generator is not a motor, so this is imprecise. The next message adds 'signal generator', giving two similar-sounding new devices back to back with no picture.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.11b\",\"quote\":\"Each loop is half a wavelength, so one wavelength is two loops.\",\"what\":\"This is asserted with no reason. She has learned wavelength as crest to next crest on a travelling wave and has no way to see why a loop is half of one. One sentence linking a loop to a single crest or trough would do.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"5.12\",\"quote\":\"Six loops on the string measure 1.5 m. What is one wavelength, in m?\",\"what\":\"The string practical stops at the wavelength. The script never says to use v = f λ with the signal generator's frequency to get the speed on the string, so the experiment's purpose is left unfinished.\",\"severity\":\"minor\"},{\"fault\":\"F7\",\"turn\":\"5.15 don't know (first time)\",\"quote\":\"Which one has compressions and rarefactions?\",\"what\":\"If she cannot remember which wave is longitudinal, a hint that depends on recalling two harder terms from the same part of the lesson is not an easier step.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary, point 2 of 5\",\"quote\":\"The amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next.\",\"what\":\"The summary of key point 2 leaves out frequency, period and T = 1/f, which were half of that key point and had their own worked example.\",\"severity\":\"minor\"},{\"fault\":\"M1\",\"turn\":\"4.1 to 4.6\",\"quote\":\"The first is reflection ... This line is called the normal ... is called the angle of incidence ... is called the angle of reflection ... the angle of incidence equals the angle of reflection.\",\"what\":\"Six 'Next' messages in a row are pure telling with nothing to do or see; 2.1 to 2.5 and 5.9 to 5.11b are similar. The whole lesson is about 100 steps in one sitting with no hands-on activity. She would be tapping Next without reading.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"all wrong-answer replies (e.g. 1.1a, 1.6b, 2.6, 3.4, 5.17)\",\"quote\":\"Not quite:\",\"what\":\"Every wrong-answer reply in the lesson opens with the identical 'Not quite:' and every right one with 'Yes:'. Over some thirty questions this reads as a machine.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"new\",\"instances\":18},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"F2\",\"instances\":2},{\"fault\":\"F7\",\"instances\":1},{\"fault\":\"F8\",\"instances\":1},{\"fault\":\"P6\",\"instances\":2},{\"fault\":\"M1\",\"instances\":1}],\"overall\":\"Not as it is, though it is close. The physics is sound and the steps are small, but the script shows no wave diagram, reflection diagram or apparatus picture, and those ideas cannot be learned from words alone; the first reflection question (4.7) is a trap she is likely to fail. Several things are asserted without the one sentence of reason a first-timer needs: why you start the stopwatch on seeing the blocks, why a loop is half a wavelength, and how light can be a wave with no medium. I would fix those, split the lesson into two sittings, break up the long runs of Next, and make the own-words feedback sound like a person before she uses it.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "1.6",
+      "quote": "Light is transverse too, though it needs no medium: you will meet it in the next lesson.",
+      "what": "She has just been told an oscillation is 'each bit of the medium' moving back and forth, and now a wave with no medium is called transverse with nothing said about what oscillates. This contradicts 1.3 and 1.4 as she understands them, and 'it' is unclear (light or the medium?).",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.12",
+      "quote": "Put a small floating cork on a pond. As ripples pass, the cork bobs up and down in the same place. It is not carried along.",
+      "what": "This is the same fact she was asked and told in 1.6b with the floating leaf (it moves up and down and the wave carries energy, not the water). It is presented as new, with a cork in place of the leaf.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.13",
+      "quote": "How do we know the wave moves, and not the water or air? ... A loudspeaker plays loudly, but the air in front of it is not blown away. What does this show?",
+      "what": "The message just before (1.12) opens by saying the wave moves and not the water or air, so the right option, 'The sound travels, not the air', has already been handed to her.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.14",
+      "quote": "Yes: your line makes every point. You have this: In a transverse wave the oscillation is at right angles to the direction of travel. You have this: In a longitudinal wave the oscillation is parallel to the direction of travel.",
+      "what": "The praise reads like a mark scheme printed out ('You have this: ... You have this: ...'), not like a teacher talking. The same template recurs at 2.15, 2.16, 3.14 and 5.13.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.13",
+      "quote": "Partly there. You have this: It can be reflected. Still needed: It can be absorbed. Still needed: It can be transmitted.",
+      "what": "This is robotic list-reading, with 'You have this' and 'Still needed' repeated for three-word points. The full-marks version, 'You have this: It can be reflected. You have this: It can be absorbed. You have this: It can be transmitted.', is worse.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.5",
+      "quote": "On a diagram, the amplitude is the height from the middle line up to a crest.",
+      "what": "Crest, trough, middle line, amplitude and wavelength are all taught in words only ('Picture a transverse wave as a row of hills and valleys'). The script shows no wave diagram at any point, though it keeps saying 'on a diagram'. A first-time learner needs to see the labelled wave.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "2.4",
+      "quote": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position.",
+      "what": "The amplitude is never given its unit (metres), though wavelength, frequency and period each get theirs. The sentence is also dense for a 15-year-old, coming one message after 'displacement' was first defined.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.10",
+      "quote": "Ripples make a cork bob up and down 30 times in 10 seconds. ... Yes: 30 waves in 10 seconds is 3 waves each second, 3 Hz.",
+      "what": "She has not been told that one full bob of the cork means one wave has passed. The reply swaps 'bobs' for 'waves' without saying why.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "2.12",
+      "quote": "Double the frequency to 20 Hz, and the period halves to 0.05 s.",
+      "what": "'Double ... to 20 Hz' only makes sense if she remembers the 10 waves each second from the previous message. Nothing in this message says what is being doubled from.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "2.12",
+      "quote": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). Double the frequency to 20 Hz, and the period halves to 0.05 s.",
+      "what": "One message carries the equation, the two symbols with their units, and the doubling and halving idea. The doubling idea should be its own step.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.15",
+      "quote": "In one line: what are the amplitude and the wavelength of a wave?",
+      "what": "This asks for two formal definitions in one line. The marking points are in textbook wording ('maximum displacement from the undisturbed position') that a first-timer is unlikely to reproduce; one quantity per question would be fairer. 2.16 has the same problem.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.1",
+      "quote": "The wave speed is the speed at which the energy is transferred, or the wave moves, through the medium.",
+      "what": "The sentence is muddled: it defines speed as 'the speed', and the aside 'or the wave moves' breaks it up. Say plainly that it is how fast the wave travels, for example how far a crest moves each second.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.5",
+      "quote": "To find a frequency or a wavelength, rearrange the equation: f = v ÷ λ, and λ = v ÷ f.",
+      "what": "Two rearranged equations are dropped in one message with no showing of how they come from v = f λ. A pupil who cannot rearrange is simply given two more things to memorise.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.9",
+      "quote": "The other person starts a stopwatch when they see the blocks hit, and stops it when they hear the bang.",
+      "what": "It never says why seeing marks the start: light reaches the watcher almost instantly, so the delay is the sound's travel time. She has been told nothing about the speed of light, so the method is unexplained.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.10b",
+      "quote": "Even so, the time is short, so it is measured several times and a mean is taken.",
+      "what": "The message opens with 'Even so', which leans on the reply to the previous question. On its own it does not say what time or what experiment.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "3.13",
+      "quote": "Sound goes from air into water. Its frequency stays the same and its speed goes up.",
+      "what": "This repeats the whole of the message immediately before it (3.12: 'its frequency stays the same. Sound travels faster in water than in air').",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.7",
+      "quote": "A wave hits a flat wall with its path at 60° to the wall's surface. What is the angle of reflection, measured from the normal?",
+      "what": "This is the first question on reflection and it is a trap that needs two steps (90° − 60°, then equal angles). It comes after four word-only messages about the normal and the angles, with no diagram. Most first-time learners would be lost or pick 60°; a straightforward question should come first.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "5.1",
+      "quote": "Last, a required practical: measuring waves. The aim is to choose apparatus that suits each measurement",
+      "what": "'Required practical' is exam-course jargon that is not explained to someone meeting the topic for the first time, and 'apparatus' is also unexplained. She is not told whether she will do this experiment or just read about it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.2",
+      "quote": "their shadows show on a sheet of paper below",
+      "what": "It does not say the tray has a clear bottom, so she cannot see how shadows get onto paper underneath a tray of water. There is no picture of the tank.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "5.3",
+      "quote": "The ripples move too fast to measure by eye. A strobe light, a lamp that flashes on and off quickly, solves this. When it flashes at the same rate as the waves pass, each flash catches the ripples in the same place, so they seem to stand still.",
+      "what": "One message of nearly 50 words holds the problem, a new piece of equipment and the explanation of how it works. It should be split.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.6",
+      "quote": "For the frequency, count the waves passing a point in a set time, such as 10 seconds.",
+      "what": "Three messages earlier she was told 'The ripples move too fast to measure by eye'. Now she is told to count them passing a point by eye, with nothing to reconcile the two.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "5.10",
+      "quote": "A vibration generator, a small motor, shakes the other end of the string.",
+      "what": "A vibration generator is not a motor, so this is imprecise. The next message adds 'signal generator', giving two similar-sounding new devices back to back with no picture.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.11b",
+      "quote": "Each loop is half a wavelength, so one wavelength is two loops.",
+      "what": "This is asserted with no reason. She has learned wavelength as crest to next crest on a travelling wave and has no way to see why a loop is half of one. One sentence linking a loop to a single crest or trough would do.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "5.12",
+      "quote": "Six loops on the string measure 1.5 m. What is one wavelength, in m?",
+      "what": "The string practical stops at the wavelength. The script never says to use v = f λ with the signal generator's frequency to get the speed on the string, so the experiment's purpose is left unfinished.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F7",
+      "turn": "5.15 don't know (first time)",
+      "quote": "Which one has compressions and rarefactions?",
+      "what": "If she cannot remember which wave is longitudinal, a hint that depends on recalling two harder terms from the same part of the lesson is not an easier step.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 2 of 5",
+      "quote": "The amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next.",
+      "what": "The summary of key point 2 leaves out frequency, period and T = 1/f, which were half of that key point and had their own worked example.",
+      "severity": "minor"
+    },
+    {
+      "fault": "M1",
+      "turn": "4.1 to 4.6",
+      "quote": "The first is reflection ... This line is called the normal ... is called the angle of incidence ... is called the angle of reflection ... the angle of incidence equals the angle of reflection.",
+      "what": "Six 'Next' messages in a row are pure telling with nothing to do or see; 2.1 to 2.5 and 5.9 to 5.11b are similar. The whole lesson is about 100 steps in one sitting with no hands-on activity. She would be tapping Next without reading.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "all wrong-answer replies (e.g. 1.1a, 1.6b, 2.6, 3.4, 5.17)",
+      "quote": "Not quite:",
+      "what": "Every wrong-answer reply in the lesson opens with the identical 'Not quite:' and every right one with 'Yes:'. Over some thirty questions this reads as a machine.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 19
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F2",
+      "instances": 2
+    },
+    {
+      "fault": "P6",
+      "instances": 2
+    },
+    {
+      "fault": "F8",
+      "instances": 1
+    },
+    {
+      "fault": "F7",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    }
+  ],
+  "overall": "Not as it is, though it is close. The physics is sound and the steps are small, but the script shows no wave diagram, reflection diagram or apparatus picture, and those ideas cannot be learned from words alone; the first reflection question (4.7) is a trap she is likely to fail. Several things are asserted without the one sentence of reason a first-timer needs: why you start the stopwatch on seeing the blocks, why a loop is half a wavelength, and how light can be a wave with no medium. I would fix those, split the lesson into two sittings, break up the long runs of Next, and make the own-words feedback sound like a person before she uses it."
+}

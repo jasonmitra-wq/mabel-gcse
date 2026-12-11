@@ -1,7 +1,7 @@
 {
  "lesson": "p6-em-spectrum",
  "version": 1,
- "about": "The scripted AI lesson for p6-em-spectrum (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage (no photons, no electric and magnetic fields, no wavelength figures, no PET). It opens with two recall questions from p6-wave-properties. Ionising radiation is recalled from P4. The AI only marks her typed answers, answers her own questions and sorts her messages.",
+ "about": "The scripted AI lesson for p6-em-spectrum (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage (no photons, no electric and magnetic fields, no wavelength figures, no PET). It opens with two recall questions from p6-wave-properties. Ionising radiation and the nucleus are recalled from P4; alternating current from P2. Round 1 review fixes 2026-12-11.",
  "keyPoints": [
   {
    "kp": 0,
@@ -39,7 +39,7 @@
      },
      "idk": [
       {
-       "hint": "Use v = f λ."
+       "hint": "Wave speed = frequency × wavelength."
       }
      ],
      "answerWhy": "v = f λ = 4 × 2 = 8 m/s."
@@ -71,7 +71,7 @@
      },
      "idk": [
       {
-       "hint": "Light was listed with ripples on water."
+       "hint": "In the last lesson, light was grouped with ripples on water, which are transverse."
       }
      ],
      "answerWhy": "Light is a transverse wave: its oscillation is at right angles to the direction it travels."
@@ -94,18 +94,13 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "EM waves do not need a medium. They can travel through a vacuum, which is completely empty space."
-    },
-    {
-     "id": "1.6",
-     "type": "say",
-     "text": "All EM waves travel at the same velocity through a vacuum or air: about 3 × 10⁸ m/s, or 300,000,000 m/s."
+     "text": "EM waves do not need a medium, a material such as air or water, to travel through. They can travel through a vacuum, which is completely empty space."
     },
     {
      "id": "1.7",
      "type": "ask",
      "kind": "tap",
-     "question": "Radio waves and light both travel from a satellite to Earth. How do their speeds compare?",
+     "question": "Radio waves and light are both EM waves. Both travel from a satellite to Earth. How do you think their speeds compare?",
      "options": [
       {
        "text": "They travel at the same speed",
@@ -123,15 +118,20 @@
      "right": "Yes: all EM waves travel at the same velocity through a vacuum or air.",
      "wrong": {
       "other": "Not quite: they travel at the same speed.",
-      "light": "Not quite: it is easy to think light is faster, but all EM waves travel at the same velocity in a vacuum or air.",
-      "radio": "Not quite: all EM waves, radio and light included, travel at the same velocity in a vacuum or air."
+      "light": "Not quite: it is easy to think light is faster, but all EM waves travel at the same velocity through a vacuum or air.",
+      "radio": "Not quite: all EM waves, radio and light included, travel at the same velocity through a vacuum or air."
      },
      "idk": [
       {
-       "hint": "Are radio waves and light both EM waves?"
+       "hint": "Radio waves and light are both members of the same family."
       }
      ],
-     "answerWhy": "Both are EM waves, and all EM waves travel at the same velocity, about 3 × 10⁸ m/s, through a vacuum or air."
+     "answerWhy": "All EM waves travel at the same velocity through a vacuum or air, radio waves and light included."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "The velocity of every EM wave is about 3 × 10⁸ m/s, which is 300,000,000 m/s. Here, velocity and speed mean the same thing."
     },
     {
      "id": "1.8",
@@ -141,7 +141,12 @@
     {
      "id": "1.9",
      "type": "say",
-     "text": "The only difference between types of EM wave is their frequency, and so their wavelength. They all have the same velocity, so by v = f λ a higher frequency means a shorter wavelength."
+     "text": "The only difference between types of EM wave is their frequency, and so their wavelength."
+    },
+    {
+     "id": "1.9b",
+     "type": "say",
+     "text": "Remember v = f λ: v is the wave speed in m/s, f the frequency in Hz and λ the wavelength in m. For EM waves v is always the same, so a higher frequency means a shorter wavelength."
     },
     {
      "id": "1.10",
@@ -149,9 +154,10 @@
      "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
      "question": "An EM wave has a frequency of 1 × 10⁹ Hz. What is its wavelength?",
      "steps": [
-      "You want λ, so use λ = v ÷ f, with v = 3 × 10⁸ m/s.",
-      "Put in the numbers: λ = 3 × 10⁸ ÷ 1 × 10⁹.",
-      "λ = 0.3 m."
+      "You want λ, so rearrange v = f λ to λ = v ÷ f.",
+      "Put in the numbers: λ = (3 × 10⁸) ÷ (1 × 10⁹).",
+      "Divide the numbers: 3 ÷ 1 = 3. Divide the powers of ten: 10⁸ ÷ 10⁹ = 10⁻¹, which is 0.1.",
+      "λ = 3 × 0.1 = 0.3 m."
      ],
      "answer": {
       "value": 0.3,
@@ -174,27 +180,32 @@
        "branch": "flip"
       }
      ],
-     "right": "Yes: λ = v ÷ f = 3 × 10⁸ ÷ 1 × 10⁸ = 3 m.",
+     "right": "Yes: λ = v ÷ f = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.",
      "wrong": {
-      "other": "Not quite: 3 m. λ = v ÷ f = 3 × 10⁸ ÷ 1 × 10⁸ = 3 m.",
-      "flip": "Not quite: divide the speed by the frequency, not the other way round: 3 × 10⁸ ÷ 1 × 10⁸ = 3 m."
+      "other": "Not quite: 3 m. λ = v ÷ f = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.",
+      "flip": "Not quite: divide the speed by the frequency, not the other way round: (3 × 10⁸) ÷ (1 × 10⁸) = 3 m."
      },
      "idk": [
       {
-       "hint": "λ = v ÷ f, with v = 3 × 10⁸ m/s. The powers of ten cancel."
+       "hint": "λ = v ÷ f, with v = 3 × 10⁸ m/s. The powers of ten are the same, so they cancel."
       }
      ],
-     "answerWhy": "λ = v ÷ f = 3 × 10⁸ ÷ 1 × 10⁸ = 3 m."
+     "answerWhy": "λ = v ÷ f = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m."
     },
     {
      "id": "1.12",
      "type": "say",
-     "text": "Changes in atoms, and in the nuclei of atoms, can make or absorb EM waves. This happens over a wide range of frequencies. Gamma rays, the EM waves with the highest frequency, come from changes in the nucleus of an atom."
+     "text": "Changes in atoms can make EM waves, or absorb them. So can changes in the nuclei of atoms. The nucleus is the tiny centre of an atom, as you saw in the atoms lessons."
+    },
+    {
+     "id": "1.12b",
+     "type": "say",
+     "text": "Changes in atoms and nuclei make or absorb EM waves over a wide range of frequencies. Gamma rays, the EM waves with the highest frequency, come from changes in the nucleus."
     },
     {
      "id": "1.13",
      "type": "say",
-     "text": "A substance may absorb, transmit, refract or reflect EM waves, and what it does depends on the wavelength. For example, a brick wall absorbs or reflects light, but radio waves pass through it."
+     "text": "When an EM wave meets a substance, the substance may absorb it, transmit it (let it through), reflect it, or refract it (bend it as it crosses in). Which one happens depends on the wavelength."
     },
     {
      "id": "1.14",
@@ -215,7 +226,7 @@
        "branch": "air"
       }
      ],
-     "right": "Yes: the walls stop light, but transmit radio waves, which have a different wavelength.",
+     "right": "Yes: the walls absorb or reflect light, but transmit radio waves, which have a much longer wavelength.",
      "wrong": {
       "other": "Not quite: walls treat different wavelengths differently.",
       "notem": "Not quite: radio waves are EM waves. The walls treat their wavelength differently from light's.",
@@ -223,15 +234,15 @@
      },
      "idk": [
       {
-       "hint": "Both are EM waves. What is different about them?"
+       "hint": "Radio waves and light are both EM waves, with different wavelengths."
       }
      ],
-     "answerWhy": "What a substance does to an EM wave depends on the wavelength: a wall stops light but lets radio waves through."
+     "answerWhy": "What a substance does to an EM wave depends on the wavelength: a wall stops light but transmits radio waves."
     },
     {
      "id": "1.15",
      "type": "own",
-     "prompt": "In one line: what do all EM waves have in common?",
+     "prompt": "In one line: what type of wave are all EM waves, and how do their speeds in a vacuum compare?",
      "points": [
       "They are transverse waves",
       "They all travel at the same velocity in a vacuum"
@@ -247,7 +258,12 @@
     {
      "id": "2.1",
      "type": "say",
-     "text": "From lowest to highest frequency, the groups of EM waves start with radio waves, microwaves and infrared."
+     "text": "From lowest to highest frequency, the groups of EM waves start with radio waves, then microwaves: the waves used in microwave ovens."
+    },
+    {
+     "id": "2.1a",
+     "type": "say",
+     "text": "Next is infrared, which you feel as warmth from a fire."
     },
     {
      "id": "2.1b",
@@ -257,7 +273,12 @@
     {
      "id": "2.1c",
      "type": "say",
-     "text": "Ultraviolet, the group just above visible light, comes next. Last come X-rays and then gamma rays."
+     "text": "Ultraviolet, the group just above visible light in frequency, comes next."
+    },
+    {
+     "id": "2.1d",
+     "type": "say",
+     "text": "Last come X-rays, which hospitals use to see bones, and then gamma rays."
     },
     {
      "id": "2.2",
@@ -273,33 +294,33 @@
      "id": "2.4",
      "type": "ask",
      "kind": "tap",
-     "question": "Which list puts these EM waves in order, from lowest to highest frequency?",
+     "question": "Which list puts these EM waves in order from highest to lowest frequency?",
      "options": [
       {
-       "text": "Radio, infrared, ultraviolet, gamma",
+       "text": "Gamma, ultraviolet, infrared, radio",
        "branch": "right"
       },
       {
-       "text": "Gamma, ultraviolet, infrared, radio",
+       "text": "Radio, infrared, ultraviolet, gamma",
        "branch": "reverse"
       },
       {
-       "text": "Radio, ultraviolet, infrared, gamma",
+       "text": "Gamma, infrared, ultraviolet, radio",
        "branch": "swap"
       }
      ],
-     "right": "Yes: radio is lowest, then infrared, then ultraviolet, then gamma rays.",
+     "right": "Yes: gamma rays are highest, then ultraviolet, then infrared, then radio waves.",
      "wrong": {
-      "other": "Not quite: radio, infrared, ultraviolet, gamma.",
-      "reverse": "Not quite: that list runs from highest to lowest. From lowest: radio, infrared, ultraviolet, gamma.",
-      "swap": "Not quite: infrared comes below visible light and ultraviolet above it. So: radio, infrared, ultraviolet, gamma."
+      "other": "Not quite: gamma, ultraviolet, infrared, radio.",
+      "reverse": "Not quite: that list runs from lowest to highest. From highest: gamma, ultraviolet, infrared, radio.",
+      "swap": "Not quite: ultraviolet is above visible light and infrared below it. So: gamma, ultraviolet, infrared, radio."
      },
      "idk": [
       {
-       "hint": "Use the Martians: Raging Martians Invaded Venus Using X-ray Guns."
+       "hint": "Say the Martians backwards."
       }
      ],
-     "answerWhy": "From lowest to highest frequency: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma."
+     "answerWhy": "From highest to lowest frequency: gamma, X-rays, ultraviolet, visible, infrared, microwave, radio."
     },
     {
      "id": "2.5",
@@ -310,6 +331,38 @@
      "id": "2.6",
      "type": "say",
      "text": "Within visible light, red has the longest wavelength and violet the shortest: red, orange, yellow, green, blue, indigo, violet."
+    },
+    {
+     "id": "2.6b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Within visible light, which colour has the lowest frequency?",
+     "options": [
+      {
+       "text": "Red",
+       "branch": "right"
+      },
+      {
+       "text": "Violet",
+       "branch": "violet"
+      },
+      {
+       "text": "Green",
+       "branch": "green"
+      }
+     ],
+     "right": "Yes: red has the longest wavelength, so the lowest frequency.",
+     "wrong": {
+      "other": "Not quite: red.",
+      "violet": "Not quite: violet has the shortest wavelength, so the highest frequency. Red has the lowest.",
+      "green": "Not quite: green is in the middle. Red, with the longest wavelength, has the lowest frequency."
+     },
+     "idk": [
+      {
+       "hint": "Longest wavelength goes with lowest frequency."
+      }
+     ],
+     "answerWhy": "Red has the longest wavelength in visible light, so it has the lowest frequency."
     },
     {
      "id": "2.7",
@@ -330,7 +383,7 @@
        "branch": "same"
       }
      ],
-     "right": "Yes: in the order, infrared comes before visible light, so it has a lower frequency.",
+     "right": "Yes: visible light comes after infrared in the order, so visible light has the higher frequency.",
      "wrong": {
       "other": "Not quite: visible light.",
       "ir": "Not quite: infrared comes just below visible light in the order, so visible light has the higher frequency.",
@@ -338,7 +391,7 @@
      },
      "idk": [
       {
-       "hint": "In the Martians list, does Infrared come before or after Visible?"
+       "hint": "In the order, infrared comes just before visible light."
       }
      ],
      "answerWhy": "Infrared comes just below visible light, so visible light has the higher frequency."
@@ -376,13 +429,19 @@
      "answerWhy": "Radio waves have the lowest frequency, so the longest wavelength."
     },
     {
+     "id": "2.8b",
+     "type": "say",
+     "text": "The range is huge. Radio waves can have wavelengths up to kilometres. Gamma rays have wavelengths smaller than an atom."
+    },
+    {
      "id": "2.9",
      "type": "own",
-     "prompt": "In one line: list the EM spectrum from lowest to highest frequency.",
+     "prompt": "In one line: which end of the EM spectrum has the highest frequency, and which has the longest wavelength?",
      "points": [
-      "Radio, microwave, infrared, visible, ultraviolet, X-rays, gamma"
+      "Gamma rays have the highest frequency",
+      "Radio waves have the longest wavelength"
      ],
-     "idk": "No problem. A good line would be: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays."
+     "idk": "No problem. A good line would be: gamma rays have the highest frequency, and radio waves have the lowest frequency and the longest wavelength."
     }
    ]
   },
@@ -409,33 +468,33 @@
      "id": "3.4",
      "type": "ask",
      "kind": "tap",
-     "question": "A satellite in space sends TV pictures down to Earth. Which type of EM wave carries them?",
+     "question": "Which of these is a use of infrared?",
      "options": [
       {
-       "text": "Microwaves",
+       "text": "Electrical heaters",
        "branch": "right"
       },
       {
-       "text": "Gamma rays",
-       "branch": "gamma"
+       "text": "Satellite communications",
+       "branch": "micro"
       },
       {
-       "text": "Ultraviolet",
-       "branch": "uv"
+       "text": "Television broadcasting",
+       "branch": "radio"
       }
      ],
-     "right": "Yes: microwaves are used for satellite communications.",
+     "right": "Yes: electrical heaters give out infrared, which warms the things it hits.",
      "wrong": {
-      "other": "Not quite: microwaves.",
-      "gamma": "Not quite: gamma rays are used in medicine. Satellites use microwaves.",
-      "uv": "Not quite: ultraviolet is used in lamps and for sun tanning. Satellites use microwaves."
+      "other": "Not quite: electrical heaters.",
+      "micro": "Not quite: satellite communications use microwaves. Electrical heaters use infrared.",
+      "radio": "Not quite: television is carried by radio waves. Electrical heaters use infrared."
      },
      "idk": [
       {
-       "hint": "Which type was listed for satellites?"
+       "hint": "Infrared is the warmth you feel from a fire."
       }
      ],
-     "answerWhy": "Microwaves are used for satellite communications."
+     "answerWhy": "Infrared is used in electrical heaters, cooking, infrared cameras and remote controls."
     },
     {
      "id": "3.5",
@@ -450,148 +509,23 @@
     {
      "id": "3.7",
      "type": "say",
-     "text": "X-rays are used for medical imaging and treatments, and in airport security scanners. Bones absorb X-rays strongly, but most X-rays pass through soft tissue, so the bones show as a shadow image."
+     "text": "X-rays are used for medical imaging, which means making pictures of the inside of the body. They are also used in some medical treatments, and in airport security scanners."
+    },
+    {
+     "id": "3.7b",
+     "type": "say",
+     "text": "Bones absorb X-rays strongly, but most X-rays pass through soft tissue, such as skin and muscle. So the bones show as a shadow image."
     },
     {
      "id": "3.8",
      "type": "say",
-     "text": "Gamma scans can find tumours, and carefully aimed gamma rays kill cancer cells. Gamma rays also sterilise medical equipment."
+     "text": "Gamma rays are used in medicine too. Gamma scans can find tumours, and carefully aimed gamma rays kill cancer cells. Gamma rays also sterilise medical equipment."
     },
     {
      "id": "3.9",
      "type": "ask",
      "kind": "tap",
-     "question": "A hospital needs a shadow picture of a broken arm bone. Which type of EM wave does it use?",
-     "options": [
-      {
-       "text": "X-rays",
-       "branch": "right"
-      },
-      {
-       "text": "Gamma rays",
-       "branch": "gamma"
-      },
-      {
-       "text": "Infrared",
-       "branch": "ir"
-      }
-     ],
-     "right": "Yes: bones absorb X-rays, but most pass through soft tissue, so the bone shows as a shadow.",
-     "wrong": {
-      "other": "Not quite: x-rays.",
-      "gamma": "Not quite: gamma scans look for tumours. For a shadow picture of a bone, X-rays are used.",
-      "ir": "Not quite: infrared is used for heating and cameras. For a shadow picture of a bone, X-rays are used."
-     },
-     "idk": [
-      {
-       "hint": "Which waves pass through soft tissue but are absorbed by bone?"
-      }
-     ],
-     "answerWhy": "X-rays: bones absorb them, but most pass through soft tissue, so the bone shows as a shadow image."
-    },
-    {
-     "id": "3.10",
-     "type": "say",
-     "text": "Radio waves can be produced by oscillations in electrical circuits. An alternating current in an aerial, a metal rod or wire, makes radio waves with the same frequency."
-    },
-    {
-     "id": "3.11",
-     "type": "say",
-     "text": "When an aerial absorbs radio waves, they can create an alternating current with the same frequency as the radio wave. So radio waves can induce oscillations in a circuit too."
-    },
-    {
-     "id": "3.12",
-     "type": "ask",
-     "kind": "tap",
-     "question": "Radio waves of one frequency reach a radio. What do they produce in its circuit?",
-     "options": [
-      {
-       "text": "An alternating current of the same frequency",
-       "branch": "right"
-      },
-      {
-       "text": "A sound of the same frequency",
-       "branch": "sound"
-      },
-      {
-       "text": "A steady current in one direction",
-       "branch": "steady"
-      }
-     ],
-     "right": "Yes: the radio waves induce oscillations in the circuit, at the same frequency.",
-     "wrong": {
-      "other": "Not quite: an alternating current of the same frequency.",
-      "sound": "Not quite: the aerial does not make sound. The radio waves produce an alternating current of the same frequency.",
-      "steady": "Not quite: the current goes back and forth: an alternating current with the same frequency as the radio waves."
-     },
-     "idk": [
-      {
-       "hint": "Radio waves are made by an alternating current. What do they make when absorbed?"
-      }
-     ],
-     "answerWhy": "Absorbed radio waves create an alternating current in the circuit, with the same frequency as the radio waves."
-    },
-    {
-     "id": "3.13",
-     "type": "say",
-     "text": "Here is why each wave suits its use. Radio waves travel long distances and pass through walls, so they suit broadcasting. Microwaves pass through the atmosphere to satellites."
-    },
-    {
-     "id": "3.14",
-     "type": "say",
-     "text": "Infrared is absorbed by surfaces and heats them, so it suits heaters and cooking. Warm objects give out more infrared, so cameras can detect them."
-    },
-    {
-     "id": "3.15",
-     "type": "say",
-     "text": "Ultraviolet makes some materials glow, which energy-efficient lamps use."
-    },
-    {
-     "id": "3.16",
-     "type": "own",
-     "prompt": "In one line: give one use each for microwaves and for X-rays.",
-     "points": [
-      "Microwaves are used for satellite communications or cooking",
-      "X-rays are used for medical imaging"
-     ],
-     "idk": "No problem. A good line would be: microwaves are used for satellite communications and cooking, and X-rays are used for medical imaging."
-    }
-   ]
-  },
-  {
-   "kp": 3,
-   "heading": "Hazards of EM radiation",
-   "steps": [
-    {
-     "id": "4.1",
-     "type": "say",
-     "text": "Not all EM waves are harmless. Higher-frequency waves can do more harm to body tissue. The harm depends on the type of radiation and the size of the dose."
-    },
-    {
-     "id": "4.2",
-     "type": "say",
-     "text": "Too much infrared causes skin burns: it is the heat you feel from a fire and the Sun."
-    },
-    {
-     "id": "4.3",
-     "type": "say",
-     "text": "Ultraviolet makes skin age early, before its time, and increases the risk of skin cancer. It can also damage the eyes."
-    },
-    {
-     "id": "4.4",
-     "type": "say",
-     "text": "In the atoms lessons you met ionising radiation: radiation with enough energy to remove electrons from atoms. X-rays and gamma rays are ionising."
-    },
-    {
-     "id": "4.5",
-     "type": "say",
-     "text": "X-rays and gamma rays can cause mutation of genes, which means changes to the genes in cells. They can also cause cancer."
-    },
-    {
-     "id": "4.6",
-     "type": "ask",
-     "kind": "tap",
-     "question": "Which two types of EM wave are ionising?",
+     "question": "Which two types of EM wave are used for medical imaging and treatments?",
      "options": [
       {
        "text": "X-rays and gamma rays",
@@ -606,23 +540,205 @@
        "branch": "ir"
       }
      ],
-     "right": "Yes: X-rays and gamma rays are ionising, so they can cause mutation of genes and cancer.",
+     "right": "Yes: both make medical images, and both are used in treatments.",
      "wrong": {
       "other": "Not quite: x-rays and gamma rays.",
-      "radio": "Not quite: radio waves and microwaves are not ionising. X-rays and gamma rays are.",
+      "radio": "Not quite: those carry signals and cook food. X-rays and gamma rays are used for medical imaging and treatments.",
+      "ir": "Not quite: those are used for heating, cameras and sight. X-rays and gamma rays are used in medicine."
+     },
+     "idk": [
+      {
+       "hint": "The answer is the two highest-frequency types."
+      }
+     ],
+     "answerWhy": "X-rays and gamma rays are both used for medical imaging and treatments."
+    },
+    {
+     "id": "3.10",
+     "type": "say",
+     "text": "Radio waves can be produced by oscillations in electrical circuits."
+    },
+    {
+     "id": "3.10a",
+     "type": "say",
+     "text": "An alternating current is a current that keeps changing direction, back and forth. You met it in the electricity lessons."
+    },
+    {
+     "id": "3.10b",
+     "type": "say",
+     "text": "An aerial is a metal rod or wire. An alternating current in an aerial makes radio waves with the same frequency as the current."
+    },
+    {
+     "id": "3.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Radio waves reach the aerial of a radio and are absorbed. What do you think they produce in the radio's circuit?",
+     "options": [
+      {
+       "text": "An alternating current of the same frequency",
+       "branch": "right"
+      },
+      {
+       "text": "A sound of the same frequency",
+       "branch": "sound"
+      },
+      {
+       "text": "A steady current in one direction",
+       "branch": "steady"
+      }
+     ],
+     "right": "Yes: the absorbed radio waves create an alternating current with the same frequency as the waves.",
+     "wrong": {
+      "other": "Not quite: an alternating current of the same frequency.",
+      "sound": "Not quite: the aerial does not make sound. The absorbed waves create an alternating current with the same frequency.",
+      "steady": "Not quite: the current goes back and forth: an alternating current with the same frequency as the radio waves."
+     },
+     "idk": [
+      {
+       "hint": "Radio waves are made by an alternating current. What might they make when they are absorbed?"
+      }
+     ],
+     "answerWhy": "Absorbed radio waves create an alternating current in the circuit, with the same frequency as the radio waves."
+    },
+    {
+     "id": "3.11",
+     "type": "say",
+     "text": "We say the radio waves induce oscillations in the circuit: they make the electrons in it move back and forth."
+    },
+    {
+     "id": "3.13",
+     "type": "say",
+     "text": "Here is why each wave suits its use. Radio waves travel long distances and pass through buildings, so they suit broadcasting."
+    },
+    {
+     "id": "3.13b",
+     "type": "say",
+     "text": "Microwaves pass through the atmosphere, so they can reach satellites in space."
+    },
+    {
+     "id": "3.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Why do you think electrical heaters use infrared?",
+     "options": [
+      {
+       "text": "Surfaces absorb it and warm up",
+       "branch": "right"
+      },
+      {
+       "text": "It passes straight through walls",
+       "branch": "walls"
+      },
+      {
+       "text": "It kills bacteria",
+       "branch": "bacteria"
+      }
+     ],
+     "right": "Yes: infrared is absorbed by surfaces and heats them, so it suits heaters and cooking.",
+     "wrong": {
+      "other": "Not quite: surfaces absorb it and warm up.",
+      "walls": "Not quite: that is radio waves. Infrared is absorbed by surfaces, which warm up.",
+      "bacteria": "Not quite: that is ultraviolet. Infrared is absorbed by surfaces, which warm up."
+     },
+     "idk": [
+      {
+       "hint": "What do you feel when infrared from a fire reaches your skin?"
+      }
+     ],
+     "answerWhy": "Infrared is absorbed by surfaces and heats them, which is what a heater needs."
+    },
+    {
+     "id": "3.14b",
+     "type": "say",
+     "text": "Warm objects give out more infrared than cold ones, so infrared cameras can pick out warm objects in the dark."
+    },
+    {
+     "id": "3.15",
+     "type": "say",
+     "text": "Ultraviolet makes some materials glow, which energy-efficient lamps use."
+    },
+    {
+     "id": "3.16",
+     "type": "own",
+     "prompt": "In one line: give one use of microwaves and one use of X-rays.",
+     "points": [
+      "Microwaves are used for communication or cooking",
+      "X-rays are used in medicine or airport security"
+     ],
+     "idk": "No problem. A good line would be: microwaves are used for satellite communications and cooking, and X-rays are used for medical imaging."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "Hazards of EM radiation",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "Not all EM waves are harmless. Higher-frequency waves can do more harm to body tissue."
+    },
+    {
+     "id": "4.1b",
+     "type": "say",
+     "text": "The harm depends on the type of radiation and on how much of it the body receives."
+    },
+    {
+     "id": "4.2",
+     "type": "say",
+     "text": "Too much infrared causes skin burns: it is the heat you feel from a fire and the Sun."
+    },
+    {
+     "id": "4.3",
+     "type": "say",
+     "text": "Ultraviolet makes skin age early, before its time, and increases the risk of skin cancer. It can also damage the eyes."
+    },
+    {
+     "id": "4.4",
+     "type": "say",
+     "text": "In the atoms lessons you met ionising radiation: radiation with enough energy to remove electrons from atoms. Electrons are the tiny particles around the nucleus."
+    },
+    {
+     "id": "4.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which two types of EM wave do you think are ionising?",
+     "options": [
+      {
+       "text": "X-rays and gamma rays",
+       "branch": "right"
+      },
+      {
+       "text": "Radio waves and microwaves",
+       "branch": "radio"
+      },
+      {
+       "text": "Infrared and visible light",
+       "branch": "ir"
+      }
+     ],
+     "right": "Yes: X-rays and gamma rays are the ionising ones, at the high-frequency end.",
+     "wrong": {
+      "other": "Not quite: x-rays and gamma rays.",
+      "radio": "Not quite: radio waves and microwaves carry little energy and are not ionising. X-rays and gamma rays are.",
       "ir": "Not quite: infrared and visible light are not ionising. X-rays and gamma rays are."
      },
      "idk": [
       {
-       "hint": "The ionising types are at the high-frequency end."
+       "hint": "Ionising radiation carries a lot of energy. Which end of the spectrum is that?"
       }
      ],
-     "answerWhy": "X-rays and gamma rays are ionising: they can remove electrons from atoms."
+     "answerWhy": "X-rays and gamma rays are ionising: they have enough energy to remove electrons from atoms."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "X-rays and gamma rays can cause mutation of genes, which means changes to the genes in cells. They can also cause cancer."
     },
     {
      "id": "4.7",
      "type": "say",
-     "text": "The other types, from radio waves up to visible light, are not ionising. They are safe at normal levels, although too much microwave or infrared can cause heating damage."
+     "text": "Ultraviolet is not one of the ionising types, but it can still harm skin, as you saw. Radio waves, microwaves, infrared and visible light are safe at normal levels, although too much microwave or infrared can cause heating damage."
     },
     {
      "id": "4.8",
@@ -632,7 +748,7 @@
     {
      "id": "4.9",
      "type": "say",
-     "text": "1000 millisieverts (mSv) = 1 sievert (Sv). You do not need to learn this unit, but you should be able to use it."
+     "text": "1000 millisieverts (mSv) = 1 sievert (Sv). You will not be asked to remember this unit, but a question may give it to you to use."
     },
     {
      "id": "4.10",
@@ -702,7 +818,17 @@
     {
      "id": "4.13",
      "type": "say",
-     "text": "The risk of an X-ray causing cancer is about 1 in 20 000 for each mSv. So the bigger dose gives about 50 times the risk: about 1 in 4000, against about 1 in 200 000 for the chest X-ray."
+     "text": "The risk of an X-ray causing cancer is about 1 in 20 000 for each mSv of dose."
+    },
+    {
+     "id": "4.13b",
+     "type": "say",
+     "text": "The chest X-ray is 0.1 mSv, a tenth of 1 mSv. So its risk is a tenth as big: about 1 in 200 000."
+    },
+    {
+     "id": "4.13c",
+     "type": "say",
+     "text": "For the larger dose, the risk is 50 times bigger: 200 000 ÷ 50 = 4000, so about 1 in 4000."
     },
     {
      "id": "4.14",
@@ -778,7 +904,7 @@
      },
      "idk": [
       {
-       "hint": "What did radio waves and light share?"
+       "hint": "Radio waves and light shared it."
       }
      ],
      "answerWhy": "All EM waves travel at the same velocity in a vacuum; their frequency and wavelength differ.",
@@ -854,33 +980,33 @@
      "id": "4.20",
      "type": "ask",
      "kind": "tap",
-     "question": "Quiz, question 4 of 6: which type of EM wave heats food in a microwave oven?",
+     "question": "Quiz, question 4 of 6: where do gamma rays come from?",
      "options": [
       {
-       "text": "Microwaves",
+       "text": "Changes in the nucleus of an atom",
        "branch": "right"
       },
       {
-       "text": "Gamma rays",
-       "branch": "gamma"
+       "text": "Alternating currents in aerials",
+       "branch": "aerial"
       },
       {
-       "text": "Visible light",
-       "branch": "visible"
+       "text": "Warm surfaces",
+       "branch": "warm"
       }
      ],
-     "right": "Yes: water molecules in the food absorb microwaves, which heats it.",
+     "right": "Yes: gamma rays come from changes in the nucleus.",
      "wrong": {
-      "other": "Not quite: microwaves.",
-      "gamma": "Not quite: gamma rays are used in medicine. Microwaves heat the food.",
-      "visible": "Not quite: the oven's light just lets you see. Microwaves heat the food."
+      "other": "Not quite: changes in the nucleus of an atom.",
+      "aerial": "Not quite: aerials make radio waves. Gamma rays come from changes in the nucleus.",
+      "warm": "Not quite: warm surfaces give out infrared. Gamma rays come from changes in the nucleus."
      },
      "idk": [
       {
-       "hint": "The name gives it away."
+       "hint": "Think of the tiny centre of an atom."
       }
      ],
-     "answerWhy": "Microwaves: water molecules in food absorb them, which heats the food.",
+     "answerWhy": "Gamma rays come from changes in the nucleus of an atom.",
      "quiz": true
     },
     {
@@ -943,7 +1069,7 @@
      },
      "idk": [
       {
-       "hint": "Radiation dose is measured in sieverts."
+       "hint": "A doctor uses it to judge how risky an X-ray is."
       }
      ],
      "answerWhy": "Radiation dose, measured in sieverts, is a measure of the risk of harm from exposure to radiation.",

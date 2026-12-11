@@ -1,0 +1,449 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 17118,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 13085,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 7232
+    },
+    "iterations": [
+      {
+        "input_tokens": 17118,
+        "output_tokens": 13085,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.660344,
+  "seconds": 119,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, two quick questions from earlier lessons. A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?\",\"what\":\"The lesson opens with a calculation that assumes she already knows the wave equation. A first-time learner is tested and may be told she is wrong before she has been taught anything.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F10\",\"turn\":\"1.1a\",\"quote\":\"Yes: v = f λ = 110 × 3 = 330 m/s.\",\"what\":\"The equation v = f λ is used without ever being stated with what v, f and λ stand for or their units.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F10\",\"turn\":\"1.1a don't know (first time)\",\"quote\":\"Use v = f λ.\",\"what\":\"The help for 'don't know' is a bare equation in symbols she has not been given. It is no easier than the question.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.1a\",\"quote\":\"a frequency of 110 Hz and a wavelength of 3 m\",\"what\":\"Frequency, wavelength and Hz are used in the second message of the lesson and none of them is explained here or anywhere later.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"L3\",\"turn\":\"1.1b\",\"quote\":\"Second: light passes from air into glass at an angle. Which way does it bend?\",\"what\":\"This is a refraction-of-light question with 'the normal' in the options, assumed from earlier work. It has nothing to do with the sound lesson that follows and she can only guess.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F7\",\"turn\":\"1.1b don't know (first time)\",\"quote\":\"The normal is the line at right angles to the surface.\",\"what\":\"The hint defines a word but gives her nothing to decide which way the light bends. She is no closer to the answer than before.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F5\",\"turn\":\"1.3\",\"quote\":\"Sound is a mechanical wave: a wave that needs a medium of particles to travel.\",\"what\":\"Two new terms arrive in one sentence, 'mechanical wave' and 'medium'. 'Medium' is never explained, although it is used again in 2.1 and as 'media' in 4.5.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.4\",\"quote\":\"Sound is a longitudinal wave: the particles oscillate parallel to the direction the sound travels.\",\"what\":\"'Oscillate' is not explained, and 'longitudinal' is defined in one abstract line with nothing to compare it with. She would not be able to picture this.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"1.6\",\"quote\":\"Where the particles are spread apart there is a rarefaction, a region of low pressure.\",\"what\":\"The script never says the compressions and rarefactions travel outward from the source while the particles only move to and fro. Without that she has no idea what the 'wave' actually is.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.7\",\"quote\":\"Why can sound not travel through a vacuum, such as space?\",\"what\":\"'Vacuum' has not been explained, and she has not yet been told that sound cannot travel through one (that comes in 1.8). The question assumes the fact it is about.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.7\",\"quote\":\"It is a transverse wave\",\"what\":\"'Transverse' is offered as an option, and the reply to it only says 'sound is longitudinal'. Transverse is never explained anywhere in the lesson.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"1.8\",\"quote\":\"Space has no particles, so there is no sound there.\",\"what\":\"This repeats what the reply to 1.7 has just told her ('a vacuum has none').\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.9\",\"quote\":\"In one line: why can sound not travel through a vacuum?\",\"what\":\"This is the same question as 1.7, which was answered in full two messages earlier and again in 1.8. She only has to copy the reply back.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9\",\"quote\":\"Yes: your line makes every point. You have this: Sound needs particles to vibrate. You have this: A vacuum has no particles.\",\"what\":\"The feedback reads like a marking checklist, not a teacher. 'You have this:' twice in a row is stilted.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"2.1\",\"quote\":\"It does not depend on the frequency or the amplitude.\",\"what\":\"Frequency and amplitude have not been explained (amplitude has not been mentioned at all). The sentence means nothing to her yet.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"2.4\",\"quote\":\"Sound travels through steel, water and air. Which order is fastest to slowest?\",\"what\":\"The rule 'fastest through solids, slower through liquids and slowest through gases' was given two messages earlier. She only has to match steel, water and air to it.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"2.6\",\"quote\":\"In a storm, why do you see lightning before you hear its thunder?\",\"what\":\"The message just before said 'Light travels at about 3 × 10⁸ m/s, far faster', which is the answer.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"2.7\",\"quote\":\"Sound can be reflected and refracted, just like other waves.\",\"what\":\"'Refracted' is not explained, and 'just like other waves' assumes she has studied other waves. The line is dropped in with no example and no link to what is around it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.8\",\"quote\":\"Yes: your line makes every point. You have this: Sound travels fastest in solids. You have this: Sound travels slowest in gases.\",\"what\":\"The same stilted checklist feedback as in 1.9.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"3.1\",\"quote\":\"A higher frequency gives a higher pitch\",\"what\":\"Pitch is now tied to frequency, but frequency has still never been explained (how many vibrations each second) or given its unit. She is linking one new word to an unknown one.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P6\",\"turn\":\"3.1\",\"quote\":\"Two properties of a sound wave decide how it sounds. How high or low a sound is, is called the pitch. A higher frequency gives a higher pitch: a piccolo makes high-frequency sound, and a bass guitar low-frequency sound.\",\"what\":\"Several ideas sit in one message. It promises 'two properties' and names only one, and many 15-year-olds will not know what a piccolo is.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"3.2\",\"quote\":\"A larger amplitude gives a louder sound: a shout has a bigger amplitude than a whisper.\",\"what\":\"Amplitude is never explained (how far the particles move from their rest position), so the rule is just words to memorise.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.2\",\"quote\":\"How loud a sound is, is called the loudness.\",\"what\":\"This defines a word by itself and tells her nothing.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"3.6\",\"quote\":\"The change can go the other way too.\",\"what\":\"'The change' has no referent. Nothing before this message called anything a change, so she cannot tell what is going the other way.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6\",\"quote\":\"In a microphone, incoming sound makes a small part inside move back and forth.\",\"what\":\"A microphone is offered as an example of 'the other way', but it works the same way as the ear drum: sound makes a solid vibrate. Only the loudspeaker is the reverse, so the message is muddled.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"3.7\",\"quote\":\"normal human hearing runs from 20 Hz to 20 kHz, which is 20,000 Hz\",\"what\":\"The lesson never says hertz is the unit of frequency or what 1 Hz means, yet the hearing range and two later questions depend on it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.10\",\"quote\":\"Yes: your line makes every point. You have this: Frequency sets the pitch. You have this: Amplitude sets the loudness.\",\"what\":\"The same stilted checklist feedback as in 1.9.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.1\",\"quote\":\"An echo is a sound wave reflecting off a hard surface.\",\"what\":\"This is imprecise. An echo is the reflected sound that you hear a moment after the original, and saying so would set up the timing idea that follows.\",\"severity\":\"minor\"},{\"fault\":\"F10\",\"turn\":\"4.2\",\"quote\":\"Echo timing gives distances: distance = speed × time. The sound travels there and back, so the distance to the reflecting surface = (speed × time) ÷ 2.\",\"what\":\"Two equations appear in one message with no units, and it never says which time is meant (from making the sound to hearing the echo).\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.4\",\"quote\":\"You shout at a cliff and hear the echo 2.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?\",\"what\":\"With 2.0 s the ×2 and ÷2 cancel, so the answer is 330 m, the same number as the speed. She can get it right by copying a number, and the answer makes the method look pointless.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"4.5\",\"quote\":\"Ultrasound waves are partially reflected when they meet a boundary between two different media.\",\"what\":\"'Media' (and 'boundary') are not explained. 'Deeper boundaries' is used before any setting, such as the body, has been given.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"M1\",\"turn\":\"4.5 to 4.9\",\"quote\":\"In industrial imaging, ultrasound finds hidden flaws, such as cracks, inside materials.\",\"what\":\"Five told messages in a row have only a Next button. There are similar runs at 1.2 to 1.6 and 3.4 to 3.7, and she would tap through without reading.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P14\",\"turn\":\"whole script\",\"quote\":\"Button: Next\",\"what\":\"There is nothing hands-on anywhere in the script: no wave to watch or control, and no picture of compressions and rarefactions. A longitudinal wave is very hard to grasp from words alone.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.8\",\"quote\":\"A crack reflects part of the pulse back early.\",\"what\":\"'Early' compared with what? It does not say the echo comes back sooner than the one from the far side of the material. 'Pulse' is also unexplained.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.10\",\"quote\":\"Why is ultrasound used instead of X-rays to scan a baby in the womb?\",\"what\":\"Nothing in the lesson has told her about X-rays or the safety of ultrasound. She cannot answer this from what she has been taught and can only guess.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"4.10\",\"quote\":\"Ultrasound is not ionising\",\"what\":\"'Ionising' is the right answer and appears in every reply, but it is never explained. Even after being told the answer she does not know why X-rays are harmful.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F7\",\"turn\":\"4.10 don't know (first time)\",\"quote\":\"Which kind of radiation can cause mutation of genes?\",\"what\":\"After 'don't know' she gets a harder question on untaught material (radiation, mutation of genes), not an easier step.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"4.11\",\"quote\":\"Yes: your line makes every point. You have this: It is partially reflected at each boundary. You have this: The rest carries on to deeper boundaries.\",\"what\":\"The same stilted checklist feedback as in 1.9.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"5.1\",\"quote\":\"Waves can be absorbed or reflected at boundaries, and they change speed from one material to another.\",\"what\":\"Three ideas (absorbed, reflected, change speed) come in one sentence after another idea in the same message. 'Absorbed' is not explained.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"5.4\",\"quote\":\"S-waves are transverse seismic waves.\",\"what\":\"'Transverse' is used as if she knows it, but the lesson has never said what a transverse wave is.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"5.5\",\"quote\":\"Which kind of seismic wave cannot travel through a liquid?\",\"what\":\"The message immediately before said of S-waves, 'They cannot travel through a liquid.' She only has to read it back.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"5.7\",\"quote\":\"S-waves are absorbed by the liquid outer core and cannot travel through it.\",\"what\":\"'Outer core' appears with no account of the Earth's layers. She has not been told the Earth has a core, let alone an outer one.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"5.7\",\"quote\":\"This absorption is evidence that the outer core is liquid.\",\"what\":\"The reasoning is circular as written: it says the liquid core absorbs the waves, then calls that the evidence the core is liquid. The observation (no S-waves on the far side) should lead to the conclusion.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"5.8\",\"quote\":\"P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core.\",\"what\":\"This is too big a jump. It does not say why a change of speed bends the path or how the arrival places give a size, so she would be lost. It is never checked afterwards.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F8\",\"turn\":\"5.9\",\"quote\":\"What does the missing S-wave signal on the far side tell scientists?\",\"what\":\"5.7 has already said 'This absorption is evidence that the outer core is liquid', so the conclusion was given before she is asked to draw it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"5.10\",\"quote\":\"The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly.\",\"what\":\"This says again what 5.1 said ('explore structures they cannot see directly') and adds nothing.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"5.11\",\"quote\":\"Yes: your line makes every point. You have this: S-waves cannot travel through a liquid. You have this: S-waves are not detected on the far side of the Earth.\",\"what\":\"The same stilted checklist feedback as in 1.9.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"5.14\",\"quote\":\"Not quite: that is the speed of EM waves in a vacuum.\",\"what\":\"'EM waves' is never explained. The lesson itself called this number the speed of light, so the reply should too.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"5.15\",\"quote\":\"A longer wavelength\",\"what\":\"Wavelength is offered as an option though this lesson never explains it.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"5.18\",\"quote\":\"Not quite: seismic waves are not EM waves. P-waves are longitudinal.\",\"what\":\"'Electromagnetic' as an option and 'EM waves' in the reply are terms the lesson has not taught.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F7\",\"turn\":\"5.18 don't know (first time)\",\"quote\":\"P-waves travel through solids and liquids.\",\"what\":\"The hint does not help her decide between longitudinal and transverse. It is a different fact, not an easier step.\",\"severity\":\"a teacher would correct it\"}],\"counts\":[{\"fault\":\"F3\",\"instances\":16},{\"fault\":\"new\",\"instances\":14},{\"fault\":\"F8\",\"instances\":5},{\"fault\":\"F10\",\"instances\":3},{\"fault\":\"F7\",\"instances\":3},{\"fault\":\"L3\",\"instances\":2},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"P6\",\"instances\":2},{\"fault\":\"F5\",\"instances\":1},{\"fault\":\"F2\",\"instances\":1},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1}],\"overall\":\"No, I would not let her use it as it is. It opens with two questions on earlier work (v = f λ and refraction of light) that a first-time learner cannot do, and it never explains frequency, amplitude, hertz, medium, vacuum, transverse or ionising. The X-ray question at 4.10 cannot be answered from anything she has been told and its hint is harder than the question; several other questions (1.9, 2.6, 5.5, 5.9) are answered just before they are asked. The 3.6 microphone line and the 5.7 to 5.8 core argument are muddled or too compressed, and there are long runs of Next-only messages with nothing to see or try.\"}",
+  "findings": [
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, two quick questions from earlier lessons. A sound wave has a frequency of 110 Hz and a wavelength of 3 m. What is its speed?",
+      "what": "The lesson opens with a calculation that assumes she already knows the wave equation. A first-time learner is tested and may be told she is wrong before she has been taught anything.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F10",
+      "turn": "1.1a",
+      "quote": "Yes: v = f λ = 110 × 3 = 330 m/s.",
+      "what": "The equation v = f λ is used without ever being stated with what v, f and λ stand for or their units.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F10",
+      "turn": "1.1a don't know (first time)",
+      "quote": "Use v = f λ.",
+      "what": "The help for 'don't know' is a bare equation in symbols she has not been given. It is no easier than the question.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1a",
+      "quote": "a frequency of 110 Hz and a wavelength of 3 m",
+      "what": "Frequency, wavelength and Hz are used in the second message of the lesson and none of them is explained here or anywhere later.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1b",
+      "quote": "Second: light passes from air into glass at an angle. Which way does it bend?",
+      "what": "This is a refraction-of-light question with 'the normal' in the options, assumed from earlier work. It has nothing to do with the sound lesson that follows and she can only guess.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F7",
+      "turn": "1.1b don't know (first time)",
+      "quote": "The normal is the line at right angles to the surface.",
+      "what": "The hint defines a word but gives her nothing to decide which way the light bends. She is no closer to the answer than before.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.3",
+      "quote": "Sound is a mechanical wave: a wave that needs a medium of particles to travel.",
+      "what": "Two new terms arrive in one sentence, 'mechanical wave' and 'medium'. 'Medium' is never explained, although it is used again in 2.1 and as 'media' in 4.5.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.4",
+      "quote": "Sound is a longitudinal wave: the particles oscillate parallel to the direction the sound travels.",
+      "what": "'Oscillate' is not explained, and 'longitudinal' is defined in one abstract line with nothing to compare it with. She would not be able to picture this.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "1.6",
+      "quote": "Where the particles are spread apart there is a rarefaction, a region of low pressure.",
+      "what": "The script never says the compressions and rarefactions travel outward from the source while the particles only move to and fro. Without that she has no idea what the 'wave' actually is.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.7",
+      "quote": "Why can sound not travel through a vacuum, such as space?",
+      "what": "'Vacuum' has not been explained, and she has not yet been told that sound cannot travel through one (that comes in 1.8). The question assumes the fact it is about.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.7",
+      "quote": "It is a transverse wave",
+      "what": "'Transverse' is offered as an option, and the reply to it only says 'sound is longitudinal'. Transverse is never explained anywhere in the lesson.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.8",
+      "quote": "Space has no particles, so there is no sound there.",
+      "what": "This repeats what the reply to 1.7 has just told her ('a vacuum has none').",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.9",
+      "quote": "In one line: why can sound not travel through a vacuum?",
+      "what": "This is the same question as 1.7, which was answered in full two messages earlier and again in 1.8. She only has to copy the reply back.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9",
+      "quote": "Yes: your line makes every point. You have this: Sound needs particles to vibrate. You have this: A vacuum has no particles.",
+      "what": "The feedback reads like a marking checklist, not a teacher. 'You have this:' twice in a row is stilted.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.1",
+      "quote": "It does not depend on the frequency or the amplitude.",
+      "what": "Frequency and amplitude have not been explained (amplitude has not been mentioned at all). The sentence means nothing to her yet.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.4",
+      "quote": "Sound travels through steel, water and air. Which order is fastest to slowest?",
+      "what": "The rule 'fastest through solids, slower through liquids and slowest through gases' was given two messages earlier. She only has to match steel, water and air to it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.6",
+      "quote": "In a storm, why do you see lightning before you hear its thunder?",
+      "what": "The message just before said 'Light travels at about 3 × 10⁸ m/s, far faster', which is the answer.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.7",
+      "quote": "Sound can be reflected and refracted, just like other waves.",
+      "what": "'Refracted' is not explained, and 'just like other waves' assumes she has studied other waves. The line is dropped in with no example and no link to what is around it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8",
+      "quote": "Yes: your line makes every point. You have this: Sound travels fastest in solids. You have this: Sound travels slowest in gases.",
+      "what": "The same stilted checklist feedback as in 1.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.1",
+      "quote": "A higher frequency gives a higher pitch",
+      "what": "Pitch is now tied to frequency, but frequency has still never been explained (how many vibrations each second) or given its unit. She is linking one new word to an unknown one.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P6",
+      "turn": "3.1",
+      "quote": "Two properties of a sound wave decide how it sounds. How high or low a sound is, is called the pitch. A higher frequency gives a higher pitch: a piccolo makes high-frequency sound, and a bass guitar low-frequency sound.",
+      "what": "Several ideas sit in one message. It promises 'two properties' and names only one, and many 15-year-olds will not know what a piccolo is.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.2",
+      "quote": "A larger amplitude gives a louder sound: a shout has a bigger amplitude than a whisper.",
+      "what": "Amplitude is never explained (how far the particles move from their rest position), so the rule is just words to memorise.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.2",
+      "quote": "How loud a sound is, is called the loudness.",
+      "what": "This defines a word by itself and tells her nothing.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.6",
+      "quote": "The change can go the other way too.",
+      "what": "'The change' has no referent. Nothing before this message called anything a change, so she cannot tell what is going the other way.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6",
+      "quote": "In a microphone, incoming sound makes a small part inside move back and forth.",
+      "what": "A microphone is offered as an example of 'the other way', but it works the same way as the ear drum: sound makes a solid vibrate. Only the loudspeaker is the reverse, so the message is muddled.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.7",
+      "quote": "normal human hearing runs from 20 Hz to 20 kHz, which is 20,000 Hz",
+      "what": "The lesson never says hertz is the unit of frequency or what 1 Hz means, yet the hearing range and two later questions depend on it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.10",
+      "quote": "Yes: your line makes every point. You have this: Frequency sets the pitch. You have this: Amplitude sets the loudness.",
+      "what": "The same stilted checklist feedback as in 1.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.1",
+      "quote": "An echo is a sound wave reflecting off a hard surface.",
+      "what": "This is imprecise. An echo is the reflected sound that you hear a moment after the original, and saying so would set up the timing idea that follows.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F10",
+      "turn": "4.2",
+      "quote": "Echo timing gives distances: distance = speed × time. The sound travels there and back, so the distance to the reflecting surface = (speed × time) ÷ 2.",
+      "what": "Two equations appear in one message with no units, and it never says which time is meant (from making the sound to hearing the echo).",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.4",
+      "quote": "You shout at a cliff and hear the echo 2.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?",
+      "what": "With 2.0 s the ×2 and ÷2 cancel, so the answer is 330 m, the same number as the speed. She can get it right by copying a number, and the answer makes the method look pointless.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.5",
+      "quote": "Ultrasound waves are partially reflected when they meet a boundary between two different media.",
+      "what": "'Media' (and 'boundary') are not explained. 'Deeper boundaries' is used before any setting, such as the body, has been given.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "M1",
+      "turn": "4.5 to 4.9",
+      "quote": "In industrial imaging, ultrasound finds hidden flaws, such as cracks, inside materials.",
+      "what": "Five told messages in a row have only a Next button. There are similar runs at 1.2 to 1.6 and 3.4 to 3.7, and she would tap through without reading.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script",
+      "quote": "Button: Next",
+      "what": "There is nothing hands-on anywhere in the script: no wave to watch or control, and no picture of compressions and rarefactions. A longitudinal wave is very hard to grasp from words alone.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.8",
+      "quote": "A crack reflects part of the pulse back early.",
+      "what": "'Early' compared with what? It does not say the echo comes back sooner than the one from the far side of the material. 'Pulse' is also unexplained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.10",
+      "quote": "Why is ultrasound used instead of X-rays to scan a baby in the womb?",
+      "what": "Nothing in the lesson has told her about X-rays or the safety of ultrasound. She cannot answer this from what she has been taught and can only guess.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.10",
+      "quote": "Ultrasound is not ionising",
+      "what": "'Ionising' is the right answer and appears in every reply, but it is never explained. Even after being told the answer she does not know why X-rays are harmful.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F7",
+      "turn": "4.10 don't know (first time)",
+      "quote": "Which kind of radiation can cause mutation of genes?",
+      "what": "After 'don't know' she gets a harder question on untaught material (radiation, mutation of genes), not an easier step.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "4.11",
+      "quote": "Yes: your line makes every point. You have this: It is partially reflected at each boundary. You have this: The rest carries on to deeper boundaries.",
+      "what": "The same stilted checklist feedback as in 1.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "5.1",
+      "quote": "Waves can be absorbed or reflected at boundaries, and they change speed from one material to another.",
+      "what": "Three ideas (absorbed, reflected, change speed) come in one sentence after another idea in the same message. 'Absorbed' is not explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.4",
+      "quote": "S-waves are transverse seismic waves.",
+      "what": "'Transverse' is used as if she knows it, but the lesson has never said what a transverse wave is.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "5.5",
+      "quote": "Which kind of seismic wave cannot travel through a liquid?",
+      "what": "The message immediately before said of S-waves, 'They cannot travel through a liquid.' She only has to read it back.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.7",
+      "quote": "S-waves are absorbed by the liquid outer core and cannot travel through it.",
+      "what": "'Outer core' appears with no account of the Earth's layers. She has not been told the Earth has a core, let alone an outer one.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "5.7",
+      "quote": "This absorption is evidence that the outer core is liquid.",
+      "what": "The reasoning is circular as written: it says the liquid core absorbs the waves, then calls that the evidence the core is liquid. The observation (no S-waves on the far side) should lead to the conclusion.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "5.8",
+      "quote": "P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core.",
+      "what": "This is too big a jump. It does not say why a change of speed bends the path or how the arrival places give a size, so she would be lost. It is never checked afterwards.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F8",
+      "turn": "5.9",
+      "quote": "What does the missing S-wave signal on the far side tell scientists?",
+      "what": "5.7 has already said 'This absorption is evidence that the outer core is liquid', so the conclusion was given before she is asked to draw it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "5.10",
+      "quote": "The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly.",
+      "what": "This says again what 5.1 said ('explore structures they cannot see directly') and adds nothing.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "5.11",
+      "quote": "Yes: your line makes every point. You have this: S-waves cannot travel through a liquid. You have this: S-waves are not detected on the far side of the Earth.",
+      "what": "The same stilted checklist feedback as in 1.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.14",
+      "quote": "Not quite: that is the speed of EM waves in a vacuum.",
+      "what": "'EM waves' is never explained. The lesson itself called this number the speed of light, so the reply should too.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.15",
+      "quote": "A longer wavelength",
+      "what": "Wavelength is offered as an option though this lesson never explains it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "5.18",
+      "quote": "Not quite: seismic waves are not EM waves. P-waves are longitudinal.",
+      "what": "'Electromagnetic' as an option and 'EM waves' in the reply are terms the lesson has not taught.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F7",
+      "turn": "5.18 don't know (first time)",
+      "quote": "P-waves travel through solids and liquids.",
+      "what": "The hint does not help her decide between longitudinal and transverse. It is a different fact, not an easier step.",
+      "severity": "a teacher would correct it"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "F3",
+      "instances": 16
+    },
+    {
+      "fault": "new",
+      "instances": 14
+    },
+    {
+      "fault": "F8",
+      "instances": 5
+    },
+    {
+      "fault": "F10",
+      "instances": 3
+    },
+    {
+      "fault": "F7",
+      "instances": 3
+    },
+    {
+      "fault": "L3",
+      "instances": 2
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "P6",
+      "instances": 2
+    },
+    {
+      "fault": "F5",
+      "instances": 1
+    },
+    {
+      "fault": "F2",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    }
+  ],
+  "overall": "No, I would not let her use it as it is. It opens with two questions on earlier work (v = f λ and refraction of light) that a first-time learner cannot do, and it never explains frequency, amplitude, hertz, medium, vacuum, transverse or ionising. The X-ray question at 4.10 cannot be answered from anything she has been told and its hint is harder than the question; several other questions (1.9, 2.6, 5.5, 5.9) are answered just before they are asked. The 3.6 microphone line and the 5.7 to 5.8 core argument are muddled or too compressed, and there are long runs of Next-only messages with nothing to see or try."
+}

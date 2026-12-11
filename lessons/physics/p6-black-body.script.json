@@ -1,7 +1,7 @@
 {
  "lesson": "p6-black-body",
  "version": 1,
- "about": "The scripted AI lesson for p6-black-body (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage. Key point 3 (radiation balance and the Earth) is Higher content, taught as in the lesson; key point 4 is required practical 10, moved here by the triage. It opens with two recall questions from p6-em-spectrum.",
+ "about": "The scripted AI lesson for p6-black-body (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage. Key point 3 (radiation balance and the Earth) is Higher content, taught as in the lesson; key point 4 is required practical 10, moved here by the triage. It opens with two recall questions from p6-em-spectrum and p6-wave-properties. Round 1 review fixes 2026-12-11.",
  "keyPoints": [
   {
    "kp": 0,
@@ -10,7 +10,7 @@
     {
      "id": "1.1",
      "type": "say",
-     "text": "Welcome! This lesson is about the radiation that every object gives out, and how it decides whether things warm up or cool down."
+     "text": "Welcome! This lesson is about the radiation that every object gives out, and how the balance of radiation in and out decides whether things warm up or cool down."
     },
     {
      "id": "1.1a",
@@ -39,7 +39,7 @@
      },
      "idk": [
       {
-       "hint": "The Martians: Raging Martians Invaded Venus. What comes before Visible?"
+       "hint": "In order of frequency: radio waves, microwaves, then one more type, then visible light. Which type is that?"
       }
      ],
      "answerWhy": "Infrared comes just below visible light in frequency."
@@ -48,52 +48,47 @@
      "id": "1.1b",
      "type": "ask",
      "kind": "tap",
-     "question": "Second: an electric heater warms a room. What does it give out that transfers the energy?",
+     "question": "Second: a wave reaches a surface, and the material takes in the wave's energy. What is this called?",
      "options": [
       {
-       "text": "Infrared",
+       "text": "Absorption",
        "branch": "right"
       },
       {
-       "text": "Ultraviolet",
-       "branch": "uv"
+       "text": "Reflection",
+       "branch": "reflect"
       },
       {
-       "text": "Radio waves",
-       "branch": "radio"
+       "text": "Transmission",
+       "branch": "transmit"
       }
      ],
-     "right": "Yes: electrical heaters are a use of infrared.",
+     "right": "Yes: the material absorbs the wave's energy.",
      "wrong": {
-      "other": "Not quite: infrared.",
-      "uv": "Not quite: ultraviolet is used for lamps and tanning. Heaters give out infrared.",
-      "radio": "Not quite: radio waves carry signals. Heaters give out infrared."
+      "other": "Not quite: absorption.",
+      "reflect": "Not quite: reflection is when the wave bounces back. Taking in the energy is absorption.",
+      "transmit": "Not quite: transmission is when the wave passes through. Taking in the energy is absorption."
      },
      "idk": [
       {
-       "hint": "Which EM wave was listed for heaters and cooking?"
+       "hint": "Did the wave bounce back, go through, or get taken in?"
       }
      ],
-     "answerWhy": "Electrical heaters use infrared, which surfaces absorb and warm up."
+     "answerWhy": "When a material takes in a wave's energy, the wave is absorbed."
     },
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. All bodies, which means all objects, emit and absorb infrared radiation, whatever their temperature. Even ice emits infrared radiation."
+     "text": "Now this lesson. To emit radiation means to give it out. A hot fire emits infrared radiation: it is the warmth you feel on your face."
     },
     {
      "id": "1.3",
-     "type": "say",
-     "text": "The hotter the body, the more infrared radiation it radiates in a given time."
-    },
-    {
-     "id": "1.4",
      "type": "ask",
      "kind": "tap",
-     "question": "Which of these emits infrared radiation?",
+     "question": "A cup of hot tea and a block of ice sit on a table. Which of them do you think emits infrared radiation?",
      "options": [
       {
-       "text": "Both a cup of tea and a block of ice",
+       "text": "Both of them",
        "branch": "right"
       },
       {
@@ -105,75 +100,80 @@
        "branch": "neither"
       }
      ],
-     "right": "Yes: all bodies emit infrared, whatever their temperature. The tea emits more.",
+     "right": "Yes: even the ice emits some infrared. The tea emits more, because it is hotter.",
      "wrong": {
-      "other": "Not quite: both a cup of tea and a block of ice.",
-      "hot": "Not quite: it is not only hot objects. All bodies emit infrared, even ice; the tea just emits more.",
-      "neither": "Not quite: all bodies emit infrared radiation, whatever their temperature."
+      "other": "Not quite: both of them.",
+      "hot": "Not quite: it is not only hot objects. Even the ice emits some infrared; the tea just emits more.",
+      "neither": "Not quite: both emit infrared, even the ice. The tea emits more, because it is hotter."
      },
      "idk": [
       {
-       "hint": "Does it say all bodies, or only hot ones?"
+       "hint": "Ice is cold, but is it as cold as anything can possibly be?"
       }
      ],
-     "answerWhy": "All bodies emit infrared radiation, whatever their temperature; a hotter body emits more in a given time."
+     "answerWhy": "Every object emits infrared radiation, even ice; a hotter object emits more."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "In fact, all bodies, which means all objects, emit and absorb infrared radiation, whatever their temperature. The hotter the body, the more infrared radiation it emits in a given time."
     },
     {
      "id": "1.5",
      "type": "say",
-     "text": "The intensity of the radiation means how much power arrives on each square metre. The intensity, and the spread of wavelengths, both depend on the temperature of the body."
+     "text": "The intensity of the radiation from a body means how much power it gives out from each square metre of its surface: how strong its radiation is."
+    },
+    {
+     "id": "1.5b",
+     "type": "say",
+     "text": "A body also emits a spread of different wavelengths. Both the intensity and that spread of wavelengths depend on the body's temperature."
     },
     {
      "id": "1.6",
-     "type": "say",
-     "text": "A hotter body emits radiation with a greater intensity. It also emits more of its radiation at shorter wavelengths."
+     "type": "ask",
+     "kind": "tap",
+     "question": "A metal bar is heated until it glows. It now gives out visible light as well as infrared. Visible light has a shorter wavelength than infrared. What does this tell you about hotter bodies?",
+     "options": [
+      {
+       "text": "They emit more at shorter wavelengths",
+       "branch": "right"
+      },
+      {
+       "text": "They emit less radiation",
+       "branch": "less"
+      },
+      {
+       "text": "They emit more at longer wavelengths",
+       "branch": "longer"
+      }
+     ],
+     "right": "Yes: a hotter body emits more of its radiation at shorter wavelengths.",
+     "wrong": {
+      "other": "Not quite: they emit more at shorter wavelengths.",
+      "less": "Not quite: heating it makes it give out more, not less. And as it glows, more of its radiation is at shorter wavelengths.",
+      "longer": "Not quite: it is the other way round. Visible light has shorter wavelengths than infrared, so more is at shorter wavelengths."
+     },
+     "idk": [
+      {
+       "hint": "Is the new light the bar gives out at a shorter or a longer wavelength than infrared?"
+      }
+     ],
+     "answerWhy": "A glowing bar gives out visible light, which has shorter wavelengths than infrared, so a hotter body emits more at shorter wavelengths."
     },
     {
      "id": "1.7",
      "type": "say",
-     "text": "A piece of metal glows red, then yellow-white, as it gets hotter, because more of its radiation moves to shorter wavelengths."
+     "text": "A hotter body also emits radiation with a greater intensity. A piece of metal glows red first, and then yellow-white as it gets hotter still and gives out more of the shorter wavelengths too."
     },
     {
      "id": "1.8",
-     "type": "ask",
-     "kind": "tap",
-     "question": "A metal bar is heated more and more. Which is true of the radiation it emits?",
-     "options": [
-      {
-       "text": "More of it is at shorter wavelengths",
-       "branch": "right"
-      },
-      {
-       "text": "Less of it is emitted",
-       "branch": "less"
-      },
-      {
-       "text": "More of it is at longer wavelengths",
-       "branch": "longer"
-      }
-     ],
-     "right": "Yes: that is why its glow changes from red towards yellow-white.",
-     "wrong": {
-      "other": "Not quite: more of it is at shorter wavelengths.",
-      "less": "Not quite: heating it makes it give out more, not less. That is why the bar glows brighter.",
-      "longer": "Not quite: it is the other way round. Yellow-white light has a shorter wavelength than red, and the glow moves that way."
-     },
-     "idk": [
-      {
-       "hint": "Red glow, then yellow-white: is yellow a shorter or longer wavelength than red?"
-      }
-     ],
-     "answerWhy": "As a body gets hotter, it emits more radiation, and more of it at shorter wavelengths."
-    },
-    {
-     "id": "1.9",
      "type": "own",
-     "prompt": "In one line: which objects emit infrared radiation, and what does a higher temperature change?",
+     "prompt": "In one line: what two things change about a body's radiation as it gets hotter?",
      "points": [
-      "All objects emit infrared radiation, whatever their temperature",
-      "A hotter object emits more, and more at shorter wavelengths"
+      "It emits more radiation in a given time",
+      "More of the radiation is at shorter wavelengths"
      ],
-     "idk": "No problem. A good line would be: all objects emit infrared radiation, whatever their temperature, and a hotter object emits more of it, with more at shorter wavelengths."
+     "idk": "No problem. A good line would be: as a body gets hotter it emits more radiation in a given time, and more of it at shorter wavelengths."
     }
    ]
   },
@@ -189,54 +189,64 @@
     {
      "id": "2.2",
      "type": "say",
-     "text": "A perfect black body is an object that absorbs all of the radiation incident on it. It does not reflect any radiation, and it does not transmit any."
+     "text": "A perfect black body is an object that absorbs all of the radiation incident on it."
+    },
+    {
+     "id": "2.2b",
+     "type": "say",
+     "text": "Nothing bounces off it and nothing passes through: it reflects none and transmits none."
     },
     {
      "id": "2.3",
      "type": "say",
-     "text": "A good absorber is also a good emitter. So a perfect black body would be the best possible emitter of radiation."
+     "text": "A good absorber is also a good emitter. Here is why. An object at a steady temperature must give out energy as fast as it takes energy in, or its temperature would keep rising. So the object that takes in the most must also give out the most."
     },
     {
      "id": "2.4",
      "type": "ask",
      "kind": "tap",
-     "question": "Which is true of a perfect black body?",
+     "question": "Two objects are at the same temperature. One absorbs nearly all the radiation that hits it; the other reflects most of it. Which emits more infrared?",
      "options": [
       {
-       "text": "It is the best possible emitter",
+       "text": "The one that absorbs nearly all of it",
        "branch": "right"
       },
       {
-       "text": "It emits no radiation",
-       "branch": "none"
+       "text": "The one that reflects most of it",
+       "branch": "reflect"
       },
       {
-       "text": "It reflects all the radiation",
-       "branch": "reflect"
+       "text": "They both emit the same",
+       "branch": "same"
       }
      ],
-     "right": "Yes: it absorbs everything, and a good absorber is also a good emitter.",
+     "right": "Yes: the better absorber is also the better emitter.",
      "wrong": {
-      "other": "Not quite: it is the best possible emitter.",
-      "none": "Not quite: absorbing everything does not stop it emitting. A good absorber is a good emitter, so it is the best emitter.",
-      "reflect": "Not quite: a perfect black body reflects none. It absorbs all of it, and it is the best emitter."
+      "other": "Not quite: the one that absorbs nearly all of it.",
+      "reflect": "Not quite: reflecting radiation does not make an object a good emitter. The better absorber is the better emitter.",
+      "same": "Not quite: they are at the same temperature, but a good absorber is also a good emitter, so the absorber emits more."
      },
      "idk": [
       {
-       "hint": "Good absorber, good ..."
+       "hint": "Which of the two is the better absorber?"
       }
      ],
-     "answerWhy": "A perfect black body absorbs all incident radiation; since a good absorber is a good emitter, it is the best possible emitter."
+     "answerWhy": "A good absorber is also a good emitter, so the object that absorbs nearly everything emits more."
+    },
+    {
+     "id": "2.4b",
+     "type": "say",
+     "text": "A perfect black body absorbs everything, so it would be the best possible emitter of radiation."
     },
     {
      "id": "2.5",
      "type": "own",
-     "prompt": "In one line: what is a perfect black body?",
+     "prompt": "In one line: what does a perfect black body do with incident radiation, and why is it the best emitter?",
      "points": [
       "It absorbs all the radiation incident on it",
-      "It is the best possible emitter"
+      "A good absorber is also a good emitter"
      ],
-     "idk": "No problem. A good line would be: a perfect black body absorbs all the radiation incident on it, reflects and transmits none, and is the best possible emitter."
+     "idk": "No problem. A good line would be: a perfect black body absorbs all the radiation incident on it, and a good absorber is also a good emitter, so it is the best possible emitter."
     }
    ]
   },
@@ -251,14 +261,9 @@
     },
     {
      "id": "3.2",
-     "type": "say",
-     "text": "If a body absorbs radiation faster than it emits it, its temperature increases. If it emits radiation faster than it absorbs it, its temperature decreases."
-    },
-    {
-     "id": "3.3",
      "type": "ask",
      "kind": "tap",
-     "question": "A cold drink is taken out of the fridge into a warm room. For a while, more radiation goes into the drink than comes out of it. What happens to its temperature?",
+     "question": "A cold drink is taken from the fridge into a warm room. At first it absorbs radiation faster than it emits it. What do you think happens to its temperature?",
      "options": [
       {
        "text": "It increases",
@@ -273,33 +278,75 @@
        "branch": "same"
       }
      ],
-     "right": "Yes: absorbing faster than emitting makes it warm up.",
+     "right": "Yes: absorbing faster than emitting makes the temperature increase.",
      "wrong": {
       "other": "Not quite: it increases.",
-      "down": "Not quite: it absorbs faster than it emits, so its temperature increases.",
+      "down": "Not quite: it takes in radiation faster than it gives it out, so its temperature increases.",
       "same": "Not quite: the temperature only stays the same when the two rates are equal. Here it increases."
      },
      "idk": [
       {
-       "hint": "More energy coming in than going out."
+       "hint": "The drink takes in more radiation each second than it gives out."
       }
      ],
      "answerWhy": "Absorbing radiation faster than emitting it makes the temperature increase."
     },
     {
+     "id": "3.3",
+     "type": "say",
+     "text": "And if a body emits radiation faster than it absorbs it, its temperature decreases."
+    },
+    {
      "id": "3.4",
      "type": "say",
-     "text": "A hot drink in a room does the opposite: it emits radiation faster than it absorbs it. This is one reason it cools down. When it reaches room temperature, the two rates are equal, and its temperature stays the same."
+     "text": "A hot drink in a room emits radiation faster than it absorbs it. This is one reason it cools down."
+    },
+    {
+     "id": "3.4b",
+     "type": "say",
+     "text": "When the drink reaches room temperature, the two rates are equal, and its temperature stays the same."
     },
     {
      "id": "3.5",
      "type": "say",
-     "text": "The temperature of the Earth depends on many factors. These include the rates of absorption and emission of radiation, and the reflection of radiation into space."
+     "text": "The Earth's temperature depends on many things. These include how fast it absorbs radiation, how fast it emits radiation, and how much radiation is reflected back into space."
     },
     {
      "id": "3.6",
      "type": "say",
-     "text": "Radiation from the Sun reaches the Earth. Some is reflected back into space by clouds and the ground. The rest is absorbed, and warms the Earth's surface and atmosphere."
+     "text": "Radiation from the Sun reaches the Earth. Some is reflected back into space by clouds and the ground."
+    },
+    {
+     "id": "3.6b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What happens to the part of the Sun's radiation that is not reflected back into space?",
+     "options": [
+      {
+       "text": "It is absorbed and warms the Earth",
+       "branch": "right"
+      },
+      {
+       "text": "It passes straight through the Earth",
+       "branch": "through"
+      },
+      {
+       "text": "It disappears",
+       "branch": "gone"
+      }
+     ],
+     "right": "Yes: it is absorbed, and it warms the Earth's surface and atmosphere.",
+     "wrong": {
+      "other": "Not quite: it is absorbed and warms the Earth.",
+      "through": "Not quite: the Earth is far too thick for that. It is absorbed, and warms the surface and atmosphere.",
+      "gone": "Not quite: energy cannot just disappear. It is absorbed, and warms the surface and atmosphere."
+     },
+     "idk": [
+      {
+       "hint": "When radiation is not reflected or transmitted, what else can happen to it?"
+      }
+     ],
+     "answerWhy": "The radiation that is not reflected is absorbed, and warms the Earth's surface and atmosphere."
     },
     {
      "id": "3.7",
@@ -309,13 +356,13 @@
     {
      "id": "3.8",
      "type": "say",
-     "text": "A diagram of the Earth often shows an arrow for each flow of radiation. To use one, compare the radiation absorbed with the radiation emitted: more absorbed means the temperature rises, more emitted means it falls."
+     "text": "Questions sometimes show a diagram with an arrow for each flow of radiation: arriving from the Sun, reflected, absorbed and emitted. To use one, compare the arrows for radiation absorbed and radiation emitted."
     },
     {
      "id": "3.9",
      "type": "ask",
      "kind": "tap",
-     "question": "More of the Sun's radiation is reflected into space by new clouds. What happens to the Earth's temperature?",
+     "question": "New clouds reflect more of the Sun's radiation into space. What happens to the Earth's temperature?",
      "options": [
       {
        "text": "It falls",
@@ -346,7 +393,39 @@
     {
      "id": "3.10",
      "type": "say",
-     "text": "If the atmosphere stops more of the emitted infrared from escaping, less radiation leaves. The temperature then rises until the rates balance again."
+     "text": "Now suppose the atmosphere stops more of the emitted infrared from escaping. Less radiation leaves, so the Earth absorbs faster than it emits, and it warms up."
+    },
+    {
+     "id": "3.10b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "As the Earth warms up, what do you think happens to the rate at which it emits radiation?",
+     "options": [
+      {
+       "text": "It increases",
+       "branch": "right"
+      },
+      {
+       "text": "It decreases",
+       "branch": "down"
+      },
+      {
+       "text": "It stays the same",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: a hotter body emits more radiation, as you saw at the start. So the Earth warms until the rates balance again.",
+     "wrong": {
+      "other": "Not quite: it increases.",
+      "down": "Not quite: a hotter body emits more radiation, not less. So the Earth warms until the rates balance again.",
+      "same": "Not quite: a hotter body emits more radiation. So the Earth warms until the rates balance again."
+     },
+     "idk": [
+      {
+       "hint": "Think back to the first part of the lesson: do hotter bodies emit more or less?"
+      }
+     ],
+     "answerWhy": "A hotter body emits more radiation, so as the Earth warms its emission rises, until it balances the absorption again."
     },
     {
      "id": "3.11",
@@ -366,7 +445,22 @@
     {
      "id": "4.1",
      "type": "say",
-     "text": "Last, a required practical. It investigates how the nature of a surface affects how much infrared radiation it emits or absorbs."
+     "text": "Last, a practical you are expected to know. It investigates how the nature of a surface, meaning what it is like (its colour and how shiny it is), affects how much infrared it emits or absorbs."
+    },
+    {
+     "id": "4.1a",
+     "type": "say",
+     "text": "First, three words for any experiment. The independent variable is the thing you change on purpose."
+    },
+    {
+     "id": "4.1b",
+     "type": "say",
+     "text": "The dependent variable is the thing you measure, to see how it depends on what you changed."
+    },
+    {
+     "id": "4.1c",
+     "type": "say",
+     "text": "Control variables are the things you keep the same, so that only the independent variable affects the result. That makes it a fair test."
     },
     {
      "id": "4.2",
@@ -397,7 +491,7 @@
        "branch": "same"
       }
      ],
-     "right": "Yes: matt black is the best emitter of the three.",
+     "right": "Yes: the matt black face emits the most infrared, and the shiny silver face emits the least.",
      "wrong": {
       "other": "Not quite: the matt black face.",
       "shiny": "Not quite: shiny silver emits the least. Matt black emits the most.",
@@ -405,31 +499,26 @@
      },
      "idk": [
       {
-       "hint": "Think of the perfect black body: the best emitter."
+       "hint": "A good absorber is a good emitter. Which surface would take in the most radiation?"
       }
      ],
      "answerWhy": "The matt black face emits the most infrared; the shiny silver face emits the least."
     },
     {
-     "id": "4.5",
-     "type": "say",
-     "text": "The result: the matt black face emits the most infrared, and the shiny silver face emits the least."
-    },
-    {
      "id": "4.6",
      "type": "say",
-     "text": "Surfaces absorb infrared in the same order. A matt black surface is the best absorber. A shiny silver surface is the worst, because it reflects most of the radiation."
+     "text": "Surfaces absorb infrared in the same way. A matt black surface is the best absorber. A shiny silver surface is the worst, because it reflects most of the radiation."
     },
     {
      "id": "4.7",
      "type": "say",
-     "text": "To test absorbing, put containers with different surfaces the same distance from a heater, and measure the temperature rise of each."
+     "text": "To test absorbing, put two identical containers of cold water, one matt black and one shiny silver, the same distance from a heater. Measure the temperature rise of the water in each over the same time."
     },
     {
      "id": "4.8",
      "type": "ask",
      "kind": "tap",
-     "question": "In the cube experiment, which is the dependent variable: the thing you measure?",
+     "question": "In the cube experiment, which is the dependent variable?",
      "options": [
       {
        "text": "The infrared detector reading",
@@ -447,12 +536,12 @@
      "right": "Yes: the detector reading is what you measure; the surface is what you change.",
      "wrong": {
       "other": "Not quite: the infrared detector reading.",
-      "independent": "Not quite: the surface is what you change, the independent variable. You measure the detector reading.",
-      "control": "Not quite: the distance is kept the same, a control variable. You measure the detector reading."
+      "independent": "Not quite: the surface is what you change: the independent variable. You measure the detector reading.",
+      "control": "Not quite: the distance is kept the same: a control variable. You measure the detector reading."
      },
      "idk": [
       {
-       "hint": "Which one do you read off the detector?"
+       "hint": "The dependent variable is the one you measure."
       }
      ],
      "answerWhy": "You change the surface and measure the infrared detector reading, so the reading is the dependent variable."
@@ -460,7 +549,12 @@
     {
      "id": "4.9",
      "type": "say",
-     "text": "Keep the water temperature, the distance and the detector the same. The hot water and the hot cube can scald or burn you, so handle them with care."
+     "text": "The water temperature, the distance and the detector are control variables. Keeping them the same means only the surface affects the reading."
+    },
+    {
+     "id": "4.9b",
+     "type": "say",
+     "text": "Take care: the hot water and the hot cube can scald or burn you."
     },
     {
      "id": "4.10",
@@ -500,7 +594,7 @@
      "wrong": {
       "other": "Not quite: all objects.",
       "hot": "Not quite: even ice emits infrared. All objects do.",
-      "black": "Not quite: all objects emit infrared; black ones are just the best emitters."
+      "black": "Not quite: all objects emit infrared; matt black ones are just the best emitters."
      },
      "idk": [
       {
@@ -570,7 +664,7 @@
      },
      "idk": [
       {
-       "hint": "Black: it takes everything in."
+       "hint": "A perfect black body is defined by what it does with incident radiation."
       }
      ],
      "answerWhy": "A perfect black body absorbs all the radiation incident on it.",
@@ -595,7 +689,7 @@
        "branch": "same"
       }
      ],
-     "right": "Yes: more energy leaves than arrives, so it cools.",
+     "right": "Yes: more radiation leaves than arrives, so it cools.",
      "wrong": {
       "other": "Not quite: it decreases.",
       "up": "Not quite: emitting faster than absorbing makes the temperature decrease.",
@@ -624,15 +718,15 @@
        "branch": "black"
       },
       {
-       "text": "A white surface",
-       "branch": "white"
+       "text": "They all absorb the same",
+       "branch": "same"
       }
      ],
      "right": "Yes: shiny silver reflects most of the radiation, so it absorbs the least.",
      "wrong": {
       "other": "Not quite: a shiny silver surface.",
       "black": "Not quite: matt black is the best absorber. Shiny silver is the worst.",
-      "white": "Not quite: in the practical, shiny silver was worst at both emitting and absorbing."
+      "same": "Not quite: surfaces differ: matt black absorbs the most and shiny silver the least."
      },
      "idk": [
       {

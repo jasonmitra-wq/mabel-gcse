@@ -1,7 +1,7 @@
 {
  "lesson": "p6-light",
  "version": 1,
- "about": "The scripted AI lesson for p6-light (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage: no total internal reflection, critical angle or optical fibres; convex lens and principal focus as the spec words them. The refraction speed explanation and wave fronts are Higher content, taught as in the lesson. It opens with two recall questions from p6-em-spectrum and p6-wave-properties.",
+ "about": "The scripted AI lesson for p6-light (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage: no total internal reflection, critical angle or optical fibres; convex lens and principal focus as the spec words them. The refraction speed explanation and wave fronts are Higher content, taught as in the lesson. It opens with two recall questions from p6-em-spectrum and p6-wave-properties. Round 1 review fixes 2026-12-11.",
  "keyPoints": [
   {
    "kp": 0,
@@ -39,7 +39,7 @@
      },
      "idk": [
       {
-       "hint": "The name of the group tells you."
+       "hint": "Which of the three is the light we see by?"
       }
      ],
      "answerWhy": "Our eyes only detect visible light."
@@ -71,7 +71,7 @@
      },
      "idk": [
       {
-       "hint": "The wave goes through."
+       "hint": "The wave was not bounced back, and not taken in."
       }
      ],
      "answerWhy": "When a wave passes through into a new material and carries on, it is transmitted."
@@ -79,22 +79,27 @@
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. Light reflects off surfaces, and it follows the law of reflection: the angle of incidence equals the angle of reflection."
+     "text": "Now this lesson. Reflection is light bouncing off a surface. We draw the path of light as a ray: a straight line with an arrow."
     },
     {
      "id": "1.3",
      "type": "say",
-     "text": "Both angles are measured from the normal, a line at right angles to the surface where the light hits."
+     "text": "Angles are measured from the normal, a line at right angles to the surface where the light hits."
     },
     {
-     "id": "1.4",
+     "id": "1.3a",
      "type": "say",
-     "text": "To draw a reflection ray diagram, first draw the mirror as a straight line. Where the ray hits it, draw the normal at right angles to the mirror, as a dashed line."
+     "text": "The angle between the incoming ray and the normal is called the angle of incidence."
     },
     {
-     "id": "1.5",
+     "id": "1.3b",
      "type": "say",
-     "text": "Draw the incoming ray to that point, with an arrow, and measure the angle of incidence from the normal with a protractor. Then draw the reflected ray on the other side of the normal, at the same angle."
+     "text": "The angle between the reflected ray and the normal is called the angle of reflection."
+    },
+    {
+     "id": "1.3c",
+     "type": "say",
+     "text": "The law of reflection says: the angle of incidence equals the angle of reflection."
     },
     {
      "id": "1.6",
@@ -123,15 +128,30 @@
      },
      "idk": [
       {
-       "hint": "The law of reflection says the two angles are equal."
+       "hint": "The two angles are equal."
       }
      ],
      "answerWhy": "The angle of reflection equals the angle of incidence: 40°."
     },
     {
+     "id": "1.4",
+     "type": "say",
+     "text": "To draw a reflection ray diagram, first draw the mirror as a straight line. Then, where the ray hits, draw the normal at right angles to the mirror, as a dashed line."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "Next, draw the incoming ray to that point with an arrow, and measure the angle of incidence with a protractor."
+    },
+    {
+     "id": "1.5b",
+     "type": "say",
+     "text": "Last, draw the reflected ray on the other side of the normal, at the same angle, with an arrow pointing away."
+    },
+    {
      "id": "1.7",
      "type": "say",
-     "text": "During reflection, the wave speed, frequency and wavelength do not change."
+     "text": "Light is a wave. During reflection its speed, frequency and wavelength do not change."
     },
     {
      "id": "1.8",
@@ -147,33 +167,33 @@
      "id": "1.10",
      "type": "ask",
      "kind": "tap",
-     "question": "Why can you see your face in a mirror, but not in a sheet of white paper?",
+     "question": "A polished metal tray and a sheet of paper are both in sunlight. Which one gives specular reflection?",
      "options": [
       {
-       "text": "The paper's rough surface scatters the light",
+       "text": "The polished tray",
        "branch": "right"
       },
       {
-       "text": "The paper absorbs all the light",
-       "branch": "absorb"
+       "text": "The sheet of paper",
+       "branch": "paper"
       },
       {
-       "text": "The mirror makes its own light",
-       "branch": "own"
+       "text": "Both of them",
+       "branch": "both"
       }
      ],
-     "right": "Yes: paper gives diffuse reflection, so there is no clear image.",
+     "right": "Yes: its smooth surface reflects light in a single direction, so you can see a reflection in it.",
      "wrong": {
-      "other": "Not quite: the paper's rough surface scatters the light.",
-      "absorb": "Not quite: if paper absorbed all the light it would look black. Its rough surface scatters the light.",
-      "own": "Not quite: a mirror only reflects light. The paper's rough surface scatters it, so there is no image."
+      "other": "Not quite: the polished tray.",
+      "paper": "Not quite: paper is rough close up, so it scatters light: diffuse reflection. The smooth tray gives specular reflection.",
+      "both": "Not quite: only a smooth surface gives specular reflection. The rough paper gives diffuse reflection."
      },
      "idk": [
       {
-       "hint": "Is paper smooth or rough, close up?"
+       "hint": "Which one is smooth enough to see yourself in?"
       }
      ],
-     "answerWhy": "A mirror is smooth and gives specular reflection; paper is rough and scatters the light, so there is no clear image."
+     "answerWhy": "Specular reflection needs a smooth surface, like the polished tray. The rough paper gives diffuse reflection."
     },
     {
      "id": "1.11",
@@ -204,18 +224,18 @@
     {
      "id": "2.2",
      "type": "say",
-     "text": "When light passes from air into glass or water at an angle, it bends toward the normal. The angle of refraction, between the refracted ray and the normal, is smaller than the angle of incidence."
+     "text": "When light passes from air into glass or water at an angle, it bends toward the normal: inside the glass, the ray is closer to the normal than it was in the air."
     },
     {
-     "id": "2.3",
+     "id": "2.2b",
      "type": "say",
-     "text": "Coming back out into the air, light bends the other way: away from the normal."
+     "text": "The angle between the refracted ray and the normal is called the angle of refraction. Going into glass, it is smaller than the angle of incidence."
     },
     {
      "id": "2.4",
      "type": "ask",
      "kind": "tap",
-     "question": "A ray leaves the side of a block, out into the air. Which way does it bend?",
+     "question": "A ray leaves a glass block, out into the air, at an angle. Which way do you think it bends?",
      "options": [
       {
        "text": "Away from the normal",
@@ -230,18 +250,18 @@
        "branch": "straight"
       }
      ],
-     "right": "Yes: going from glass into air, light bends away from the normal.",
+     "right": "Yes: coming out into the air, light bends the other way, away from the normal.",
      "wrong": {
       "other": "Not quite: away from the normal.",
-      "toward": "Not quite: light bends toward the normal going into glass. Coming out into air, it bends away.",
-      "straight": "Not quite: at an angle, light changes direction at the boundary. From glass into air it bends away from the normal."
+      "toward": "Not quite: light bends toward the normal going into glass. Coming out into the air, it bends the other way: away from it.",
+      "straight": "Not quite: at an angle, light changes direction at the boundary. Coming out into the air, it bends away from the normal."
      },
      "idk": [
       {
        "hint": "Leaving the glass is the opposite of going in."
       }
      ],
-     "answerWhy": "From glass into air, light bends away from the normal."
+     "answerWhy": "Leaving glass for air, light bends away from the normal: the opposite of going in."
     },
     {
      "id": "2.5",
@@ -251,23 +271,28 @@
     {
      "id": "2.6",
      "type": "say",
-     "text": "Why does light bend? The wave travels at a different speed in each medium. A medium in which light travels more slowly is called optically denser. This is not the same as having more mass in each cubic metre."
+     "text": "Why does light bend? The material a wave travels through is called a medium. Light travels at a different speed in each medium."
+    },
+    {
+     "id": "2.6b",
+     "type": "say",
+     "text": "A medium in which light travels more slowly is called optically denser. Optically denser does not mean heavier: it is only about how slowly light travels in it."
     },
     {
      "id": "2.7",
      "type": "say",
-     "text": "Light slows down when it enters an optically denser medium, such as glass, so it bends toward the normal. It speeds up when it enters an optically less dense medium, so it bends away from the normal."
+     "text": "Light slows down when it enters an optically denser medium, such as glass, and it bends toward the normal. You will see why in a moment."
     },
     {
      "id": "2.8",
      "type": "say",
-     "text": "The frequency of light does not change during refraction, but its wavelength does, because v = f λ and the speed changes."
+     "text": "Remember v = f λ from the waves lesson: v is the wave speed, f the frequency and λ the wavelength. When light goes into glass, its frequency stays the same, but its speed falls."
     },
     {
      "id": "2.9",
      "type": "ask",
      "kind": "tap",
-     "question": "Light goes from air into glass. Its frequency stays the same and it slows down. What happens to its wavelength?",
+     "question": "Same frequency, lower speed: does the wavelength of the light in the glass get shorter, get longer, or stay the same?",
      "options": [
       {
        "text": "It gets shorter",
@@ -282,85 +307,117 @@
        "branch": "same"
       }
      ],
-     "right": "Yes: v = f λ, so with f the same, a smaller v means a smaller λ.",
+     "right": "Yes: speed = frequency × wavelength. The frequency is the same and the speed is less, so the wavelength is shorter.",
      "wrong": {
       "other": "Not quite: it gets shorter.",
-      "longer": "Not quite: the speed goes down and the frequency stays the same, so by v = f λ the wavelength gets shorter.",
+      "longer": "Not quite: the speed goes down and the frequency stays the same, so the wavelength must get shorter.",
       "same": "Not quite: the speed has changed and the frequency has not, so the wavelength must change. It gets shorter."
      },
      "idk": [
       {
-       "hint": "Use v = f λ. If v goes down and f stays the same, what must λ do?"
+       "hint": "Speed = frequency × wavelength. If the speed falls and the frequency stays the same, does the wavelength go up or down?"
       }
      ],
-     "answerWhy": "v = f λ. The frequency stays the same and the speed goes down, so the wavelength gets shorter."
+     "answerWhy": "Speed = frequency × wavelength. The frequency stays the same and the speed goes down, so the wavelength gets shorter."
     },
     {
      "id": "2.10",
      "type": "say",
-     "text": "To draw a refraction ray diagram, draw the boundary, such as the edge of a glass block. Draw the normal as a dashed line where the ray hits, then the incident ray to that point."
+     "text": "To draw a refraction ray diagram, draw the edge of the glass block. Draw the normal as a dashed line where the ray hits, then the incoming ray to that point."
     },
     {
      "id": "2.11",
      "type": "say",
-     "text": "Inside the glass, draw the refracted ray bending toward the normal. Where the ray leaves the block, draw another normal. The ray bends away from it as it passes back into the air."
+     "text": "Inside the glass, draw the ray bending toward the normal. Where it leaves the block, draw another normal, and bend the ray the other way."
     },
     {
      "id": "2.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "On a refraction ray diagram, what do you measure the angles from?",
+     "options": [
+      {
+       "text": "The normal",
+       "branch": "right"
+      },
+      {
+       "text": "The surface of the block",
+       "branch": "surface"
+      },
+      {
+       "text": "The other ray",
+       "branch": "ray"
+      }
+     ],
+     "right": "Yes: the angle of incidence and the angle of refraction are both measured from the normal.",
+     "wrong": {
+      "other": "Not quite: the normal.",
+      "surface": "Not quite: angles are always measured from the normal, not from the surface.",
+      "ray": "Not quite: each angle is measured between its ray and the normal."
+     },
+     "idk": [
+      {
+       "hint": "Think of the dashed line you draw first."
+      }
+     ],
+     "answerWhy": "Both angles are measured from the normal."
+    },
+    {
+     "id": "2.12b",
      "type": "say",
-     "text": "Mark the angle of incidence and the angle of refraction, both from the normal. The rules are the same whether the boundary is drawn flat or upright on the page."
+     "text": "The rules are the same whether the boundary is drawn flat or upright on the page."
     },
     {
      "id": "2.13",
      "type": "say",
-     "text": "A wave front is a line joining the points along the crest of one wave. Picture wave fronts reaching a glass block at an angle."
-    },
-    {
-     "id": "2.14",
-     "type": "say",
-     "text": "One end of each wave front reaches the glass first, so it slows down first. The rest of that wave front is still in the air, moving faster. The wave front turns, and the wave changes direction."
+     "text": "Rays show which way a wave travels. Another way to picture a wave uses a wave front: a line joining the points along the crest of one wave, like one line of ripples on a pond."
     },
     {
      "id": "2.15",
      "type": "ask",
      "kind": "tap",
-     "question": "Why does a wave front turn when it reaches glass at an angle?",
+     "question": "Wave fronts reach a glass block at an angle, so one end of each wave front reaches the glass first. What do you think happens to that end?",
      "options": [
       {
-       "text": "One end slows down before the rest",
+       "text": "It slows down before the rest",
        "branch": "right"
       },
       {
-       "text": "The glass pulls it sideways",
-       "branch": "pull"
+       "text": "It speeds up",
+       "branch": "faster"
       },
       {
-       "text": "It speeds up in the glass",
-       "branch": "faster"
+       "text": "It stops",
+       "branch": "stops"
       }
      ],
-     "right": "Yes: the end that reaches the glass first slows first, so the wave front turns.",
+     "right": "Yes: that end slows down first, while the rest is still in the air, moving faster.",
      "wrong": {
-      "other": "Not quite: one end slows down before the rest.",
-      "pull": "Not quite: nothing pulls it. One end slows down first, while the rest still moves faster, so it turns.",
-      "faster": "Not quite: light slows down in glass. One end slows first, so the wave front turns."
+      "other": "Not quite: it slows down before the rest.",
+      "faster": "Not quite: light slows down in glass. That end slows down first, while the rest is still moving faster in the air.",
+      "stops": "Not quite: light does not stop in glass. That end slows down first, while the rest is still in the air."
      },
      "idk": [
       {
-       "hint": "Which part of the wave front reaches the glass first?"
+       "hint": "Does light travel faster or slower in glass?"
       }
      ],
-     "answerWhy": "One end of the wave front reaches the glass and slows down first, while the rest moves faster, so the wave front turns."
+     "answerWhy": "The end that reaches the glass first slows down first, while the rest of the wave front is still moving faster in the air."
+    },
+    {
+     "id": "2.14",
+     "type": "say",
+     "text": "Because one end is slowed first, the wave front turns, and the wave changes direction. In the glass the wave fronts are closer together, because the wavelength is shorter there."
     },
     {
      "id": "2.16",
      "type": "own",
-     "prompt": "In one line: what happens to light going from air into glass at an angle?",
+     "prompt": "In one line: which way does light bend going from air into glass, and why?",
      "points": [
       "It bends toward the normal",
       "It slows down in the glass"
      ],
-     "idk": "No problem. A good line would be: light going from air into glass at an angle slows down and bends toward the normal."
+     "idk": "No problem. A good line would be: light going from air into glass at an angle bends toward the normal, because it slows down in the glass."
     }
    ]
   },
@@ -381,7 +438,12 @@
     {
      "id": "3.3",
      "type": "say",
-     "text": "An object that does not let light through is opaque. Its colour depends on which wavelengths it reflects most strongly. The wavelengths it does not reflect are absorbed."
+     "text": "An object that does not let light through is opaque."
+    },
+    {
+     "id": "3.3b",
+     "type": "say",
+     "text": "An opaque object's colour depends on which wavelengths it reflects most strongly. The wavelengths it does not reflect are absorbed."
     },
     {
      "id": "3.4",
@@ -470,7 +532,7 @@
     {
      "id": "3.10",
      "type": "say",
-     "text": "Now look at a blue object through the same red filter. The object reflects only blue light, and the filter absorbs blue."
+     "text": "Now look at a blue object through the same red filter."
     },
     {
      "id": "3.11",
@@ -491,15 +553,15 @@
        "branch": "blue"
       }
      ],
-     "right": "Yes: no light from the object gets through the filter, so it looks black.",
+     "right": "Yes: the object reflects only blue, and the red filter absorbs blue. No light reaches your eye, so it looks black.",
      "wrong": {
       "other": "Not quite: black.",
-      "mix": "Not quite: colours do not mix here. The filter absorbs the blue light, so no light reaches your eye: black.",
+      "mix": "Not quite: colours do not mix here. The object reflects only blue, and the red filter absorbs blue, so it looks black.",
       "blue": "Not quite: the red filter absorbs blue light, so none reaches your eye. The object looks black."
      },
      "idk": [
       {
-       "hint": "Can blue light get through a red filter?"
+       "hint": "Which colour does the object reflect, and can that colour get through a red filter?"
       }
      ],
      "answerWhy": "The object reflects only blue, and the red filter absorbs blue, so no light reaches your eye. It looks black."
@@ -507,12 +569,12 @@
     {
      "id": "3.12",
      "type": "own",
-     "prompt": "In one line: why does a red apple look red?",
+     "prompt": "In one line: why does a green leaf look green in white light?",
      "points": [
-      "It reflects red light",
+      "It reflects green light",
       "It absorbs the other colours"
      ],
-     "idk": "No problem. A good line would be: a red apple reflects red light and absorbs the other colours."
+     "idk": "No problem. A good line would be: a green leaf reflects green light and absorbs the other colours."
     }
    ]
   },
@@ -521,9 +583,14 @@
    "heading": "Lenses, ray diagrams and magnification",
    "steps": [
     {
+     "id": "4.0",
+     "type": "say",
+     "text": "A lens is a shaped piece of glass or clear plastic. It refracts light to form an image: a picture of an object, like the picture a camera makes."
+    },
+    {
      "id": "4.1",
      "type": "say",
-     "text": "A lens forms an image by refracting light. A convex lens is thicker in the middle."
+     "text": "A convex lens is thicker in the middle."
     },
     {
      "id": "4.2",
@@ -533,75 +600,90 @@
     {
      "id": "4.3",
      "type": "say",
-     "text": "The distance from the lens to the principal focus is called the focal length."
+     "text": "The distance from the lens to the principal focus is called the focal length. A convex lens has a principal focus on each side, both the same distance from the lens."
     },
     {
      "id": "4.4",
      "type": "say",
-     "text": "Ray diagrams use standard rays. The principal axis is the line through the centre of the lens, at right angles to it. A ray parallel to the principal axis refracts through the principal focus."
+     "text": "The principal axis is the line through the centre of the lens, at right angles to it."
+    },
+    {
+     "id": "4.4b",
+     "type": "say",
+     "text": "Ray diagrams use standard rays. A ray parallel to the principal axis refracts through the principal focus on the far side."
     },
     {
      "id": "4.5",
      "type": "say",
-     "text": "A ray through the centre of the lens passes straight through. A ray through the principal focus on the near side leaves parallel to the axis. Where the rays meet, an image forms."
+     "text": "A ray through the centre of the lens passes straight through without bending."
+    },
+    {
+     "id": "4.5b",
+     "type": "say",
+     "text": "A ray through the principal focus on the object's side leaves the lens parallel to the axis. Where the rays meet, an image forms."
     },
     {
      "id": "4.6",
      "type": "say",
-     "text": "If the rays really meet, the image is a real image. It can be projected onto a screen, and it is upside down. It forms when the object is further away than F."
+     "text": "If the rays really meet, the image is a real image. It can be projected onto a screen, and it is upside down. It forms when the object is further from the lens than the principal focus."
     },
     {
      "id": "4.7",
      "type": "say",
-     "text": "If the rays only appear to spread out from a point, the image is a virtual image. It cannot be projected, and it is upright. It forms when the object is between the lens and F, as in a magnifying glass."
+     "text": "If the rays leaving the lens spread apart, they never meet. Traced back, they seem to come from one point, and the image there is a virtual image. It cannot be projected, and it is upright."
+    },
+    {
+     "id": "4.7b",
+     "type": "say",
+     "text": "A virtual image forms when the object is closer to the lens than the principal focus, as in a magnifying glass."
     },
     {
      "id": "4.8",
      "type": "ask",
      "kind": "tap",
-     "question": "A magnifying glass makes an upright image that cannot be put on a screen. What kind of image is it?",
+     "question": "A camera lens makes an upside-down image on its sensor screen. What kind of image is it?",
      "options": [
       {
-       "text": "Virtual",
+       "text": "Real",
        "branch": "right"
       },
       {
-       "text": "Real",
-       "branch": "real"
+       "text": "Virtual",
+       "branch": "virtual"
       },
       {
        "text": "Diffuse",
        "branch": "diffuse"
       }
      ],
-     "right": "Yes: the rays only appear to come from it, so it cannot be projected, and it is upright.",
+     "right": "Yes: the rays really meet on the screen, so the image is real and upside down.",
      "wrong": {
-      "other": "Not quite: virtual.",
-      "real": "Not quite: a real image can be projected and is upside down. This one is virtual.",
-      "diffuse": "Not quite: diffuse is a kind of reflection. An image that cannot be projected is virtual."
+      "other": "Not quite: real.",
+      "virtual": "Not quite: a virtual image cannot be put on a screen and is upright. This one is real.",
+      "diffuse": "Not quite: diffuse is a kind of reflection. An image on a screen is a real image."
      },
      "idk": [
       {
-       "hint": "Can it be put on a screen?"
+       "hint": "Can this image be put on a screen?"
       }
      ],
-     "answerWhy": "An upright image that cannot be projected is a virtual image."
+     "answerWhy": "An image that can be put on a screen, upside down, is a real image."
     },
     {
      "id": "4.9",
      "type": "say",
-     "text": "A concave lens is thinner in the middle. It makes parallel rays spread out. They seem to come from a principal focus on the same side as the object."
+     "text": "A concave lens is thinner in the middle. It makes parallel rays spread apart, as if they came from the principal focus on the object's side."
     },
     {
      "id": "4.10",
      "type": "say",
-     "text": "For a concave lens, a ray parallel to the axis spreads out as if from the principal focus on the near side. A central ray is not bent at all."
+     "text": "A ray through the centre of a concave lens passes straight through, as for a convex lens."
     },
     {
      "id": "4.11",
      "type": "ask",
      "kind": "tap",
-     "question": "What kind of image does a concave lens make?",
+     "question": "The rays leaving a concave lens always spread apart. What kind of image does it make?",
      "options": [
       {
        "text": "Always a virtual image",
@@ -616,23 +698,23 @@
        "branch": "both"
       }
      ],
-     "right": "Yes: a concave lens always makes a virtual image, upright and smaller than the object.",
+     "right": "Yes: the rays never really meet, so the image is always virtual. It is also upright and smaller than the object.",
      "wrong": {
       "other": "Not quite: always a virtual image.",
-      "real": "Not quite: the rays from a concave lens spread out, so they never really meet. The image is always virtual.",
+      "real": "Not quite: spreading rays never really meet, so the image is always virtual.",
       "both": "Not quite: that is true of a convex lens. A concave lens only ever makes a virtual image."
      },
      "idk": [
       {
-       "hint": "Do the rays from a concave lens ever really meet?"
+       "hint": "Can spreading rays ever really meet?"
       }
      ],
-     "answerWhy": "A concave lens spreads rays out, so they never really meet: its image is always virtual, upright and smaller."
+     "answerWhy": "Rays that spread apart never meet, so a concave lens always makes a virtual image."
     },
     {
      "id": "4.12",
      "type": "say",
-     "text": "The two lenses share a lot: both refract light, and both have a principal focus and a focal length. The difference is that one brings parallel rays together and the other spreads them apart."
+     "text": "The two lenses share a lot: both refract light, and both have a principal focus and a focal length. The difference: a convex lens brings parallel rays together, and a concave lens spreads them apart."
     },
     {
      "id": "4.13",
@@ -687,6 +769,11 @@
      "answerWhy": "Magnification = image height ÷ object height = 10 ÷ 2 = 5."
     },
     {
+     "id": "4.15b",
+     "type": "say",
+     "text": "To find an image height, rearrange: image height = magnification × object height."
+    },
+    {
      "id": "4.16",
      "type": "ask",
      "kind": "tap",
@@ -713,7 +800,7 @@
      },
      "idk": [
       {
-       "hint": "Rearrange: image height = magnification × object height."
+       "hint": "Multiply the magnification by the object height."
       }
      ],
      "answerWhy": "Image height = magnification × object height = 3 × 4 = 12 cm."
@@ -742,7 +829,7 @@
     {
      "id": "5.1",
      "type": "say",
-     "text": "Last, a required practical: reflection and refraction. A ray box is a lamp in a box with a narrow slit, which makes a thin beam of light."
+     "text": "Last, a practical you are expected to know: reflection and refraction. A ray box is a lamp in a box with a narrow slit, which makes a thin beam of light."
     },
     {
      "id": "5.2",
@@ -752,21 +839,21 @@
     {
      "id": "5.3",
      "type": "say",
-     "text": "For reflection, stand the mirror on a line drawn on the paper, and draw a normal to the line. Shine the ray at the mirror where the normal meets it. Mark the incident and reflected rays with small crosses."
+     "text": "For reflection, stand the mirror on a line drawn on the paper, and draw a normal to the line. Shine the ray at the mirror where the normal meets it."
     },
     {
-     "id": "5.4",
+     "id": "5.3b",
      "type": "say",
-     "text": "Remove the mirror and join the crosses with a ruler. Measure both angles from the normal. Repeat for several angles, then try other surfaces."
+     "text": "Mark two small crosses along the incoming ray, and two along the reflected ray."
     },
     {
      "id": "5.5",
      "type": "ask",
      "kind": "tap",
-     "question": "Why do you mark the rays with crosses, then join them after removing the mirror?",
+     "question": "Why do you mark crosses, then join them with a ruler after removing the mirror?",
      "options": [
       {
-       "text": "To draw the rays accurately with a ruler",
+       "text": "You cannot lay a ruler along a beam of light",
        "branch": "right"
       },
       {
@@ -778,18 +865,55 @@
        "branch": "bigger"
       }
      ],
-     "right": "Yes: the crosses fix where the light went, so you can draw straight, accurate rays.",
+     "right": "Yes: the crosses fix where the light went, so you can draw straight, accurate rays afterwards.",
      "wrong": {
-      "other": "Not quite: to draw the rays accurately with a ruler.",
+      "other": "Not quite: you cannot lay a ruler along a beam of light.",
       "better": "Not quite: the crosses do not change the light. They let you draw the rays accurately with a ruler.",
       "bigger": "Not quite: the angles stay the same. The crosses let you draw the rays accurately."
      },
      "idk": [
       {
-       "hint": "Can you draw on the paper while the light is shining across it?"
+       "hint": "Could you rule a line along a beam of light while it is shining?"
       }
      ],
      "answerWhy": "The crosses record where the light went, so you can join them with a ruler and measure the angles accurately."
+    },
+    {
+     "id": "5.4",
+     "type": "say",
+     "text": "Remove the mirror and join each pair of crosses with a ruler. Measure the angle of incidence and the angle of reflection. Repeat for several angles, then try other surfaces."
+    },
+    {
+     "id": "5.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "In the reflection practical, you set an angle of incidence of 35°. What angle of reflection should you measure?",
+     "options": [
+      {
+       "text": "35°",
+       "branch": "right"
+      },
+      {
+       "text": "55°",
+       "branch": "surface"
+      },
+      {
+       "text": "70°",
+       "branch": "double"
+      }
+     ],
+     "right": "Yes: the angle of reflection equals the angle of incidence.",
+     "wrong": {
+      "other": "Not quite: 35°.",
+      "surface": "Not quite: 55° is measured from the mirror. From the normal it equals the angle of incidence: 35°.",
+      "double": "Not quite: 70° is the angle between the two rays. The angle of reflection is 35°."
+     },
+     "idk": [
+      {
+       "hint": "Angle of incidence and angle of reflection: how do they compare?"
+      }
+     ],
+     "answerWhy": "The angle of reflection should equal the angle of incidence: 35°."
     },
     {
      "id": "5.6",
@@ -799,44 +923,17 @@
     {
      "id": "5.7",
      "type": "say",
-     "text": "Remove the block and join the points, to show the ray's path through it. Use the protractor on the two angles here too. Repeat for a range of angles, then with a block of a different material."
-    },
-    {
-     "id": "5.8",
-     "type": "ask",
-     "kind": "tap",
-     "question": "What do the reflection results show?",
-     "options": [
-      {
-       "text": "The two angles are always equal",
-       "branch": "right"
-      },
-      {
-       "text": "The reflected angle is always bigger",
-       "branch": "bigger"
-      },
-      {
-       "text": "The angles are not linked",
-       "branch": "notlinked"
-      }
-     ],
-     "right": "Yes: the angle of incidence always equals the angle of reflection.",
-     "wrong": {
-      "other": "Not quite: the two angles are always equal.",
-      "bigger": "Not quite: the results follow the law of reflection: the two angles are equal.",
-      "notlinked": "Not quite: the angles are linked: the angle of incidence equals the angle of reflection."
-     },
-     "idk": [
-      {
-       "hint": "Think of the law of reflection."
-      }
-     ],
-     "answerWhy": "The angle of incidence always equals the angle of reflection."
+     "text": "Remove the block and join the points, to show the ray's path through it. With the protractor, find the angle of refraction as well as the angle of incidence. Repeat for a range of angles, then with a block of a different material."
     },
     {
      "id": "5.9",
      "type": "say",
-     "text": "For refraction, the ray bends toward the normal as it enters the block. Different materials bend the light by different amounts. A graph of angle of refraction against angle of incidence is a curve, not a straight line."
+     "text": "For refraction, the ray bends toward the normal as it enters the block. Different materials bend the light by different amounts."
+    },
+    {
+     "id": "5.9b",
+     "type": "say",
+     "text": "If you plot angle of refraction against angle of incidence, the points lie on a curve, not a straight line."
     },
     {
      "id": "5.10",
@@ -846,12 +943,12 @@
     {
      "id": "5.11",
      "type": "own",
-     "prompt": "In one line: in the refraction practical, how do you find the path of the ray through the block?",
+     "prompt": "In one line: in the refraction practical, how do you find the ray's path through the glass block?",
      "points": [
       "Mark where the ray goes in and comes out",
       "Remove the block and join the points"
      ],
-     "idk": "No problem. A good line would be: mark where the ray goes into and comes out of the block, then remove the block and join the points."
+     "idk": "No problem. A good line would be: to find the ray's path through the block, mark where it goes in and comes out, then remove the block and join the points."
     },
     {
      "id": "5.12",
@@ -885,7 +982,7 @@
      },
      "idk": [
       {
-       "hint": "The law of reflection."
+       "hint": "The two angles are equal."
       }
      ],
      "answerWhy": "The angle of reflection equals the angle of incidence: 25°.",
@@ -961,33 +1058,33 @@
      "id": "5.16",
      "type": "ask",
      "kind": "tap",
-     "question": "Quiz, question 4 of 6: white light shines on a green leaf. Why does it look green?",
+     "question": "Quiz, question 4 of 6: white light shines on a yellow banana. Why does it look yellow?",
      "options": [
       {
-       "text": "It reflects green and absorbs the rest",
+       "text": "It reflects yellow and absorbs the rest",
        "branch": "right"
       },
       {
-       "text": "It absorbs green and reflects the rest",
+       "text": "It absorbs yellow and reflects the rest",
        "branch": "swap"
       },
       {
-       "text": "It turns white light into green",
+       "text": "It turns white light into yellow",
        "branch": "turn"
       }
      ],
      "right": "Yes: an opaque object looks the colour it reflects.",
      "wrong": {
-      "other": "Not quite: it reflects green and absorbs the rest.",
-      "swap": "Not quite: it is the other way round: the leaf reflects green and absorbs the other colours.",
-      "turn": "Not quite: the leaf does not change the light. It reflects green and absorbs the other colours."
+      "other": "Not quite: it reflects yellow and absorbs the rest.",
+      "swap": "Not quite: it is the other way round: the banana reflects yellow and absorbs the other colours.",
+      "turn": "Not quite: the banana does not change the light. It reflects yellow and absorbs the other colours."
      },
      "idk": [
       {
        "hint": "You see the colour that comes back."
       }
      ],
-     "answerWhy": "The leaf reflects green light and absorbs the other colours.",
+     "answerWhy": "The banana reflects yellow light and absorbs the other colours.",
      "quiz": true
     },
     {

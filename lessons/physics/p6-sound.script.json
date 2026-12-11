@@ -1,7 +1,7 @@
 {
  "lesson": "p6-sound",
  "version": 1,
- "about": "The scripted AI lesson for p6-sound (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage: no infrasound, decibels or hearing-with-age figures, no steel or water speeds, air 330 m/s, echo sounding and industrial imaging. The ear, ultrasound and seismic waves are Higher content, taught as in the lesson. It opens with two recall questions from p6-wave-properties and p6-light.",
+ "about": "The scripted AI lesson for p6-sound (2026-12-01, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-01-p6-continue-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P6 triage: no infrasound, decibels or hearing-with-age figures, no steel or water speeds, air 330 m/s, echo sounding and industrial imaging. The ear, ultrasound and seismic waves are Higher content, taught as in the lesson. It comes after p6-wave-properties, p6-em-spectrum and p6-light, and recalls frequency, amplitude, transverse waves and ionising radiation from them. Round 1 review fixes 2026-12-11.",
  "keyPoints": [
   {
    "kp": 0,
@@ -31,7 +31,7 @@
        "branch": "add"
       }
      ],
-     "right": "Yes: v = f λ = 110 × 3 = 330 m/s.",
+     "right": "Yes: wave speed = frequency × wavelength = 110 × 3 = 330 m/s.",
      "wrong": {
       "other": "Not quite: 330 m/s.",
       "divide": "Not quite: multiply the frequency by the wavelength: 110 × 3 = 330 m/s.",
@@ -39,57 +39,62 @@
      },
      "idk": [
       {
-       "hint": "Use v = f λ."
+       "hint": "Wave speed = frequency × wavelength."
       }
      ],
-     "answerWhy": "v = f λ = 110 × 3 = 330 m/s."
+     "answerWhy": "Wave speed = frequency × wavelength = 110 × 3 = 330 m/s."
     },
     {
      "id": "1.1b",
      "type": "ask",
      "kind": "tap",
-     "question": "Second: light passes from air into glass at an angle. Which way does it bend?",
+     "question": "Second: in a transverse wave, how does the oscillation compare with the direction the wave travels?",
      "options": [
       {
-       "text": "Toward the normal",
+       "text": "At right angles to it",
        "branch": "right"
       },
       {
-       "text": "Away from the normal",
-       "branch": "away"
+       "text": "Parallel to it",
+       "branch": "parallel"
       },
       {
-       "text": "It does not bend",
+       "text": "There is no oscillation",
        "branch": "none"
       }
      ],
-     "right": "Yes: going into glass, light bends toward the normal.",
+     "right": "Yes: in a transverse wave, like ripples on water, the oscillation is at right angles to the direction of travel.",
      "wrong": {
-      "other": "Not quite: toward the normal.",
-      "away": "Not quite: away from the normal is when light comes out into air. Going into glass it bends toward the normal.",
-      "none": "Not quite: at an angle, light changes direction at the boundary. Into glass, it bends toward the normal."
+      "other": "Not quite: at right angles to it.",
+      "parallel": "Not quite: parallel is a longitudinal wave. In a transverse wave the oscillation is at right angles to the direction of travel.",
+      "none": "Not quite: every wave has an oscillation. In a transverse wave it is at right angles to the direction of travel."
      },
      "idk": [
       {
-       "hint": "The normal is the line at right angles to the surface."
+       "hint": "Think of ripples on a pond: the water goes up and down as the ripples travel across."
       }
      ],
-     "answerWhy": "From air into glass, light bends toward the normal."
+     "answerWhy": "In a transverse wave the oscillation is at right angles to the direction the wave travels."
     },
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. Sound is made by vibrating objects, such as a loudspeaker cone, your vocal cords or a drum skin."
+     "text": "Now this lesson. Sound is made by vibrating objects, such as a loudspeaker cone, your vocal cords or a drum skin. The vibrating object pushes and pulls on the particles around it, again and again."
     },
     {
      "id": "1.3",
      "type": "say",
-     "text": "The vibrating object pushes and pulls on the particles around it, again and again. Sound is a mechanical wave: a wave that needs a medium of particles to travel."
+     "text": "The material a wave travels through is called the medium."
+    },
+    {
+     "id": "1.3b",
+     "type": "say",
+     "text": "Sound is a mechanical wave: a wave that needs a medium of particles to travel."
     },
     {
      "id": "1.4",
      "type": "say",
-     "text": "Sound is a longitudinal wave: the particles oscillate parallel to the direction the sound travels."
+     "text": "Sound is a longitudinal wave: the particles oscillate, moving back and forth, parallel to the direction the sound travels."
     },
     {
      "id": "1.5",
@@ -102,29 +107,34 @@
      "text": "Where the particles are spread apart there is a rarefaction, a region of low pressure."
     },
     {
+     "id": "1.6b",
+     "type": "say",
+     "text": "The compressions and rarefactions travel outward from the source. The particles themselves only move back and forth about one place."
+    },
+    {
      "id": "1.7",
      "type": "ask",
      "kind": "tap",
-     "question": "Why can sound not travel through a vacuum, such as space?",
+     "question": "Space is a vacuum: completely empty, with no particles. Do you think sound can travel through it?",
      "options": [
       {
-       "text": "There are no particles to pass it on",
+       "text": "No: there are no particles to pass it on",
        "branch": "right"
       },
       {
-       "text": "It is too slow to cross space",
+       "text": "Yes, but very slowly",
        "branch": "slow"
       },
       {
-       "text": "It is a transverse wave",
-       "branch": "transverse"
+       "text": "Yes, as easily as through air",
+       "branch": "easy"
       }
      ],
      "right": "Yes: sound needs particles to vibrate, and a vacuum has none.",
      "wrong": {
-      "other": "Not quite: there are no particles to pass it on.",
+      "other": "Not quite: no: there are no particles to pass it on.",
       "slow": "Not quite: speed is not the problem. A vacuum has no particles, so nothing can pass the vibrations on.",
-      "transverse": "Not quite: sound is longitudinal. It cannot cross a vacuum because there are no particles to pass it on."
+      "easy": "Not quite: sound needs particles to pass it on, and a vacuum has none. It cannot travel at all."
      },
      "idk": [
       {
@@ -136,17 +146,17 @@
     {
      "id": "1.8",
      "type": "say",
-     "text": "Space has no particles, so there is no sound there. You could not hear an explosion on the Moon."
+     "text": "You could not hear an explosion on the Moon, because the Moon has no air."
     },
     {
      "id": "1.9",
      "type": "own",
-     "prompt": "In one line: why can sound not travel through a vacuum?",
+     "prompt": "In one line: what is a compression, and what is a rarefaction?",
      "points": [
-      "Sound needs particles to vibrate",
-      "A vacuum has no particles"
+      "A compression is where particles are pushed close together",
+      "A rarefaction is where particles are spread apart"
      ],
-     "idk": "No problem. A good line would be: sound needs particles to vibrate and pass it on, and a vacuum has no particles."
+     "idk": "No problem. A good line would be: a compression is where the particles are pushed close together, and a rarefaction is where they are spread apart."
     }
    ]
   },
@@ -157,7 +167,7 @@
     {
      "id": "2.1",
      "type": "say",
-     "text": "The speed of sound depends on the medium it travels through. It does not depend on the frequency or the amplitude."
+     "text": "The speed of sound depends on the medium it travels through. It does not depend on the frequency or the amplitude, which you met in the waves lesson."
     },
     {
      "id": "2.2",
@@ -173,44 +183,44 @@
      "id": "2.4",
      "type": "ask",
      "kind": "tap",
-     "question": "Sound travels through steel, water and air. Which order is fastest to slowest?",
+     "question": "A whale's call travels through the sea. A bird's song travels through the air. Which sound travels faster?",
      "options": [
       {
-       "text": "Steel, water, air",
+       "text": "The whale's call, through water",
        "branch": "right"
       },
       {
-       "text": "Air, water, steel",
-       "branch": "reverse"
+       "text": "The bird's song, through air",
+       "branch": "air"
       },
       {
-       "text": "Water, steel, air",
-       "branch": "water"
+       "text": "They travel at the same speed",
+       "branch": "same"
       }
      ],
-     "right": "Yes: solid, then liquid, then gas.",
+     "right": "Yes: water is a liquid and air is a gas, so sound travels faster in the water.",
      "wrong": {
-      "other": "Not quite: steel, water, air.",
-      "reverse": "Not quite: that is slowest to fastest. Sound is fastest in the solid: steel, water, air.",
-      "water": "Not quite: steel is a solid, so sound is fastest there: steel, water, air."
+      "other": "Not quite: the whale's call, through water.",
+      "air": "Not quite: sound is slower in gases than in liquids. The whale's call, in water, is faster.",
+      "same": "Not quite: the speed depends on the medium. Sound is faster in water, a liquid, than in air, a gas."
      },
      "idk": [
       {
-       "hint": "Which one is a solid?"
+       "hint": "Which is a liquid and which is a gas?"
       }
      ],
-     "answerWhy": "Sound is fastest in solids, slower in liquids and slowest in gases: steel, water, air."
+     "answerWhy": "Sound is faster in liquids than in gases, so the whale's call through water travels faster."
     },
     {
      "id": "2.5",
      "type": "say",
-     "text": "A typical value for the speed of sound in air is 330 m/s. Light travels at about 3 × 10⁸ m/s, far faster."
+     "text": "A typical value for the speed of sound in air is 330 m/s."
     },
     {
      "id": "2.6",
      "type": "ask",
      "kind": "tap",
-     "question": "In a storm, why do you see lightning before you hear its thunder?",
+     "question": "In a storm, the flash and the thunder are made at the same moment. Why do you see the lightning before you hear its thunder?",
      "options": [
       {
        "text": "Light travels much faster than sound",
@@ -225,15 +235,15 @@
        "branch": "rain"
       }
      ],
-     "right": "Yes: the light reaches you almost at once, and the sound takes longer.",
+     "right": "Yes: light travels at about 3 × 10⁸ m/s, far faster than 330 m/s, so the flash arrives almost at once.",
      "wrong": {
       "other": "Not quite: light travels much faster than sound.",
-      "later": "Not quite: the flash and the thunder happen together. Light travels much faster, so it arrives first.",
+      "later": "Not quite: they are made together. Light travels much faster than sound, so it arrives first.",
       "rain": "Not quite: rain is not the reason. Light travels much faster than sound, so it arrives first."
      },
      "idk": [
       {
-       "hint": "Compare 330 m/s with 3 × 10⁸ m/s."
+       "hint": "Compare the speed of light with 330 m/s."
       }
      ],
      "answerWhy": "Light travels at about 3 × 10⁸ m/s and sound at about 330 m/s, so the flash arrives first."
@@ -241,7 +251,7 @@
     {
      "id": "2.7",
      "type": "say",
-     "text": "Sound can be reflected and refracted, just like other waves."
+     "text": "Sound can be reflected off surfaces. It can also be refracted: it changes direction as it passes into a new medium at an angle."
     },
     {
      "id": "2.8",
@@ -262,12 +272,17 @@
     {
      "id": "3.1",
      "type": "say",
-     "text": "Two properties of a sound wave decide how it sounds. How high or low a sound is, is called the pitch. A higher frequency gives a higher pitch: a piccolo makes high-frequency sound, and a bass guitar low-frequency sound."
+     "text": "Two properties of a sound wave decide how it sounds. The first is frequency: the number of waves each second, measured in hertz (Hz)."
+    },
+    {
+     "id": "3.1b",
+     "type": "say",
+     "text": "How high or low a sound is, is called the pitch. A higher frequency gives a higher pitch: a whistle is high-pitched, and a bass guitar is low-pitched."
     },
     {
      "id": "3.2",
      "type": "say",
-     "text": "How loud a sound is, is called the loudness. A larger amplitude gives a louder sound: a shout has a bigger amplitude than a whisper."
+     "text": "The second is amplitude: how far the particles move from their rest position. The loudness, how loud a sound is, depends on amplitude: a shout has a bigger amplitude than a whisper."
     },
     {
      "id": "3.3",
@@ -314,7 +329,7 @@
     {
      "id": "3.6",
      "type": "say",
-     "text": "The change can go the other way too. In a loudspeaker, a vibrating cone makes sound waves. In a microphone, incoming sound makes a small part inside move back and forth."
+     "text": "A microphone works like the ear: incoming sound makes a small part inside it vibrate. A loudspeaker does the reverse: a vibrating cone makes sound waves."
     },
     {
      "id": "3.7",
@@ -377,12 +392,17 @@
     {
      "id": "4.1",
      "type": "say",
-     "text": "An echo is a sound wave reflecting off a hard surface."
+     "text": "An echo is the reflected sound you hear a moment after the original sound, when it bounces off a hard surface."
     },
     {
      "id": "4.2",
      "type": "say",
-     "text": "Echo timing gives distances: distance = speed × time. The sound travels there and back, so the distance to the reflecting surface = (speed × time) ÷ 2."
+     "text": "To find how far away the surface is, time from making the sound to hearing the echo. Distance travelled = speed × time, with speed in m/s and time in s."
+    },
+    {
+     "id": "4.2b",
+     "type": "say",
+     "text": "The sound travels there and back, so the distance to the surface = (speed × time) ÷ 2."
     },
     {
      "id": "4.3",
@@ -390,7 +410,7 @@
      "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
      "question": "An echo returns after 0.4 s. The speed of sound in air is 330 m/s. How far away is the wall?",
      "steps": [
-      "Total distance there and back = speed × time = 330 × 0.4 = 132 m.",
+      "Distance there and back = speed × time = 330 × 0.4 = 132 m.",
       "The sound went there and back, so halve it: 132 ÷ 2.",
       "The wall is 66 m away."
      ],
@@ -403,44 +423,76 @@
      "id": "4.4",
      "type": "ask",
      "kind": "number",
-     "question": "Your turn. You shout at a cliff and hear the echo 2.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?",
+     "question": "Your turn. You shout at a cliff and hear the echo 3.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?",
      "answer": {
-      "value": 330,
+      "value": 495,
       "unit": "m",
       "tolerance": 0.01
      },
      "wrongValues": [
       {
-       "value": 660,
+       "value": 990,
        "branch": "nohalf"
       },
       {
-       "value": 165,
+       "value": 247.5,
        "branch": "quarter"
       }
      ],
-     "right": "Yes: 330 × 2.0 = 660 m there and back, so the cliff is 660 ÷ 2 = 330 m away.",
+     "right": "Yes: 330 × 3.0 = 990 m there and back, so the cliff is 990 ÷ 2 = 495 m away.",
      "wrong": {
-      "other": "Not quite: 330 m. 330 × 2.0 = 660 m there and back; halve it: 330 m.",
-      "nohalf": "Not quite: 660 m is there and back. Halve it: the cliff is 330 m away.",
-      "quarter": "Not quite: halve only once: 330 × 2.0 = 660, then 660 ÷ 2 = 330 m."
+      "other": "Not quite: 495 m. 330 × 3.0 = 990 m there and back; halve it: 495 m.",
+      "nohalf": "Not quite: 990 m is there and back. Halve it: the cliff is 495 m away.",
+      "quarter": "Not quite: halve only once: 330 × 3.0 = 990, then 990 ÷ 2 = 495 m."
      },
      "idk": [
       {
        "hint": "Multiply the speed by the time, then halve it for the return trip."
       }
      ],
-     "answerWhy": "330 × 2.0 = 660 m there and back, so the cliff is 330 m away."
+     "answerWhy": "330 × 3.0 = 990 m there and back, so the cliff is 495 m away."
     },
     {
      "id": "4.5",
      "type": "say",
-     "text": "Ultrasound waves are partially reflected when they meet a boundary between two different media. Partial reflection means some of the wave reflects back, and the rest carries on to deeper boundaries."
+     "text": "Ultrasound is often used inside the body, or inside materials. There, it meets boundaries between different media, such as between two kinds of tissue."
+    },
+    {
+     "id": "4.5b",
+     "type": "say",
+     "text": "At each boundary, ultrasound is partially reflected. Partial reflection means some of the wave reflects back, and the rest carries on to deeper boundaries."
     },
     {
      "id": "4.6",
-     "type": "say",
-     "text": "The time taken for each reflection to reach a detector shows how far away that boundary is."
+     "type": "ask",
+     "kind": "tap",
+     "question": "A short burst of ultrasound, called a pulse, is sent into the body. The echo from a deep boundary comes back later than the echo from a shallow one. Why?",
+     "options": [
+      {
+       "text": "It has further to travel there and back",
+       "branch": "right"
+      },
+      {
+       "text": "It travels more slowly deep down",
+       "branch": "slow"
+      },
+      {
+       "text": "It is quieter",
+       "branch": "quiet"
+      }
+     ],
+     "right": "Yes: the time taken for each echo shows how far away its boundary is.",
+     "wrong": {
+      "other": "Not quite: it has further to travel there and back.",
+      "slow": "Not quite: the main reason is distance: a deeper boundary is further away, so its echo takes longer.",
+      "quiet": "Not quite: how loud it is does not change the time. A deeper boundary is further away, so its echo takes longer."
+     },
+     "idk": [
+      {
+       "hint": "Which boundary is further away?"
+      }
+     ],
+     "answerWhy": "The echo from a deeper boundary has further to travel, so it takes longer. The time shows how far away each boundary is."
     },
     {
      "id": "4.7",
@@ -450,7 +502,7 @@
     {
      "id": "4.8",
      "type": "say",
-     "text": "In industrial imaging, ultrasound finds hidden flaws, such as cracks, inside materials. A crack reflects part of the pulse back early."
+     "text": "In industrial imaging, ultrasound finds hidden flaws inside materials. A crack reflects part of the pulse back sooner than the far side of the material does."
     },
     {
      "id": "4.9",
@@ -461,7 +513,7 @@
      "id": "4.10",
      "type": "ask",
      "kind": "tap",
-     "question": "Why is ultrasound used instead of X-rays to scan a baby in the womb?",
+     "question": "In the EM spectrum lesson you saw that X-rays are ionising, so they can harm cells. Why do you think ultrasound, not X-rays, is used to scan a baby in the womb?",
      "options": [
       {
        "text": "Ultrasound is not ionising",
@@ -476,7 +528,7 @@
        "branch": "reach"
       }
      ],
-     "right": "Yes: ultrasound does not ionise tissue, so it is safe for the baby.",
+     "right": "Yes: ultrasound is a sound wave and does not ionise tissue, so it is safe for the baby.",
      "wrong": {
       "other": "Not quite: ultrasound is not ionising.",
       "faster": "Not quite: speed is not the reason. Ultrasound is not ionising, so it is safe for the baby.",
@@ -484,7 +536,7 @@
      },
      "idk": [
       {
-       "hint": "Which kind of radiation can cause mutation of genes?"
+       "hint": "Is ultrasound a kind of ionising radiation, or a sound wave?"
       }
      ],
      "answerWhy": "Ultrasound does not ionise tissue, so it is safe for a baby; X-rays are ionising."
@@ -508,7 +560,12 @@
     {
      "id": "5.1",
      "type": "say",
-     "text": "Scientists use waves to explore structures they cannot see directly, such as the inside of the Earth. Waves can be absorbed or reflected at boundaries, and they change speed from one material to another."
+     "text": "Scientists use waves to explore things they cannot see directly, such as the inside of the Earth."
+    },
+    {
+     "id": "5.1b",
+     "type": "say",
+     "text": "Deep beneath the rock we live on, at the centre of the Earth, is the core. Nobody can dig down to it, so waves are the way to find out about it."
     },
     {
      "id": "5.2",
@@ -518,7 +575,7 @@
     {
      "id": "5.3",
      "type": "say",
-     "text": "P-waves are longitudinal seismic waves. Their speed is different in solids and in liquids."
+     "text": "P-waves are longitudinal seismic waves. They travel through solids and liquids, at different speeds in each."
     },
     {
      "id": "5.4",
@@ -526,57 +583,15 @@
      "text": "S-waves are transverse seismic waves. They cannot travel through a liquid."
     },
     {
-     "id": "5.5",
-     "type": "ask",
-     "kind": "tap",
-     "question": "Which kind of seismic wave cannot travel through a liquid?",
-     "options": [
-      {
-       "text": "S-waves",
-       "branch": "right"
-      },
-      {
-       "text": "P-waves",
-       "branch": "p"
-      },
-      {
-       "text": "Both kinds",
-       "branch": "both"
-      }
-     ],
-     "right": "Yes: S-waves are transverse, and they cannot travel through a liquid.",
-     "wrong": {
-      "other": "Not quite: s-waves.",
-      "p": "Not quite: P-waves travel through solids and liquids. S-waves cannot pass through a liquid.",
-      "both": "Not quite: P-waves can travel through liquids. Only S-waves cannot."
-     },
-     "idk": [
-      {
-       "hint": "S for Stopped by liquid."
-      }
-     ],
-     "answerWhy": "S-waves cannot travel through a liquid; P-waves can."
-    },
-    {
      "id": "5.6",
      "type": "say",
-     "text": "Detectors around the world record the waves from an earthquake. S-waves are not detected on the far side of the Earth."
-    },
-    {
-     "id": "5.7",
-     "type": "say",
-     "text": "S-waves are absorbed by the liquid outer core and cannot travel through it. This absorption is evidence that the outer core is liquid."
-    },
-    {
-     "id": "5.8",
-     "type": "say",
-     "text": "P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core."
+     "text": "Detectors around the world record the waves from an earthquake. S-waves are not detected on the far side of the Earth: something inside stops them."
     },
     {
      "id": "5.9",
      "type": "ask",
      "kind": "tap",
-     "question": "What does the missing S-wave signal on the far side tell scientists?",
+     "question": "What do you think the missing S-waves tell scientists about the outer part of the core?",
      "options": [
       {
        "text": "Part of the Earth's core is liquid",
@@ -595,19 +610,56 @@
      "wrong": {
       "other": "Not quite: part of the Earth's core is liquid.",
       "hot": "Not quite: the evidence is about liquid, not heat. S-waves cannot cross a liquid, so part of the core is liquid.",
-      "long": "Not quite: S-waves are transverse. They are stopped by a liquid, so part of the core is liquid."
+      "long": "Not quite: S-waves are transverse. Something stops them, and they cannot cross a liquid, so part of the core is liquid."
      },
      "idk": [
       {
-       "hint": "What stops S-waves?"
+       "hint": "What kind of material can S-waves not travel through?"
       }
      ],
      "answerWhy": "S-waves cannot travel through a liquid, and they are stopped inside the Earth, so part of the core is liquid."
     },
     {
-     "id": "5.10",
+     "id": "5.7",
      "type": "say",
-     "text": "The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly."
+     "text": "The S-waves are absorbed by the liquid outer core. Scientists use this absorption, together with where the S-waves stop arriving, to work out that the outer core is liquid."
+    },
+    {
+     "id": "5.8",
+     "type": "say",
+     "text": "P-waves do pass through the liquid core, but they change speed at its boundary, so their paths bend, just as light bends at the edge of a glass block. Where they arrive around the world shows how big the core is."
+    },
+    {
+     "id": "5.8b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which kind of seismic wave can pass through the liquid outer core?",
+     "options": [
+      {
+       "text": "P-waves",
+       "branch": "right"
+      },
+      {
+       "text": "S-waves",
+       "branch": "s"
+      },
+      {
+       "text": "Neither kind",
+       "branch": "neither"
+      }
+     ],
+     "right": "Yes: P-waves travel through solids and liquids, bending as they change speed at the core.",
+     "wrong": {
+      "other": "Not quite: p-waves.",
+      "s": "Not quite: S-waves cannot travel through a liquid. P-waves can.",
+      "neither": "Not quite: P-waves can travel through liquids. Only S-waves are stopped."
+     },
+     "idk": [
+      {
+       "hint": "Which kind travels through solids and liquids?"
+      }
+     ],
+     "answerWhy": "P-waves travel through solids and liquids, so they can pass through the liquid outer core."
     },
     {
      "id": "5.11",
@@ -679,7 +731,7 @@
      "right": "Yes: a typical value is 330 m/s.",
      "wrong": {
       "other": "Not quite: 330 m/s.",
-      "light": "Not quite: that is the speed of EM waves in a vacuum. Sound in air is about 330 m/s.",
+      "light": "Not quite: that is the speed of light. Sound in air is about 330 m/s.",
       "slow": "Not quite: sound is faster than that: about 330 m/s in air."
      },
      "idk": [
@@ -804,19 +856,19 @@
        "branch": "transverse"
       },
       {
-       "text": "Electromagnetic",
-       "branch": "em"
+       "text": "Neither type",
+       "branch": "neither"
       }
      ],
      "right": "Yes: P-waves are longitudinal seismic waves.",
      "wrong": {
       "other": "Not quite: longitudinal.",
       "transverse": "Not quite: S-waves are transverse. P-waves are longitudinal.",
-      "em": "Not quite: seismic waves are not EM waves. P-waves are longitudinal."
+      "neither": "Not quite: every seismic wave is one or the other. P-waves are longitudinal."
      },
      "idk": [
       {
-       "hint": "P-waves travel through solids and liquids."
+       "hint": "P-waves are like sound: the rock is pushed and pulled along the direction of travel."
       }
      ],
      "answerWhy": "P-waves are longitudinal seismic waves; S-waves are transverse.",

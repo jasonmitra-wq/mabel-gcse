@@ -16,33 +16,33 @@
      "id": "1.1a",
      "type": "ask",
      "kind": "tap",
-     "question": "First, two quick questions from earlier lessons. A diver swims deeper under water. What happens to the water pressure on them?",
+     "question": "First, two quick questions from earlier lessons. In which state of matter are the particles closest together?",
      "options": [
       {
-       "text": "It increases",
+       "text": "Solid",
        "branch": "right"
       },
       {
-       "text": "It decreases",
-       "branch": "less"
+       "text": "Gas",
+       "branch": "gas"
       },
       {
-       "text": "It stays the same",
-       "branch": "same"
+       "text": "Liquid",
+       "branch": "liquid"
       }
      ],
-     "right": "Yes: deeper down there is more water above, so the pressure is bigger.",
+     "right": "Yes: in a solid the particles are packed closest together, held by strong forces.",
      "wrong": {
-      "other": "Not quite: it increases.",
-      "less": "Not quite: deeper down there is more water above pushing down, so the pressure increases.",
-      "same": "Not quite: pressure in a liquid grows with depth, so it increases."
+      "other": "Not quite: solid.",
+      "gas": "Not quite: in a gas the particles are far apart. They are closest together in a solid.",
+      "liquid": "Not quite: liquid particles are close, but they are closest of all in a solid."
      },
      "idk": [
       {
-       "hint": "Is there more water above the diver, or less, when they go deeper?"
+       "hint": "Think of ice, water and steam."
       }
      ],
-     "answerWhy": "Pressure in a liquid increases with depth, because there is more liquid above."
+     "answerWhy": "In a solid the particles are closest together; in a gas they are far apart."
     },
     {
      "id": "1.1b",
@@ -94,22 +94,64 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "There are two types of wave. In a transverse wave, the oscillation is at right angles to the direction the wave travels. At right angles is also called perpendicular."
+     "text": "There are two types of wave. In a transverse wave, the oscillation is at right angles to the direction the wave travels."
+    },
+    {
+     "id": "1.5b",
+     "type": "say",
+     "text": "At right angles is also called perpendicular."
     },
     {
      "id": "1.6",
      "type": "say",
-     "text": "Ripples on water are transverse waves. So are waves on a string, and light."
+     "text": "Ripples on water and waves on a string are transverse waves. Light is transverse too, though it needs no medium: you will meet it in the next lesson."
+    },
+    {
+     "id": "1.6b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Ripples spread out across a pond. As they pass a floating leaf, which way does the leaf move?",
+     "options": [
+      {
+       "text": "Up and down, at right angles to the ripples' travel",
+       "branch": "right"
+      },
+      {
+       "text": "Along with the ripples, across the pond",
+       "branch": "carry"
+      },
+      {
+       "text": "Back and forth, along the ripples' travel",
+       "branch": "long"
+      }
+     ],
+     "right": "Yes: water waves are transverse, so the water, and the leaf, move up and down while the ripples travel across.",
+     "wrong": {
+      "other": "Not quite: up and down, at right angles to the ripples' travel.",
+      "carry": "Not quite: the wave carries energy, not the water. The leaf moves up and down, at right angles to the travel.",
+      "long": "Not quite: that would mean the water oscillates along the direction of travel. Ripples are transverse, so the leaf moves up and down."
+     },
+     "idk": [
+      {
+       "hint": "Ripples are transverse. What does that say about the direction of the oscillation?"
+      }
+     ],
+     "answerWhy": "Ripples are transverse: the water moves up and down, at right angles to the direction the ripples travel."
     },
     {
      "id": "1.7",
      "type": "say",
-     "text": "In a longitudinal wave, the oscillation is along the same line as the direction the wave travels. Along the same line is also called parallel."
+     "text": "In a longitudinal wave, the oscillation is along the same line as the direction the wave travels."
+    },
+    {
+     "id": "1.7b",
+     "type": "say",
+     "text": "Along the same line is also called parallel."
     },
     {
      "id": "1.8",
      "type": "say",
-     "text": "A longitudinal wave has places where the particles are pushed close together. These places are called compressions."
+     "text": "A longitudinal wave has places where the particles of the medium are pushed close together. These places are called compressions."
     },
     {
      "id": "1.9",
@@ -148,7 +190,7 @@
      },
      "idk": [
       {
-       "hint": "L for longitudinal, L for along the line."
+       "hint": "Think of sound: the air is pushed and pulled in the same direction as the sound travels."
       }
      ],
      "answerWhy": "In a longitudinal wave the particles oscillate back and forth along the direction the wave travels."
@@ -177,18 +219,18 @@
        "branch": "noair"
       }
      ],
-     "right": "Yes: the air particles only vibrate back and forth, while the sound travels on.",
+     "right": "Yes: the air particles only oscillate back and forth, while the sound travels on.",
      "wrong": {
       "other": "Not quite: the sound travels, not the air.",
-      "carry": "Not quite: if the air travelled with the sound, it would be blown away. Only the sound travels; the air vibrates in place.",
-      "noair": "Not quite: sound does need the air to pass it on. The air vibrates in place while the sound travels on."
+      "carry": "Not quite: if the air travelled with the sound, it would be blown away. Only the sound travels; the air oscillates in place.",
+      "noair": "Not quite: sound does need the air to pass it on. The air oscillates in place while the sound travels on."
      },
      "idk": [
       {
        "hint": "Think of the cork on the pond: does it get carried along?"
       }
      ],
-     "answerWhy": "The air particles vibrate back and forth in place. The wave, carrying energy, is what travels."
+     "answerWhy": "The air particles oscillate back and forth in place. The wave, carrying energy, is what travels."
     },
     {
      "id": "1.14",
@@ -222,14 +264,19 @@
      "text": "The undisturbed position is where a point on the wave would be if there were no wave. On a picture of the wave, it is the middle line."
     },
     {
+     "id": "2.3b",
+     "type": "say",
+     "text": "The displacement of a point means how far it has moved from its undisturbed position."
+    },
+    {
      "id": "2.4",
      "type": "say",
-     "text": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position. Displacement means how far it has moved from that position."
+     "text": "The amplitude is the maximum displacement of a point on the wave away from its undisturbed position."
     },
     {
      "id": "2.5",
      "type": "say",
-     "text": "On a diagram, the amplitude is the height from the middle line up to a crest. A bigger amplitude means the wave carries more energy."
+     "text": "On a diagram, the amplitude is the height from the middle line up to a crest."
     },
     {
      "id": "2.6",
@@ -264,6 +311,11 @@
      "answerWhy": "The amplitude is measured from the middle line to a crest, so it is half of 8 cm: 4 cm."
     },
     {
+     "id": "2.6b",
+     "type": "say",
+     "text": "A bigger amplitude means the wave carries more energy."
+    },
+    {
      "id": "2.7",
      "type": "say",
      "text": "The wavelength is the distance from a point on one wave to the equivalent point on the next wave, for example from one crest to the next crest."
@@ -276,39 +328,44 @@
     {
      "id": "2.9",
      "type": "say",
-     "text": "The frequency is the number of waves passing a point each second. It is measured in hertz (Hz). 1 Hz means one wave each second."
+     "text": "The frequency is the number of waves passing a point each second."
+    },
+    {
+     "id": "2.9b",
+     "type": "say",
+     "text": "Frequency is measured in hertz (Hz). 1 Hz means one wave each second."
     },
     {
      "id": "2.10",
      "type": "ask",
      "kind": "tap",
-     "question": "Ten waves pass a point every second. What is the frequency?",
+     "question": "Ripples make a cork bob up and down 30 times in 10 seconds. What is the frequency of the ripples?",
      "options": [
       {
-       "text": "10 Hz",
+       "text": "3 Hz",
        "branch": "right"
       },
       {
-       "text": "0.1 Hz",
-       "branch": "flip"
+       "text": "30 Hz",
+       "branch": "count"
       },
       {
-       "text": "10 m",
-       "branch": "unit"
+       "text": "300 Hz",
+       "branch": "multiply"
       }
      ],
-     "right": "Yes: ten waves each second is 10 Hz.",
+     "right": "Yes: 30 waves in 10 seconds is 3 waves each second, 3 Hz.",
      "wrong": {
-      "other": "Not quite: 10 Hz.",
-      "flip": "Not quite: frequency is the number of waves each second: 10 Hz.",
-      "unit": "Not quite: metres measure a distance. Waves each second is a frequency, in hertz: 10 Hz."
+      "other": "Not quite: 3 Hz.",
+      "count": "Not quite: 30 is the count over 10 seconds. Each second it is 30 ÷ 10 = 3 waves: 3 Hz.",
+      "multiply": "Not quite: divide the number of waves by the time: 30 ÷ 10 = 3 Hz."
      },
      "idk": [
       {
-       "hint": "How many waves pass each second?"
+       "hint": "How many bobs is that in each second?"
       }
      ],
-     "answerWhy": "Frequency is the number of waves passing each second: 10 waves each second is 10 Hz."
+     "answerWhy": "Frequency is waves each second: 30 ÷ 10 = 3 Hz."
     },
     {
      "id": "2.11",
@@ -316,9 +373,14 @@
      "text": "The period is the time for one complete wave to pass a point. It is measured in seconds (s)."
     },
     {
+     "id": "2.11b",
+     "type": "say",
+     "text": "If 10 waves pass each second, each wave takes a tenth of a second to pass: the period is 1 ÷ 10 = 0.1 s."
+    },
+    {
      "id": "2.12",
      "type": "say",
-     "text": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). So doubling the frequency halves the period."
+     "text": "Period and frequency are linked by T = 1/f. T is the period in seconds (s) and f is the frequency in hertz (Hz). Double the frequency to 20 Hz, and the period halves to 0.05 s."
     },
     {
      "id": "2.13",
@@ -339,34 +401,34 @@
      "id": "2.14",
      "type": "ask",
      "kind": "number",
-     "question": "Your turn. A wave has a frequency of 20 Hz. What is its period, in s?",
+     "question": "Your turn. A wave has a frequency of 4 Hz. What is its period, in s?",
      "answer": {
-      "value": 0.05,
+      "value": 0.25,
       "unit": "s",
       "tolerance": 0.01
      },
      "wrongValues": [
       {
-       "value": 20,
+       "value": 4,
        "branch": "same"
       },
       {
-       "value": 0.5,
+       "value": 2.5,
        "branch": "tenth"
       }
      ],
-     "right": "Yes: T = 1/f = 1 ÷ 20 = 0.05 s.",
+     "right": "Yes: T = 1/f = 1 ÷ 4 = 0.25 s.",
      "wrong": {
-      "other": "Not quite: 0.05 s. T = 1/f = 1 ÷ 20 = 0.05 s.",
-      "same": "Not quite: 20 is the frequency. The period is 1 ÷ 20 = 0.05 s.",
-      "tenth": "Not quite: check the division: 1 ÷ 20 = 0.05 s."
+      "other": "Not quite: 0.25 s. T = 1/f = 1 ÷ 4 = 0.25 s.",
+      "same": "Not quite: 4 is the frequency. The period is 1 ÷ 4 = 0.25 s.",
+      "tenth": "Not quite: check the division: 1 ÷ 4 = 0.25 s."
      },
      "idk": [
       {
-       "hint": "T = 1/f. Work out 1 ÷ 20."
+       "hint": "T = 1/f. Work out 1 ÷ 4."
       }
      ],
-     "answerWhy": "T = 1/f = 1 ÷ 20 = 0.05 s."
+     "answerWhy": "T = 1/f = 1 ÷ 4 = 0.25 s."
     },
     {
      "id": "2.15",
@@ -377,6 +439,16 @@
       "Wavelength is the distance from a point on one wave to the same point on the next"
      ],
      "idk": "No problem. A good line would be: the amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next."
+    },
+    {
+     "id": "2.16",
+     "type": "own",
+     "prompt": "And in one line: what are the frequency and the period of a wave?",
+     "points": [
+      "Frequency is the number of waves passing a point each second",
+      "Period is the time for one complete wave to pass"
+     ],
+     "idk": "No problem. A good line would be: the frequency is the number of waves passing a point each second, and the period is the time for one complete wave to pass."
     }
    ]
   },
@@ -498,7 +570,7 @@
     {
      "id": "3.8",
      "type": "say",
-     "text": "Here is how to measure the speed of sound in air. Two people stand a long, measured distance apart. One bangs two wooden blocks together, so the sound can be seen being made as well as heard."
+     "text": "Here is how to measure the speed of sound in air. Two people stand a long, measured distance apart. One bangs two wooden blocks together, so the other can see the moment they hit as well as hear the bang."
     },
     {
      "id": "3.9",
@@ -509,43 +581,53 @@
      "id": "3.10",
      "type": "ask",
      "kind": "tap",
-     "question": "In this method, why is the time measured several times and a mean taken?",
+     "question": "Why should the two people stand a long way apart?",
      "options": [
       {
-       "text": "The time is very short, so it is hard to measure",
+       "text": "So the time is long enough to measure",
        "branch": "right"
       },
       {
-       "text": "The sound gets faster each time",
-       "branch": "faster"
+       "text": "So the bang sounds louder",
+       "branch": "louder"
       },
       {
-       "text": "The distance changes each time",
-       "branch": "distance"
+       "text": "So the sound travels faster",
+       "branch": "faster"
       }
      ],
-     "right": "Yes: sound crosses the distance in a very short time, so repeating and taking a mean makes the result more reliable.",
+     "right": "Yes: sound is fast, so over a short distance the time would be too short to measure.",
      "wrong": {
-      "other": "Not quite: the time is very short, so it is hard to measure.",
-      "faster": "Not quite: the speed of sound stays the same. The time is very short and hard to measure, so a mean is more reliable.",
-      "distance": "Not quite: the distance is measured once and stays the same. The time is short and hard to measure, so a mean helps."
+      "other": "Not quite: so the time is long enough to measure.",
+      "louder": "Not quite: being further away makes it quieter, not louder. The point is to make the time long enough to measure.",
+      "faster": "Not quite: the distance does not change the speed of sound. A long distance makes the time long enough to measure."
      },
      "idk": [
       {
-       "hint": "Is it easy to start and stop a stopwatch in a fraction of a second?"
+       "hint": "Think how quickly the bang would cross a short distance."
       }
      ],
-     "answerWhy": "The sound takes a very short time to cross the distance, so one reading may be off. A mean of several readings is more reliable."
+     "answerWhy": "Sound is fast. A long distance gives a time long enough to measure with a stopwatch."
+    },
+    {
+     "id": "3.10b",
+     "type": "say",
+     "text": "Even so, the time is short, so it is measured several times and a mean is taken."
     },
     {
      "id": "3.11",
      "type": "say",
-     "text": "To measure the speed of ripples on water, time one ripple across a measured distance and use speed = distance ÷ time. Or measure the frequency and the wavelength, and use v = f λ."
+     "text": "To measure the speed of ripples on water, time one ripple across a measured distance and use speed = distance ÷ time."
+    },
+    {
+     "id": "3.11b",
+     "type": "say",
+     "text": "Another way for ripples: measure their frequency and wavelength, and use v = f λ."
     },
     {
      "id": "3.12",
      "type": "say",
-     "text": "When sound passes from air into water, its frequency stays the same. Sound travels faster in water than in air, so, as v = f λ shows, its wavelength gets longer."
+     "text": "When sound passes from air into water, its frequency stays the same. Sound travels faster in water than in air."
     },
     {
      "id": "3.13",
@@ -612,12 +694,12 @@
     {
      "id": "4.4",
      "type": "say",
-     "text": "The angle between the incoming wave and the normal is called the angle of incidence."
+     "text": "Picture the path of the incoming wave as a straight line. The angle between that path and the normal is called the angle of incidence."
     },
     {
      "id": "4.5",
      "type": "say",
-     "text": "The angle between the reflected wave and the normal is called the angle of reflection."
+     "text": "The angle between the path of the reflected wave and the normal is called the angle of reflection."
     },
     {
      "id": "4.6",
@@ -628,7 +710,7 @@
      "id": "4.7",
      "type": "ask",
      "kind": "tap",
-     "question": "A wave hits a flat wall with an angle of incidence of 30°. What is the angle of reflection?",
+     "question": "A wave hits a flat wall with its path at 60° to the wall's surface. What is the angle of reflection, measured from the normal?",
      "options": [
       {
        "text": "30°",
@@ -643,18 +725,18 @@
        "branch": "rightangle"
       }
      ],
-     "right": "Yes: the angle of incidence equals the angle of reflection, both measured from the normal.",
+     "right": "Yes: the normal is at 90° to the surface, so the angle of incidence is 90° − 60° = 30°, and the angle of reflection equals it.",
      "wrong": {
       "other": "Not quite: 30°.",
-      "surface": "Not quite: 60° would be measured from the surface. From the normal, the angle of reflection equals the angle of incidence: 30°.",
-      "rightangle": "Not quite: 90° is the angle between the normal and the surface. The angle of reflection equals the angle of incidence: 30°."
+      "surface": "Not quite: 60° is measured from the surface. From the normal the angle of incidence is 90° − 60° = 30°, so the angle of reflection is 30°.",
+      "rightangle": "Not quite: 90° is the angle between the normal and the surface. The angle of incidence is 90° − 60° = 30°, and the angle of reflection equals it."
      },
      "idk": [
       {
-       "hint": "For reflection, the two angles are equal."
+       "hint": "First find the angle of incidence: the normal is at 90° to the surface."
       }
      ],
-     "answerWhy": "The angle of reflection equals the angle of incidence, 30°, both measured from the normal."
+     "answerWhy": "The normal is at 90° to the surface, so the angle of incidence is 30°. The angle of reflection equals it: 30°."
     },
     {
      "id": "4.8",
@@ -731,6 +813,38 @@
      "text": "Last, a required practical: measuring waves. The aim is to choose apparatus that suits each measurement, then measure frequency, wavelength and speed."
     },
     {
+     "id": "5.1b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Before you start: you have measured a wave's frequency and its wavelength. How do you find its speed?",
+     "options": [
+      {
+       "text": "Multiply them: v = f λ",
+       "branch": "right"
+      },
+      {
+       "text": "Divide frequency by wavelength",
+       "branch": "divide"
+      },
+      {
+       "text": "Add them together",
+       "branch": "add"
+      }
+     ],
+     "right": "Yes: wave speed = frequency × wavelength.",
+     "wrong": {
+      "other": "Not quite: multiply them: v = f λ.",
+      "divide": "Not quite: the wave equation multiplies them: v = f λ.",
+      "add": "Not quite: the wave equation multiplies them: v = f λ."
+     },
+     "idk": [
+      {
+       "hint": "Remember the wave equation."
+      }
+     ],
+     "answerWhy": "Wave speed = frequency × wavelength: v = f λ."
+    },
+    {
      "id": "5.2",
      "type": "say",
      "text": "A ripple tank is a shallow tray of water with a lamp above it. A paddle driven by a motor makes ripples, and their shadows show on a sheet of paper below."
@@ -738,44 +852,49 @@
     {
      "id": "5.3",
      "type": "say",
-     "text": "The ripples move too fast to measure by eye. A strobe light is a light that flashes at a set rate, so the ripples seem to stand still. A photo does the same job."
+     "text": "The ripples move too fast to measure by eye. A strobe light, a lamp that flashes on and off quickly, solves this. When it flashes at the same rate as the waves pass, each flash catches the ripples in the same place, so they seem to stand still."
+    },
+    {
+     "id": "5.3b",
+     "type": "say",
+     "text": "A photo does the same job: it freezes the ripples so you can measure them."
+    },
+    {
+     "id": "5.5",
+     "type": "say",
+     "text": "One wavelength is short and hard to measure accurately. So measure across several waves with a ruler, then divide by the number of waves."
     },
     {
      "id": "5.4",
      "type": "ask",
      "kind": "tap",
-     "question": "To find the wavelength, you measure across 10 waves, not just 1. Why?",
+     "question": "Across 10 waves in the ripple tank, you measure 0.25 m. What is one wavelength?",
      "options": [
       {
-       "text": "It gives a more accurate wavelength",
+       "text": "0.025 m",
        "branch": "right"
       },
       {
-       "text": "It makes the waves move more slowly",
-       "branch": "slower"
+       "text": "0.25 m",
+       "branch": "all"
       },
       {
-       "text": "It changes the frequency",
-       "branch": "freq"
+       "text": "2.5 m",
+       "branch": "multiply"
       }
      ],
-     "right": "Yes: one wavelength is short and hard to measure. Measuring across ten and dividing by ten is more accurate.",
+     "right": "Yes: 0.25 ÷ 10 = 0.025 m, which is 2.5 cm.",
      "wrong": {
-      "other": "Not quite: it gives a more accurate wavelength.",
-      "slower": "Not quite: measuring does not change the waves. Measuring across many waves, then dividing, gives a more accurate wavelength.",
-      "freq": "Not quite: the frequency is set by the paddle, not by how you measure. Measuring across many waves gives a more accurate wavelength."
+      "other": "Not quite: 0.025 m.",
+      "all": "Not quite: 0.25 m is across ten waves. One wavelength is 0.25 ÷ 10 = 0.025 m.",
+      "multiply": "Not quite: divide by the number of waves, do not multiply: 0.25 ÷ 10 = 0.025 m."
      },
      "idk": [
       {
-       "hint": "Is it easier to measure one short length, or one long length?"
+       "hint": "Share 0.25 m between 10 waves."
       }
      ],
-     "answerWhy": "A small length is hard to measure accurately. Measuring across many waves and dividing by the number of waves gives a more accurate wavelength."
-    },
-    {
-     "id": "5.5",
-     "type": "say",
-     "text": "To find the wavelength, measure across several waves with a ruler, then divide by the number of waves."
+     "answerWhy": "Divide the length by the number of waves: 0.25 ÷ 10 = 0.025 m."
     },
     {
      "id": "5.6",
@@ -818,7 +937,7 @@
     {
      "id": "5.8",
      "type": "say",
-     "text": "Then the speed comes from v = f λ."
+     "text": "The speed of the ripples then comes from v = f λ, using the frequency and wavelength you measured."
     },
     {
      "id": "5.9",
@@ -828,12 +947,22 @@
     {
      "id": "5.10",
      "type": "say",
-     "text": "A vibration generator shakes the other end of the string. A signal generator, a box with a dial, controls how fast it shakes and shows that frequency."
+     "text": "A vibration generator, a small motor, shakes the other end of the string."
+    },
+    {
+     "id": "5.10b",
+     "type": "say",
+     "text": "The vibration generator is driven by a signal generator: a box with a dial that sets how fast the string is shaken, and shows that frequency."
     },
     {
      "id": "5.11",
      "type": "say",
-     "text": "You change the frequency until the string shows a still pattern of loops. One wavelength is two loops. Measure across several loops with a metre ruler, then work out one wavelength."
+     "text": "You change the frequency until the string makes a still pattern: it swings up and down in loops, between points that hardly move."
+    },
+    {
+     "id": "5.11b",
+     "type": "say",
+     "text": "Each loop is half a wavelength, so one wavelength is two loops. Measure across several loops with a metre ruler, then work out one wavelength."
     },
     {
      "id": "5.12",
@@ -871,11 +1000,12 @@
     {
      "id": "5.13",
      "type": "own",
-     "prompt": "In one line: why do you measure across several waves in a ripple tank?",
+     "prompt": "In one line: how do you find the speed of the ripples in a ripple tank?",
      "points": [
-      "Measuring across many waves and dividing gives a more accurate wavelength"
+      "Measure the wavelength across several waves and the frequency by counting waves in a set time",
+      "Then use v = f λ"
      ],
-     "idk": "No problem. A good line would be: measuring across several waves, then dividing by the number of waves, gives a more accurate wavelength."
+     "idk": "No problem. A good line would be: measure the wavelength across several waves, find the frequency by counting waves in a set time, then use v = f λ."
     },
     {
      "id": "5.14",
@@ -1041,7 +1171,7 @@
      },
      "idk": [
       {
-       "hint": "The light goes through the window."
+       "hint": "Did the light bounce back, get taken in, or go on through?"
       }
      ],
      "answerWhy": "When a wave passes through into a new material and carries on, it is transmitted.",

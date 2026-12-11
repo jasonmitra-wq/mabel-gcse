@@ -1,0 +1,436 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 14487,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 13158,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 7478
+    },
+    "iterations": [
+      {
+        "input_tokens": 14487,
+        "output_tokens": 13158,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.642216,
+  "seconds": 127,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"1.1\",\"quote\":\"the radiation that every object gives out, and how it decides whether things warm up or cool down\",\"what\":\"\\\"Radiation\\\" is used in the very first line with nothing to say what it is, and \\\"it decides\\\" is loose: it is the balance of radiation absorbed and emitted that matters.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, two quick questions from earlier lessons.\",\"what\":\"The lesson opens by testing her on earlier lessons. A girl meeting this for the first time has nothing to answer from, so her first experience is a question she cannot do.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.1a\",\"quote\":\"Which type of EM wave has a slightly lower frequency than visible light?\",\"what\":\"\\\"EM wave\\\", \\\"frequency\\\" and \\\"visible light\\\" are all used with no explanation anywhere in this lesson.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"1.1a don't know (first time)\",\"quote\":\"The Martians: Raging Martians Invaded Venus. What comes before Visible?\",\"what\":\"The hint is a cut-off mnemonic she has never been given and which is not explained; \\\"The Martians:\\\" reads as garbled. It cannot help anyone who does not already know the spectrum order.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"1.1a right\",\"quote\":\"infrared comes just below visible light in the spectrum\",\"what\":\"\\\"Spectrum\\\" is used without being explained.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.1b\",\"quote\":\"What does it give out that transfers the energy?\",\"what\":\"The answer, infrared, was the answer to the question immediately before and has just been named in its reply, so she can pick it without thinking.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"1.1b don't know (first time)\",\"quote\":\"Which EM wave was listed for heaters and cooking?\",\"what\":\"The hint points to a list she has not seen in this lesson, so it is no easier than the question.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"1.1b right\",\"quote\":\"Yes: electrical heaters are a use of infrared.\",\"what\":\"This is awkward revision-note wording. Say plainly that the heater gives out infrared, which carries the energy to the room.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.1b \\\"Ultraviolet\\\"\",\"quote\":\"ultraviolet is used for lamps and tanning\",\"what\":\"\\\"Lamps\\\" is misleading: ordinary lamps are for visible light. It also brings in uses of ultraviolet she has not been taught.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.2\",\"quote\":\"All bodies, which means all objects, emit and absorb infrared radiation, whatever their temperature.\",\"what\":\"\\\"Emit\\\" and \\\"absorb\\\" are both new and neither is explained as give out and take in. Infrared radiation itself is never described, for example as the warmth you feel from a fire.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.3\",\"quote\":\"the more infrared radiation it radiates in a given time\",\"what\":\"\\\"Radiates\\\" is a third word for the same thing, after \\\"gives out\\\" and \\\"emit\\\", and is not explained.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.4\",\"quote\":\"Which of these emits infrared radiation?\",\"what\":\"She was told \\\"Even ice emits infrared radiation\\\" two messages earlier, so the question only asks her to repeat it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.4\",\"quote\":\"Which of these emits infrared radiation?\",\"what\":\"The tea and the ice appear only on the buttons; the question never names the objects, so it does not stand alone if she types.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"1.4 don't know (first time)\",\"quote\":\"Does it say all bodies, or only hot ones?\",\"what\":\"\\\"It\\\" has nothing to refer to in the message; she has to guess it means an earlier bubble.\",\"severity\":\"minor\"},{\"fault\":\"P16\",\"turn\":\"1.5\",\"quote\":\"The intensity of the radiation means how much power arrives on each square metre.\",\"what\":\"For a body that is emitting, intensity is the power given out per square metre of its surface, not power that \\\"arrives\\\". The lesson file gives no such definition, so this is the script's own wording.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F5\",\"turn\":\"1.5\",\"quote\":\"The intensity, and the spread of wavelengths, both depend on the temperature of the body.\",\"what\":\"Intensity, power and \\\"spread of wavelengths\\\" all arrive in one message. Wavelength is never explained anywhere, yet the rest of key point 1 depends on it.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"1.7\",\"quote\":\"because more of its radiation moves to shorter wavelengths\",\"what\":\"She has not been told that visible light has shorter wavelengths than infrared, or that colour depends on wavelength, so this explains nothing to her. \\\"Radiation moves to shorter wavelengths\\\" is also muddled wording.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F8\",\"turn\":\"1.8\",\"quote\":\"A metal bar is heated more and more. Which is true of the radiation it emits?\",\"what\":\"The two messages just before it gave the answer, the last one about this same piece of metal: \\\"more of its radiation moves to shorter wavelengths\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F7\",\"turn\":\"1.8 don't know (first time)\",\"quote\":\"is yellow a shorter or longer wavelength than red?\",\"what\":\"After \\\"don't know\\\" she is asked a new fact she has never been told, the order of colours by wavelength. That is harder than the original question, not easier.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P16\",\"turn\":\"1.8 \\\"More of it is at longer wavelengths\\\"\",\"quote\":\"Yellow-white light has a shorter wavelength than red\",\"what\":\"Yellow-white is a mixture of colours, not one wavelength. The correct point is that the glow contains more of the shorter wavelengths as well as red.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9\",\"quote\":\"what does a higher temperature change?\",\"what\":\"The prompt is vague. She cannot tell that it wants both \\\"emits more\\\" and \\\"more at shorter wavelengths\\\".\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9 All of them\",\"quote\":\"Yes: your line makes every point. You have this: All objects emit infrared radiation, whatever their temperature. You have this: A hotter object emits more, and more at shorter wavelengths.\",\"what\":\"\\\"You have this:\\\" twice in a row reads like a machine checklist, not a teacher's reply.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"2.2\",\"quote\":\"It does not reflect any radiation, and it does not transmit any.\",\"what\":\"\\\"Perfect black body\\\" and \\\"transmit\\\" are both new in one message, and \\\"transmit\\\" (let through) is never explained.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.3\",\"quote\":\"A good absorber is also a good emitter. So a perfect black body would be the best possible emitter of radiation.\",\"what\":\"A surprising idea is simply asserted, with no reason or example. Most pupils expect something that absorbs everything to give out nothing, and she is given nothing to help her accept the opposite.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"2.4\",\"quote\":\"Which is true of a perfect black body?\",\"what\":\"The right option, \\\"It is the best possible emitter\\\", is word for word what the message before it said.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.4 don't know (first time)\",\"quote\":\"Good absorber, good ...\",\"what\":\"This is a fragment to complete, not a question, and it does not connect to the three buttons she is shown again.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.5\",\"quote\":\"Still needed: It is the best possible emitter.\",\"what\":\"The question asked only \\\"what is a perfect black body?\\\". A correct definition (absorbs all incident radiation) gets marked \\\"Partly there\\\" for missing something it did not ask for.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.5 All of them\",\"quote\":\"Yes: your line makes every point. You have this: It absorbs all the radiation incident on it. You have this: It is the best possible emitter.\",\"what\":\"The same mechanical \\\"You have this: … You have this: …\\\" reply again.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"3.3\",\"quote\":\"For a while, more radiation goes into the drink than comes out of it. What happens to its temperature?\",\"what\":\"The message just before said that absorbing faster than emitting makes the temperature increase, and the question hands her the \\\"more goes in than comes out\\\" step. Ask only about the cold drink in the warm room and let her work out the rest.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.3 don't know (first time)\",\"quote\":\"More energy coming in than going out.\",\"what\":\"This is a statement fragment, not an easier question, and it switches from \\\"radiation\\\" to \\\"energy\\\" without saying they are linked.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"3.4\",\"quote\":\"A hot drink in a room does the opposite: it emits radiation faster than it absorbs it. This is one reason it cools down. When it reaches room temperature, the two rates are equal, and its temperature stays the same.\",\"what\":\"There are three ideas in one bubble: emitting faster, that this is only one reason it cools, and what happens at room temperature. It also opens with \\\"does the opposite\\\", which leans on the previous message.\",\"severity\":\"minor\"},{\"fault\":\"M1\",\"turn\":\"3.4 to 3.8\",\"quote\":\"The temperature of the Earth depends on many factors.\",\"what\":\"Five told messages in a row, each with only a Next button, cover the whole Earth section before she is asked anything. She will be tapping Next without reading.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.5\",\"quote\":\"These include the rates of absorption and emission of radiation, and the reflection of radiation into space.\",\"what\":\"This is textbook-specification wording, with three abstract nouns in one sentence. A 15-year-old would not take anything from it.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.8\",\"quote\":\"A diagram of the Earth often shows an arrow for each flow of radiation. To use one, compare the radiation absorbed with the radiation emitted\",\"what\":\"She is told how to read a diagram that the script never shows her. Without the picture in front of her this means nothing.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"3.8\",\"quote\":\"more absorbed means the temperature rises, more emitted means it falls\",\"what\":\"This is the same rule already stated in 3.2 and again in the reply to 3.3.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.10\",\"quote\":\"The temperature then rises until the rates balance again.\",\"what\":\"She is not told why the rates would balance again (a warmer Earth emits more). The idea is told after the question and never checked.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P10\",\"turn\":\"4.1\",\"quote\":\"Last, a required practical. It investigates how the nature of a surface affects how much infrared radiation it emits or absorbs.\",\"what\":\"The practical starts cold with no readiness questions. \\\"Required practical\\\" is exam jargon she has not met, and \\\"the nature of a surface\\\" is stiff wording for what the surface is like.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.4 don't know (first time)\",\"quote\":\"Think of the perfect black body: the best emitter.\",\"what\":\"This invites her to treat matt black paint as a perfect black body, mixing up colour with the idealised object. The hint should say that a good absorber is a good emitter and ask which face would absorb best.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"4.5\",\"quote\":\"The result: the matt black face emits the most infrared, and the shiny silver face emits the least.\",\"what\":\"She has just read exactly this in the reply to 4.4 (\\\"shiny silver emits the least. Matt black emits the most\\\"), so the result is said twice in a row.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.6\",\"quote\":\"Surfaces absorb infrared in the same order.\",\"what\":\"No order has been given. She was told the best and the worst, but the white face is never placed, so \\\"the same order\\\" is incomplete, and white later appears as a quiz option.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.7\",\"quote\":\"put containers with different surfaces the same distance from a heater, and measure the temperature rise of each\",\"what\":\"The description is too thin to picture: containers of what, measured with what, for how long? She could not describe this experiment afterwards.\",\"severity\":\"minor\"},{\"fault\":\"P8\",\"turn\":\"4.8\",\"quote\":\"which is the dependent variable: the thing you measure?\",\"what\":\"With \\\"the thing you measure\\\" in the question and \\\"The infrared detector reading\\\" on a button, the answer is given away. Teach the term in a message first, then ask.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"4.8 wrong answers\",\"quote\":\"the surface is what you change, the independent variable\",\"what\":\"\\\"Independent variable\\\" and \\\"control variable\\\" (\\\"the distance is kept the same, a control variable\\\") are introduced only in the wrong-answer replies. A girl who answers correctly never meets them, and one who answers wrongly meets them without being taught them.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.9\",\"quote\":\"Keep the water temperature, the distance and the detector the same. The hot water and the hot cube can scald or burn you, so handle them with care.\",\"what\":\"Two unrelated ideas, the fair test and safety, share one message. It also does not say why those things are kept the same.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.10 All of them\",\"quote\":\"Yes: your line makes every point. You have this: Matt black is the best emitter and absorber. You have this: Shiny silver is the worst.\",\"what\":\"The same mechanical \\\"You have this: … You have this: …\\\" reply a third time.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.14 don't know (first time)\",\"quote\":\"Black: it takes everything in.\",\"what\":\"This is a fragment that leans on the colour black, when a perfect black body is defined by absorbing everything, not by its colour.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.16 \\\"A white surface\\\"\",\"quote\":\"Not quite: in the practical, shiny silver was worst at both emitting and absorbing.\",\"what\":\"The reply does not say where white comes or why. The lesson never told her, so choosing white was a fair guess that goes unexplained.\",\"severity\":\"minor\"},{\"fault\":\"P14\",\"turn\":\"whole script\",\"quote\":\"Button: Next\",\"what\":\"As laid out, the whole lesson is Next buttons, three-option questions and four typed lines. There is no picture, no diagram for the Earth section and nothing to try, even in the practical.\",\"severity\":\"a teacher would correct it\"}],\"counts\":[{\"fault\":\"L3\",\"instances\":2},{\"fault\":\"F3\",\"instances\":3},{\"fault\":\"F8\",\"instances\":5},{\"fault\":\"F2\",\"instances\":1},{\"fault\":\"F5\",\"instances\":4},{\"fault\":\"P16\",\"instances\":2},{\"fault\":\"F7\",\"instances\":1},{\"fault\":\"P6\",\"instances\":2},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"P10\",\"instances\":1},{\"fault\":\"P8\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"new\",\"instances\":22}],\"overall\":\"No, not as it is. The opening tests her on earlier lessons she has not had, with a broken mnemonic as the only help, and key point 1 rests on frequency, wavelength, intensity and power, none of which is explained, so the glowing-metal explanation and its hint would lose her. Several questions (1.4, 1.8, 2.4, 3.3) only ask her to repeat the sentence before them, and the black body idea that a good absorber is a good emitter is asserted with no reason. Key points 3 and 4 are sounder physics, but they are long runs of Next with a diagram that is described and never shown, and a practical with nothing to do. I would want the opening rewritten for a first-time learner, wavelength and emit/absorb taught properly, and the give-away questions fixed before she uses it.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "1.1",
+      "quote": "the radiation that every object gives out, and how it decides whether things warm up or cool down",
+      "what": "\"Radiation\" is used in the very first line with nothing to say what it is, and \"it decides\" is loose: it is the balance of radiation absorbed and emitted that matters.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, two quick questions from earlier lessons.",
+      "what": "The lesson opens by testing her on earlier lessons. A girl meeting this for the first time has nothing to answer from, so her first experience is a question she cannot do.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1a",
+      "quote": "Which type of EM wave has a slightly lower frequency than visible light?",
+      "what": "\"EM wave\", \"frequency\" and \"visible light\" are all used with no explanation anywhere in this lesson.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1a don't know (first time)",
+      "quote": "The Martians: Raging Martians Invaded Venus. What comes before Visible?",
+      "what": "The hint is a cut-off mnemonic she has never been given and which is not explained; \"The Martians:\" reads as garbled. It cannot help anyone who does not already know the spectrum order.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1a right",
+      "quote": "infrared comes just below visible light in the spectrum",
+      "what": "\"Spectrum\" is used without being explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.1b",
+      "quote": "What does it give out that transfers the energy?",
+      "what": "The answer, infrared, was the answer to the question immediately before and has just been named in its reply, so she can pick it without thinking.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1b don't know (first time)",
+      "quote": "Which EM wave was listed for heaters and cooking?",
+      "what": "The hint points to a list she has not seen in this lesson, so it is no easier than the question.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1b right",
+      "quote": "Yes: electrical heaters are a use of infrared.",
+      "what": "This is awkward revision-note wording. Say plainly that the heater gives out infrared, which carries the energy to the room.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1b \"Ultraviolet\"",
+      "quote": "ultraviolet is used for lamps and tanning",
+      "what": "\"Lamps\" is misleading: ordinary lamps are for visible light. It also brings in uses of ultraviolet she has not been taught.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.2",
+      "quote": "All bodies, which means all objects, emit and absorb infrared radiation, whatever their temperature.",
+      "what": "\"Emit\" and \"absorb\" are both new and neither is explained as give out and take in. Infrared radiation itself is never described, for example as the warmth you feel from a fire.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.3",
+      "quote": "the more infrared radiation it radiates in a given time",
+      "what": "\"Radiates\" is a third word for the same thing, after \"gives out\" and \"emit\", and is not explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.4",
+      "quote": "Which of these emits infrared radiation?",
+      "what": "She was told \"Even ice emits infrared radiation\" two messages earlier, so the question only asks her to repeat it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.4",
+      "quote": "Which of these emits infrared radiation?",
+      "what": "The tea and the ice appear only on the buttons; the question never names the objects, so it does not stand alone if she types.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.4 don't know (first time)",
+      "quote": "Does it say all bodies, or only hot ones?",
+      "what": "\"It\" has nothing to refer to in the message; she has to guess it means an earlier bubble.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P16",
+      "turn": "1.5",
+      "quote": "The intensity of the radiation means how much power arrives on each square metre.",
+      "what": "For a body that is emitting, intensity is the power given out per square metre of its surface, not power that \"arrives\". The lesson file gives no such definition, so this is the script's own wording.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.5",
+      "quote": "The intensity, and the spread of wavelengths, both depend on the temperature of the body.",
+      "what": "Intensity, power and \"spread of wavelengths\" all arrive in one message. Wavelength is never explained anywhere, yet the rest of key point 1 depends on it.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "1.7",
+      "quote": "because more of its radiation moves to shorter wavelengths",
+      "what": "She has not been told that visible light has shorter wavelengths than infrared, or that colour depends on wavelength, so this explains nothing to her. \"Radiation moves to shorter wavelengths\" is also muddled wording.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.8",
+      "quote": "A metal bar is heated more and more. Which is true of the radiation it emits?",
+      "what": "The two messages just before it gave the answer, the last one about this same piece of metal: \"more of its radiation moves to shorter wavelengths\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F7",
+      "turn": "1.8 don't know (first time)",
+      "quote": "is yellow a shorter or longer wavelength than red?",
+      "what": "After \"don't know\" she is asked a new fact she has never been told, the order of colours by wavelength. That is harder than the original question, not easier.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P16",
+      "turn": "1.8 \"More of it is at longer wavelengths\"",
+      "quote": "Yellow-white light has a shorter wavelength than red",
+      "what": "Yellow-white is a mixture of colours, not one wavelength. The correct point is that the glow contains more of the shorter wavelengths as well as red.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9",
+      "quote": "what does a higher temperature change?",
+      "what": "The prompt is vague. She cannot tell that it wants both \"emits more\" and \"more at shorter wavelengths\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 All of them",
+      "quote": "Yes: your line makes every point. You have this: All objects emit infrared radiation, whatever their temperature. You have this: A hotter object emits more, and more at shorter wavelengths.",
+      "what": "\"You have this:\" twice in a row reads like a machine checklist, not a teacher's reply.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "2.2",
+      "quote": "It does not reflect any radiation, and it does not transmit any.",
+      "what": "\"Perfect black body\" and \"transmit\" are both new in one message, and \"transmit\" (let through) is never explained.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3",
+      "quote": "A good absorber is also a good emitter. So a perfect black body would be the best possible emitter of radiation.",
+      "what": "A surprising idea is simply asserted, with no reason or example. Most pupils expect something that absorbs everything to give out nothing, and she is given nothing to help her accept the opposite.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.4",
+      "quote": "Which is true of a perfect black body?",
+      "what": "The right option, \"It is the best possible emitter\", is word for word what the message before it said.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.4 don't know (first time)",
+      "quote": "Good absorber, good ...",
+      "what": "This is a fragment to complete, not a question, and it does not connect to the three buttons she is shown again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.5",
+      "quote": "Still needed: It is the best possible emitter.",
+      "what": "The question asked only \"what is a perfect black body?\". A correct definition (absorbs all incident radiation) gets marked \"Partly there\" for missing something it did not ask for.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.5 All of them",
+      "quote": "Yes: your line makes every point. You have this: It absorbs all the radiation incident on it. You have this: It is the best possible emitter.",
+      "what": "The same mechanical \"You have this: … You have this: …\" reply again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.3",
+      "quote": "For a while, more radiation goes into the drink than comes out of it. What happens to its temperature?",
+      "what": "The message just before said that absorbing faster than emitting makes the temperature increase, and the question hands her the \"more goes in than comes out\" step. Ask only about the cold drink in the warm room and let her work out the rest.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.3 don't know (first time)",
+      "quote": "More energy coming in than going out.",
+      "what": "This is a statement fragment, not an easier question, and it switches from \"radiation\" to \"energy\" without saying they are linked.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "3.4",
+      "quote": "A hot drink in a room does the opposite: it emits radiation faster than it absorbs it. This is one reason it cools down. When it reaches room temperature, the two rates are equal, and its temperature stays the same.",
+      "what": "There are three ideas in one bubble: emitting faster, that this is only one reason it cools, and what happens at room temperature. It also opens with \"does the opposite\", which leans on the previous message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "M1",
+      "turn": "3.4 to 3.8",
+      "quote": "The temperature of the Earth depends on many factors.",
+      "what": "Five told messages in a row, each with only a Next button, cover the whole Earth section before she is asked anything. She will be tapping Next without reading.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.5",
+      "quote": "These include the rates of absorption and emission of radiation, and the reflection of radiation into space.",
+      "what": "This is textbook-specification wording, with three abstract nouns in one sentence. A 15-year-old would not take anything from it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.8",
+      "quote": "A diagram of the Earth often shows an arrow for each flow of radiation. To use one, compare the radiation absorbed with the radiation emitted",
+      "what": "She is told how to read a diagram that the script never shows her. Without the picture in front of her this means nothing.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "3.8",
+      "quote": "more absorbed means the temperature rises, more emitted means it falls",
+      "what": "This is the same rule already stated in 3.2 and again in the reply to 3.3.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.10",
+      "quote": "The temperature then rises until the rates balance again.",
+      "what": "She is not told why the rates would balance again (a warmer Earth emits more). The idea is told after the question and never checked.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P10",
+      "turn": "4.1",
+      "quote": "Last, a required practical. It investigates how the nature of a surface affects how much infrared radiation it emits or absorbs.",
+      "what": "The practical starts cold with no readiness questions. \"Required practical\" is exam jargon she has not met, and \"the nature of a surface\" is stiff wording for what the surface is like.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.4 don't know (first time)",
+      "quote": "Think of the perfect black body: the best emitter.",
+      "what": "This invites her to treat matt black paint as a perfect black body, mixing up colour with the idealised object. The hint should say that a good absorber is a good emitter and ask which face would absorb best.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "4.5",
+      "quote": "The result: the matt black face emits the most infrared, and the shiny silver face emits the least.",
+      "what": "She has just read exactly this in the reply to 4.4 (\"shiny silver emits the least. Matt black emits the most\"), so the result is said twice in a row.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.6",
+      "quote": "Surfaces absorb infrared in the same order.",
+      "what": "No order has been given. She was told the best and the worst, but the white face is never placed, so \"the same order\" is incomplete, and white later appears as a quiz option.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.7",
+      "quote": "put containers with different surfaces the same distance from a heater, and measure the temperature rise of each",
+      "what": "The description is too thin to picture: containers of what, measured with what, for how long? She could not describe this experiment afterwards.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P8",
+      "turn": "4.8",
+      "quote": "which is the dependent variable: the thing you measure?",
+      "what": "With \"the thing you measure\" in the question and \"The infrared detector reading\" on a button, the answer is given away. Teach the term in a message first, then ask.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "4.8 wrong answers",
+      "quote": "the surface is what you change, the independent variable",
+      "what": "\"Independent variable\" and \"control variable\" (\"the distance is kept the same, a control variable\") are introduced only in the wrong-answer replies. A girl who answers correctly never meets them, and one who answers wrongly meets them without being taught them.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.9",
+      "quote": "Keep the water temperature, the distance and the detector the same. The hot water and the hot cube can scald or burn you, so handle them with care.",
+      "what": "Two unrelated ideas, the fair test and safety, share one message. It also does not say why those things are kept the same.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.10 All of them",
+      "quote": "Yes: your line makes every point. You have this: Matt black is the best emitter and absorber. You have this: Shiny silver is the worst.",
+      "what": "The same mechanical \"You have this: … You have this: …\" reply a third time.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.14 don't know (first time)",
+      "quote": "Black: it takes everything in.",
+      "what": "This is a fragment that leans on the colour black, when a perfect black body is defined by absorbing everything, not by its colour.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.16 \"A white surface\"",
+      "quote": "Not quite: in the practical, shiny silver was worst at both emitting and absorbing.",
+      "what": "The reply does not say where white comes or why. The lesson never told her, so choosing white was a fair guess that goes unexplained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script",
+      "quote": "Button: Next",
+      "what": "As laid out, the whole lesson is Next buttons, three-option questions and four typed lines. There is no picture, no diagram for the Earth section and nothing to try, even in the practical.",
+      "severity": "a teacher would correct it"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 22
+    },
+    {
+      "fault": "F8",
+      "instances": 5
+    },
+    {
+      "fault": "F5",
+      "instances": 4
+    },
+    {
+      "fault": "F3",
+      "instances": 3
+    },
+    {
+      "fault": "L3",
+      "instances": 2
+    },
+    {
+      "fault": "P16",
+      "instances": 2
+    },
+    {
+      "fault": "P6",
+      "instances": 2
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F2",
+      "instances": 1
+    },
+    {
+      "fault": "F7",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    },
+    {
+      "fault": "P10",
+      "instances": 1
+    },
+    {
+      "fault": "P8",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    }
+  ],
+  "overall": "No, not as it is. The opening tests her on earlier lessons she has not had, with a broken mnemonic as the only help, and key point 1 rests on frequency, wavelength, intensity and power, none of which is explained, so the glowing-metal explanation and its hint would lose her. Several questions (1.4, 1.8, 2.4, 3.3) only ask her to repeat the sentence before them, and the black body idea that a good absorber is a good emitter is asserted with no reason. Key points 3 and 4 are sounder physics, but they are long runs of Next with a diagram that is described and never shown, and a practical with nothing to do. I would want the opening rewritten for a first-time learner, wavelength and emit/absorb taught properly, and the give-away questions fixed before she uses it."
+}

@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from earlier lessons. Ice is melting. Which is true of its temperature while it melts?
-   Buttons: "It falls" / "It stays the same" / "It rises steadily" (she can also type)
+   Buttons: "It stays the same" / "It rises steadily" / "It falls" (she can also type)
    - Right ("It stays the same"): Yes: it stays at 0 °C until all the ice has melted.
    - "It rises steadily" (wrong idea rises: ): Not quite: while ice melts, its temperature stays at 0 °C until all the ice has melted.
    - "It falls" (wrong idea falls: ): Not quite: energy is going in, and the temperature stays at 0 °C until all the ice has melted.
@@ -61,7 +61,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A flat part is a change of state: at 100 °C the water is boiling.
 
 13. [1.8] Tutor asks: On the sloping parts of a heating curve, which energy of the particles is rising?
-   Buttons: "Neither" / "Kinetic energy" / "Potential energy" (she can also type)
+   Buttons: "Kinetic energy" / "Neither" / "Potential energy" (she can also type)
    - Right ("Kinetic energy"): Yes: the particles move faster, so their kinetic energy rises and the temperature goes up.
    - "Potential energy" (wrong idea pot: ): Not quite: potential energy rises on the flat parts. On the sloping parts the temperature rises, so the particles' kinetic energy rises.
    - "Neither" (wrong idea none: ): Not quite: the temperature is rising, so the particles are moving faster: their kinetic energy rises.
@@ -73,7 +73,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 15. [1.10] Tutor asks: Liquid wax cools in a test tube. Its temperature falls, stays at 55 °C for 5 minutes, then falls again. What is going on at 55 °C?
-   Buttons: "The wax is boiling" / "The wax is freezing (turning solid)" / "The wax is melting" (she can also type)
+   Buttons: "The wax is melting" / "The wax is freezing (turning solid)" / "The wax is boiling" (she can also type)
    - Right ("The wax is freezing (turning solid)"): Yes: the wax is freezing, giving out latent heat, so its temperature stays at 55 °C.
    - "The wax is boiling" (wrong idea boil: ): Not quite: boiling needs energy in, and the wax is cooling. A flat part while cooling means the liquid wax is freezing.
    - "The wax is melting" (wrong idea melt: ): Not quite: melting needs energy in, and the wax is cooling. A flat part while a liquid cools means it is freezing.
@@ -83,9 +83,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 16. [1.11] Tutor: In one line: why is part of a heating curve flat?
    She types one line. The AI checks which of these points it makes: "the substance is changing state", "the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same".
-   - All of them: Yes: your line makes every point. You have this: the substance is changing state. You have this: the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
-   - Some (for example the first only): Partly there. You have this: the substance is changing state. Still needed: the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
-   - None: Here is what a good line says. The substance is changing state. The energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
+   - None: Your line doesn't make the points yet. A good line says: the substance is changing state. The energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
    - Don't know: A good line would be: on a flat part the substance is changing state; the energy raises the particles' potential energy, so the temperature stays the same. (with the turn-taking opener)
 
 ## Key point 2: Specific latent heat — the equation E = mL
@@ -100,7 +100,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 20. [2.5] Tutor asks: Predict: which takes more energy, melting 1 kg of ice or boiling away 1 kg of water?
-   Buttons: "Melting the ice" / "Boiling away the water" / "They take the same" (she can also type)
+   Buttons: "Melting the ice" / "They take the same" / "Boiling away the water" (she can also type)
    - Right ("Boiling away the water"): Yes: far more for boiling. Next, why.
    - "Melting the ice" (wrong idea melt: ): Not quite: boiling takes far more, almost seven times as much. Next, why.
    - "They take the same" (wrong idea same: ): Not quite: boiling takes far more, almost seven times as much. Next, why.
@@ -118,7 +118,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 24. [2.8] Tutor asks: A kettle keeps 1 kg of water boiling at 100 °C until it has all gone. Which value tells you the energy needed?
-   Buttons: "The specific heat capacity" / "The specific latent heat of fusion" / "The specific latent heat of vaporisation" (she can also type)
+   Buttons: "The specific latent heat of vaporisation" / "The specific latent heat of fusion" / "The specific heat capacity" (she can also type)
    - Right ("The specific latent heat of vaporisation"): Yes: the water changes from liquid to gas, so it is the specific latent heat of vaporisation.
    - "The specific heat capacity" (wrong idea shc: ): Not quite: the temperature stays at 100 °C, so this is not specific heat capacity. Liquid to gas uses the specific latent heat of vaporisation.
    - "The specific latent heat of fusion" (wrong idea fusion: ): Not quite: fusion is melting. Liquid to gas uses the specific latent heat of vaporisation.
@@ -128,9 +128,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 25. [2.9] Tutor: In one line: what is the specific latent heat of fusion?
    She types one line. The AI checks which of these points it makes: "the energy needed to melt 1 kg of a substance", "with no change in temperature".
-   - All of them: Yes: your line makes every point. You have this: the energy needed to melt 1 kg of a substance. You have this: with no change in temperature.
-   - Some (for example the first only): Partly there. You have this: the energy needed to melt 1 kg of a substance. Still needed: with no change in temperature.
-   - None: Here is what a good line says. The energy needed to melt 1 kg of a substance. With no change in temperature.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: with no change in temperature.
+   - None: Your line doesn't make the points yet. A good line says: the energy needed to melt 1 kg of a substance. With no change in temperature.
    - Don't know: A good line would be: the energy needed to melt 1 kg of a substance, with no change in its temperature. (with the turn-taking opener)
 
 ## Key point 3: Calculations using E = mL
@@ -140,11 +140,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: E = mL.
    She taps "Next step": Put in the numbers: E = 2 × 334 000.
    She taps "Next step": E = 668 000 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 668000 J." or "Not quite: it's 668000 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 668000 J." or "The answer is 668000 J. The steps on the card show how.")
 
 27. [3.2] Tutor asks: Your turn. How much energy is needed to boil away 0.5 kg of water at 100 °C? L for boiling water is 2 260 000 J/kg. Give the energy in joules.
    She types a number.
    - Right (1130000 J): Yes: 1 130 000 J. E = mL = 0.5 × 2 260 000 = 1 130 000 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. How much energy is needed to boil away 0.5 kg of water at 100 °C? L for boiling water is 2 260 000 J/kg. Give the energy in joules. (then the replies below, for her second wrong number)
    - She types 4520000 (wrong idea divide): Not quite: 1 130 000 J. Multiply the mass by L, do not divide: 0.5 × 2 260 000 = 1 130 000 J.
    - Any other wrong answer: Not quite: 1 130 000 J. E = mL = 0.5 × 2 260 000 = 1 130 000 J.
    - Don't know (first time): Use E = mL: multiply the mass, 0.5, by L, 2 260 000.
@@ -159,11 +160,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Change the mass into kilograms: 500 g = 0.5 kg.
    She taps "Next step": Put the numbers into E = mL: 150 000 = 0.5 × L.
    She taps "Next step": Divide both sides by 0.5: L = 150 000 ÷ 0.5 = 300 000 J/kg.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 300000 J/kg." or "Not quite: it's 300000 J/kg. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 300000 J/kg." or "The answer is 300000 J/kg. The steps on the card show how.")
 
 30. [3.5] Tutor asks: 200 g of ice melts. L for melting ice is 334 000 J/kg. How much energy did it take in, in joules?
    She types a number.
    - Right (66800 J): Yes: 66 800 J. 200 g = 0.2 kg, and E = 0.2 × 334 000 = 66 800 J.
+   - Her first wrong number: Check your working and have one more go: 200 g of ice melts. L for melting ice is 334 000 J/kg. How much energy did it take in, in joules? (then the replies below, for her second wrong number)
    - She types 66800000 (wrong idea grams): Not quite: 66 800 J. Change grams into kilograms first: 200 g = 0.2 kg. Then E = 0.2 × 334 000 = 66 800 J.
    - She types 1670 (wrong idea divide): Not quite: 66 800 J. Change 200 g into 0.2 kg, then multiply: E = 0.2 × 334 000 = 66 800 J.
    - Any other wrong answer: Not quite: 66 800 J. 200 g = 0.2 kg, so E = 0.2 × 334 000 = 66 800 J.
@@ -177,6 +179,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 32. [3.7] Tutor asks: A beaker of water has a mass of 0.250 kg. After boiling for a while it has a mass of 0.240 kg. A joulemeter, which measures the energy supplied, shows 23 000 J. What is L, in J/kg?
    She types a number.
    - Right (2300000 J/kg): Yes: 2 300 000 J/kg. The mass boiled away is 0.010 kg, so L = 23 000 ÷ 0.010. Real experiments are never exact, so it is close to, not equal to, 2 260 000 J/kg.
+   - Her first wrong number: Check your working and have one more go: A beaker of water has a mass of 0.250 kg. After boiling for a while it has a mass of 0.240 kg. A joulemeter, which measures the energy supplied, shows 23 000 J. What is L, in J/kg? (then the replies below, for her second wrong number)
    - She types 92000 (wrong idea whole): Not quite: only the water that boiled away changed state: 0.250 − 0.240 = 0.010 kg. L = 23 000 ÷ 0.010 = 2 300 000 J/kg.
    - She types 95833 (wrong idea after): Not quite: use the mass that boiled away, 0.250 − 0.240 = 0.010 kg. L = 23 000 ÷ 0.010 = 2 300 000 J/kg.
    - Any other wrong answer: Not quite: 2 300 000 J/kg. The mass that boiled is 0.010 kg, so L = 23 000 ÷ 0.010 = 2 300 000 J/kg.
@@ -185,7 +188,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The mass boiled away is 0.010 kg, so L = E ÷ m = 23 000 ÷ 0.010 = 2 300 000 J/kg.
 
 33. [3.7b] Tutor asks: To measure L for melting ice in the lab, which two things must you measure?
-   Buttons: "The mass of the funnel and the heater" / "The energy supplied and the mass of ice melted" / "The temperature and the time" (she can also type)
+   Buttons: "The energy supplied and the mass of ice melted" / "The mass of the funnel and the heater" / "The temperature and the time" (she can also type)
    - Right ("The energy supplied and the mass of ice melted"): Yes: E and m, the two quantities in E = mL.
    - "The temperature and the time" (wrong idea temp: ): Not quite: the temperature does not change while ice melts. You need E and m: the energy supplied and the mass of ice melted.
    - "The mass of the funnel and the heater" (wrong idea funnel: ): Not quite: the funnel and heater do not melt. You need E and m: the energy supplied and the mass of ice melted.
@@ -203,7 +206,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 37. [3.10] Tutor asks: In this practical, some energy from the heater warms the air instead of the ice. Is the value of L you calculate too high or too low?
-   Buttons: "Too low" / "Neither: it makes no difference" / "Too high" (she can also type)
+   Buttons: "Too high" / "Neither: it makes no difference" / "Too low" (she can also type)
    - Right ("Too high"): Yes: the joulemeter counts all the energy, but less ice melts, so E ÷ m comes out too big.
    - "Too low" (wrong idea low: ): Not quite: the joulemeter still counts all the energy, but less ice melts. A big E over a small m gives an L that is too high.
    - "Neither: it makes no difference" (wrong idea same: ): Not quite: the energy lost still shows on the joulemeter, but melts no ice. So E ÷ m comes out too high.
@@ -213,9 +216,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [3.11] Tutor: In one line: in E = mL, what is m, and what unit must it be in?
    She types one line. The AI checks which of these points it makes: "the mass that changes state", "in kilograms".
-   - All of them: Yes: your line makes every point. You have this: the mass that changes state. You have this: in kilograms.
-   - Some (for example the first only): Partly there. You have this: the mass that changes state. Still needed: in kilograms.
-   - None: Here is what a good line says. The mass that changes state. In kilograms.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in kilograms.
+   - None: Your line doesn't make the points yet. A good line says: the mass that changes state. In kilograms.
    - Don't know: A good line would be: m is the mass that changes state, in kilograms. (with the turn-taking opener)
 
 ## Key point 4: Applications of latent heat
@@ -230,7 +233,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 42. [4.5] Tutor asks: Steam at 100 °C burns skin far worse than water at 100 °C. Predict why.
-   Buttons: "Steam particles are bigger" / "As it condenses on the skin, it gives out latent heat as well" / "Steam is always hotter than 100 °C" (she can also type)
+   Buttons: "Steam particles are bigger" / "Steam is always hotter than 100 °C" / "As it condenses on the skin, it gives out latent heat as well" (she can also type)
    - Right ("As it condenses on the skin, it gives out latent heat as well"): Yes: condensing gives out latent heat. Next, the details.
    - "Steam is always hotter than 100 °C" (wrong idea hotter: ): Not quite: here both are at 100 °C. The difference is that steam condenses on the skin. Next, the details.
    - "Steam particles are bigger" (wrong idea bigger: ): Not quite: particles are the same size in every state. The difference is that steam condenses on the skin. Next, the details.
@@ -246,16 +249,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 45. [4.6] Tutor: In one line: how does sweating cool you down?
    She types one line. The AI checks which of these points it makes: "the sweat evaporates", "it takes energy (latent heat) from your body".
-   - All of them: Yes: your line makes every point. You have this: the sweat evaporates. You have this: it takes energy (latent heat) from your body.
-   - Some (for example the first only): Partly there. You have this: the sweat evaporates. Still needed: it takes energy (latent heat) from your body.
-   - None: Here is what a good line says. The sweat evaporates. It takes energy (latent heat) from your body.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it takes energy (latent heat) from your body.
+   - None: Your line doesn't make the points yet. A good line says: the sweat evaporates. It takes energy (latent heat) from your body.
    - Don't know: A good line would be: sweat evaporates, taking latent heat from your skin, so your body cools. (with the turn-taking opener)
 
 46. [4.7] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 47. [4.8] Tutor asks: Quiz, question 1 of 6: a flat part on a heating curve shows…?
-   Buttons: "No energy going in" / "A change of state" / "The substance warming up" (she can also type)
+   Buttons: "No energy going in" / "The substance warming up" / "A change of state" (she can also type)
    - Right ("A change of state"): Yes: a change of state, at a steady temperature.
    - "The substance warming up" (wrong idea w1: ): Not quite: warming up makes the line climb. A flat part is a change of state.
    - "No energy going in" (wrong idea w2: ): Not quite: energy is still going in. A flat part is a change of state.
@@ -284,7 +287,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: L = E ÷ m = 90 000 ÷ 0.3 = 300 000 J/kg.
 
 51. [4.12] Tutor asks: Quiz, question 5 of 6: which is the specific latent heat of fusion?
-   Buttons: "The energy to warm 1 kg by 1 °C" / "The energy to melt 1 kg with no change in temperature" / "The energy to boil 1 kg with no change in temperature" (she can also type)
+   Buttons: "The energy to boil 1 kg with no change in temperature" / "The energy to melt 1 kg with no change in temperature" / "The energy to warm 1 kg by 1 °C" (she can also type)
    - Right ("The energy to melt 1 kg with no change in temperature"): Yes: fusion means melting.
    - "The energy to boil 1 kg with no change in temperature" (wrong idea w1: ): Not quite: boiling uses the specific latent heat of vaporisation. Fusion means melting.
    - "The energy to warm 1 kg by 1 °C" (wrong idea w2: ): Not quite: that is specific heat capacity. Fusion means melting: the energy to melt 1 kg.

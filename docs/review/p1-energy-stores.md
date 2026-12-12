@@ -22,7 +22,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 6. [1.6] Tutor asks: A football is lying still on the grass. Does it have energy in its kinetic store?
-   Buttons: "Yes: it is heavy" / "No: it is not moving" / "Yes: someone could kick it" (she can also type)
+   Buttons: "Yes: it is heavy" / "Yes: someone could kick it" / "No: it is not moving" (she can also type)
    - Right ("No: it is not moving"): You've got it: the ball is not moving, so its kinetic store is empty, however heavy it is.
    - "Yes: it is heavy" (wrong idea heavy: ): Not quite: being heavy does not matter. The kinetic store is only for moving things, and the ball is lying still, so its kinetic store is empty.
    - "Yes: someone could kick it" (wrong idea could: ): Not quite: it might move later, but right now it is still, so its kinetic store is empty.
@@ -37,7 +37,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 9. [1.9] Tutor asks: Someone stands still on a trampoline, and its surface is pulled down under them. Which store holds energy in the trampoline?
-   Buttons: "Gravitational potential" / "Elastic potential" / "Kinetic" (she can also type)
+   Buttons: "Kinetic" / "Elastic potential" / "Gravitational potential" (she can also type)
    - Right ("Elastic potential"): Yes: elastic potential. The trampoline is stretched, and stretched things have energy in their elastic potential store.
    - "Kinetic" (wrong idea kinetic: ): Not quite: elastic potential. Nothing is moving while the person stands still, so the kinetic store is empty. The trampoline is stretched, and that fills its elastic potential store.
    - "Gravitational potential" (wrong idea gravity: ): Not quite: elastic potential. The trampoline has not been lifted higher; it has been stretched downwards, and that fills its elastic potential store.
@@ -52,7 +52,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 12. [1.12] Tutor asks: Which of these has a lot of energy in its chemical store?
-   Buttons: "A spinning wheel" / "A full tank of petrol" / "A hot radiator" (she can also type)
+   Buttons: "A hot radiator" / "A full tank of petrol" / "A spinning wheel" (she can also type)
    - Right ("A full tank of petrol"): Yes: petrol is a fuel, and fuels hold energy in their chemical store.
    - "A spinning wheel" (wrong idea kinetic: ): Not quite: the full tank of petrol. A spinning wheel is moving, so its energy is in its kinetic store.
    - "A hot radiator" (wrong idea thermal: ): Not quite: the full tank of petrol. A hot radiator's energy is in its thermal store, because it is hot.
@@ -85,7 +85,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 21. [1.15c] Tutor asks: Two magnets are held a little apart, then let go, and they snap together. Which store did their energy come from?
-   Buttons: "Electrostatic" / "Elastic potential" / "Magnetic" (she can also type)
+   Buttons: "Magnetic" / "Elastic potential" / "Electrostatic" (she can also type)
    - Right ("Magnetic"): Yes: magnetic. The energy was held between the magnets, in their magnetic store.
    - "Electrostatic" (wrong idea static: ): Not quite: magnetic. Electrostatic is for charged things like a rubbed balloon; these are magnets.
    - "Elastic potential" (wrong idea elastic: ): Not quite: magnetic. Nothing is stretched or squashed; the energy was held between the magnets.
@@ -94,7 +94,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The energy was held between the magnets, in their magnetic store.
 
 22. [1.16] Tutor asks: A skier waits, not moving, at the top of a tall slope. Which store holds energy because of the skier's height?
-   Buttons: "Elastic potential" / "Gravitational potential" / "Kinetic" (she can also type)
+   Buttons: "Kinetic" / "Elastic potential" / "Gravitational potential" (she can also type)
    - Right ("Gravitational potential"): Yes: gravitational potential. Anything raised up has energy in its gravitational potential store.
    - "Kinetic" (wrong idea kinetic: ): Not quite: gravitational potential. The skier is not moving yet, so the kinetic store is empty. Being high up fills the gravitational potential store.
    - "Elastic potential" (wrong idea elastic: ): Not quite: gravitational potential. Nothing is stretched or squashed. Being high up fills the gravitational potential store.
@@ -106,7 +106,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 24. [1.18] Tutor asks: A ball is thrown straight up. At the very top it stops for a moment. Where has the energy from its kinetic store gone?
-   Buttons: "Into its elastic potential store" / "Into its gravitational potential store" / "Nowhere: it has run out" (she can also type)
+   Buttons: "Nowhere: it has run out" / "Into its gravitational potential store" / "Into its elastic potential store" (she can also type)
    - Right ("Into its gravitational potential store"): Yes. As the ball rose, its kinetic store emptied into its gravitational potential store. That is why it can fall back and speed up again.
    - "Nowhere: it has run out" (wrong idea gone: ): Not quite: energy does not vanish; it moves to another store. As the ball rose and slowed, the energy moved from its kinetic store into its gravitational potential store.
    - "Into its elastic potential store" (wrong idea elastic: ): Not quite: nothing is stretched. The ball is higher up, so the energy went into its gravitational potential store.
@@ -116,9 +116,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 25. [1.19] Tutor: In one line: which store fills up when something moves faster, when it is lifted higher, and when it is stretched?
    She types one line. The AI checks which of these points it makes: "kinetic when it moves faster", "gravitational potential when it is lifted higher", "elastic potential when it is stretched".
-   - All of them: Yes: your line makes every point. You have this: kinetic when it moves faster. You have this: gravitational potential when it is lifted higher. You have this: elastic potential when it is stretched.
-   - Some (for example the first only): Partly there. You have this: kinetic when it moves faster. Still needed: gravitational potential when it is lifted higher. Still needed: elastic potential when it is stretched.
-   - None: Here is what a good line says. Kinetic when it moves faster. Gravitational potential when it is lifted higher. Elastic potential when it is stretched.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: gravitational potential when it is lifted higher. Elastic potential when it is stretched.
+   - None: Your line doesn't make the points yet. A good line says: kinetic when it moves faster. Gravitational potential when it is lifted higher. Elastic potential when it is stretched.
    - Don't know: A good line would be: moving faster fills the kinetic store, lifting higher fills the gravitational potential store, and stretching fills the elastic potential store. (with the turn-taking opener)
 
 ## Key point 2: The four ways energy is transferred
@@ -139,7 +139,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 31. [2.4b] Tutor asks: You hold a cold can of drink, and your hand gets colder. Which way is energy going?
-   Buttons: "From the can to your hand: the cold flows in" / "From your hand to the can, by heating" / "Nowhere: no energy moves" (she can also type)
+   Buttons: "From your hand to the can, by heating" / "Nowhere: no energy moves" / "From the can to your hand: the cold flows in" (she can also type)
    - Right ("From your hand to the can, by heating"): Yes: your hand is hotter, so energy passes from your hand to the can by heating. Your hand gets colder because it is losing energy.
    - "From the can to your hand: the cold flows in" (wrong idea cold: ): Not quite: cold is not something that flows. Energy passes from the hotter thing to the cooler one: from your hand to the can. Your hand feels colder because it is losing energy.
    - "Nowhere: no energy moves" (wrong idea none: ): Not quite: your hand gets colder, so it is losing energy. It goes from your hand to the cooler can, by heating.
@@ -151,7 +151,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 33. [2.6] Tutor asks: A phone is charging. Energy from the plug reaches the phone through the cable. Which pathway carries it?
-   Buttons: "Mechanically" / "Electrically" / "By radiation" (she can also type)
+   Buttons: "Electrically" / "By radiation" / "Mechanically" (she can also type)
    - Right ("Electrically"): Yes: electrically. A current in the cable carries the energy to the phone.
    - "Mechanically" (wrong idea mech: ): Not quite: electrically. Nothing is being pushed or pulled by a hand or a moving part; the energy travels by a current in the cable.
    - "By radiation" (wrong idea rad: ): Not quite: electrically. Radiation is light and infrared waves; through a cable, the energy goes by a current.
@@ -166,7 +166,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 36. [2.9] Tutor asks: An apple falls from a tree. Fill the gap: energy is transferred mechanically, by the pull of gravity, from the apple's ___ store to its kinetic store.
-   Buttons: "chemical" / "gravitational potential" / "thermal" (she can also type)
+   Buttons: "gravitational potential" / "chemical" / "thermal" (she can also type)
    - Right ("gravitational potential"): Yes: gravitational potential. The apple starts high up and ends up lower and moving.
    - "chemical" (wrong idea chemical: ): Not quite: gravitational potential. The apple does have a chemical store, as food, but falling does not use it. Falling empties the gravitational potential store.
    - "thermal" (wrong idea thermal: ): Not quite: gravitational potential. The apple is not getting cooler as it falls; it is getting lower.
@@ -175,7 +175,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The apple starts high up, so energy leaves its gravitational potential store.
 
 37. [2.9b] Tutor asks: A child slides down a slide, and the slide gets warm. Which sentence describes the warming best?
-   Buttons: "Energy is transferred by heating from the thermal store of the slide to the child's kinetic store" / "Energy is transferred mechanically, by rubbing, from the child's gravitational potential store to the thermal store of the slide" / "Energy is transferred electrically from the child's chemical store to the thermal store of the slide" (she can also type)
+   Buttons: "Energy is transferred electrically from the child's chemical store to the thermal store of the slide" / "Energy is transferred by heating from the thermal store of the slide to the child's kinetic store" / "Energy is transferred mechanically, by rubbing, from the child's gravitational potential store to the thermal store of the slide" (she can also type)
    - Right ("Energy is transferred mechanically, by rubbing, from the child's gravitational potential store to the thermal store of the slide"): Yes: it names the pathway, the store the energy leaves and the store it goes into. The child loses height, and rubbing transfers some of that energy to the slide.
    - "Energy is transferred by heating from the thermal store of the slide to the child's kinetic store" (wrong idea reverse: ): Not quite: the other way round. The slide warms up, so energy goes into its thermal store, from the child's gravitational potential store, by the rubbing force.
    - "Energy is transferred electrically from the child's chemical store to the thermal store of the slide" (wrong idea elec: ): Not quite: there is no current in a slide. The rubbing force transfers energy mechanically from the child's gravitational potential store to the thermal store of the slide.
@@ -185,9 +185,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [2.10] Tutor: In one line: what are the four pathways energy can be transferred by?
    She types one line. The AI checks which of these points it makes: "mechanically (by a force)", "electrically (by a current)", "by heating", "by radiation".
-   - All of them: Yes: your line makes every point. You have this: mechanically (by a force). You have this: electrically (by a current). You have this: by heating. You have this: by radiation.
-   - Some (for example the first only): Partly there. You have this: mechanically (by a force). Still needed: electrically (by a current). Still needed: by heating. Still needed: by radiation.
-   - None: Here is what a good line says. Mechanically (by a force). Electrically (by a current). By heating. By radiation.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 4 points. Still needed: electrically (by a current). By heating. By radiation.
+   - None: Your line doesn't make the points yet. A good line says: mechanically (by a force). Electrically (by a current). By heating. By radiation.
    - Don't know: A good line would be: energy is transferred mechanically by a force, electrically by a current, by heating, or by radiation. (with the turn-taking opener)
 
 ## Key point 3: Conservation of energy — the rule that never breaks
@@ -208,7 +208,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 44. [3.4] Tutor asks: A torch battery goes flat. What has happened to the energy that was in its chemical store?
-   Buttons: "It is still inside the battery" / "It went to other stores, mostly the thermal store of the room around it" / "It has been used up and is gone" (she can also type)
+   Buttons: "It went to other stores, mostly the thermal store of the room around it" / "It has been used up and is gone" / "It is still inside the battery" (she can also type)
    - Right ("It went to other stores, mostly the thermal store of the room around it"): Yes. The energy went by light and heating into the thermal store of the room. The battery runs down, but the energy still exists.
    - "It has been used up and is gone" (wrong idea usedup: ): Not quite: energy is never destroyed. The battery's chemical store has emptied, and the energy went by light and heating into the thermal store of the room. The battery runs down; the energy does not.
    - "It is still inside the battery" (wrong idea charge: ): Not quite: the battery is flat, so its chemical store has emptied. The current carried the energy to the bulb, which sent it out by light and heating, and in the end it warms the room.
@@ -220,7 +220,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 46. [3.6] Tutor asks: Water is boiled in an electric kettle. Which store of the water rises?
-   Buttons: "Its chemical store" / "Its thermal store" / "Its kinetic store" (she can also type)
+   Buttons: "Its thermal store" / "Its chemical store" / "Its kinetic store" (she can also type)
    - Right ("Its thermal store"): Yes: the water gets hotter, so its thermal store rises.
    - "Its kinetic store" (wrong idea kinetic: ): Not quite: the water does swirl as it boils, but that is small. The big change is that it gets much hotter, so its thermal store rises.
    - "Its chemical store" (wrong idea chemical: ): Not quite: boiling water is not a fuel or a food. It gets hotter, so its thermal store rises.
@@ -229,7 +229,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The water gets hotter, so its thermal store rises.
 
 47. [3.7] Tutor asks: A moving trolley rolls to a stop on a carpet. Which describes it best?
-   Buttons: "It ran out of force as it rolled over the carpet" / "The carpet destroyed its energy as it slowed it down" / "Its kinetic store emptied into thermal stores by rubbing" (she can also type)
+   Buttons: "The carpet destroyed its energy as it slowed it down" / "Its kinetic store emptied into thermal stores by rubbing" / "It ran out of force as it rolled over the carpet" (she can also type)
    - Right ("Its kinetic store emptied into thermal stores by rubbing"): Yes. Rubbing on the carpet transferred the energy from the trolley's kinetic store to thermal stores.
    - "It ran out of force as it rolled over the carpet" (wrong idea force: ): Not quite: a moving thing does not carry force. It has energy in its kinetic store, and rubbing on the carpet transferred that to the thermal stores of the trolley, carpet and air.
    - "The carpet destroyed its energy as it slowed it down" (wrong idea destroyed: ): Not quite: energy is never destroyed. Rubbing on the carpet moved it from the trolley's kinetic store to the thermal stores of the trolley, carpet and air.
@@ -239,9 +239,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 48. [3.8] Tutor: In one line: what does the law of conservation of energy say?
    She types one line. The AI checks which of these points it makes: "energy cannot be created or destroyed", "it can only be transferred from store to store".
-   - All of them: Yes: your line makes every point. You have this: energy cannot be created or destroyed. You have this: it can only be transferred from store to store.
-   - Some (for example the first only): Partly there. You have this: energy cannot be created or destroyed. Still needed: it can only be transferred from store to store.
-   - None: Here is what a good line says. Energy cannot be created or destroyed. It can only be transferred from store to store.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it can only be transferred from store to store.
+   - None: Your line doesn't make the points yet. A good line says: energy cannot be created or destroyed. It can only be transferred from store to store.
    - Don't know: A good line would be: energy cannot be created or destroyed; it can only be transferred from one store to another. (with the turn-taking opener)
 
 ## Key point 4: Dissipation — where useful energy goes to die
@@ -272,7 +272,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A TV's job is light and sound, so the energy that warms its back is wasted, dissipated to the surroundings.
 
 55. [4.7] Tutor asks: A hot drink cools down in a room. Can the energy that left it be used to heat the drink back up?
-   Buttons: "Yes: it is all still in the room, so the room will heat the drink again" / "Yes, if you wait long enough" / "No: it is spread thinly through the room, warming it only a tiny bit" (she can also type)
+   Buttons: "Yes: it is all still in the room, so the room will heat the drink again" / "No: it is spread thinly through the room, warming it only a tiny bit" / "Yes, if you wait long enough" (she can also type)
    - Right ("No: it is spread thinly through the room, warming it only a tiny bit"): Right: the energy still exists, but it is spread so thinly through the room that it cannot warm the drink again. That is what dissipated means.
    - "Yes: it is all still in the room, so the room will heat the drink again" (wrong idea room: ): Not quite: the energy is still in the room, but spread so thinly that the room is only a tiny bit warmer. A slightly warm room cannot heat a drink back up.
    - "Yes, if you wait long enough" (wrong idea fridge: ): Not quite: waiting will not help. The drink ends up at room temperature, and the energy that left it stays spread thinly through the room.
@@ -282,9 +282,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 56. [4.8] Tutor: In one line: what does it mean when energy is dissipated?
    She types one line. The AI checks which of these points it makes: "it spreads out into the surroundings", "so it is no longer useful".
-   - All of them: Yes: your line makes every point. You have this: it spreads out into the surroundings. You have this: so it is no longer useful.
-   - Some (for example the first only): Partly there. You have this: it spreads out into the surroundings. Still needed: so it is no longer useful.
-   - None: Here is what a good line says. It spreads out into the surroundings. So it is no longer useful.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so it is no longer useful.
+   - None: Your line doesn't make the points yet. A good line says: it spreads out into the surroundings. So it is no longer useful.
    - Don't know: A good line would be: dissipated energy has spread out into the surroundings, so it is no longer useful. (with the turn-taking opener)
 
 ## Key point 5: Sankey diagrams and efficiency
@@ -299,6 +299,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 59. [5.3] Tutor asks: A different lamp takes in 60 J and gives out 12 J of light. How many joules are wasted?
    She types a number.
    - Right (48 J): Yes: 48 J. Wasted = total in − useful out = 60 − 12 = 48 J.
+   - Her first wrong number: Check your working and have one more go: A different lamp takes in 60 J and gives out 12 J of light. How many joules are wasted? (then the replies below, for her second wrong number)
    - She types 72 (wrong idea add): Not quite: 48 J. The energy out cannot be more than the energy in. Take the useful part away: 60 − 12 = 48 J.
    - She types 5 (wrong idea divide): Not quite: 48 J. To find the wasted energy, subtract: 60 − 12 = 48 J.
    - Any other wrong answer: Not quite: 48 J. Wasted = total in − useful out = 60 − 12 = 48 J.
@@ -307,7 +308,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Wasted = total in − useful out = 60 − 12 = 48 J.
 
 60. [5.3b] Tutor asks: In the first lamp's Sankey diagram, with 100 J going in, which arrow is wider?
-   Buttons: "The useful arrow, because it is the important one" / "They are the same width" / "The wasted arrow, because more energy is wasted" (she can also type)
+   Buttons: "The wasted arrow, because more energy is wasted" / "They are the same width" / "The useful arrow, because it is the important one" (she can also type)
    - Right ("The wasted arrow, because more energy is wasted"): Yes: 85 J is wasted and only 15 J is useful, so the wasted arrow is much wider. The width shows the amount of energy.
    - "The useful arrow, because it is the important one" (wrong idea useful: ): Not quite: the width shows the amount of energy, not how important it is. 85 J is wasted and 15 J is useful, so the wasted arrow is wider.
    - "They are the same width" (wrong idea same: ): Not quite: each arrow's width shows its own amount. 85 J is more than 15 J, so the wasted arrow is wider.
@@ -329,11 +330,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: efficiency = useful output energy ÷ total input energy.
    She taps "Next step": Put in the numbers: efficiency = 300 ÷ 400 = 0.75.
    She taps "Next step": As a percentage: 0.75 × 100 = 75%.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 75 %." or "Not quite: it's 75 %. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 75 %." or "The answer is 75 %. The steps on the card show how.")
 
 65. [5.7] Tutor asks: Your turn. A kettle takes in 2000 J, and 1800 J goes into the water's thermal store. What is its efficiency, as a percentage?
    She types a number.
    - Right (90 %): Yes: 90%. 1800 ÷ 2000 = 0.9, and 0.9 × 100 = 90%.
+   - Her first wrong number: Check your working and have one more go: Your turn. A kettle takes in 2000 J, and 1800 J goes into the water's thermal store. What is its efficiency, as a percentage? (then the replies below, for her second wrong number)
    - She types 0.9 (wrong idea decimal): Nearly: 0.9 is the efficiency as a decimal. As a percentage, multiply by 100: 90%.
    - She types 111 (wrong idea upside): Not quite: 90%. Divide the useful energy by the total: 1800 ÷ 2000 = 0.9, which is 90%.
    - Any other wrong answer: Not quite: 90%. Efficiency = 1800 ÷ 2000 = 0.9, which is 90%.
@@ -342,7 +344,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Efficiency = 1800 ÷ 2000 = 0.9, and 0.9 × 100 = 90%.
 
 66. [5.8] Tutor asks: Someone works out that a machine has an efficiency of 120%. What does that tell you?
-   Buttons: "The machine is very good" / "The machine makes extra energy" / "They made a mistake: no machine gets out more useful energy than goes in" (she can also type)
+   Buttons: "They made a mistake: no machine gets out more useful energy than goes in" / "The machine is very good" / "The machine makes extra energy" (she can also type)
    - Right ("They made a mistake: no machine gets out more useful energy than goes in"): Yes. Energy cannot be created, so an efficiency is never more than 100% (or 1). Over 100% usually means dividing the wrong way round.
    - "The machine is very good" (wrong idea good: ): Not quite: over 100% is impossible. The useful energy out can never be more than the energy in, so it is a mistake, usually dividing the wrong way round.
    - "The machine makes extra energy" (wrong idea makes: ): Not quite: energy cannot be created, so no machine makes extra. Over 100% is a mistake, usually dividing the wrong way round.
@@ -352,15 +354,15 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 67. [5.9] Tutor: In one line: how do you work out efficiency?
    She types one line. The AI checks which of these points it makes: "useful output energy divided by total input energy".
-   - All of them: Yes: your line makes the point. You have this: useful output energy divided by total input energy.
-   - None: Here is what a good line says. Useful output energy divided by total input energy.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: useful output energy divided by total input energy.
    - Don't know: A good line would be: efficiency = useful output energy ÷ total input energy, times 100 for a percentage. (with the turn-taking opener)
 
 68. [5.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 69. [5.11] Tutor asks: Quiz, question 1 of 6: which store holds energy in a stretched rubber band?
-   Buttons: "Kinetic" / "Elastic potential" / "Chemical" (she can also type)
+   Buttons: "Elastic potential" / "Chemical" / "Kinetic" (she can also type)
    - Right ("Elastic potential"): Yes: stretched things have energy in their elastic potential store.
    - "Kinetic" (wrong idea w1: ): Not quite: elastic potential, the store for stretched or squashed things.
    - "Chemical" (wrong idea w2: ): Not quite: elastic potential, the store for stretched or squashed things.
@@ -368,7 +370,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Stretched things have energy in their elastic potential store.
 
 70. [5.12] Tutor asks: Quiz, question 2 of 6: which pathway carries energy from the Sun to the Earth?
-   Buttons: "Electrically" / "By radiation" / "Mechanically" (she can also type)
+   Buttons: "Mechanically" / "By radiation" / "Electrically" (she can also type)
    - Right ("By radiation"): Yes: by radiation, as light and infrared waves.
    - "Electrically" (wrong idea w1: ): Not quite: by radiation, as light and infrared waves.
    - "Mechanically" (wrong idea w2: ): Not quite: by radiation, as light and infrared waves.
@@ -376,7 +378,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Energy reaches the Earth from the Sun by radiation, as light and infrared.
 
 71. [5.13] Tutor asks: Quiz, question 3 of 6: which statement is true?
-   Buttons: "Energy is used up when a battery goes flat" / "Energy cannot be created or destroyed" / "A power station creates energy" (she can also type)
+   Buttons: "A power station creates energy" / "Energy is used up when a battery goes flat" / "Energy cannot be created or destroyed" (she can also type)
    - Right ("Energy cannot be created or destroyed"): Yes: that is the law of conservation of energy.
    - "A power station creates energy" (wrong idea w1: ): Not quite: a power station does not create energy; it transfers it from a fuel or another store. Energy cannot be created or destroyed.
    - "Energy is used up when a battery goes flat" (wrong idea w2: ): Not quite: the battery runs down, but its energy is not used up. It moves to other stores, mostly the thermal store of the surroundings.
@@ -392,7 +394,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 50 ÷ 200 = 0.25, and 0.25 × 100 = 25%.
 
 73. [5.15] Tutor asks: Quiz, question 5 of 6: where does most wasted energy end up?
-   Buttons: "The kinetic store of the device" / "The thermal store of the surroundings" / "The chemical store of the device" (she can also type)
+   Buttons: "The chemical store of the device" / "The thermal store of the surroundings" / "The kinetic store of the device" (she can also type)
    - Right ("The thermal store of the surroundings"): Yes: it is dissipated to the thermal store of the surroundings.
    - "The chemical store of the device" (wrong idea w1: ): Not quite: it is dissipated to the thermal store of the surroundings.
    - "The kinetic store of the device" (wrong idea w2: ): Not quite: it is dissipated to the thermal store of the surroundings.
@@ -400,7 +402,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Wasted energy is dissipated to the thermal store of the surroundings.
 
 74. [5.16] Tutor asks: Quiz, question 6 of 6: a ball rolls along the floor and stops. An exam asks you to describe the energy changes. Which answer scores?
-   Buttons: "Kinetic and thermal" / "Energy is transferred mechanically, by friction, from the ball's kinetic store to the thermal stores of the floor and air" / "The ball's energy is used up by the floor" (she can also type)
+   Buttons: "The ball's energy is used up by the floor" / "Energy is transferred mechanically, by friction, from the ball's kinetic store to the thermal stores of the floor and air" / "Kinetic and thermal" (she can also type)
    - Right ("Energy is transferred mechanically, by friction, from the ball's kinetic store to the thermal stores of the floor and air"): Yes: the pathway, the store the energy leaves and the store it goes into.
    - "Kinetic and thermal" (wrong idea w1: ): Not quite. Name the pathway and both stores: energy is transferred mechanically, by friction, from the ball's kinetic store to the thermal stores of the floor and air.
    - "The ball's energy is used up by the floor" (wrong idea w2: ): Not quite: energy is never used up. Energy is transferred mechanically, by friction, from the ball's kinetic store to the thermal stores of the floor and air.

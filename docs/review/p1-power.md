@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from earlier lessons. What unit is energy measured in?
-   Buttons: "Newtons (N)" / "Metres (m)" / "Joules (J)" (she can also type)
+   Buttons: "Joules (J)" / "Metres (m)" / "Newtons (N)" (she can also type)
    - Right ("Joules (J)"): Yes: energy is measured in joules (J).
    - "Newtons (N)" (wrong idea newton: ): Not quite: joules (J). Newtons are the unit of force.
    - "Metres (m)" (wrong idea metre: ): Not quite: joules (J). Metres measure distance.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Energy is measured in joules (J).
 
 3. [1.1b] Tutor asks: Second: you lift a box onto a high shelf. Which store of the box fills up?
-   Buttons: "Kinetic" / "Gravitational potential" / "Elastic potential" (she can also type)
+   Buttons: "Elastic potential" / "Kinetic" / "Gravitational potential" (she can also type)
    - Right ("Gravitational potential"): Yes: raising the box fills its gravitational potential store.
    - "Kinetic" (wrong idea kinetic: ): Not quite: once it is on the shelf the box is still. Raising it fills its gravitational potential store.
    - "Elastic potential" (wrong idea elastic: ): Not quite: nothing is stretched. Raising the box fills its gravitational potential store.
@@ -40,7 +40,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 8. [1.6] Tutor asks: A lamp transfers 60 J every second. What is its power?
-   Buttons: "1 W" / "60 W" / "60 J" (she can also type)
+   Buttons: "60 J" / "60 W" / "1 W" (she can also type)
    - Right ("60 W"): Yes: 60 W.
    - "60 J" (wrong idea unit: ): Nearly: the number is right, but power is in watts, so 60 W.
    - "1 W" (wrong idea one: ): Not quite: 60 W. 1 W would be just 1 J in each second.
@@ -55,7 +55,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 11. [1.9] Tutor asks: Two motors lift the same load to the same height. Motor X takes 10 s and motor Y takes 30 s. Which is true?
-   Buttons: "Y has more power, because it works for longer" / "X has three times the power of Y" / "X transfers more energy than Y" (she can also type)
+   Buttons: "X transfers more energy than Y" / "X has three times the power of Y" / "Y has more power, because it works for longer" (she can also type)
    - Right ("X has three times the power of Y"): Yes: they transfer the same energy, but X does it in a third of the time, so X has three times the power.
    - "X transfers more energy than Y" (wrong idea energy: ): Not quite: lifting the same load to the same height takes the same energy. X transfers it in a third of the time, so X has three times the power.
    - "Y has more power, because it works for longer" (wrong idea longer: ): Not quite: taking longer means a lower power. X transfers the same energy in a third of the time, so X has three times the power.
@@ -65,9 +65,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 12. [1.10] Tutor: In one line: what is power, and what unit is it measured in?
    She types one line. The AI checks which of these points it makes: "the energy transferred each second (the rate of energy transfer)", "watts".
-   - All of them: Yes: your line makes every point. You have this: the energy transferred each second (the rate of energy transfer). You have this: watts.
-   - Some (for example the first only): Partly there. You have this: the energy transferred each second (the rate of energy transfer). Still needed: watts.
-   - None: Here is what a good line says. The energy transferred each second (the rate of energy transfer). Watts.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: watts.
+   - None: Your line doesn't make the points yet. A good line says: the energy transferred each second (the rate of energy transfer). Watts.
    - Don't know: A good line would be: power is the energy transferred each second, measured in watts. (with the turn-taking opener)
 
 ## Key point 2: Calculating power
@@ -77,11 +77,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: P = E ÷ t.
    She taps "Next step": Put in the numbers: P = 100 ÷ 10.
    She taps "Next step": P = 10 W.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 W." or "Not quite: it's 10 W. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 W." or "The answer is 10 W. The steps on the card show how.")
 
 14. [2.2] Tutor asks: Your turn. A runner transfers 12 000 J in 60 s. What is the runner's power, in watts?
    She types a number.
    - Right (200 W): Yes: 200 W. P = E ÷ t = 12 000 ÷ 60 = 200 W.
+   - Her first wrong number: Check your working and have one more go: Your turn. A runner transfers 12 000 J in 60 s. What is the runner's power, in watts? (then the replies below, for her second wrong number)
    - She types 720000 (wrong idea times): Not quite: 200 W. Divide the energy by the time, do not multiply: 12 000 ÷ 60 = 200 W.
    - She types 0.005 (wrong idea upside): Not quite: 200 W. Divide the energy by the time: P = 12 000 ÷ 60 = 200 W.
    - Any other wrong answer: Not quite: 200 W. P = E ÷ t = 12 000 ÷ 60 = 200 W.
@@ -106,18 +107,19 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Put the numbers into P = E ÷ t: 50 = E ÷ 20.
    She taps "Next step": Multiply both sides by 20: E = 50 × 20.
    She taps "Next step": E = 1000 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 1000 J." or "Not quite: it's 1000 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 1000 J." or "The answer is 1000 J. The steps on the card show how.")
 
 20. [2.5b] Tutor: And here is a worked example of finding the time. Its steps open one at a time.
    The card: "Worked example: How long does a 2000 W heater take to transfer 36 000 J?"
    She taps "Show the first step": Put the numbers into P = E ÷ t: 2000 = 36 000 ÷ t.
    She taps "Next step": Multiply both sides by t: 2000 × t = 36 000.
    She taps "Next step": Divide both sides by 2000: t = 36 000 ÷ 2000 = 18 s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 s." or "Not quite: it's 18 s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 s." or "The answer is 18 s. The steps on the card show how.")
 
 21. [2.6] Tutor asks: A 3 kW oven is on for 20 s. How much energy does it transfer, in joules?
    She types a number.
    - Right (60000 J): Yes: 60 000 J. 3 kW = 3000 W, and E = P × t = 3000 × 20 = 60 000 J.
+   - Her first wrong number: Check your working and have one more go: A 3 kW oven is on for 20 s. How much energy does it transfer, in joules? (then the replies below, for her second wrong number)
    - She types 60 (wrong idea nokw): Not quite: 60 000 J. Change kilowatts to watts first: 3 kW = 3000 W. Then E = 3000 × 20 = 60 000 J.
    - She types 150 (wrong idea divide): Not quite: 60 000 J. To find the energy, multiply: E = P × t = 3000 × 20 = 60 000 J.
    - Any other wrong answer: Not quite: 60 000 J. 3 kW = 3000 W, so E = P × t = 3000 × 20 = 60 000 J.
@@ -128,6 +130,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 22. [2.7] Tutor asks: How long does a 500 W microwave take to transfer 30 000 J, in seconds?
    She types a number.
    - Right (60 s): Yes: 60 s. t = E ÷ P = 30 000 ÷ 500 = 60 s.
+   - Her first wrong number: Check your working and have one more go: How long does a 500 W microwave take to transfer 30 000 J, in seconds? (then the replies below, for her second wrong number)
    - She types 15000000 (wrong idea times): Not quite: 60 s. To find the time, divide the energy by the power: 30 000 ÷ 500 = 60 s.
    - She types 0.0167 (wrong idea upside): Not quite: 60 s. Divide the energy by the power: t = 30 000 ÷ 500 = 60 s.
    - Any other wrong answer: Not quite: 60 s. t = E ÷ P = 30 000 ÷ 500 = 60 s.
@@ -138,6 +141,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 23. [2.8] Tutor asks: A 2.5 kW kettle is on for 2 minutes. How much energy does it transfer, in joules?
    She types a number.
    - Right (300000 J): Yes: 300 000 J. 2.5 kW = 2500 W and 2 minutes = 120 s, so E = 2500 × 120 = 300 000 J.
+   - Her first wrong number: Check your working and have one more go: A 2.5 kW kettle is on for 2 minutes. How much energy does it transfer, in joules? (then the replies below, for her second wrong number)
    - She types 5 (wrong idea none): Not quite: 300 000 J. Both need changing: 2.5 kW = 2500 W, and 2 minutes = 120 s. Then E = 2500 × 120 = 300 000 J.
    - She types 300 (wrong idea nokw): Not quite: 300 000 J. The time is right in seconds, but the power must be in watts: 2.5 kW = 2500 W. E = 2500 × 120 = 300 000 J.
    - She types 5000 (wrong idea nomin): Not quite: 300 000 J. The power is right in watts, but the time must be in seconds: 2 minutes = 120 s. E = 2500 × 120 = 300 000 J.
@@ -148,9 +152,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 24. [2.9] Tutor: In one line: what units must the power, energy and time be in before you use P = E ÷ t?
    She types one line. The AI checks which of these points it makes: "power in watts", "energy in joules", "time in seconds".
-   - All of them: Yes: your line makes every point. You have this: power in watts. You have this: energy in joules. You have this: time in seconds.
-   - Some (for example the first only): Partly there. You have this: power in watts. Still needed: energy in joules. Still needed: time in seconds.
-   - None: Here is what a good line says. Power in watts. Energy in joules. Time in seconds.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: energy in joules. Time in seconds.
+   - None: Your line doesn't make the points yet. A good line says: power in watts. Energy in joules. Time in seconds.
    - Don't know: A good line would be: power in watts, energy in joules and time in seconds. (with the turn-taking opener)
 
 ## Key point 3: Power in everyday contexts
@@ -162,7 +166,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 27. [3.3] Tutor asks: Which of these transfers energy fastest: a 0.5 MW wind turbine, a 3000 W kettle or a 300 kW car motor?
-   Buttons: "The 3000 W kettle" / "The 0.5 MW wind turbine" / "The 300 kW car motor" (she can also type)
+   Buttons: "The 0.5 MW wind turbine" / "The 3000 W kettle" / "The 300 kW car motor" (she can also type)
    - Right ("The 0.5 MW wind turbine"): Yes: 0.5 MW is 500 000 W, the car motor is 300 000 W and the kettle 3000 W.
    - "The 300 kW car motor" (wrong idea car: ): Not quite: 300 kW is 300 000 W, but 0.5 MW is 500 000 W, so the turbine transfers energy faster.
    - "The 3000 W kettle" (wrong idea kettle: ): Not quite: 3000 is the biggest number, but the units differ. In watts: kettle 3000 W, car motor 300 000 W, turbine 500 000 W.
@@ -172,8 +176,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 28. [3.4] Tutor: In one line: what does it mean that a kettle has a higher power than a phone charger?
    She types one line. The AI checks which of these points it makes: "the kettle transfers more energy each second".
-   - All of them: Yes: your line makes the point. You have this: the kettle transfers more energy each second.
-   - None: Here is what a good line says. The kettle transfers more energy each second.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the kettle transfers more energy each second.
    - Don't know: A good line would be: the kettle transfers more energy each second than the charger. (with the turn-taking opener)
 
 ## Key point 4: Work done
@@ -195,11 +199,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: W = F × s.
    She taps "Next step": Put in the numbers: W = 3000 × 20.
    She taps "Next step": W = 60 000 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 60000 J." or "Not quite: it's 60000 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 60000 J." or "The answer is 60000 J. The steps on the card show how.")
 
 34. [4.5] Tutor asks: Your turn. A force of 50 N pushes a box 4 m along the floor. How much work is done, in joules?
    She types a number.
    - Right (200 J): Yes: 200 J. W = F × s = 50 × 4 = 200 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A force of 50 N pushes a box 4 m along the floor. How much work is done, in joules? (then the replies below, for her second wrong number)
    - She types 12.5 (wrong idea divide): Not quite: 200 J. Multiply the force by the distance: 50 × 4 = 200 J.
    - She types 54 (wrong idea add): Not quite: 200 J. Multiply, do not add: 50 × 4 = 200 J.
    - Any other wrong answer: Not quite: 200 J. W = F × s = 50 × 4 = 200 J.
@@ -214,7 +219,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 37. [4.6c] Tutor asks: A box is pushed along a rough floor at a steady speed. Where does the work done go?
-   Buttons: "Into the box's gravitational potential store" / "Into the box's chemical store" / "Into the thermal stores of the box and the floor" (she can also type)
+   Buttons: "Into the thermal stores of the box and the floor" / "Into the box's gravitational potential store" / "Into the box's chemical store" (she can also type)
    - Right ("Into the thermal stores of the box and the floor"): Yes: pushing against friction warms the box and the floor, so the work done goes into their thermal stores.
    - "Into the box's gravitational potential store" (wrong idea gpe: ): Not quite: the box stays at the same height, so its gravitational potential store does not change. Friction warms the box and floor.
    - "Into the box's chemical store" (wrong idea chem: ): Not quite: nothing burns or reacts. Friction warms the box and the floor, so the energy goes into their thermal stores.
@@ -228,6 +233,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 39. [4.8] Tutor asks: A crane does 60 000 J of work lifting a load in 30 s. What is its power, in watts?
    She types a number.
    - Right (2000 W): Yes: 2000 W. Power = work done ÷ time = 60 000 J ÷ 30 s = 2000 W.
+   - Her first wrong number: Check your working and have one more go: A crane does 60 000 J of work lifting a load in 30 s. What is its power, in watts? (then the replies below, for her second wrong number)
    - She types 1800000 (wrong idea times): Not quite: 2000 W. Divide the work done by the time: 60 000 J ÷ 30 s = 2000 W.
    - Any other wrong answer: Not quite: 2000 W. Power = work done ÷ time = 60 000 J ÷ 30 s = 2000 W.
    - Don't know (first time): Use P = W ÷ t: divide 60 000 by 30.
@@ -236,8 +242,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 40. [4.9] Tutor: In one line: what is work done?
    She types one line. The AI checks which of these points it makes: "the energy transferred when a force moves something".
-   - All of them: Yes: your line makes the point. You have this: the energy transferred when a force moves something.
-   - None: Here is what a good line says. The energy transferred when a force moves something.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the energy transferred when a force moves something.
    - Don't know: A good line would be: work done is the energy transferred when a force moves something. (with the turn-taking opener)
 
 41. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
@@ -265,7 +271,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 1 minute is 60 s, so E = P × t = 100 × 60 = 6000 J.
 
 45. [4.14] Tutor asks: Quiz, question 4 of 6: what unit is power measured in?
-   Buttons: "Joules" / "Newtons" / "Watts" (she can also type)
+   Buttons: "Watts" / "Newtons" / "Joules" (she can also type)
    - Right ("Watts"): Yes: watts. 1 W is 1 J each second.
    - "Joules" (wrong idea w1: ): Not quite: joules measure energy. Power, the energy each second, is measured in watts.
    - "Newtons" (wrong idea w2: ): Not quite: newtons measure force. Power is measured in watts.
@@ -280,7 +286,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: W = F × s = 20 × 5 = 100 J.
 
 47. [4.16] Tutor asks: Quiz, question 6 of 6: a 2 kW heater warms a room in 30 minutes. How long would a 1 kW heater take to transfer the same energy?
-   Buttons: "30 minutes" / "60 minutes" / "15 minutes" (she can also type)
+   Buttons: "30 minutes" / "15 minutes" / "60 minutes" (she can also type)
    - Right ("60 minutes"): Yes: half the power, so twice the time for the same energy.
    - "15 minutes" (wrong idea w1: ): Not quite: 60 minutes. Less power means slower, so it takes longer, not shorter: half the power, twice the time.
    - "30 minutes" (wrong idea w2: ): Not quite: 60 minutes. The power does matter: half the power transfers the same energy in twice the time.

@@ -49,7 +49,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 11. [1.7] Tutor asks: A machine has an efficiency of 0.75. What does that mean?
-   Buttons: "It wastes 75% of the energy supplied" / "75% of the energy supplied is transferred usefully" / "It gives out 0.75 J" (she can also type)
+   Buttons: "It gives out 0.75 J" / "75% of the energy supplied is transferred usefully" / "It wastes 75% of the energy supplied" (she can also type)
    - Right ("75% of the energy supplied is transferred usefully"): Yes: 0.75 is 75%, so 75% of the energy supplied is transferred usefully, and the other 25% is wasted.
    - "It wastes 75% of the energy supplied" (wrong idea waste: ): Not quite: the other way round. Efficiency is the useful part, so 75% is transferred usefully and 25% is wasted.
    - "It gives out 0.75 J" (wrong idea joule: ): Not quite: efficiency has no unit. 0.75 is 75%, so 75% of the energy supplied is transferred usefully.
@@ -58,7 +58,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 0.75 is 75%, so 75% of the energy supplied is transferred usefully.
 
 12. [1.8] Tutor asks: Which of these efficiencies is impossible?
-   Buttons: "0.95" / "0.05" / "1.2" (she can also type)
+   Buttons: "1.2" / "0.95" / "0.05" (she can also type)
    - Right ("1.2"): Yes: 1.2 would mean more useful energy out than energy in. Energy cannot be created, so efficiency is never more than 1 (100%).
    - "0.95" (wrong idea high: ): Not quite: 0.95 is very good, but possible. 1.2 is impossible: it would mean more useful energy out than energy in.
    - "0.05" (wrong idea low: ): Not quite: 0.05 is very poor, but possible. 1.2 is impossible: it would mean more useful energy out than energy in.
@@ -71,8 +71,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 14. [1.9] Tutor: In one line: what is efficiency?
    She types one line. The AI checks which of these points it makes: "the fraction of the energy supplied that is transferred usefully (useful output ÷ total input)".
-   - All of them: Yes: your line makes the point. You have this: the fraction of the energy supplied that is transferred usefully (useful output ÷ total input).
-   - None: Here is what a good line says. The fraction of the energy supplied that is transferred usefully (useful output ÷ total input).
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the fraction of the energy supplied that is transferred usefully (useful output ÷ total input).
    - Don't know: A good line would be: efficiency is the useful output energy divided by the total input energy. (with the turn-taking opener)
 
 ## Key point 2: Calculating efficiency
@@ -82,11 +82,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: efficiency = useful output energy transfer ÷ total input energy transfer.
    She taps "Next step": Put in the numbers: efficiency = 375 ÷ 500 = 0.75.
    She taps "Next step": As a percentage: 0.75 × 100 = 75%.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 75 %." or "Not quite: it's 75 %. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 75 %." or "The answer is 75 %. The steps on the card show how.")
 
 16. [2.2] Tutor asks: Your turn. A speaker is supplied with 80 J and gives out 4 J as sound. What is its efficiency, as a percentage?
    She types a number.
    - Right (5 %): Yes: 5%. 4 ÷ 80 = 0.05, and 0.05 × 100 = 5%.
+   - Her first wrong number: Check your working and have one more go: Your turn. A speaker is supplied with 80 J and gives out 4 J as sound. What is its efficiency, as a percentage? (then the replies below, for her second wrong number)
    - She types 0.05 (wrong idea decimal): Nearly: 0.05 is the efficiency as a decimal. As a percentage, multiply by 100: 5%.
    - She types 2000 (wrong idea upside): Not quite: 5%. Put the useful energy on top: 4 ÷ 80 = 0.05, which is 5%. Over 100% always means it was divided the wrong way round.
    - Any other wrong answer: Not quite: 5%. Efficiency = 4 ÷ 80 = 0.05, which is 5%.
@@ -106,6 +107,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 20. [2.4] Tutor asks: An electric motor takes in 10 W of power, and 9 W of that goes into making it turn. What is its efficiency, as a percentage?
    She types a number.
    - Right (90 %): Yes: 90%. 9 ÷ 10 = 0.9, and 0.9 × 100 = 90%.
+   - Her first wrong number: Check your working and have one more go: An electric motor takes in 10 W of power, and 9 W of that goes into making it turn. What is its efficiency, as a percentage? (then the replies below, for her second wrong number)
    - She types 0.9 (wrong idea decimal): Nearly: 0.9 is the efficiency as a decimal. As a percentage, multiply by 100: 90%.
    - She types 111 (wrong idea upside): Not quite: 90%. Put the useful power on top: 9 ÷ 10 = 0.9, which is 90%.
    - Any other wrong answer: Not quite: 90%. Efficiency = 9 ÷ 10 = 0.9, which is 90%.
@@ -122,11 +124,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Put in the numbers: 0.4 = useful ÷ 200.
    She taps "Next step": Multiply both sides by 200: useful = 0.4 × 200.
    She taps "Next step": Useful output = 80 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 80 J." or "Not quite: it's 80 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 80 J." or "The answer is 80 J. The steps on the card show how.")
 
 23. [2.6] Tutor asks: A motor has an efficiency of 0.6. It is supplied with 500 J. How much energy does it transfer usefully, in joules?
    She types a number.
    - Right (300 J): Yes: 300 J. 0.6 = useful ÷ 500, so useful = 0.6 × 500 = 300 J.
+   - Her first wrong number: Check your working and have one more go: A motor has an efficiency of 0.6. It is supplied with 500 J. How much energy does it transfer usefully, in joules? (then the replies below, for her second wrong number)
    - She types 833 (wrong idea divide): Not quite: 300 J. The useful energy cannot be more than the 500 J supplied. Multiply: useful = 0.6 × 500 = 300 J.
    - Any other wrong answer: Not quite: 300 J. 0.6 = useful ÷ 500, so useful = 0.6 × 500 = 300 J.
    - Don't know (first time): Put the numbers in: 0.6 = useful ÷ 500. Multiply both sides by 500.
@@ -142,11 +145,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Put in the numbers: 0.25 = 50 ÷ total.
    She taps "Next step": Multiply both sides by the total: 0.25 × total = 50.
    She taps "Next step": Divide both sides by 0.25: total = 50 ÷ 0.25 = 200 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 J." or "Not quite: it's 200 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 J." or "The answer is 200 J. The steps on the card show how.")
 
 26. [2.8] Tutor asks: A motor is 80% efficient and transfers 400 J usefully. What is the total input energy, in joules?
    She types a number.
    - Right (500 J): Yes: 500 J. 0.8 = 400 ÷ total, so total = 400 ÷ 0.8 = 500 J.
+   - Her first wrong number: Check your working and have one more go: A motor is 80% efficient and transfers 400 J usefully. What is the total input energy, in joules? (then the replies below, for her second wrong number)
    - She types 320 (wrong idea times): Not quite: 500 J. The total input must be bigger than the useful 400 J. 0.8 = 400 ÷ total, so total = 400 ÷ 0.8 = 500 J.
    - She types 5 (wrong idea percent): Not quite: 500 J. Change 80% to 0.8 first. Then total = 400 ÷ 0.8 = 500 J.
    - Any other wrong answer: Not quite: 500 J. 0.8 = 400 ÷ total, so total = 400 ÷ 0.8 = 500 J.
@@ -156,8 +160,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 27. [2.9] Tutor: In one line: how do you find the useful output energy if you know the efficiency and the total input energy?
    She types one line. The AI checks which of these points it makes: "multiply the efficiency (as a decimal) by the total input energy".
-   - All of them: Yes: your line makes the point. You have this: multiply the efficiency (as a decimal) by the total input energy.
-   - None: Here is what a good line says. Multiply the efficiency (as a decimal) by the total input energy.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: multiply the efficiency (as a decimal) by the total input energy.
    - Don't know: A good line would be: multiply the efficiency, as a decimal, by the total input energy. (with the turn-taking opener)
 
 ## Key point 3: Comparing efficiencies of different devices
@@ -172,7 +176,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 31. [3.4] Tutor asks: Motor A takes in 200 W and gives out 150 W usefully. Motor B takes in 500 W and gives out 300 W usefully. Which is more efficient?
-   Buttons: "Motor B: it gives out more useful power" / "Motor A: it wastes a smaller share" / "They are the same: both waste some energy" (she can also type)
+   Buttons: "Motor A: it wastes a smaller share" / "Motor B: it gives out more useful power" / "They are the same: both waste some energy" (she can also type)
    - Right ("Motor A: it wastes a smaller share"): Yes: A is 150 ÷ 200 = 0.75, and B is 300 ÷ 500 = 0.6. A wastes a smaller share of its input.
    - "Motor B: it gives out more useful power" (wrong idea bigger: ): Not quite: B gives out more, but it also takes in much more. A is 150 ÷ 200 = 0.75, and B is 300 ÷ 500 = 0.6, so A is more efficient.
    - "They are the same: both waste some energy" (wrong idea same: ): Not quite: work each one out. A is 150 ÷ 200 = 0.75, and B is 300 ÷ 500 = 0.6, so A is more efficient.
@@ -181,7 +185,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A is 150 ÷ 200 = 0.75 and B is 300 ÷ 500 = 0.6, so motor A is more efficient.
 
 32. [3.5] Tutor asks: Which is likely to be more efficient, a petrol engine or an electric motor?
-   Buttons: "The petrol engine: it is more powerful" / "The electric motor: less of its energy is wasted heating" / "They are the same: both make things move" (she can also type)
+   Buttons: "The petrol engine: it is more powerful" / "They are the same: both make things move" / "The electric motor: less of its energy is wasted heating" (she can also type)
    - Right ("The electric motor: less of its energy is wasted heating"): Yes: the petrol engine wastes most of its fuel's energy heating the engine and exhaust, so the electric motor transfers a bigger share usefully.
    - "The petrol engine: it is more powerful" (wrong idea power: ): Not quite: being powerful is not the same as being efficient. The petrol engine wastes most of its energy heating itself, so the electric motor is more efficient.
    - "They are the same: both make things move" (wrong idea same: ): Not quite: both make things move, but the petrol engine wastes much more of its energy by heating, so the electric motor is more efficient.
@@ -191,8 +195,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 33. [3.6] Tutor: In one line: how do you decide which of two devices is more efficient?
    She types one line. The AI checks which of these points it makes: "work out each efficiency and pick the higher one".
-   - All of them: Yes: your line makes the point. You have this: work out each efficiency and pick the higher one.
-   - None: Here is what a good line says. Work out each efficiency and pick the higher one.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: work out each efficiency and pick the higher one.
    - Don't know: A good line would be: work out the efficiency of each device, and the higher one is more efficient. (with the turn-taking opener)
 
 ## Key point 4: Improving efficiency
@@ -210,7 +214,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 38. [4.4] Tutor asks: A family swaps an old fridge for a more efficient one that keeps food just as cold. Why does the new one cost less to run?
-   Buttons: "It makes some of its own energy" / "It wastes less energy, so less electricity has to be supplied" / "It saves energy" (she can also type)
+   Buttons: "It wastes less energy, so less electricity has to be supplied" / "It makes some of its own energy" / "It saves energy" (she can also type)
    - Right ("It wastes less energy, so less electricity has to be supplied"): Yes: less is wasted, so less has to be supplied for the same cooling, and the family pays for less electricity.
    - "It makes some of its own energy" (wrong idea makes: ): Not quite: no fridge makes energy. It wastes less, so less electricity has to be supplied for the same cooling.
    - "It saves energy" (wrong idea saves: ): Close, but too vague for physics: energy is never used up, only wasted. Say how: it wastes less energy, so less electricity has to be supplied for the same cooling.
@@ -220,9 +224,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 39. [4.5] Tutor: In one line: give one way to make a machine more efficient, and say why it works.
    She types one line. The AI checks which of these points it makes: "lubrication, insulation or better parts", "so less energy is wasted".
-   - All of them: Yes: your line makes every point. You have this: lubrication, insulation or better parts. You have this: so less energy is wasted.
-   - Some (for example the first only): Partly there. You have this: lubrication, insulation or better parts. Still needed: so less energy is wasted.
-   - None: Here is what a good line says. Lubrication, insulation or better parts. So less energy is wasted.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so less energy is wasted.
+   - None: Your line doesn't make the points yet. A good line says: lubrication, insulation or better parts. So less energy is wasted.
    - Don't know: A good line would be: lubricate the moving parts, which reduces friction, so less energy is wasted by heating. (with the turn-taking opener)
 
 40. [4.6] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
@@ -237,7 +241,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 240 ÷ 300 = 0.8, which is 80%.
 
 42. [4.8] Tutor asks: Quiz, question 2 of 6: what unit does efficiency have?
-   Buttons: "Joules" / "Watts" / "None" (she can also type)
+   Buttons: "Watts" / "Joules" / "None" (she can also type)
    - Right ("None"): Yes: none. It is joules divided by joules (or watts by watts).
    - "Joules" (wrong idea w1: ): Not quite: none. Efficiency is joules divided by joules (or watts by watts), so the units cancel.
    - "Watts" (wrong idea w2: ): Not quite: none. Efficiency is joules divided by joules (or watts by watts), so the units cancel.
@@ -260,7 +264,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Useful = 0.25 × 800 = 200 J.
 
 45. [4.11] Tutor asks: Quiz, question 5 of 6: which kind of bulb is more efficient at making light?
-   Buttons: "An incandescent bulb" / "They are the same" / "An LED" (she can also type)
+   Buttons: "An LED" / "They are the same" / "An incandescent bulb" (she can also type)
    - Right ("An LED"): Yes: an LED gives out more light from the same energy.
    - "An incandescent bulb" (wrong idea w1: ): Not quite: an LED. Incandescent bulbs waste most of their energy heating the room.
    - "They are the same" (wrong idea w2: ): Not quite: an LED. Incandescent bulbs waste most of their energy heating the room.
@@ -268,7 +272,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: An LED gives out more light from the same energy, so it is more efficient.
 
 46. [4.12] Tutor asks: Quiz, question 6 of 6: someone gets an efficiency of 1.6. What did they most likely do?
-   Buttons: "Forgot to multiply by 100" / "Nothing: the machine is just very good" / "Divided the total input by the useful output" (she can also type)
+   Buttons: "Divided the total input by the useful output" / "Forgot to multiply by 100" / "Nothing: the machine is just very good" (she can also type)
    - Right ("Divided the total input by the useful output"): Yes: dividing the wrong way round gives an answer over 1. Put the useful output on top.
    - "Forgot to multiply by 100" (wrong idea w1: ): Not quite: forgetting to multiply by 100 leaves a decimal below 1, so it cannot give 1.6. An answer over 1 means the division was the wrong way round.
    - "Nothing: the machine is just very good" (wrong idea w2: ): Not quite: no machine can be over 1, because energy cannot be created. They divided the wrong way round; useful output goes on top.

@@ -34,6 +34,12 @@
   // after six; (b) own-words feedback has one point per sentence; (c) the lesson ends with a summary, one line per key
   // point, taken from the script (each key point's model line); (d) the answer to her own question opens with the answer.
   const SCRIPT_POLISH = !(typeof process !== 'undefined' && process.env && process.env.SCRIPT_POLISH === '0');
+  // Flag SHARED_FB_FIX (brief docs/briefs/2026-12-12-shared-fb-fix.md), on by default; in Node, env SHARED_FB_FIX=0 turns
+  // it off and every reply is exactly as at 72fd9e9. With it on: (a) own-words feedback never restates a point her line
+  // makes, so her words are not said back to her; (b) her first wrong number on a question that is not in the quiz gets
+  // one more go ("Check your working and have one more go", or the wrong value's hint), as practice questions already do;
+  // (c) the last wrong reply on practice and worked questions leads with the answer, not "Not quite:".
+  const SHARED_FB_FIX = !(typeof process !== 'undefined' && process.env && process.env.SHARED_FB_FIX === '0');
   const OPENERS = ['No problem.', 'OK.', 'Fair enough.'];
   const idkOpener = n => (n % 2 === 0 ? '' : OPENERS[((n - 1) / 2) % OPENERS.length]);
   const join = (...xs) => xs.filter(Boolean).join(' ');
@@ -41,6 +47,12 @@
   // (b) Own-words feedback, one point per sentence: what her line has, and what it still needs.
   function ownFeedback(points, got) {
     const has = points.filter((p, k) => got.includes(k));
+    if (SHARED_FB_FIX) {
+      const miss = points.filter((p, k) => !got.includes(k));
+      if (!miss.length) return points.length > 1 ? 'Yes: your line makes every point.' : 'Yes: your line makes the point.';
+      if (has.length) return [`Partly there: your line makes ${has.length} of the ${points.length} points.`, ...miss.map((p, k) => (k ? dot(cap(p)) : `Still needed: ${dot(p)}`))].join(' ');
+      return [`Your line doesn't make the ${points.length > 1 ? 'points' : 'point'} yet.`, ...points.map((p, k) => (k ? dot(cap(p)) : `A good line says: ${dot(p)}`))].join(' ');
+    }
     const head = !has.length ? 'Here is what a good line says.' : has.length === points.length ? (points.length > 1 ? 'Yes: your line makes every point.' : 'Yes: your line makes the point.') : 'Partly there.';
     return [head, ...points.map((p, k) => (!has.length ? dot(cap(p)) : got.includes(k) ? `You have this: ${dot(p)}` : `Still needed: ${dot(p)}`))].join(' ');
   }
@@ -350,7 +362,7 @@
           if (n !== null && kind === 'answer') {
             const ok = near(n, pend.value, 0.01);
             st.pend = { t: 'next' };
-            return [entry(st, ok ? `Yes, that's right: ${pend.value} ${pend.unit}.` : `Not quite: it's ${pend.value} ${pend.unit}. The steps on the card show how.`, { choices: ['Next'] })];
+            return [entry(st, ok ? `Yes, that's right: ${pend.value} ${pend.unit}.` : (SHARED_FB_FIX ? `The answer is ${pend.value} ${pend.unit}. The steps on the card show how.` : `Not quite: it's ${pend.value} ${pend.unit}. The steps on the card show how.`), { choices: ['Next'] })];
           }
           return advance(st, [], ticks);
         }
@@ -368,7 +380,7 @@
           const kind2 = judge(text, q.answer.value, q.tolerance || 0.02);
           if (kind2 === 'wrong' && !pend.tried && !pend.hinted) { pend.tried = true; return [entry(st, `Not quite. Check your working and have one more go: ${q.question}`, FB)]; }
           if (s.quiz) { st.quiz = st.quiz || { n: 0, right: 0 }; st.quiz.n++; if (kind2 !== 'wrong') st.quiz.right++; }
-          return advance(st, [entry(st, kind2 === 'right' ? `Yes, that's right: ${ans}.` : kind2 === 'method' ? `Yes, that's the right working: it comes to ${ans}.` : `Not quite: it's ${ans}. ${steps}`, FB)], ticks);
+          return advance(st, [entry(st, kind2 === 'right' ? `Yes, that's right: ${ans}.` : kind2 === 'method' ? `Yes, that's the right working: it comes to ${ans}.` : SHARED_FB_FIX ? `The answer is ${ans}. ${steps}` : `Not quite: it's ${ans}. ${steps}`, FB)], ticks);
         }
         case 'own': {
           if (kind === 'idk' || kind === 'moveon' || words(text) < 2) return advance(st, [entry(st, SCRIPT_POLISH ? join(idkOpener(st.idkN = (st.idkN || 0) + 1), String(s.idk).replace(/^\s*No problem\.\s*/i, '')) : s.idk, FB)], ticks);
@@ -405,8 +417,14 @@
         const n = lastNumber(text);
         if (n === null) return [entry(st, `Type your answer as a number. ${s.question}`)];
         const j = judge(text, s.answer.value, s.answer.tolerance);
+        const wv = (s.wrongValues || []).find(w => near(n, w.value, 0.02));
         if (j === 'right' || j === 'method') branch = 'right';
-        else branch = ((s.wrongValues || []).find(w => near(n, w.value, 0.02)) || { branch: 'other' }).branch;
+        else branch = (wv || { branch: 'other' }).branch;
+        // (b) One more go after her first wrong number, outside the quiz; the second wrong number gets the scripted reply.
+        if (SHARED_FB_FIX && branch !== 'right' && !s.quiz && !pend.tried) {
+          pend.tried = true;
+          return [entry(st, wv && wv.hint ? wv.hint : `Check your working and have one more go: ${s.question}`, FB)];
+        }
       } else branch = await mark(st, s, text);
 
       if (s.quiz && branch !== 'idk') { st.quiz = st.quiz || { n: 0, right: 0 }; st.quiz.n++; if (branch === 'right') st.quiz.right++; }
@@ -426,5 +444,5 @@
     return { start, reply, calls, show, shown, points: kps.length };
   }
 
-  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 13 };
+  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 14 };
 });

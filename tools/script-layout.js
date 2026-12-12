@@ -48,6 +48,7 @@ function layout(id) {
         out.push(`   - Right${s.kind === 'number' ? ` (${s.answer.value} ${s.answer.unit})` : s.kind === 'tap' ? ` ("${s.options.find(o => o.branch === 'right').text}")` : ''}: ${s.right}`);
         if (s.kind === 'tap') s.options.filter(o => o.branch !== 'right').forEach(o => out.push(`   - "${o.text}"${o.branch !== 'other' ? ` (wrong idea ${o.branch}: ${misText(o.branch)})` : ''}: ${(s.wrong[o.branch] || s.wrong.other)}`));
         else {
+          if (s.kind === 'number' && TS.SHARED_FB_FIX && !s.quiz) out.push(`   - Her first wrong number: ${(s.wrongValues || []).some(w => w.hint) ? 'the hint for that wrong value, or ' : ''}Check your working and have one more go: ${s.question} (then the replies below, for her second wrong number)`);
           (s.wrongValues || []).forEach(w => out.push(`   - She types ${w.value}${w.branch !== 'other' ? ` (wrong idea ${w.branch})` : ''}: ${(s.wrong[w.branch] || s.wrong.other)}`));
           Object.keys(s.wrong).filter(b => b !== 'other').forEach(b => { if (!(s.wrongValues || []).some(w => w.branch === b)) out.push(`   - An answer with the wrong idea ${b} (${misText(b)}): ${s.wrong[b]}`); });
           out.push(`   - Any other wrong answer: ${s.wrong.other}`);
@@ -84,7 +85,7 @@ function layout(id) {
         out.push(`${++n}. ${tag} Tutor: ${s.text}`);
         out.push(`   The card: "Worked example: ${strip(x.question)}"`);
         x.steps.forEach((z, k) => out.push(`   ${k === 0 ? 'She taps "Show the first step"' : 'She taps "Next step"'}: ${dot(z.text)}`));
-        out.push(`   After the last step: Next. (If she types an answer instead: "Yes, that's right: ${x.answer.value} ${x.answer.unit}." or "Not quite: it's ${x.answer.value} ${x.answer.unit}. The steps on the card show how.")`, '');
+        out.push(`   After the last step: Next. (If she types an answer instead: "Yes, that's right: ${x.answer.value} ${x.answer.unit}." or "${TS.SHARED_FB_FIX ? 'The answer is' : "Not quite: it's"} ${x.answer.value} ${x.answer.unit}. The steps on the card show how.")`, '');
       } else if (s.type === 'practice') {
         const pst = Object.assign(practiceState, { kp: st.kp, i: st.i }); const q = engine.show(pst).find(e => e.text.startsWith(s.label || 'Your turn'));
         const pq = pst.pend.q;
@@ -93,7 +94,7 @@ function layout(id) {
         out.push(`   (A new question each time, the same kind as the worked example. She types a number.)`);
         out.push(`   - Right: Yes, that's right: ${ans}.`);
         out.push(`   - Wrong (first time): Not quite. Check your working and have one more go: ${pq.question}`);
-        out.push(`   - Wrong again: Not quite: it's ${ans}. ${steps}`);
+        out.push(`   - Wrong again: ${TS.SHARED_FB_FIX ? 'The answer is' : "Not quite: it's"} ${ans}. ${steps}`);
         const eqDef = lesson.keyPoints.flatMap(k => ((k.examBox || {}).equations || [])).find(e => e.id === pq.equation);
         const given = Object.entries(pq.given || {}).map(([sym, v]) => { const u = eqDef && eqDef.units.find(x => x.symbol === sym); return `${sym} = ${Practice.fmt(v)} ${u ? u.unitSymbol : ''}`.trim(); });
         out.push(`   - Don't know: ${TS.SCRIPT_POLISH ? '' : "That's fine. "}Here is how to start: ${pq.steps.slice(0, Math.max(1, pq.steps.length - 2)).map(x => dot(x.text)).join(' ')} In this question, ${given.length > 1 ? `${given.slice(0, -1).join(', ')} and ${given[given.length - 1]}` : given[0]}. Now put the numbers in. What do you get?`);

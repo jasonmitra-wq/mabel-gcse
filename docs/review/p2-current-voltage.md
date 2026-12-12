@@ -35,12 +35,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 8. [1.6] Tutor asks: In a torch, the wire to the lamp comes loose at one end. What happens to the movement of charge?
-   Buttons: "It stops only near the loose end" / "It keeps going, but more slowly" / "It stops everywhere in the loop" (she can also type)
+   Buttons: "It stops only near the loose end" / "It stops everywhere in the loop" / "It keeps going, but more slowly" (she can also type)
    - Right ("It stops everywhere in the loop"): Yes. A gap anywhere breaks the loop, and the charge stops moving everywhere at once, not just near the gap.
    - "It stops only near the loose end" (wrong idea M4: Sequential reasoning: a change affects only the parts "after" it in the loop, or only the component that was changed.): Not quite: it stops everywhere in the loop. A gap anywhere breaks the whole loop, so the charge stops moving all the way round, not just next to the gap.
    - "It keeps going, but more slowly": Not quite: it stops everywhere in the loop. With a gap there is no complete loop, so the charge cannot move round at all.
    - Don't know (first time): Think about the switch in the circuit above: when it left a gap in the loop, what happened to the movement of charge round the loop? (same buttons)
-   - Don't know (again): a smaller question: With a gap in the loop, can the movement of charge carry on all the way round the loop? Buttons: "Yes" / "No"
+   - Don't know (again): a smaller question: With a gap in the loop, can the movement of charge carry on all the way round the loop? Buttons: "No" / "Yes"
        - Right: Right. Then: The movement of charge stops everywhere in the loop. A loose wire leaves a gap, so there is no complete loop and the charge cannot move round at all.
        - Wrong: Not quite. Then: The movement of charge stops everywhere in the loop. A loose wire leaves a gap, so there is no complete loop and the charge cannot move round at all.
        - Don't know: Then: The movement of charge stops everywhere in the loop. A loose wire leaves a gap, so there is no complete loop and the charge cannot move round at all.
@@ -68,6 +68,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 13. [1.11] Tutor asks: A wire carries 3 coulombs of charge past a point every second. What is the current, in amperes?
    She types a number.
    - Right (3 A): Yes: 3 A. One coulomb each second is one ampere, so 3 coulombs each second is 3 amperes.
+   - Her first wrong number: Check your working and have one more go: A wire carries 3 coulombs of charge past a point every second. What is the current, in amperes? (then the replies below, for her second wrong number)
    - She types 0.333 (wrong idea upside-down): Not quite: it's 3 A. It looks as if you divided 1 by 3. One coulomb each second is one ampere, so 3 coulombs each second is 3 amperes.
    - She types 1: Not quite: it's 3 A. One coulomb each second is one ampere, so 3 coulombs each second is 3 amperes.
    - Any other wrong answer: Not quite: it's 3 A. One coulomb each second is one ampere, so 3 coulombs each second is 3 amperes.
@@ -105,21 +106,21 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: Q = I t.
    She taps "Next step": Put the numbers in: Q = 2 × 5 = 10.
    She taps "Next step": The charge flow is 10 C.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 C." or "Not quite: it's 10 C. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 C." or "The answer is 10 C. The steps on the card show how.")
 
 21. [1.18] Tutor: Your turn: A current of 2 A flows for 10 s. How much charge flows, in coulombs (C)?
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 20 C.
    - Wrong (first time): Not quite. Check your working and have one more go: A current of 2 A flows for 10 s. How much charge flows, in coulombs (C)?
-   - Wrong again: Not quite: it's 20 C. Write the equation: Q = I t. Put the numbers in: Q = 2 × 10 = 20. The charge flow is 20 C.
+   - Wrong again: The answer is 20 C. Write the equation: Q = I t. Put the numbers in: Q = 2 × 10 = 20. The charge flow is 20 C.
    - Don't know: Here is how to start: Write the equation: Q = I t. In this question, I = 2 A and t = 10 s. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: Q = I t. Put the numbers in: Q = 2 × 10 = 20. The charge flow is 20 C.
 
 22. [1.19] Tutor: In one line, in your own words: what is an electric current?
    She types one line. The AI checks which of these points it makes: "a flow of charge", "how much charge passes a point each second".
-   - All of them: Yes: your line makes every point. You have this: a flow of charge. You have this: how much charge passes a point each second.
-   - Some (for example the first only): Partly there. You have this: a flow of charge. Still needed: how much charge passes a point each second.
-   - None: Here is what a good line says. A flow of charge. How much charge passes a point each second.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how much charge passes a point each second.
+   - None: Your line doesn't make the points yet. A good line says: a flow of charge. How much charge passes a point each second.
    - Don't know: A good line would be: a current is a flow of charge, and its size is how much charge passes a point each second. (with the turn-taking opener)
 
 23. [1.20] Tutor asks: A torch is switched on. Where in its single loop is the current biggest?
@@ -161,6 +162,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 29. [2.5b] Tutor asks: A single torch cell has 1.5 V across it. What potential difference do two of these cells give, in volts?
    She types a number.
    - Right (3 V): Yes: 3 V. Two cells give twice the push of one.
+   - Her first wrong number: Check your working and have one more go: A single torch cell has 1.5 V across it. What potential difference do two of these cells give, in volts? (then the replies below, for her second wrong number)
    - She types 1.5 (wrong idea M5): Not quite: 3 V. Two cells give a bigger potential difference than one: 1.5 V + 1.5 V = 3 V.
    - Any other wrong answer: Not quite: 3 V. Two cells give twice the push of one: 1.5 V + 1.5 V = 3 V.
    - Don't know (first time): Each cell gives 1.5 V of push. What do two lots of 1.5 V add up to?
@@ -178,7 +180,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 33. [2.8] Tutor asks: You want to find out how hard the charge is being pushed through a lamp. Which meter do you use?
-   Buttons: "An ammeter" / "A voltmeter" / "Either: they measure the same thing" (she can also type)
+   Buttons: "An ammeter" / "Either: they measure the same thing" / "A voltmeter" (she can also type)
    - Right ("A voltmeter"): Yes. How hard the charge is pushed is the potential difference, and that is what a voltmeter measures.
    - "An ammeter" (wrong idea M8: Potential difference is a result of the current, not its cause; "voltage flows" through the circuit; charge, current and pd not told apart.): Not quite: a voltmeter. The push is the potential difference, which a voltmeter measures. An ammeter measures something different: the current, how much charge passes each second.
    - "Either: they measure the same thing" (wrong idea M8: Potential difference is a result of the current, not its cause; "voltage flows" through the circuit; charge, current and pd not told apart.): Not quite: a voltmeter. The push is the potential difference, which a voltmeter measures. An ammeter measures something different: the current, how much charge passes each second.
@@ -209,7 +211,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 39. [2.13] Tutor asks: Components X and Y each have 6 V across them. X has a bigger resistance than Y. Which one has the bigger current?
-   Buttons: "Both the same, as they have the same potential difference" / "Y" / "X" (she can also type)
+   Buttons: "Y" / "X" / "Both the same, as they have the same potential difference" (she can also type)
    - Right ("Y"): Yes: Y. For the same potential difference, the bigger the resistance, the smaller the current.
    - "X": Not quite: Y. Resistance makes it harder for charge to get through, so for the same push, the bigger resistance gets the smaller current.
    - "Both the same, as they have the same potential difference" (wrong idea same: ): Not quite: Y. The same potential difference does not mean the same current: the bigger resistance gets the smaller current.
@@ -232,13 +234,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: V = I R.
    She taps "Next step": Put the numbers in: V = 2 × 3 = 6.
    She taps "Next step": The potential difference is 6 V.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 6 V." or "Not quite: it's 6 V. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 6 V." or "The answer is 6 V. The steps on the card show how.")
 
 43. [2.17] Tutor: Your turn: A current of 3 A flows through a 4 Ω resistor. What is the potential difference across it, in volts (V)?
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 12 V.
    - Wrong (first time): Not quite. Check your working and have one more go: A current of 3 A flows through a 4 Ω resistor. What is the potential difference across it, in volts (V)?
-   - Wrong again: Not quite: it's 12 V. Write the equation: V = I R. Put the numbers in: V = 3 × 4 = 12. The potential difference is 12 V.
+   - Wrong again: The answer is 12 V. Write the equation: V = I R. Put the numbers in: V = 3 × 4 = 12. The potential difference is 12 V.
    - Don't know: Here is how to start: Write the equation: V = I R. In this question, I = 3 A and R = 4 Ω. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: V = I R. Put the numbers in: V = 3 × 4 = 12. The potential difference is 12 V.
 
@@ -248,13 +250,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": You want R, so divide both sides by I: R = V ÷ I.
    She taps "Next step": Put the numbers in: R = 6 ÷ 2 = 3.
    She taps "Next step": The resistance is 3 Ω.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 Ω." or "Not quite: it's 3 Ω. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 Ω." or "The answer is 3 Ω. The steps on the card show how.")
 
 45. [2.17b] Tutor: Your turn: A component has a potential difference of 18 V across it and a current of 3 A through it. What is its resistance, in ohms (Ω)?
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 6 Ω.
    - Wrong (first time): Not quite. Check your working and have one more go: A component has a potential difference of 18 V across it and a current of 3 A through it. What is its resistance, in ohms (Ω)?
-   - Wrong again: Not quite: it's 6 Ω. Start from V = I R. You want R, so divide both sides by I: R = V ÷ I. Put the numbers in: R = 18 ÷ 3 = 6. The resistance is 6 Ω.
+   - Wrong again: The answer is 6 Ω. Start from V = I R. You want R, so divide both sides by I: R = V ÷ I. Put the numbers in: R = 18 ÷ 3 = 6. The resistance is 6 Ω.
    - Don't know: Here is how to start: Start from V = I R. You want R, so divide both sides by I: R = V ÷ I. In this question, V = 18 V and I = 3 A. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Start from V = I R. You want R, so divide both sides by I: R = V ÷ I. Put the numbers in: R = 18 ÷ 3 = 6. The resistance is 6 Ω.
 
@@ -265,15 +267,15 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 2 A.
    - Wrong (first time): Not quite. Check your working and have one more go: A potential difference of 24 V is put across a 12 Ω resistor. What is the current through it, in amperes (A)?
-   - Wrong again: Not quite: it's 2 A. Write the equation: V = I R. You want I, so divide both sides by R: I = V ÷ R. Put the numbers in: I = 24 ÷ 12 = 2. The current is 2 A.
+   - Wrong again: The answer is 2 A. Write the equation: V = I R. You want I, so divide both sides by R: I = V ÷ R. Put the numbers in: I = 24 ÷ 12 = 2. The current is 2 A.
    - Don't know: Here is how to start: Write the equation: V = I R. You want I, so divide both sides by R: I = V ÷ R. In this question, V = 24 V and R = 12 Ω. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: V = I R. You want I, so divide both sides by R: I = V ÷ R. Put the numbers in: I = 24 ÷ 12 = 2. The current is 2 A.
 
 48. [2.18] Tutor: In one line: what do potential difference and resistance each do to the current?
    She types one line. The AI checks which of these points it makes: "a bigger potential difference (push) gives a bigger current", "a bigger resistance gives a smaller current".
-   - All of them: Yes: your line makes every point. You have this: a bigger potential difference (push) gives a bigger current. You have this: a bigger resistance gives a smaller current.
-   - Some (for example the first only): Partly there. You have this: a bigger potential difference (push) gives a bigger current. Still needed: a bigger resistance gives a smaller current.
-   - None: Here is what a good line says. A bigger potential difference (push) gives a bigger current. A bigger resistance gives a smaller current.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a bigger resistance gives a smaller current.
+   - None: Your line doesn't make the points yet. A good line says: a bigger potential difference (push) gives a bigger current. A bigger resistance gives a smaller current.
    - Don't know: A good line would be: a bigger potential difference pushes a bigger current, and a bigger resistance makes the current smaller. (with the turn-taking opener)
 
 49. [2.19] Tutor asks: Where do you put an ammeter to measure the current in a single loop?
@@ -282,7 +284,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - "Only next to the cell" (wrong idea M4: Sequential reasoning: a change affects only the parts "after" it in the loop, or only the component that was changed.): Not quite: anywhere in the loop. The current is the same at every point in a single loop, so the place does not matter.
    - "Across the cell, like a voltmeter" (wrong idea M10: Not sure how to connect an ammeter to measure the current at a point (it must go in the loop, in series).): Not quite: anywhere in the loop. An ammeter is joined into the loop itself; it is the voltmeter that goes across a component.
    - Don't know (first time): Think about whether the current in a single loop is different in different places. Where can you put the ammeter to measure the current? (same buttons)
-   - Don't know (again): a smaller question: Does the current in a single loop change from one point to another? Buttons: "Yes" / "No"
+   - Don't know (again): a smaller question: Does the current in a single loop change from one point to another? Buttons: "No" / "Yes"
        - Right: Right. Then: Anywhere in the loop. The current is the same at every point in a single loop, so it does not matter where the ammeter goes, as long as it is in the loop.
        - Wrong: Not quite. Then: Anywhere in the loop. The current is the same at every point in a single loop, so it does not matter where the ammeter goes, as long as it is in the loop.
        - Don't know: Then: Anywhere in the loop. The current is the same at every point in a single loop, so it does not matter where the ammeter goes, as long as it is in the loop.
@@ -304,7 +306,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: An ammeter measures the current, in amperes.
 
 52. [3.2] Tutor asks: How do you work out a resistance from the potential difference V and the current I?
-   Buttons: "Multiply them together" / "Divide the potential difference by the current" / "Divide the current by the potential difference" (she can also type)
+   Buttons: "Divide the potential difference by the current" / "Multiply them together" / "Divide the current by the potential difference" (she can also type)
    - Right ("Divide the potential difference by the current"): Yes: resistance = potential difference ÷ current, R = V ÷ I.
    - "Multiply them together": Not quite: divide the potential difference by the current. R = V ÷ I comes from V = I R.
    - "Divide the current by the potential difference" (wrong idea upside-down: ): Not quite: it is the other way up. Divide the potential difference by the current: R = V ÷ I.
@@ -322,6 +324,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 55. [3.6] Tutor asks: The voltmeter reads 3 V and the ammeter reads 0.5 A. What is the resistance of this length of wire, in ohms?
    She types a number.
    - Right (6 Ω): Yes: 6 Ω. R = V ÷ I = 3 ÷ 0.5 = 6.
+   - Her first wrong number: Check your working and have one more go: The voltmeter reads 3 V and the ammeter reads 0.5 A. What is the resistance of this length of wire, in ohms? (then the replies below, for her second wrong number)
    - She types 1.5 (wrong idea multiplied): Not quite: it's 6 Ω. You multiplied; resistance needs dividing: R = V ÷ I = 3 ÷ 0.5 = 6.
    - She types 0.1667 (wrong idea upside-down): Not quite: it's 6 Ω. You divided the current by the potential difference; it is the other way up: R = V ÷ I = 3 ÷ 0.5 = 6.
    - Any other wrong answer: Not quite: it's 6 Ω. R = V ÷ I = 3 ÷ 0.5 = 6.
@@ -337,7 +340,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 57. [3.8] Tutor asks: What do you think happens to the resistance when the length of wire between the clips is longer?
-   Buttons: "It gets smaller" / "It gets bigger" / "It stays the same" (she can also type)
+   Buttons: "It gets bigger" / "It stays the same" / "It gets smaller" (she can also type)
    - Right ("It gets bigger"): Yes. A longer wire has a bigger resistance.
    - "It gets smaller": Not quite: it gets bigger. A longer wire has a bigger resistance.
    - "It stays the same": Not quite: it gets bigger. A longer wire has a bigger resistance.
@@ -362,12 +365,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 63. [3.15] Tutor: In one line: how does the length of a wire change its resistance?
    She types one line. The AI checks which of these points it makes: "a longer wire has a bigger resistance".
-   - All of them: Yes: your line makes the point. You have this: a longer wire has a bigger resistance.
-   - None: Here is what a good line says. A longer wire has a bigger resistance.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: a longer wire has a bigger resistance.
    - Don't know: A good line would be: a longer wire has a bigger resistance. (with the turn-taking opener)
 
 64. [3.16] Tutor asks: In the resistance-of-a-wire practical, why does one cell give no risk of an electric shock?
-   Buttons: "It gives no current" / "The wire is too long" / "Its potential difference is low" (she can also type)
+   Buttons: "The wire is too long" / "Its potential difference is low" / "It gives no current" (she can also type)
    - Right ("Its potential difference is low"): Yes. A low potential difference means no risk of an electric shock. The wire can still get hot, so keep the current small.
    - "It gives no current": Not quite: its potential difference is low, and a low potential difference gives no risk of an electric shock.
    - "The wire is too long": Not quite: its potential difference is low, and a low potential difference gives no risk of an electric shock.
@@ -420,13 +423,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 73. [4.9] Tutor: In one line: what does a straight-line I-V graph through the origin tell you?
    She types one line. The AI checks which of these points it makes: "the current is directly proportional to the potential difference", "the resistance stays the same".
-   - All of them: Yes: your line makes every point. You have this: the current is directly proportional to the potential difference. You have this: the resistance stays the same.
-   - Some (for example the first only): Partly there. You have this: the current is directly proportional to the potential difference. Still needed: the resistance stays the same.
-   - None: Here is what a good line says. The current is directly proportional to the potential difference. The resistance stays the same.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the resistance stays the same.
+   - None: Your line doesn't make the points yet. A good line says: the current is directly proportional to the potential difference. The resistance stays the same.
    - Don't know: A good line would be: the current is directly proportional to the potential difference, so the resistance stays the same. (with the turn-taking opener)
 
 74. [4.10] Tutor asks: What is the unit of resistance?
-   Buttons: "The volt" / "The ohm" / "The ampere" (she can also type)
+   Buttons: "The volt" / "The ampere" / "The ohm" (she can also type)
    - Right ("The ohm"): Yes: resistance is measured in ohms (Ω).
    - "The volt": Not quite: resistance is measured in ohms (Ω). Volts are for potential difference and amperes for current.
    - "The ampere": Not quite: resistance is measured in ohms (Ω). Volts are for potential difference and amperes for current.
@@ -449,7 +452,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 79. [5.3] Tutor asks: A filament lamp is glowing brightly. You turn the potential difference down, so the filament cools. What happens to its resistance?
-   Buttons: "It increases" / "It stays the same" / "It decreases" (she can also type)
+   Buttons: "It decreases" / "It stays the same" / "It increases" (she can also type)
    - Right ("It decreases"): Yes. A cooler filament has a smaller resistance.
    - "It increases": Not quite: it decreases. A hotter filament has a bigger resistance, so a cooler one has a smaller resistance.
    - "It stays the same" (wrong idea same: ): Not quite: it decreases. A filament lamp is not an ohmic conductor: as it cools, its resistance goes down.
@@ -495,8 +498,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 89. [5.12] Tutor: In one line: how are a filament lamp and a diode different from a resistor?
    She types one line. The AI checks which of these points it makes: "their I-V graphs are not straight lines".
-   - All of them: Yes: your line makes the point. You have this: their I-V graphs are not straight lines.
-   - None: Here is what a good line says. Their I-V graphs are not straight lines.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: their I-V graphs are not straight lines.
    - Don't know: A good line would be: their I-V graphs are not straight lines. (with the turn-taking opener)
 
 90. [5.13] Tutor asks: Which component lets current flow in one direction only?
@@ -511,7 +514,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 ## Key point 6: Required practical — measuring I-V characteristics
 
 91. [6.1] Tutor asks: Before the practical, a quick check. Which meter goes in parallel across the component you are testing?
-   Buttons: "The ammeter" / "Both meters" / "The voltmeter" (she can also type)
+   Buttons: "The voltmeter" / "Both meters" / "The ammeter" (she can also type)
    - Right ("The voltmeter"): Yes: the voltmeter goes in parallel, to measure the potential difference across the component.
    - "The ammeter" (wrong idea M10: Not sure how to connect an ammeter to measure the current at a point (it must go in the loop, in series).): Not quite: the voltmeter. The ammeter goes in series, in the loop, so the current flows through it.
    - "Both meters": Not quite: only the voltmeter. The ammeter goes in series, in the loop.
@@ -520,7 +523,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The voltmeter goes in parallel across the component; the ammeter goes in series.
 
 92. [6.2] Tutor asks: What does a straight-line I-V graph through the origin show?
-   Buttons: "Current flows one way only" / "The resistance stays the same" / "The resistance increases" (she can also type)
+   Buttons: "The resistance stays the same" / "Current flows one way only" / "The resistance increases" (she can also type)
    - Right ("The resistance stays the same"): Yes: the resistance stays the same. It is an ohmic conductor.
    - "The resistance increases": Not quite: the resistance stays the same. A straight line through the origin means an ohmic conductor.
    - "Current flows one way only": Not quite: the resistance stays the same. A straight line through the origin means an ohmic conductor.
@@ -539,7 +542,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 96. [6.5b] Tutor asks: To make the current small at the start, do you set the variable resistor to its highest or its lowest resistance?
-   Buttons: "Its lowest" / "Its highest" (she can also type)
+   Buttons: "Its highest" / "Its lowest" (she can also type)
    - Right ("Its highest"): Yes: its highest resistance, so the current starts small.
    - "Its lowest": Not quite: its highest resistance, so the current starts small.
    - Don't know (first time): A bigger resistance gives a smaller current. Which setting gives the smallest current? (same buttons)
@@ -559,7 +562,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 101. [6.10] Tutor asks: Which of these components is linear?
-   Buttons: "A diode" / "A resistor at constant temperature" / "A filament lamp" (she can also type)
+   Buttons: "A resistor at constant temperature" / "A diode" / "A filament lamp" (she can also type)
    - Right ("A resistor at constant temperature"): Yes: a resistor at constant temperature gives a straight line.
    - "A filament lamp": Not quite: the resistor at constant temperature. Its graph is a straight line; the filament lamp and the diode give curves.
    - "A diode": Not quite: the resistor at constant temperature. Its graph is a straight line; the filament lamp and the diode give curves.
@@ -575,13 +578,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 104. [6.13] Tutor: In one line: how do you take the readings for an I-V graph?
    She types one line. The AI checks which of these points it makes: "ammeter in series, voltmeter in parallel", "change the current with a variable resistor", "turn the component round for the negative readings".
-   - All of them: Yes: your line makes every point. You have this: ammeter in series, voltmeter in parallel. You have this: change the current with a variable resistor. You have this: turn the component round for the negative readings.
-   - Some (for example the first only): Partly there. You have this: ammeter in series, voltmeter in parallel. Still needed: change the current with a variable resistor. Still needed: turn the component round for the negative readings.
-   - None: Here is what a good line says. Ammeter in series, voltmeter in parallel. Change the current with a variable resistor. Turn the component round for the negative readings.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: change the current with a variable resistor. Turn the component round for the negative readings.
+   - None: Your line doesn't make the points yet. A good line says: ammeter in series, voltmeter in parallel. Change the current with a variable resistor. Turn the component round for the negative readings.
    - Don't know: A good line would be: ammeter in series and voltmeter in parallel; change the current with a variable resistor; turn the component round for the negative readings. (with the turn-taking opener)
 
 105. [6.14] Tutor asks: Why do you keep the current small in the resistance-of-a-wire practical?
-   Buttons: "So the wire gets longer" / "So the wire does not warm up" / "So the ammeter reads zero" (she can also type)
+   Buttons: "So the ammeter reads zero" / "So the wire does not warm up" / "So the wire gets longer" (she can also type)
    - Right ("So the wire does not warm up"): Yes. A small current keeps the wire at a constant temperature.
    - "So the ammeter reads zero": Not quite: so the wire does not warm up. A small current keeps it at a constant temperature.
    - "So the wire gets longer": Not quite: so the wire does not warm up. A small current keeps it at a constant temperature.
@@ -618,6 +621,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 112. [7.7] Tutor asks: A lamp has a potential difference of 12 V across it. How many joules does each coulomb of charge transfer in the lamp?
    She types a number.
    - Right (12 J): Yes: 12 J for each coulomb. 12 V means 12 joules for every coulomb.
+   - Her first wrong number: Check your working and have one more go: A lamp has a potential difference of 12 V across it. How many joules does each coulomb of charge transfer in the lamp? (then the replies below, for her second wrong number)
    - She types 1: Not quite: 12 J. A potential difference of 12 V means 12 joules for every coulomb that passes.
    - Any other wrong answer: Not quite: 12 J. A potential difference of 12 V means 12 joules for every coulomb that passes.
    - Don't know (first time): 1 volt means 1 joule for each coulomb. How many joules is that for each coulomb at 12 volts?
@@ -632,13 +636,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: E = Q V.
    She taps "Next step": Put the numbers in: E = 3 × 6 = 18.
    She taps "Next step": The energy transferred is 18 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 J." or "Not quite: it's 18 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 J." or "The answer is 18 J. The steps on the card show how.")
 
 115. [7.10] Tutor: Your turn: 100 C of charge flows through a lamp with a potential difference of 12 V across it. How much energy is transferred, in joules (J)?
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 1200 J.
    - Wrong (first time): Not quite. Check your working and have one more go: 100 C of charge flows through a lamp with a potential difference of 12 V across it. How much energy is transferred, in joules (J)?
-   - Wrong again: Not quite: it's 1200 J. Write the equation: E = Q V. Put the numbers in: E = 100 × 12 = 1200. The energy transferred is 1200 J.
+   - Wrong again: The answer is 1200 J. Write the equation: E = Q V. Put the numbers in: E = 100 × 12 = 1200. The energy transferred is 1200 J.
    - Don't know: Here is how to start: Write the equation: E = Q V. In this question, Q = 100 C and V = 12 V. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: E = Q V. Put the numbers in: E = 100 × 12 = 1200. The energy transferred is 1200 J.
 
@@ -651,25 +655,25 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Write the energy equation: E = Q V.
    She taps "Next step": Put the numbers in: E = 60 × 12 = 720.
    She taps "Next step": The energy transferred is 720 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 720 J." or "Not quite: it's 720 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 720 J." or "The answer is 720 J. The steps on the card show how.")
 
 118. [7.12b] Tutor: Your turn: A current of 2 A flows through a heater for 100 s. The potential difference across it is 12 V. How much energy is transferred, in joules (J)?
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 2400 J.
    - Wrong (first time): Not quite. Check your working and have one more go: A current of 2 A flows through a heater for 100 s. The potential difference across it is 12 V. How much energy is transferred, in joules (J)?
-   - Wrong again: Not quite: it's 2400 J. First find the charge: Q = I t = 2 × 100 = 200 C. Write the energy equation: E = Q V. Put the numbers in: E = 200 × 12 = 2400. The energy transferred is 2400 J.
+   - Wrong again: The answer is 2400 J. First find the charge: Q = I t = 2 × 100 = 200 C. Write the energy equation: E = Q V. Put the numbers in: E = 200 × 12 = 2400. The energy transferred is 2400 J.
    - Don't know: Here is how to start: First find the charge: Q = I t = 2 × 100 = 200 C. Write the energy equation: E = Q V. In this question, Q = 200 C and V = 12 V. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. First find the charge: Q = I t = 2 × 100 = 200 C. Write the energy equation: E = Q V. Put the numbers in: E = 200 × 12 = 2400. The energy transferred is 2400 J.
 
 119. [7.13] Tutor: In one line: what does a potential difference of 1 volt mean?
    She types one line. The AI checks which of these points it makes: "1 joule of energy is transferred", "for each coulomb of charge that passes".
-   - All of them: Yes: your line makes every point. You have this: 1 joule of energy is transferred. You have this: for each coulomb of charge that passes.
-   - Some (for example the first only): Partly there. You have this: 1 joule of energy is transferred. Still needed: for each coulomb of charge that passes.
-   - None: Here is what a good line says. 1 joule of energy is transferred. For each coulomb of charge that passes.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: for each coulomb of charge that passes.
+   - None: Your line doesn't make the points yet. A good line says: 1 joule of energy is transferred. For each coulomb of charge that passes.
    - Don't know: A good line would be: 1 volt means 1 joule of energy is transferred for each coulomb of charge that passes. (with the turn-taking opener)
 
 120. [7.14] Tutor asks: When charge flows through a lamp, what happens to the charge and to its energy?
-   Buttons: "The charge is used up in the lamp" / "The charge carries on round; its energy goes to the lamp" / "Nothing happens to either of them" (she can also type)
+   Buttons: "Nothing happens to either of them" / "The charge carries on round; its energy goes to the lamp" / "The charge is used up in the lamp" (she can also type)
    - Right ("The charge carries on round; its energy goes to the lamp"): Yes. The charge carries on round the circuit, and its energy is transferred to the lamp.
    - "The charge is used up in the lamp" (wrong idea M6: A battery stores charge or current (or "electricity"), not energy, and that is what runs out.): Not quite: the charge is not used up. It carries on round the circuit; its energy is what goes to the lamp.
    - "Nothing happens to either of them": Not quite: the charge carries on round, and its energy is transferred to the lamp.
@@ -681,7 +685,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 122. [8.1] Tutor asks: Quiz, question 1 of 8: What is electric current?
-   Buttons: "How hard it is for charge to flow" / "How much charge passes a point each second" / "The push that drives charge" (she can also type)
+   Buttons: "How much charge passes a point each second" / "The push that drives charge" / "How hard it is for charge to flow" (she can also type)
    - Right ("How much charge passes a point each second"): Yes. Current is how much charge passes a point each second.
    - "The push that drives charge" (wrong idea M8: Potential difference is a result of the current, not its cause; "voltage flows" through the circuit; charge, current and pd not told apart.): Not quite: the push that drives charge is the potential difference. Current is how much charge passes a point each second.
    - "How hard it is for charge to flow" (wrong idea resistance: ): Not quite: how hard it is for charge to flow is the resistance. Current is how much charge passes a point each second.
@@ -689,7 +693,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Current is how much charge passes a point each second.
 
 123. [8.2] Tutor asks: Quiz, question 2 of 8: Which equation links charge flow, current and time?
-   Buttons: "Q = I ÷ t" / "I = Q t" / "Q = I t" (she can also type)
+   Buttons: "Q = I ÷ t" / "Q = I t" / "I = Q t" (she can also type)
    - Right ("Q = I t"): Yes. Q = I t: charge flow = current × time.
    - "Q = I ÷ t": Not quite. Q = I t: charge flow = current × time.
    - "I = Q t": Not quite. Q = I t: charge flow = current × time.
@@ -697,7 +701,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Q = I t: charge flow = current × time.
 
 124. [8.3] Tutor asks: Quiz, question 3 of 8: What does the I-V characteristic of an ohmic conductor look like?
-   Buttons: "A curve that gets flatter" / "A straight line through the origin" / "Flat on one side, steep on the other" (she can also type)
+   Buttons: "Flat on one side, steep on the other" / "A curve that gets flatter" / "A straight line through the origin" (she can also type)
    - Right ("A straight line through the origin"): Yes. A straight line through the origin: its current is directly proportional to the potential difference.
    - "A curve that gets flatter": Not quite. A straight line through the origin: its current is directly proportional to the potential difference.
    - "Flat on one side, steep on the other": Not quite. A straight line through the origin: its current is directly proportional to the potential difference.
@@ -705,7 +709,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A straight line through the origin: its current is directly proportional to the potential difference.
 
 125. [8.4] Tutor asks: Quiz, question 4 of 8: Why does a filament lamp's I-V graph curve?
-   Buttons: "It lets current flow one way only" / "Its resistance increases as it gets hotter" / "Its resistance falls as it gets hotter" (she can also type)
+   Buttons: "Its resistance falls as it gets hotter" / "It lets current flow one way only" / "Its resistance increases as it gets hotter" (she can also type)
    - Right ("Its resistance increases as it gets hotter"): Yes. A filament lamp's resistance increases as it gets hotter, so the line gets flatter.
    - "It lets current flow one way only": Not quite. A filament lamp's resistance increases as it gets hotter, so the line gets flatter.
    - "Its resistance falls as it gets hotter": Not quite. A filament lamp's resistance increases as it gets hotter, so the line gets flatter.
@@ -713,7 +717,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A filament lamp's resistance increases as it gets hotter, so the line gets flatter.
 
 126. [8.5] Tutor asks: Quiz, question 5 of 8: In the I-V practical, how is the voltmeter connected?
-   Buttons: "Across the cell only" / "In parallel across the component" / "In series with the component" (she can also type)
+   Buttons: "In series with the component" / "In parallel across the component" / "Across the cell only" (she can also type)
    - Right ("In parallel across the component"): Yes. In parallel across the component, to measure the potential difference across it.
    - "In series with the component" (wrong idea M10: Not sure how to connect an ammeter to measure the current at a point (it must go in the loop, in series).): Not quite. In parallel across the component, to measure the potential difference across it.
    - "Across the cell only" (wrong idea M9: Cannot say what a voltmeter measures, especially across a lamp or resistor rather than across the cell.): Not quite. In parallel across the component, to measure the potential difference across it.
@@ -721,7 +725,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In parallel across the component, to measure the potential difference across it.
 
 127. [8.6] Tutor asks: Quiz, question 6 of 8: At constant temperature, what happens to a wire's resistance as its length increases?
-   Buttons: "It decreases" / "It stays the same" / "It increases" (she can also type)
+   Buttons: "It stays the same" / "It decreases" / "It increases" (she can also type)
    - Right ("It increases"): Yes. A wire's resistance increases: a longer wire has a bigger resistance.
    - "It decreases": Not quite. A wire's resistance increases: a longer wire has a bigger resistance.
    - "It stays the same": Not quite. A wire's resistance increases: a longer wire has a bigger resistance.
@@ -732,7 +736,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 8 V.
    - Wrong (first time): Not quite. Check your working and have one more go: A current of 1 A flows through a 8 Ω resistor. What is the potential difference across it, in volts (V)?
-   - Wrong again: Not quite: it's 8 V. Write the equation: V = I R. Put the numbers in: V = 1 × 8 = 8. The potential difference is 8 V.
+   - Wrong again: The answer is 8 V. Write the equation: V = I R. Put the numbers in: V = 1 × 8 = 8. The potential difference is 8 V.
    - Don't know: Here is how to start: Write the equation: V = I R. In this question, I = 1 A and R = 8 Ω. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: V = I R. Put the numbers in: V = 1 × 8 = 8. The potential difference is 8 V.
 
@@ -740,7 +744,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    (A new question each time, the same kind as the worked example. She types a number.)
    - Right: Yes, that's right: 450 J.
    - Wrong (first time): Not quite. Check your working and have one more go: 50 C of charge flows through a lamp with a potential difference of 9 V across it. How much energy is transferred, in joules (J)?
-   - Wrong again: Not quite: it's 450 J. Write the equation: E = Q V. Put the numbers in: E = 50 × 9 = 450. The energy transferred is 450 J.
+   - Wrong again: The answer is 450 J. Write the equation: E = Q V. Put the numbers in: E = 50 × 9 = 450. The energy transferred is 450 J.
    - Don't know: Here is how to start: Write the equation: E = Q V. In this question, Q = 50 C and V = 9 V. Now put the numbers in. What do you get?
    - Still doesn't know: Here is how it goes. Write the equation: E = Q V. Put the numbers in: E = 50 × 9 = 450. The energy transferred is 450 J.
 

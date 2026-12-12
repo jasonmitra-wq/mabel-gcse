@@ -89,9 +89,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 18. [1.14] Tutor: In one line: what is the difference between a transverse wave and a longitudinal wave?
    She types one line. The AI checks which of these points it makes: "In a transverse wave the oscillation is at right angles to the direction of travel", "In a longitudinal wave the oscillation is parallel to the direction of travel".
-   - All of them: Yes: your line makes every point. You have this: In a transverse wave the oscillation is at right angles to the direction of travel. You have this: In a longitudinal wave the oscillation is parallel to the direction of travel.
-   - Some (for example the first only): Partly there. You have this: In a transverse wave the oscillation is at right angles to the direction of travel. Still needed: In a longitudinal wave the oscillation is parallel to the direction of travel.
-   - None: Here is what a good line says. In a transverse wave the oscillation is at right angles to the direction of travel. In a longitudinal wave the oscillation is parallel to the direction of travel.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: In a longitudinal wave the oscillation is parallel to the direction of travel.
+   - None: Your line doesn't make the points yet. A good line says: In a transverse wave the oscillation is at right angles to the direction of travel. In a longitudinal wave the oscillation is parallel to the direction of travel.
    - Don't know: A good line would be: in a transverse wave the oscillation is at right angles to the direction of travel, but in a longitudinal wave it is parallel to it. (with the turn-taking opener)
 
 ## Key point 2: Amplitude, wavelength, frequency and period
@@ -164,11 +164,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: T = 1/f.
    She taps "Next step": Put in the number: T = 1 ÷ 5.
    She taps "Next step": T = 0.2 s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.2 s." or "Not quite: it's 0.2 s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.2 s." or "The answer is 0.2 s. The steps on the card show how.")
 
 37. [2.14] Tutor asks: Your turn. A wave has a frequency of 4 Hz. What is its period, in s?
    She types a number.
    - Right (0.25 s): Yes: T = 1/f = 1 ÷ 4 = 0.25 s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A wave has a frequency of 4 Hz. What is its period, in s? (then the replies below, for her second wrong number)
    - She types 4 (wrong idea same): Not quite: 4 is the frequency. The period is 1 ÷ 4 = 0.25 s.
    - She types 2.5 (wrong idea tenth): Not quite: check the division: 1 ÷ 4 = 0.25 s.
    - Any other wrong answer: Not quite: 0.25 s. T = 1/f = 1 ÷ 4 = 0.25 s.
@@ -178,16 +179,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [2.15] Tutor: In one line: what are the amplitude and the wavelength of a wave?
    She types one line. The AI checks which of these points it makes: "Amplitude is how far a point moves from its undisturbed position at most", "Wavelength is the distance from one crest to the next".
-   - All of them: Yes: your line makes every point. You have this: Amplitude is how far a point moves from its undisturbed position at most. You have this: Wavelength is the distance from one crest to the next.
-   - Some (for example the first only): Partly there. You have this: Amplitude is how far a point moves from its undisturbed position at most. Still needed: Wavelength is the distance from one crest to the next.
-   - None: Here is what a good line says. Amplitude is how far a point moves from its undisturbed position at most. Wavelength is the distance from one crest to the next.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Wavelength is the distance from one crest to the next.
+   - None: Your line doesn't make the points yet. A good line says: Amplitude is how far a point moves from its undisturbed position at most. Wavelength is the distance from one crest to the next.
    - Don't know: A good line would be: the amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next. (with the turn-taking opener)
 
 39. [2.16] Tutor: And in one line: what are the frequency and the period of a wave?
    She types one line. The AI checks which of these points it makes: "Frequency is the number of waves passing a point each second", "Period is the time for one complete wave to pass".
-   - All of them: Yes: your line makes every point. You have this: Frequency is the number of waves passing a point each second. You have this: Period is the time for one complete wave to pass.
-   - Some (for example the first only): Partly there. You have this: Frequency is the number of waves passing a point each second. Still needed: Period is the time for one complete wave to pass.
-   - None: Here is what a good line says. Frequency is the number of waves passing a point each second. Period is the time for one complete wave to pass.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Period is the time for one complete wave to pass.
+   - None: Your line doesn't make the points yet. A good line says: Frequency is the number of waves passing a point each second. Period is the time for one complete wave to pass.
    - Don't know: A good line would be: the frequency is the number of waves passing a point each second, and the period is the time for one complete wave to pass. (with the turn-taking opener)
 
 ## Key point 3: The wave equation
@@ -203,11 +204,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: v = f λ.
    She taps "Next step": Put in the numbers: v = 200 × 1.5.
    She taps "Next step": v = 300 m/s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 300 m/s." or "Not quite: it's 300 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 300 m/s." or "The answer is 300 m/s. The steps on the card show how.")
 
 43. [3.4] Tutor asks: Your turn. A water wave has a frequency of 2 Hz and a wavelength of 3 m. What is its speed, in m/s?
    She types a number.
    - Right (6 m/s): Yes: v = f λ = 2 × 3 = 6 m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A water wave has a frequency of 2 Hz and a wavelength of 3 m. What is its speed, in m/s? (then the replies below, for her second wrong number)
    - She types 1.5 (wrong idea divide): Not quite: multiply the frequency by the wavelength: 2 × 3 = 6 m/s.
    - She types 5 (wrong idea add): Not quite: multiply, do not add: 2 × 3 = 6 m/s.
    - Any other wrong answer: Not quite: 6 m/s. v = f λ = 2 × 3 = 6 m/s.
@@ -219,15 +221,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 45. [3.6] Tutor: Here is a worked example. Tap "Show the first step" under it to see each step in turn.
-   The card: "Worked example: A wave travels at 340 m/s and has a wavelength of 0.17 m. What is its frequency?"
+   The card: "Worked example: A wave travels at 330 m/s and has a wavelength of 0.165 m. What is its frequency?"
    She taps "Show the first step": You want f, so use f = v ÷ λ.
-   She taps "Next step": Put in the numbers: f = 340 ÷ 0.17.
+   She taps "Next step": Put in the numbers: f = 330 ÷ 0.165.
    She taps "Next step": f = 2000 Hz.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2000 Hz." or "Not quite: it's 2000 Hz. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2000 Hz." or "The answer is 2000 Hz. The steps on the card show how.")
 
 46. [3.7] Tutor asks: Your turn. A wave travels at 300 m/s and has a frequency of 100 Hz. What is its wavelength, in m?
    She types a number.
    - Right (3 m): Yes: λ = v ÷ f = 300 ÷ 100 = 3 m.
+   - Her first wrong number: Check your working and have one more go: Your turn. A wave travels at 300 m/s and has a frequency of 100 Hz. What is its wavelength, in m? (then the replies below, for her second wrong number)
    - She types 30000 (wrong idea multiply): Not quite: to find the wavelength, divide the speed by the frequency: 300 ÷ 100 = 3 m.
    - She types 0.33 (wrong idea flip): Not quite: it is speed ÷ frequency, not the other way round: 300 ÷ 100 = 3 m.
    - Any other wrong answer: Not quite: 3 m. λ = v ÷ f = 300 ÷ 100 = 3 m.
@@ -270,8 +273,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 54. [3.14] Tutor: In one line: what does the wave equation say?
    She types one line. The AI checks which of these points it makes: "Wave speed equals frequency multiplied by wavelength".
-   - All of them: Yes: your line makes the point. You have this: Wave speed equals frequency multiplied by wavelength.
-   - None: Here is what a good line says. Wave speed equals frequency multiplied by wavelength.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Wave speed equals frequency multiplied by wavelength.
    - Don't know: A good line would be: the wave equation says wave speed equals frequency multiplied by wavelength, v = f λ. (with the turn-taking opener)
 
 ## Key point 4: At a boundary: reflection, absorption and transmission
@@ -335,9 +338,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 68. [4.13] Tutor: In one line: what three things can happen when a wave reaches a boundary?
    She types one line. The AI checks which of these points it makes: "It can be reflected", "It can be absorbed", "It can be transmitted".
-   - All of them: Yes: your line makes every point. You have this: It can be reflected. You have this: It can be absorbed. You have this: It can be transmitted.
-   - Some (for example the first only): Partly there. You have this: It can be reflected. Still needed: It can be absorbed. Still needed: It can be transmitted.
-   - None: Here is what a good line says. It can be reflected. It can be absorbed. It can be transmitted.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: It can be absorbed. It can be transmitted.
+   - None: Your line doesn't make the points yet. A good line says: It can be reflected. It can be absorbed. It can be transmitted.
    - Don't know: A good line would be: at a boundary a wave can be reflected, absorbed or transmitted, and often more than one happens at once. (with the turn-taking opener)
 
 ## Key point 5: Required practical: measuring waves
@@ -384,6 +387,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 78. [5.7] Tutor asks: You count 12 waves going past a mark in 4 seconds. What is the frequency, in Hz?
    She types a number.
    - Right (3 Hz): Yes: 12 waves ÷ 4 s = 3 Hz.
+   - Her first wrong number: Check your working and have one more go: You count 12 waves going past a mark in 4 seconds. What is the frequency, in Hz? (then the replies below, for her second wrong number)
    - She types 48 (wrong idea multiply): Not quite: divide the number of waves by the time: 12 ÷ 4 = 3 Hz.
    - She types 0.33 (wrong idea flip): Not quite: it is waves ÷ time: 12 ÷ 4 = 3 Hz.
    - Any other wrong answer: Not quite: 3 Hz. 12 ÷ 4 = 3 waves each second.
@@ -412,6 +416,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 85. [5.12] Tutor asks: Six loops on the string measure 1.5 m. What is one wavelength, in m?
    She types a number.
    - Right (0.5 m): Yes: six loops are three wavelengths, so one wavelength is 1.5 ÷ 3 = 0.5 m.
+   - Her first wrong number: Check your working and have one more go: Six loops on the string measure 1.5 m. What is one wavelength, in m? (then the replies below, for her second wrong number)
    - She types 0.25 (wrong idea loop): Not quite: 0.25 m is one loop. One wavelength is two loops: 0.5 m.
    - She types 1.5 (wrong idea all): Not quite: 1.5 m is six loops, which is three wavelengths. One wavelength is 1.5 ÷ 3 = 0.5 m.
    - Any other wrong answer: Not quite: 0.5 m. Six loops are 3 wavelengths: 1.5 ÷ 3 = 0.5 m.
@@ -424,9 +429,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 87. [5.13] Tutor: In one line: how do you find the speed of the ripples in a ripple tank?
    She types one line. The AI checks which of these points it makes: "Measure the wavelength across several waves and the frequency by counting waves in a set time", "Then use v = f λ".
-   - All of them: Yes: your line makes every point. You have this: Measure the wavelength across several waves and the frequency by counting waves in a set time. You have this: Then use v = f λ.
-   - Some (for example the first only): Partly there. You have this: Measure the wavelength across several waves and the frequency by counting waves in a set time. Still needed: Then use v = f λ.
-   - None: Here is what a good line says. Measure the wavelength across several waves and the frequency by counting waves in a set time. Then use v = f λ.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Then use v = f λ.
+   - None: Your line doesn't make the points yet. A good line says: Measure the wavelength across several waves and the frequency by counting waves in a set time. Then use v = f λ.
    - Don't know: A good line would be: measure the wavelength across several waves, find the frequency by counting waves in a set time, then use v = f λ. (with the turn-taking opener)
 
 88. [5.14] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

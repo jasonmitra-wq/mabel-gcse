@@ -53,11 +53,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: M = F d.
    She taps "Next step": Put in the numbers: M = 20 × 0.8.
    She taps "Next step": M = 16 Nm.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 16 Nm." or "Not quite: it's 16 Nm. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 16 Nm." or "The answer is 16 Nm. The steps on the card show how.")
 
 12. [1.8] Tutor asks: Your turn. A spanner is pushed with 50 N, 25 cm from the nut, which is the pivot. What is the moment, in Nm? (100 cm = 1 m.)
    She types a number.
    - Right (12.5 Nm): Yes: 25 cm = 0.25 m, and M = 50 × 0.25 = 12.5 Nm.
+   - Her first wrong number: Check your working and have one more go: Your turn. A spanner is pushed with 50 N, 25 cm from the nut, which is the pivot. What is the moment, in Nm? (100 cm = 1 m.) (then the replies below, for her second wrong number)
    - She types 1250 (wrong idea cm): Not quite: 12.5 Nm. Change centimetres to metres first: 25 cm = 0.25 m. Then 50 × 0.25 = 12.5 Nm.
    - She types 200 (wrong idea divide): Not quite: 12.5 Nm. Multiply the force by the distance: 50 × 0.25 = 12.5 Nm.
    - She types 75 (wrong idea add): Not quite: 12.5 Nm. Multiply the force by the distance in metres: 50 × 0.25 = 12.5 Nm.
@@ -76,9 +77,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: With the same force, a bigger distance from the pivot gives a bigger moment, so use a longer spanner and push at its end.
 
 14. [1.10] Tutor: In one line: what is the moment of a force?
-   She types one line. The AI checks which of these points it makes: "The moment is the turning effect of a force.".
-   - All of them: Yes: your line makes the point. You have this: The moment is the turning effect of a force.
-   - None: Here is what a good line says. The moment is the turning effect of a force.
+   She types one line. The AI checks which of these points it makes: "The moment is the turning effect of a force".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: The moment is the turning effect of a force.
    - Don't know: A good line would be: the moment of a force is its turning effect: force × perpendicular distance from the pivot. (with the turn-taking opener)
 
 ## Key point 2: Balanced moments
@@ -104,11 +105,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Clockwise moment: 800 × d.
    She taps "Next step": Balanced, so 800 × d = 600.
    She taps "Next step": d = 600 ÷ 800 = 0.75 m.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.75 m." or "Not quite: it's 0.75 m. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.75 m." or "The answer is 0.75 m. The steps on the card show how.")
 
 21. [2.4] Tutor asks: Your turn. A child weighing 300 N sits 2 m from the pivot of a see-saw. How far from the pivot must a child weighing 500 N sit on the other side to balance it, in m?
    She types a number.
    - Right (1.2 m): Yes: 300 × 2 = 600 Nm, and 600 ÷ 500 = 1.2 m.
+   - Her first wrong number: Check your working and have one more go: Your turn. A child weighing 300 N sits 2 m from the pivot of a see-saw. How far from the pivot must a child weighing 500 N sit on the other side to balance it, in m? (then the replies below, for her second wrong number)
    - She types 3.33 (wrong idea swap): Not quite: 1.2 m. You divided the wrong way round. 500 × d must equal 300 × 2 = 600 Nm, so d = 600 ÷ 500 = 1.2 m.
    - She types 2 (wrong idea same): Not quite: 1.2 m. The two moments must be equal: 300 × 2 = 600 Nm, so 500 × d = 600 and d = 1.2 m.
    - Any other wrong answer: Not quite: 1.2 m. The first moment is 300 × 2 = 600 Nm, so d = 600 ÷ 500 = 1.2 m.
@@ -128,6 +130,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 23. [2.6] Tutor asks: A metre ruler balances at its middle. An object weighing 2 N hangs 30 cm to the left of the pivot. What force must hang 20 cm to the right to balance it, in N?
    She types a number.
    - Right (3 N): Yes: 2 × 0.3 = 0.6 Nm, and 0.6 ÷ 0.2 = 3 N.
+   - Her first wrong number: Check your working and have one more go: A metre ruler balances at its middle. An object weighing 2 N hangs 30 cm to the left of the pivot. What force must hang 20 cm to the right to balance it, in N? (then the replies below, for her second wrong number)
    - She types 1.33 (wrong idea swap): Not quite: 3 N. Closer to the pivot needs a bigger force. 2 × 0.3 = 0.6 Nm, and 0.6 ÷ 0.2 = 3 N.
    - She types 2 (wrong idea same): Not quite: 3 N. The left moment is 2 × 0.3 = 0.6 Nm. Closer to the pivot needs a bigger force: 0.6 ÷ 0.2 = 3 N.
    - Any other wrong answer: Not quite: 3 N. Left moment: 2 × 0.3 = 0.6 Nm. Right: F × 0.2 = 0.6, so F = 3 N.
@@ -136,9 +139,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The left moment is 2 × 0.3 = 0.6 Nm, so F × 0.2 = 0.6 and F = 3 N.
 
 24. [2.7] Tutor: In one line: when is an object balanced?
-   She types one line. The AI checks which of these points it makes: "When the total clockwise moment equals the total anticlockwise moment.".
-   - All of them: Yes: your line makes the point. You have this: When the total clockwise moment equals the total anticlockwise moment.
-   - None: Here is what a good line says. When the total clockwise moment equals the total anticlockwise moment.
+   She types one line. The AI checks which of these points it makes: "When the total clockwise moment equals the total anticlockwise moment".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: When the total clockwise moment equals the total anticlockwise moment.
    - Don't know: A good line would be: an object is balanced when the total clockwise moment about a pivot equals the total anticlockwise moment about it. (with the turn-taking opener)
 
 ## Key point 3: Levers and gears
@@ -157,11 +160,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Moment of your push: 50 × 2 = 100 Nm.
    She taps "Next step": The load gets the same moment: load force × 0.5 = 100.
    She taps "Next step": Load force = 100 ÷ 0.5 = 200 N.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 N." or "Not quite: it's 200 N. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 N." or "The answer is 200 N. The steps on the card show how.")
 
 29. [3.4] Tutor asks: Your turn. You push down with 100 N on a lever, 1.5 m from the pivot. The load is 0.3 m from the pivot. What force does the lever put on the load, in N?
    She types a number.
    - Right (500 N): Yes: 100 × 1.5 = 150 Nm, and 150 ÷ 0.3 = 500 N.
+   - Her first wrong number: Check your working and have one more go: Your turn. You push down with 100 N on a lever, 1.5 m from the pivot. The load is 0.3 m from the pivot. What force does the lever put on the load, in N? (then the replies below, for her second wrong number)
    - She types 20 (wrong idea flip): Not quite: 500 N. The load is closer to the pivot, so the force there is bigger: 150 ÷ 0.3 = 500 N.
    - She types 150 (wrong idea moment): Not quite: 150 Nm is the moment. Divide by the load's distance: 150 ÷ 0.3 = 500 N.
    - Any other wrong answer: Not quite: 500 N. Your moment is 100 × 1.5 = 150 Nm, and 150 ÷ 0.3 = 500 N.
@@ -188,9 +192,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The small gear goes round more times than the large one, so it turns faster, the opposite way, with a smaller moment.
 
 34. [3.8] Tutor: In one line: what do levers and gears do?
-   She types one line. The AI checks which of these points it makes: "Levers and gears pass on the turning effect of a force.".
-   - All of them: Yes: your line makes the point. You have this: Levers and gears pass on the turning effect of a force.
-   - None: Here is what a good line says. Levers and gears pass on the turning effect of a force.
+   She types one line. The AI checks which of these points it makes: "Levers and gears pass on the turning effect of a force".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Levers and gears pass on the turning effect of a force.
    - Don't know: A good line would be: levers and gears pass on the turning effect of a force: a lever makes a small force into a big one, and a bigger gear turns more slowly with a bigger moment. (with the turn-taking opener)
 
 35. [3.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

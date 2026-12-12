@@ -18,7 +18,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In parallel, each appliance is on its own branch across the supply, so each gets the full supply potential difference.
 
 3. [1.1c] Tutor asks: Second: what is potential difference?
-   Buttons: "How much charge flows each second" / "How hard it is for charge to flow" / "The push that drives charge round a circuit" (she can also type)
+   Buttons: "How hard it is for charge to flow" / "How much charge flows each second" / "The push that drives charge round a circuit" (she can also type)
    - Right ("The push that drives charge round a circuit"): Yes: potential difference is the push that drives charge round a circuit, measured in volts (V).
    - "How much charge flows each second" (wrong idea current: ): Not quite: how much charge flows each second is the current. Potential difference is the push that drives charge round a circuit, measured in volts (V).
    - "How hard it is for charge to flow" (wrong idea hard: ): Not quite: how hard it is for charge to flow is the resistance. Potential difference is the push that drives charge round a circuit, measured in volts (V).
@@ -46,7 +46,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 10. [1.7] Tutor asks: Which of these gives a direct potential difference?
-   Buttons: "A socket in your home" / "A torch battery" / "Both of them" (she can also type)
+   Buttons: "A socket in your home" / "Both of them" / "A torch battery" (she can also type)
    - Right ("A torch battery"): Yes: a battery's push never changes direction, so it is direct. The mains from a socket is alternating.
    - "A socket in your home" (wrong idea mains: ): Not quite: the sockets in your home give an alternating potential difference, which keeps reversing. A torch battery gives a direct one: its push never changes direction.
    - "Both of them" (wrong idea both: ): Not quite: only the torch battery. Its push never changes direction. The mains from a socket keeps reversing, so it is alternating.
@@ -69,6 +69,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 15. [1.11] Tutor asks: In some countries the mains completes 120 cycles in 2 seconds. What is its frequency, in hertz?
    She types a number.
    - Right (60 Hz): Yes: 60 Hz. 120 cycles in 2 seconds is 60 cycles each second.
+   - Her first wrong number: Check your working and have one more go: In some countries the mains completes 120 cycles in 2 seconds. What is its frequency, in hertz? (then the replies below, for her second wrong number)
    - She types 120 (wrong idea cycles): Not quite: 60 Hz. 120 cycles took 2 seconds, so in one second there are 120 ÷ 2 = 60 cycles: 60 Hz.
    - She types 240 (wrong idea times): Not quite: 60 Hz. Divide the cycles by the seconds: 120 ÷ 2 = 60 cycles each second.
    - She types 50 (wrong idea uk): Not quite: 60 Hz. 50 Hz is the UK mains. Here 120 cycles take 2 seconds: 120 ÷ 2 = 60 cycles each second.
@@ -88,9 +89,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 17. [1.12] Tutor: In one line: what is the difference between a direct and an alternating potential difference?
    She types one line. The AI checks which of these points it makes: "a direct potential difference never changes direction", "an alternating potential difference keeps reversing direction".
-   - All of them: Yes: your line makes every point. You have this: a direct potential difference never changes direction. You have this: an alternating potential difference keeps reversing direction.
-   - Some (for example the first only): Partly there. You have this: a direct potential difference never changes direction. Still needed: an alternating potential difference keeps reversing direction.
-   - None: Here is what a good line says. A direct potential difference never changes direction. An alternating potential difference keeps reversing direction.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: an alternating potential difference keeps reversing direction.
+   - None: Your line doesn't make the points yet. A good line says: a direct potential difference never changes direction. An alternating potential difference keeps reversing direction.
    - Don't know: A good line would be: a direct potential difference never changes direction, but an alternating one keeps reversing direction. (with the turn-taking opener)
 
 ## Key point 2: Three-core cable
@@ -109,7 +110,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 22. [2.5] Tutor asks: Which colour is the insulation on the live wire?
-   Buttons: "Blue" / "Brown" / "Green and yellow stripes" (she can also type)
+   Buttons: "Brown" / "Blue" / "Green and yellow stripes" (she can also type)
    - Right ("Brown"): Yes: brown, the colour of the live wire.
    - "Blue" (wrong idea blue: ): Not quite: blue is another wire, which you meet next. The live wire is brown.
    - "Green and yellow stripes" (wrong idea earth: ): Not quite: green and yellow stripes is another wire, which you meet soon. The live wire is brown.
@@ -124,7 +125,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 25. [2.7] Tutor asks: Predict: a kettle is working normally. Which of the three wires carries no current?
-   Buttons: "The neutral wire" / "The earth wire" / "The live wire" (she can also type)
+   Buttons: "The earth wire" / "The neutral wire" / "The live wire" (she can also type)
    - Right ("The earth wire"): Yes: the earth wire. Normally the current goes round through the live and neutral wires, reversing back and forth with the ac. The earth wire only carries a current if something goes wrong with the appliance.
    - "The neutral wire" (wrong idea neutral: ): Not quite: the neutral wire is part of the loop the current goes round, with the live wire. The earth wire carries no current unless something goes wrong.
    - "The live wire" (wrong idea live: ): Not quite: the live wire is part of the loop the current goes round, with the neutral wire. The earth wire carries no current unless something goes wrong.
@@ -134,9 +135,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 26. [2.8] Tutor: In one line: what does each of the three wires do?
    She types one line. The AI checks which of these points it makes: "the live wire carries the alternating potential difference from the supply", "the neutral wire completes the circuit", "the earth wire is a safety wire".
-   - All of them: Yes: your line makes every point. You have this: the live wire carries the alternating potential difference from the supply. You have this: the neutral wire completes the circuit. You have this: the earth wire is a safety wire.
-   - Some (for example the first only): Partly there. You have this: the live wire carries the alternating potential difference from the supply. Still needed: the neutral wire completes the circuit. Still needed: the earth wire is a safety wire.
-   - None: Here is what a good line says. The live wire carries the alternating potential difference from the supply. The neutral wire completes the circuit. The earth wire is a safety wire.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the neutral wire completes the circuit. The earth wire is a safety wire.
+   - None: Your line doesn't make the points yet. A good line says: the live wire carries the alternating potential difference from the supply. The neutral wire completes the circuit. The earth wire is a safety wire.
    - Don't know: A good line would be: the live wire carries the alternating potential difference from the supply, the neutral wire completes the circuit, and the earth wire is a safety wire. (with the turn-taking opener)
 
 ## Key point 3: Earthing
@@ -145,7 +146,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 28. [3.3] Tutor asks: Predict: now the kettle's metal case is joined to the earth wire, and the same loose wire touches it. Which is true?
-   Buttons: "The case stays at about 230 V" / "Charge flows down the earth wire, not through you" / "The earth wire stops any current flowing" (she can also type)
+   Buttons: "The case stays at about 230 V" / "The earth wire stops any current flowing" / "Charge flows down the earth wire, not through you" (she can also type)
    - Right ("Charge flows down the earth wire, not through you"): Yes: the earth wire gives the charge an easy path to the ground, so the case does not stay at 230 V.
    - "The earth wire stops any current flowing" (wrong idea stops: ): Not quite: the earth wire does not stop the current. It gives the charge an easy path to the ground, so the charge goes that way and not through you.
    - "The case stays at about 230 V" (wrong idea stays: ): Not quite: the earth wire joins the case to the ground, at 0 V. Charge flows down the earth wire, so the case does not stay at about 230 V.
@@ -179,16 +180,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 35. [3.7] Tutor: In one line: why is touching a live wire dangerous, even with the switch off?
    She types one line. The AI checks which of these points it makes: "the live wire is still at about 230 V", "you are at 0 V, so there is a big potential difference across you", "a current flows through you".
-   - All of them: Yes: your line makes every point. You have this: the live wire is still at about 230 V. You have this: you are at 0 V, so there is a big potential difference across you. You have this: a current flows through you.
-   - Some (for example the first only): Partly there. You have this: the live wire is still at about 230 V. Still needed: you are at 0 V, so there is a big potential difference across you. Still needed: a current flows through you.
-   - None: Here is what a good line says. The live wire is still at about 230 V. You are at 0 V, so there is a big potential difference across you. A current flows through you.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: you are at 0 V, so there is a big potential difference across you. A current flows through you.
+   - None: Your line doesn't make the points yet. A good line says: the live wire is still at about 230 V. You are at 0 V, so there is a big potential difference across you. A current flows through you.
    - Don't know: A good line would be: the live wire is still at about 230 V and you are at 0 V, so the big potential difference drives a current through you. (with the turn-taking opener)
 
 36. [3.8] Tutor: Now for a short quiz on the whole lesson: six questions. Take your time.
    Button: Next
 
 37. [3.9] Tutor asks: Quiz, question 1 of 6: What is the frequency of the UK mains supply?
-   Buttons: "1.5 Hz" / "50 Hz" / "230 Hz" (she can also type)
+   Buttons: "50 Hz" / "1.5 Hz" / "230 Hz" (she can also type)
    - Right ("50 Hz"): Yes. 50 Hz: 50 cycles every second.
    - "230 Hz" (wrong idea w1: ): Not quite. 230 is the potential difference, in volts. The frequency is 50 Hz.
    - "1.5 Hz" (wrong idea w2: ): Not quite. The UK mains frequency is 50 Hz: 50 cycles every second.
@@ -196,7 +197,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The UK mains frequency is 50 Hz.
 
 38. [3.10] Tutor asks: Quiz, question 2 of 6: What is the potential difference of the UK mains supply?
-   Buttons: "About 50 V" / "About 1.5 V" / "About 230 V" (she can also type)
+   Buttons: "About 50 V" / "About 230 V" / "About 1.5 V" (she can also type)
    - Right ("About 230 V"): Yes. About 230 V.
    - "About 50 V" (wrong idea w1: ): Not quite. 50 is the frequency, in hertz. The potential difference is about 230 V.
    - "About 1.5 V" (wrong idea w2: ): Not quite. 1.5 V is a torch cell. The mains is about 230 V.
@@ -204,7 +205,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The UK mains is about 230 V.
 
 39. [3.11] Tutor asks: Quiz, question 3 of 6: What colour is the insulation on the neutral wire?
-   Buttons: "Green and yellow stripes" / "Blue" / "Brown" (she can also type)
+   Buttons: "Blue" / "Brown" / "Green and yellow stripes" (she can also type)
    - Right ("Blue"): Yes. The neutral wire is blue.
    - "Brown" (wrong idea w1: ): Not quite. Brown is the live wire. The neutral wire is blue.
    - "Green and yellow stripes" (wrong idea w2: ): Not quite. Green and yellow is the earth wire. The neutral wire is blue.
@@ -212,7 +213,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The neutral wire is blue.
 
 40. [3.12] Tutor asks: Quiz, question 4 of 6: What is an alternating potential difference?
-   Buttons: "One that never changes direction" / "One that keeps reversing direction" / "One that comes from a battery" (she can also type)
+   Buttons: "One that comes from a battery" / "One that keeps reversing direction" / "One that never changes direction" (she can also type)
    - Right ("One that keeps reversing direction"): Yes. It keeps reversing direction, like the mains.
    - "One that never changes direction" (wrong idea w1: ): Not quite. Never changing direction is direct. An alternating potential difference keeps reversing direction.
    - "One that comes from a battery" (wrong idea w2: ): Not quite. A battery gives a direct potential difference. An alternating one keeps reversing direction, like the mains.
@@ -220,7 +221,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: An alternating potential difference keeps reversing direction.
 
 41. [3.13] Tutor asks: Quiz, question 5 of 6: Which wire is the safety wire, joined to the metal case of an appliance?
-   Buttons: "The neutral wire" / "The earth wire" / "The live wire" (she can also type)
+   Buttons: "The neutral wire" / "The live wire" / "The earth wire" (she can also type)
    - Right ("The earth wire"): Yes. The earth wire joins the case to the ground.
    - "The neutral wire" (wrong idea w1: ): Not quite. The neutral wire completes the circuit. The earth wire is the safety wire joined to the case.
    - "The live wire" (wrong idea w2: ): Not quite. The live wire carries the supply. The earth wire is the safety wire joined to the case.
@@ -228,7 +229,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The earth wire is the safety wire joined to the case.
 
 42. [3.14] Tutor asks: Quiz, question 6 of 6: Why does touching a live wire give you an electric shock?
-   Buttons: "The live wire is very hot" / "The current comes up from the earth wire" / "There is a big potential difference between the wire and you, so a current flows through you" (she can also type)
+   Buttons: "There is a big potential difference between the wire and you, so a current flows through you" / "The current comes up from the earth wire" / "The live wire is very hot" (she can also type)
    - Right ("There is a big potential difference between the wire and you, so a current flows through you"): Yes. The wire is at about 230 V and you are at 0 V, so a current flows through you.
    - "The live wire is very hot" (wrong idea w1: ): Not quite. The danger is the big potential difference between the wire, at about 230 V, and you, at 0 V: a current flows through you.
    - "The current comes up from the earth wire" (wrong idea w2: ): Not quite. The live wire is at about 230 V and you are at 0 V, so a current flows from the wire through you to the ground.

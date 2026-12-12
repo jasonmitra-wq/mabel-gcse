@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from earlier lessons. Two objects both have a positive charge. What do they do to each other?
-   Buttons: "They repel each other" / "They attract each other" / "Nothing happens" (she can also type)
+   Buttons: "They attract each other" / "Nothing happens" / "They repel each other" (she can also type)
    - Right ("They repel each other"): Yes: like charges repel, so two positive charges push each other away.
    - "They attract each other" (wrong idea attract: ): Not quite: opposite charges attract. Two positive charges are alike, so they repel: they push each other away.
    - "Nothing happens" (wrong idea nothing: ): Not quite: charges always push or pull on each other. Two positive charges are alike, so they repel.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Like charges repel, so two positive charges push each other away.
 
 3. [1.1b] Tutor asks: Second: a small lead weight and a big cork have the same mass. Which is denser?
-   Buttons: "They are equally dense" / "The lead weight" / "The cork" (she can also type)
+   Buttons: "The lead weight" / "The cork" / "They are equally dense" (she can also type)
    - Right ("The lead weight"): Yes: the lead packs the same mass into a much smaller space.
    - "The cork" (wrong idea cork: ): Not quite: the cork spreads its mass through more space. The lead packs the same mass into a small space, so it is denser.
    - "They are equally dense" (wrong idea same: ): Not quite: density is mass in each cm³, not mass alone. The lead fits the same mass into less space, so it is denser.
@@ -52,7 +52,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 10. [1.9] Tutor asks: A pupil draws the plum pudding model with all the positive charge in one small dot in the middle. What is wrong with the drawing?
-   Buttons: "The positive charge should fill the whole atom" / "The electrons should be in the dot too" / "Nothing: that is the plum pudding model" (she can also type)
+   Buttons: "Nothing: that is the plum pudding model" / "The electrons should be in the dot too" / "The positive charge should fill the whole atom" (she can also type)
    - Right ("The positive charge should fill the whole atom"): Yes: the positive charge is the pudding, spread through the whole atom, with no central dot.
    - "The electrons should be in the dot too" (wrong idea electrons: ): Not quite: in the plum pudding model there is no central dot at all. The positive charge is spread through the whole atom, like the pudding.
    - "Nothing: that is the plum pudding model" (wrong idea nothing: ): Not quite: a small central dot of charge is a later idea. In the plum pudding model the positive charge fills the whole atom, like the pudding.
@@ -62,9 +62,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 11. [1.10] Tutor: In one line: what did the plum pudding model say an atom is like?
    She types one line. The AI checks which of these points it makes: "the atom is a ball of positive charge, spread out evenly", "negative electrons are dotted through it".
-   - All of them: Yes: your line makes every point. You have this: the atom is a ball of positive charge, spread out evenly. You have this: negative electrons are dotted through it.
-   - Some (for example the first only): Partly there. You have this: the atom is a ball of positive charge, spread out evenly. Still needed: negative electrons are dotted through it.
-   - None: Here is what a good line says. The atom is a ball of positive charge, spread out evenly. Negative electrons are dotted through it.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: negative electrons are dotted through it.
+   - None: Your line doesn't make the points yet. A good line says: the atom is a ball of positive charge, spread out evenly. Negative electrons are dotted through it.
    - Don't know: A good line would be: the plum pudding model said an atom is a ball of spread-out positive charge, with negative electrons dotted through it. (with the turn-taking opener)
 
 ## Key point 2: Rutherford's alpha particle scattering experiment
@@ -88,7 +88,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 18. [2.4] Tutor asks: If the plum pudding model were right, what would the alpha particles do?
-   Buttons: "All get stuck in the foil" / "Nearly all go straight through, barely turned" / "Many bounce straight back" (she can also type)
+   Buttons: "Nearly all go straight through, barely turned" / "Many bounce straight back" / "All get stuck in the foil" (she can also type)
    - Right ("Nearly all go straight through, barely turned"): Yes: a weak push hardly turns a fast particle, so nearly all would go straight through.
    - "Many bounce straight back" (wrong idea back: ): Not quite: a weak push cannot turn a fast particle right round. Nearly all would go straight through, barely turned.
    - "All get stuck in the foil" (wrong idea stuck: ): Not quite: the foil is very thin and the push is weak. So nearly all would go straight through, barely turned.
@@ -100,7 +100,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 20. [2.6] Tutor asks: Most went straight through, not turned at all. What does that tell you about an atom?
-   Buttons: "It has no charge anywhere" / "The foil had holes in it" / "Most of it is empty space" (she can also type)
+   Buttons: "Most of it is empty space" / "The foil had holes in it" / "It has no charge anywhere" (she can also type)
    - Right ("Most of it is empty space"): Yes: most of an atom is empty space.
    - "It has no charge anywhere" (wrong idea nocharge: ): Not quite: it does have charge, as the next results show. Most particles went straight through because most of the atom is empty space.
    - "The foil had holes in it" (wrong idea holes: ): Not quite: the foil was a solid sheet of gold atoms. The particles passed through the atoms themselves, so most of an atom is empty space.
@@ -135,9 +135,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 27. [2.12] Tutor: In one line: what did the alpha particles that bounced back show?
    She types one line. The AI checks which of these points it makes: "there is a tiny nucleus at the centre of the atom", "the nucleus holds the positive charge".
-   - All of them: Yes: your line makes every point. You have this: there is a tiny nucleus at the centre of the atom. You have this: the nucleus holds the positive charge.
-   - Some (for example the first only): Partly there. You have this: there is a tiny nucleus at the centre of the atom. Still needed: the nucleus holds the positive charge.
-   - None: Here is what a good line says. There is a tiny nucleus at the centre of the atom. The nucleus holds the positive charge.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the nucleus holds the positive charge.
+   - None: Your line doesn't make the points yet. A good line says: there is a tiny nucleus at the centre of the atom. The nucleus holds the positive charge.
    - Don't know: A good line would be: the alpha particles that bounced back showed there is a tiny, dense nucleus at the centre of the atom, holding its positive charge. (with the turn-taking opener)
 
 ## Key point 3: Structure of the atom — protons, neutrons and electrons
@@ -149,7 +149,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 30. [3.3] Tutor asks: The nucleus is tiny, but it sent alpha particles back. Where is most of the mass of an atom?
-   Buttons: "Spread evenly through the atom" / "In the nucleus" / "In the electrons" (she can also type)
+   Buttons: "Spread evenly through the atom" / "In the electrons" / "In the nucleus" (she can also type)
    - Right ("In the nucleus"): Yes: most of the mass of an atom is in its tiny, dense nucleus.
    - "In the electrons" (wrong idea electrons: ): Not quite: electrons have very little mass. Only something dense could send alpha particles back: most of the mass is packed into the tiny nucleus.
    - "Spread evenly through the atom" (wrong idea spread: ): Not quite: in the nuclear model, most of the mass is packed into the tiny nucleus.
@@ -173,7 +173,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 36. [3.7] Tutor asks: A particle has relative mass 1 and relative charge +1. Which particle is it?
-   Buttons: "An electron" / "A neutron" / "A proton" (she can also type)
+   Buttons: "A proton" / "A neutron" / "An electron" (she can also type)
    - Right ("A proton"): Yes: a proton has relative mass 1 and relative charge +1.
    - "A neutron" (wrong idea neutron: ): Not quite: a neutron has relative mass 1 but no charge. With charge +1, it is a proton.
    - "An electron" (wrong idea electron: ): Not quite: an electron has charge −1 and almost no mass. Mass 1 and charge +1 is a proton.
@@ -192,11 +192,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the rule: neutrons = mass number − atomic number.
    She taps "Next step": Put in the numbers: neutrons = 12 − 6.
    She taps "Next step": Neutrons = 6.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 6 neutrons." or "Not quite: it's 6 neutrons. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 6 neutrons." or "The answer is 6 neutrons. The steps on the card show how.")
 
 40. [3.12] Tutor asks: Your turn. An atom has atomic number 11 and mass number 23. How many neutrons does it have?
    She types a number.
    - Right (12 neutrons): Yes: 12. Neutrons = mass number − atomic number = 23 − 11 = 12.
+   - Her first wrong number: Check your working and have one more go: Your turn. An atom has atomic number 11 and mass number 23. How many neutrons does it have? (then the replies below, for her second wrong number)
    - She types 34 (wrong idea add): Not quite: 12. Subtract, do not add: neutrons = mass number − atomic number = 23 − 11 = 12.
    - She types 23 (wrong idea mass): Not quite: 12. The mass number counts protons and neutrons together. Take away the 11 protons: 23 − 11 = 12.
    - She types 11 (wrong idea protons): Not quite: 12. 11 is the number of protons. Neutrons = 23 − 11 = 12.
@@ -219,7 +220,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 45. [3.13c] Tutor asks: A chlorine atom gains one electron. What overall charge does it now have?
-   Buttons: "Negative" / "No charge" / "Positive" (she can also type)
+   Buttons: "No charge" / "Negative" / "Positive" (she can also type)
    - Right ("Negative"): Yes: one extra electron makes it a negative ion.
    - "Positive" (wrong idea positive: ): Not quite: it now has one more electron than protons, and electrons are negative. So its overall charge is negative.
    - "No charge" (wrong idea none: ): Not quite: it now has one more electron than protons, so the charges no longer cancel. Its overall charge is negative.
@@ -243,7 +244,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 49. [3.16] Tutor asks: O is oxygen, N is nitrogen, C is carbon and S is sulfur. Which pair are isotopes of the same element?
-   Buttons: "¹⁴₇N and ¹⁴₆C" / "¹⁶₈O and ³²₁₆S" / "¹⁶₈O and ¹⁸₈O" (she can also type)
+   Buttons: "¹⁴₇N and ¹⁴₆C" / "¹⁶₈O and ¹⁸₈O" / "¹⁶₈O and ³²₁₆S" (she can also type)
    - Right ("¹⁶₈O and ¹⁸₈O"): Yes: both have 8 protons, so both are oxygen, but they have 8 and 10 neutrons.
    - "¹⁴₇N and ¹⁴₆C" (wrong idea samemass: ): Not quite: these share a mass number, but their atomic numbers differ, so they are different elements. ¹⁶₈O and ¹⁸₈O both have 8 protons.
    - "¹⁶₈O and ³²₁₆S" (wrong idea double: ): Not quite: 16 protons is a different element from 8 protons. ¹⁶₈O and ¹⁸₈O both have 8 protons.
@@ -253,9 +254,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 50. [3.18] Tutor: In one line: what are isotopes?
    She types one line. The AI checks which of these points it makes: "isotopes have the same number of protons", "isotopes have different numbers of neutrons".
-   - All of them: Yes: your line makes every point. You have this: isotopes have the same number of protons. You have this: isotopes have different numbers of neutrons.
-   - Some (for example the first only): Partly there. You have this: isotopes have the same number of protons. Still needed: isotopes have different numbers of neutrons.
-   - None: Here is what a good line says. Isotopes have the same number of protons. Isotopes have different numbers of neutrons.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: isotopes have different numbers of neutrons.
+   - None: Your line doesn't make the points yet. A good line says: isotopes have the same number of protons. Isotopes have different numbers of neutrons.
    - Don't know: A good line would be: isotopes are atoms of the same element, with the same number of protons but different numbers of neutrons. (with the turn-taking opener)
 
 ## Key point 4: Energy levels and later changes to the model
@@ -276,7 +277,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 56. [4.6] Tutor asks: To move the other way, down to a lower energy level, what must an electron do?
-   Buttons: "Emit electromagnetic radiation" / "Absorb more electromagnetic radiation" / "Join the nucleus" (she can also type)
+   Buttons: "Absorb more electromagnetic radiation" / "Emit electromagnetic radiation" / "Join the nucleus" (she can also type)
    - Right ("Emit electromagnetic radiation"): Yes: moving down a level, the electron gives out energy as electromagnetic radiation.
    - "Absorb more electromagnetic radiation" (wrong idea absorb: ): Not quite: absorbing gives an electron energy and moves it up. To move down it must give energy out: it emits radiation.
    - "Join the nucleus" (wrong idea nucleus: ): Not quite: it stays outside the nucleus, on a lower level. To move down it gives energy out: it emits radiation.
@@ -295,7 +296,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 60. [4.9] Tutor asks: Which model came straight after the plum pudding model?
-   Buttons: "Tiny spheres that cannot be divided" / "The nuclear model, with a tiny nucleus" / "Bohr's model, with energy levels" (she can also type)
+   Buttons: "Bohr's model, with energy levels" / "The nuclear model, with a tiny nucleus" / "Tiny spheres that cannot be divided" (she can also type)
    - Right ("The nuclear model, with a tiny nucleus"): Yes: the scattering results led scientists to replace the plum pudding model with the nuclear model.
    - "Bohr's model, with energy levels" (wrong idea bohr: ): Not quite: Bohr improved the nuclear model, so his came later. Straight after the plum pudding came Rutherford's nuclear model.
    - "Tiny spheres that cannot be divided" (wrong idea spheres: ): Not quite: that idea came before the electron was found. Straight after the plum pudding came the nuclear model.
@@ -305,15 +306,15 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 61. [4.10] Tutor: In one line: why has the model of the atom changed over time?
    She types one line. The AI checks which of these points it makes: "experiments found new evidence the old model could not explain".
-   - All of them: Yes: your line makes the point. You have this: experiments found new evidence the old model could not explain.
-   - None: Here is what a good line says. Experiments found new evidence the old model could not explain.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: experiments found new evidence the old model could not explain.
    - Don't know: A good line would be: the model of the atom changed each time experiments found new evidence the old model could not explain. (with the turn-taking opener)
 
 62. [4.11] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 63. [4.12] Tutor asks: Quiz, question 1 of 6: in the scattering experiment, what did most alpha particles do?
-   Buttons: "Bounced back" / "Stopped in the foil" / "Went straight through" (she can also type)
+   Buttons: "Stopped in the foil" / "Bounced back" / "Went straight through" (she can also type)
    - Right ("Went straight through"): Yes: most went straight through, so most of an atom is empty space.
    - "Bounced back" (wrong idea w1: ): Not quite: only a very few bounced back. Most went straight through, because most of an atom is empty space.
    - "Stopped in the foil" (wrong idea w2: ): Not quite: most went straight through, because most of an atom is empty space.
@@ -328,7 +329,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Neutrons = mass number − atomic number = 27 − 13 = 14.
 
 65. [4.14] Tutor asks: Quiz, question 3 of 6: what is the relative charge of a neutron?
-   Buttons: "0" / "+1" / "−1" (she can also type)
+   Buttons: "−1" / "0" / "+1" (she can also type)
    - Right ("0"): Yes: 0. A neutron has no charge.
    - "+1" (wrong idea w1: ): Not quite: +1 is a proton. A neutron has no charge: 0.
    - "−1" (wrong idea w2: ): Not quite: −1 is an electron. A neutron has no charge: 0.
@@ -336,7 +337,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A neutron has no charge, so its relative charge is 0.
 
 66. [4.15] Tutor asks: Quiz, question 4 of 6: Cl is chlorine, Ar is argon and Ca is calcium. Which pair are isotopes of the same element?
-   Buttons: "³⁵₁₇Cl and ⁴⁰₁₈Ar" / "³⁵₁₇Cl and ³⁷₁₇Cl" / "⁴⁰₁₈Ar and ⁴⁰₂₀Ca" (she can also type)
+   Buttons: "³⁵₁₇Cl and ⁴⁰₁₈Ar" / "⁴⁰₁₈Ar and ⁴⁰₂₀Ca" / "³⁵₁₇Cl and ³⁷₁₇Cl" (she can also type)
    - Right ("³⁵₁₇Cl and ³⁷₁₇Cl"): Yes: both have 17 protons, but 18 and 20 neutrons.
    - "⁴⁰₁₈Ar and ⁴⁰₂₀Ca" (wrong idea w1: ): Not quite: different atomic numbers, 18 and 20, so different elements. ³⁵₁₇Cl and ³⁷₁₇Cl both have 17 protons.
    - "³⁵₁₇Cl and ⁴⁰₁₈Ar" (wrong idea w2: ): Not quite: different atomic numbers, 17 and 18, so different elements. ³⁵₁₇Cl and ³⁷₁₇Cl both have 17 protons.
@@ -344,7 +345,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Isotopes have the same atomic number: ³⁵₁₇Cl and ³⁷₁₇Cl both have 17 protons.
 
 67. [4.16] Tutor asks: Quiz, question 5 of 6: an electron absorbs electromagnetic radiation. Where does it go?
-   Buttons: "Into the nucleus" / "To a lower energy level, closer in" / "To a higher energy level, further out" (she can also type)
+   Buttons: "Into the nucleus" / "To a higher energy level, further out" / "To a lower energy level, closer in" (she can also type)
    - Right ("To a higher energy level, further out"): Yes: absorbing moves it up, further from the nucleus.
    - "To a lower energy level, closer in" (wrong idea w1: ): Not quite: that is what happens when it emits radiation. Absorbing moves it up, further from the nucleus.
    - "Into the nucleus" (wrong idea w2: ): Not quite: it stays outside the nucleus. Absorbing moves it up a level, further out.

@@ -71,9 +71,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 14. [1.8] Tutor: In one line: what two things change about a body's radiation as it gets hotter?
    She types one line. The AI checks which of these points it makes: "It emits more radiation, with a greater intensity", "More of the radiation is at shorter wavelengths".
-   - All of them: Yes: your line makes every point. You have this: It emits more radiation, with a greater intensity. You have this: More of the radiation is at shorter wavelengths.
-   - Some (for example the first only): Partly there. You have this: It emits more radiation, with a greater intensity. Still needed: More of the radiation is at shorter wavelengths.
-   - None: Here is what a good line says. It emits more radiation, with a greater intensity. More of the radiation is at shorter wavelengths.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: More of the radiation is at shorter wavelengths.
+   - None: Your line doesn't make the points yet. A good line says: It emits more radiation, with a greater intensity. More of the radiation is at shorter wavelengths.
    - Don't know: A good line would be: as a body gets hotter it emits more radiation, with a greater intensity, and more of it at shorter wavelengths. (with the turn-taking opener)
 
 ## Key point 2: Perfect black bodies
@@ -107,9 +107,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 22. [2.5] Tutor: In one line: what does a perfect black body do with incident radiation, and why is it the best emitter?
    She types one line. The AI checks which of these points it makes: "It absorbs all the radiation incident on it", "A good absorber is also a good emitter".
-   - All of them: Yes: your line makes every point. You have this: It absorbs all the radiation incident on it. You have this: A good absorber is also a good emitter.
-   - Some (for example the first only): Partly there. You have this: It absorbs all the radiation incident on it. Still needed: A good absorber is also a good emitter.
-   - None: Here is what a good line says. It absorbs all the radiation incident on it. A good absorber is also a good emitter.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A good absorber is also a good emitter.
+   - None: Your line doesn't make the points yet. A good line says: It absorbs all the radiation incident on it. A good absorber is also a good emitter.
    - Don't know: A good line would be: a perfect black body absorbs all the radiation incident on it, and a good absorber is also a good emitter, so it is the best possible emitter. (with the turn-taking opener)
 
 ## Key point 3: Temperature and the balance of radiation
@@ -185,8 +185,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 36. [3.11] Tutor: In one line: when does a body's temperature stay constant?
    She types one line. The AI checks which of these points it makes: "It absorbs radiation at the same rate as it emits radiation".
-   - All of them: Yes: your line makes the point. You have this: It absorbs radiation at the same rate as it emits radiation.
-   - None: Here is what a good line says. It absorbs radiation at the same rate as it emits radiation.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: It absorbs radiation at the same rate as it emits radiation.
    - Don't know: A good line would be: a body's temperature stays constant when it absorbs radiation at the same rate as it emits it. (with the turn-taking opener)
 
 ## Key point 4: Required practical: infrared and surfaces
@@ -241,9 +241,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 49. [4.10] Tutor: In one line: which surface is the best emitter and absorber of infrared, and which is the worst?
    She types one line. The AI checks which of these points it makes: "Matt black is the best emitter and absorber", "Shiny silver is the worst".
-   - All of them: Yes: your line makes every point. You have this: Matt black is the best emitter and absorber. You have this: Shiny silver is the worst.
-   - Some (for example the first only): Partly there. You have this: Matt black is the best emitter and absorber. Still needed: Shiny silver is the worst.
-   - None: Here is what a good line says. Matt black is the best emitter and absorber. Shiny silver is the worst.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Shiny silver is the worst.
+   - None: Your line doesn't make the points yet. A good line says: Matt black is the best emitter and absorber. Shiny silver is the worst.
    - Don't know: A good line would be: a matt black surface is the best emitter and absorber of infrared, and a shiny silver surface is the worst. (with the turn-taking opener)
 
 50. [4.11] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

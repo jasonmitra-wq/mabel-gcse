@@ -71,9 +71,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 14. [1.9] Tutor: In one line: what is a compression, and what is a rarefaction?
    She types one line. The AI checks which of these points it makes: "A compression is where particles are pushed close together", "A rarefaction is where particles are spread apart".
-   - All of them: Yes: your line makes every point. You have this: A compression is where particles are pushed close together. You have this: A rarefaction is where particles are spread apart.
-   - Some (for example the first only): Partly there. You have this: A compression is where particles are pushed close together. Still needed: A rarefaction is where particles are spread apart.
-   - None: Here is what a good line says. A compression is where particles are pushed close together. A rarefaction is where particles are spread apart.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A rarefaction is where particles are spread apart.
+   - None: Your line doesn't make the points yet. A good line says: A compression is where particles are pushed close together. A rarefaction is where particles are spread apart.
    - Don't know: A good line would be: a compression is where the particles are pushed close together, and a rarefaction is where they are spread apart. (with the turn-taking opener)
 
 ## Key point 2: Speed of sound in different media
@@ -113,9 +113,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 22. [2.8] Tutor: In one line: where does sound travel fastest, and where slowest?
    She types one line. The AI checks which of these points it makes: "Sound travels fastest in solids", "Sound travels slowest in gases".
-   - All of them: Yes: your line makes every point. You have this: Sound travels fastest in solids. You have this: Sound travels slowest in gases.
-   - Some (for example the first only): Partly there. You have this: Sound travels fastest in solids. Still needed: Sound travels slowest in gases.
-   - None: Here is what a good line says. Sound travels fastest in solids. Sound travels slowest in gases.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Sound travels slowest in gases.
+   - None: Your line doesn't make the points yet. A good line says: Sound travels fastest in solids. Sound travels slowest in gases.
    - Don't know: A good line would be: sound travels fastest in solids and slowest in gases. (with the turn-taking opener)
 
 ## Key point 3: Frequency, amplitude, pitch and loudness
@@ -170,9 +170,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 35. [3.10] Tutor: In one line: how is a high, quiet sound different from a low, loud sound?
    She types one line. The AI checks which of these points it makes: "The high sound has a higher frequency", "The loud sound has a bigger amplitude".
-   - All of them: Yes: your line makes every point. You have this: The high sound has a higher frequency. You have this: The loud sound has a bigger amplitude.
-   - Some (for example the first only): Partly there. You have this: The high sound has a higher frequency. Still needed: The loud sound has a bigger amplitude.
-   - None: Here is what a good line says. The high sound has a higher frequency. The loud sound has a bigger amplitude.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The loud sound has a bigger amplitude.
+   - None: Your line doesn't make the points yet. A good line says: The high sound has a higher frequency. The loud sound has a bigger amplitude.
    - Don't know: A good line would be: the high sound has a higher frequency, because frequency sets the pitch, and the loud sound has a bigger amplitude, because amplitude sets the loudness. (with the turn-taking opener)
 
 ## Key point 4: Echoes and ultrasound
@@ -191,11 +191,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Distance there and back = speed × time = 330 × 0.4 = 132 m.
    She taps "Next step": The sound went there and back, so halve it: 132 ÷ 2.
    She taps "Next step": The wall is 66 m away.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 66 m." or "Not quite: it's 66 m. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 66 m." or "The answer is 66 m. The steps on the card show how.")
 
 40. [4.4] Tutor asks: Your turn. You shout at a cliff and hear the echo 3.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m?
    She types a number.
    - Right (495 m): Yes: 330 × 3.0 = 990 m there and back, so the cliff is 990 ÷ 2 = 495 m away.
+   - Her first wrong number: Check your working and have one more go: Your turn. You shout at a cliff and hear the echo 3.0 s later. The speed of sound in air is 330 m/s. How far away is the cliff, in m? (then the replies below, for her second wrong number)
    - She types 990 (wrong idea nohalf): Not quite: 990 m is there and back. Halve it: the cliff is 495 m away.
    - She types 247.5 (wrong idea quarter): Not quite: halve only once: 330 × 3.0 = 990, then 990 ÷ 2 = 495 m.
    - Any other wrong answer: Not quite: 495 m. 330 × 3.0 = 990 m there and back; halve it: 495 m.
@@ -238,9 +239,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 48. [4.11] Tutor: In one line: why does one pulse of ultrasound give echoes from several depths?
    She types one line. The AI checks which of these points it makes: "It is partially reflected at each boundary", "The rest carries on to deeper boundaries".
-   - All of them: Yes: your line makes every point. You have this: It is partially reflected at each boundary. You have this: The rest carries on to deeper boundaries.
-   - Some (for example the first only): Partly there. You have this: It is partially reflected at each boundary. Still needed: The rest carries on to deeper boundaries.
-   - None: Here is what a good line says. It is partially reflected at each boundary. The rest carries on to deeper boundaries.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The rest carries on to deeper boundaries.
+   - None: Your line doesn't make the points yet. A good line says: It is partially reflected at each boundary. The rest carries on to deeper boundaries.
    - Don't know: A good line would be: ultrasound is partially reflected at each boundary, and the rest carries on to deeper boundaries. (with the turn-taking opener)
 
 ## Key point 5: Seismic waves and the Earth's core
@@ -292,9 +293,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 60. [5.11] Tutor: In one line: how do S-waves show that the Earth's outer core is liquid?
    She types one line. The AI checks which of these points it makes: "S-waves cannot travel through a liquid", "S-waves are not detected on the far side of the Earth", "So the outer core must be liquid".
-   - All of them: Yes: your line makes every point. You have this: S-waves cannot travel through a liquid. You have this: S-waves are not detected on the far side of the Earth. You have this: So the outer core must be liquid.
-   - Some (for example the first only): Partly there. You have this: S-waves cannot travel through a liquid. Still needed: S-waves are not detected on the far side of the Earth. Still needed: So the outer core must be liquid.
-   - None: Here is what a good line says. S-waves cannot travel through a liquid. S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
+   - None: Your line doesn't make the points yet. A good line says: S-waves cannot travel through a liquid. S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
    - Don't know: A good line would be: S-waves cannot travel through a liquid, and they are not detected on the far side of the Earth, so the outer core must be liquid. (with the turn-taking opener)
 
 61. [5.12] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

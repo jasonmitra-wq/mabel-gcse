@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The UK mains is about 230 V.
 
 3. [1.1b] Tutor asks: Second: what is electric current?
-   Buttons: "The push that drives charge" / "The rate of flow of charge" / "How hard it is for charge to flow" (she can also type)
+   Buttons: "How hard it is for charge to flow" / "The rate of flow of charge" / "The push that drives charge" (she can also type)
    - Right ("The rate of flow of charge"): Yes: current is the rate of flow of charge, measured in amperes (A).
    - "The push that drives charge" (wrong idea push: ): Not quite: current is the rate of flow of charge. The push that drives the charge is the potential difference.
    - "How hard it is for charge to flow" (wrong idea hard: ): Not quite: current is the rate of flow of charge. How hard it is for charge to flow is the resistance.
@@ -30,6 +30,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 4. [1.1c] Tutor asks: Third, from the lesson on resistance: V = I R, potential difference = current × resistance. A current of 2 A flows through a 5 Ω resistor. What is the potential difference across it, in volts?
    She types a number.
    - Right (10 V): Yes: 10 V. V = I R = 2 × 5 = 10 V.
+   - Her first wrong number: Check your working and have one more go: Third, from the lesson on resistance: V = I R, potential difference = current × resistance. A current of 2 A flows through a 5 Ω resistor. What is the potential difference across it, in volts? (then the replies below, for her second wrong number)
    - She types 2.5 (wrong idea divide): Not quite: 10 V. In V = I R the current and resistance are multiplied: 2 × 5 = 10 V.
    - She types 7 (wrong idea add): Not quite: 10 V. In V = I R the current and resistance are multiplied, not added: 2 × 5 = 10 V.
    - Any other wrong answer: Not quite: 10 V. V = I R = 2 × 5 = 10 V.
@@ -64,6 +65,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 11. [1.8] Tutor asks: A heater has a power of 3 kW. What is its power in watts?
    She types a number.
    - Right (3000 W): Yes: 3000 W. 3 kW = 3 × 1000 = 3000 W.
+   - Her first wrong number: Check your working and have one more go: A heater has a power of 3 kW. What is its power in watts? (then the replies below, for her second wrong number)
    - She types 3 (wrong idea noconv): Not quite: 3000 W. Kilo means 1000, so 3 kW = 3 × 1000 = 3000 W.
    - She types 0.003 (wrong idea divided): Not quite: 3000 W. To go from kilowatts to watts, multiply by 1000: 3 × 1000 = 3000 W.
    - Any other wrong answer: Not quite: 3000 W. 3 kW = 3 × 1000 = 3000 W.
@@ -91,11 +93,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: P = V I.
    She taps "Next step": Put in the numbers: P = 230 × 10.
    She taps "Next step": P = 2300 W, which is 2.3 kW.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2300 W." or "Not quite: it's 2300 W. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2300 W." or "The answer is 2300 W. The steps on the card show how.")
 
 16. [1.13] Tutor asks: Your turn. A phone charger supplies 5 V, and a current of 2 A flows. What is its power, in watts?
    She types a number.
    - Right (10 W): Yes: 10 W. P = V I = 5 × 2 = 10 W.
+   - Her first wrong number: Check your working and have one more go: Your turn. A phone charger supplies 5 V, and a current of 2 A flows. What is its power, in watts? (then the replies below, for her second wrong number)
    - She types 2.5 (wrong idea divide): Not quite: 10 W. Power is potential difference times current: P = V I = 5 × 2 = 10 W.
    - She types 7 (wrong idea add): Not quite: 10 W. Multiply, do not add: P = V I = 5 × 2 = 10 W.
    - Any other wrong answer: Not quite: 10 W. P = V I = 5 × 2 = 10 W.
@@ -109,6 +112,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 18. [1.15] Tutor asks: A 1150 W heater runs on the 230 V mains. What current does it take, in amperes?
    She types a number.
    - Right (5 A): Yes: 5 A. I = P ÷ V = 1150 ÷ 230 = 5 A.
+   - Her first wrong number: Check your working and have one more go: A 1150 W heater runs on the 230 V mains. What current does it take, in amperes? (then the replies below, for her second wrong number)
    - She types 0.2 (wrong idea upside): Not quite: 5 A. I = P ÷ V: the power divided by the potential difference, 1150 ÷ 230 = 5 A. Dividing 230 by 1150 is the wrong way up.
    - She types 264500 (wrong idea times): Not quite: 5 A. To find the current, divide: I = P ÷ V = 1150 ÷ 230 = 5 A.
    - Any other wrong answer: Not quite: 5 A. I = P ÷ V = 1150 ÷ 230 = 5 A.
@@ -127,11 +131,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: P = I² R.
    She taps "Next step": Square the current first: I² = 3 × 3 = 9.
    She taps "Next step": P = 9 × 20 = 180 W.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 180 W." or "Not quite: it's 180 W. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 180 W." or "The answer is 180 W. The steps on the card show how.")
 
 22. [1.19] Tutor asks: Your turn. A current of 2 A flows through a 5 Ω resistor. What is the power, in watts?
    She types a number.
    - Right (20 W): Yes: 20 W. P = I² R = 2² × 5 = 4 × 5 = 20 W.
+   - Her first wrong number: Check your working and have one more go: Your turn. A current of 2 A flows through a 5 Ω resistor. What is the power, in watts? (then the replies below, for her second wrong number)
    - She types 10 (wrong idea nosquare): Not quite: 20 W. Square the current first: 2² = 4, then 4 × 5 = 20 W. 10 W is 2 × 5, with the current not squared.
    - She types 100 (wrong idea squaredall): Not quite: 20 W. Square only the current: 2² = 4, then 4 × 5 = 20 W.
    - Any other wrong answer: Not quite: 20 W. P = I² R = 2² × 5 = 4 × 5 = 20 W.
@@ -141,9 +146,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 23. [1.20] Tutor: In one line: what is power, and what are its two equations?
    She types one line. The AI checks which of these points it makes: "the energy an appliance transfers each second", "P = V I", "P = I² R".
-   - All of them: Yes: your line makes every point. You have this: the energy an appliance transfers each second. You have this: P = V I. You have this: P = I² R.
-   - Some (for example the first only): Partly there. You have this: the energy an appliance transfers each second. Still needed: P = V I. Still needed: P = I² R.
-   - None: Here is what a good line says. The energy an appliance transfers each second. P = V I. P = I² R.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: P = V I. P = I² R.
+   - None: Your line doesn't make the points yet. A good line says: the energy an appliance transfers each second. P = V I. P = I² R.
    - Don't know: A good line would be: power is the energy an appliance transfers each second; P = V I and P = I² R. (with the turn-taking opener)
 
 ## Key point 2: Electrical energy
@@ -155,7 +160,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 26. [2.2] Tutor asks: A hairdryer has a heater and a fan driven by a motor. Which stores does it transfer energy to?
-   Buttons: "Only a thermal store" / "Only a kinetic store" / "A thermal store and a kinetic store" (she can also type)
+   Buttons: "A thermal store and a kinetic store" / "Only a thermal store" / "Only a kinetic store" (she can also type)
    - Right ("A thermal store and a kinetic store"): Yes: the energy goes to the thermal store of the warm air and the kinetic store of the turning fan.
    - "Only a thermal store" (wrong idea thermal: ): Not quite: the heater fills a thermal store, and the motor turning the fan fills a kinetic store, so both.
    - "Only a kinetic store" (wrong idea kinetic: ): Not quite: the motor fills a kinetic store, and the heater fills a thermal store too, so both.
@@ -177,11 +182,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Power in watts: 2 kW = 2000 W.
    She taps "Next step": Time in seconds: 3 × 60 = 180 s.
    She taps "Next step": E = P t = 2000 × 180 = 360 000 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 360000 J." or "Not quite: it's 360000 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 360000 J." or "The answer is 360000 J. The steps on the card show how.")
 
 31. [2.7] Tutor asks: Your turn. A 60 W lamp is on for 1 hour. How much energy does it transfer, in joules?
    She types a number.
    - Right (216000 J): Yes: 216 000 J. E = P t = 60 × 3600 = 216 000 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 60 W lamp is on for 1 hour. How much energy does it transfer, in joules? (then the replies below, for her second wrong number)
    - She types 60 (wrong idea nohour): Not quite: 216 000 J. The time must be in seconds: 1 hour is 3600 s. E = P t = 60 × 3600 = 216 000 J.
    - She types 3600 (wrong idea minutes): Not quite: 216 000 J. You multiplied 60 W by 60 minutes. The time must be in seconds: 1 hour is 3600 s, so E = P t = 60 × 3600 = 216 000 J.
    - Any other wrong answer: Not quite: 216 000 J. 1 hour is 3600 s, and E = P t = 60 × 3600 = 216 000 J.
@@ -190,7 +196,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 1 hour is 3600 s, so E = P t = 60 × 3600 = 216 000 J.
 
 32. [2.8] Tutor asks: A 3 kW kettle and a 1.5 kW kettle each heat water for 1 minute: which is true?
-   Buttons: "They transfer the same energy: the time is the same" / "The 3 kW kettle transfers twice as much energy" / "The 1.5 kW kettle transfers more energy" (she can also type)
+   Buttons: "The 3 kW kettle transfers twice as much energy" / "They transfer the same energy: the time is the same" / "The 1.5 kW kettle transfers more energy" (she can also type)
    - Right ("The 3 kW kettle transfers twice as much energy"): Yes: twice the power, so twice the energy in the same time. Its water's thermal store fills twice as fast.
    - "They transfer the same energy: the time is the same" (wrong idea time: ): Not quite: the energy depends on the power too. The 3 kW kettle transfers 3000 J each second, the other 1500 J, so in the same minute it transfers twice as much.
    - "The 1.5 kW kettle transfers more energy" (wrong idea less: ): Not quite: more power means more energy each second. In the same minute the 3 kW kettle transfers twice as much.
@@ -203,9 +209,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 34. [2.9] Tutor: In one line: what two things does the energy an appliance transfers depend on?
    She types one line. The AI checks which of these points it makes: "its power", "how long it is switched on".
-   - All of them: Yes: your line makes every point. You have this: its power. You have this: how long it is switched on.
-   - Some (for example the first only): Partly there. You have this: its power. Still needed: how long it is switched on.
-   - None: Here is what a good line says. Its power. How long it is switched on.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how long it is switched on.
+   - None: Your line doesn't make the points yet. A good line says: its power. How long it is switched on.
    - Don't know: A good line would be: the energy transferred depends on the appliance's power and how long it is switched on. (with the turn-taking opener)
 
 ## Key point 3: Linking all the electrical equations
@@ -219,6 +225,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 37. [3.3] Tutor asks: How much energy is transferred, in joules, when 20 C of charge flows through a lamp with 12 V across it?
    She types a number.
    - Right (240 J): Yes: 240 J. E = Q V = 20 × 12 = 240 J.
+   - Her first wrong number: Check your working and have one more go: How much energy is transferred, in joules, when 20 C of charge flows through a lamp with 12 V across it? (then the replies below, for her second wrong number)
    - She types 1.67 (wrong idea divide): Not quite: 240 J. Multiply: E = Q V = 20 × 12 = 240 J.
    - She types 32 (wrong idea add): Not quite: 240 J. Multiply, do not add: E = Q V = 20 × 12 = 240 J.
    - Any other wrong answer: Not quite: 240 J. E = Q V = 20 × 12 = 240 J.
@@ -235,11 +242,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Time in seconds: 1 minute = 60 s.
    She taps "Next step": Energy: E = P t = 6 × 60 = 360 J.
    She taps "Next step": Check another way: Q = I t = 0.5 × 60 = 30 C, and E = Q V = 30 × 12 = 360 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 360 J." or "Not quite: it's 360 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 360 J." or "The answer is 360 J. The steps on the card show how.")
 
 40. [3.6] Tutor asks: Your turn, in two steps. A heater takes 4 A from the 230 V mains. Step 1: what is its power, in watts?
    She types a number.
    - Right (920 W): Yes: 920 W. P = V I = 230 × 4 = 920 W.
+   - Her first wrong number: Check your working and have one more go: Your turn, in two steps. A heater takes 4 A from the 230 V mains. Step 1: what is its power, in watts? (then the replies below, for her second wrong number)
    - She types 57.5 (wrong idea divide): Not quite: 920 W. Multiply: P = V I = 230 × 4 = 920 W.
    - Any other wrong answer: Not quite: 920 W. P = V I = 230 × 4 = 920 W.
    - Don't know (first time): Use P = V I: multiply 230 by 4.
@@ -249,6 +257,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 41. [3.7] Tutor asks: Step 2: the heater is on for 10 s. How much energy does it transfer, in joules?
    She types a number.
    - Right (9200 J): Yes: 9200 J. E = P t = 920 × 10 = 9200 J.
+   - Her first wrong number: Check your working and have one more go: Step 2: the heater is on for 10 s. How much energy does it transfer, in joules? (then the replies below, for her second wrong number)
    - She types 92 (wrong idea divide): Not quite: 9200 J. Multiply the power by the time: E = P t = 920 × 10 = 9200 J.
    - Any other wrong answer: Not quite: 9200 J. E = P t = 920 × 10 = 9200 J.
    - Don't know (first time): Use E = P t with the power from step 1, 920 W, and the time, 10 s.
@@ -257,8 +266,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 42. [3.8] Tutor: In one line: how would you find the energy a heater transfers, if you know its current, its potential difference and the time?
    She types one line. The AI checks which of these points it makes: "multiply the potential difference, the current and the time".
-   - All of them: Yes: your line makes the point. You have this: multiply the potential difference, the current and the time.
-   - None: Here is what a good line says. Multiply the potential difference, the current and the time.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: multiply the potential difference, the current and the time.
    - Don't know: A good line would be: multiply the potential difference, the current and the time in seconds, E = V I t (or find P = V I first, then E = P t). (with the turn-taking opener)
 
 43. [3.9] Tutor: Now for a short quiz: six questions on the calculations. Take your time.
@@ -293,7 +302,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: E = P t = 100 × 30 = 3000 J.
 
 48. [3.14] Tutor asks: Quiz, question 5 of 6: P = V I. Which gives the current?
-   Buttons: "I = P × V" / "I = P ÷ V" / "I = V ÷ P" (she can also type)
+   Buttons: "I = V ÷ P" / "I = P × V" / "I = P ÷ V" (she can also type)
    - Right ("I = P ÷ V"): Yes. I = P ÷ V.
    - "I = V ÷ P" (wrong idea w1: ): Not quite. I = V ÷ P is upside down. From P = V I, I = P ÷ V.
    - "I = P × V" (wrong idea w2: ): Not quite. To find I, divide the power by the potential difference: I = P ÷ V.

@@ -48,11 +48,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Write the equation: p = F ÷ A.
    She taps "Next step": Put in the numbers: p = 600 ÷ 0.02.
    She taps "Next step": p = 30 000 Pa.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 30000 Pa." or "Not quite: it's 30000 Pa. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 30000 Pa." or "The answer is 30000 Pa. The steps on the card show how.")
 
 10. [1.7] Tutor asks: Your turn. A box weighs 500 N, so it pushes on the floor with 500 N. The face it rests on is 0.5 m long and 0.4 m wide. What pressure does it put on the floor, in Pa?
    She types a number.
    - Right (2500 Pa): Yes: the area is 0.5 × 0.4 = 0.2 m², and 500 ÷ 0.2 = 2500 Pa.
+   - Her first wrong number: Check your working and have one more go: Your turn. A box weighs 500 N, so it pushes on the floor with 500 N. The face it rests on is 0.5 m long and 0.4 m wide. What pressure does it put on the floor, in Pa? (then the replies below, for her second wrong number)
    - She types 100 (wrong idea times): Not quite: 2500 Pa. Divide the force by the area: 500 ÷ 0.2 = 2500 Pa.
    - She types 1000 (wrong idea length): Not quite: 2500 Pa. Use the area of the face, 0.5 × 0.4 = 0.2 m², not one length. Then 500 ÷ 0.2 = 2500 Pa.
    - Any other wrong answer: Not quite: 2500 Pa. Area = 0.5 × 0.4 = 0.2 m², and p = 500 ÷ 0.2 = 2500 Pa.
@@ -70,9 +71,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The force is the same, but the heels touch a smaller area, so p = F ÷ A is bigger.
 
 12. [1.10] Tutor: In one line: what is pressure?
-   She types one line. The AI checks which of these points it makes: "Pressure is the force on each square metre of a surface: force ÷ area.".
-   - All of them: Yes: your line makes the point. You have this: Pressure is the force on each square metre of a surface: force ÷ area.
-   - None: Here is what a good line says. Pressure is the force on each square metre of a surface: force ÷ area.
+   She types one line. The AI checks which of these points it makes: "Pressure is the force on each square metre of a surface: force ÷ area".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Pressure is the force on each square metre of a surface: force ÷ area.
    - Don't know: A good line would be: pressure is the force normal to a surface divided by the area of that surface. (with the turn-taking opener)
 
 ## Key point 2: Pressure in a liquid increases with depth
@@ -97,11 +98,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: p = h ρ g.
    She taps "Next step": Put in the numbers: p = 2 × 1000 × 9.8.
    She taps "Next step": p = 19 600 Pa.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 19600 Pa." or "Not quite: it's 19600 Pa. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 19600 Pa." or "The answer is 19600 Pa. The steps on the card show how.")
 
 19. [2.5] Tutor asks: Your turn. What is the pressure due to the water 5 m below the surface in the same pool, in Pa?
    She types a number.
    - Right (49000 Pa): Yes: p = 5 × 1000 × 9.8 = 49 000 Pa.
+   - Her first wrong number: Check your working and have one more go: Your turn. What is the pressure due to the water 5 m below the surface in the same pool, in Pa? (then the replies below, for her second wrong number)
    - She types 5000 (wrong idea nog): Not quite: 49 000 Pa. Remember to multiply by g as well: 5 × 1000 × 9.8 = 49 000 Pa.
    - She types 19600 (wrong idea two): Not quite: 19 600 Pa is the pressure at 2 m. At 5 m: 5 × 1000 × 9.8 = 49 000 Pa.
    - Any other wrong answer: Not quite: 49 000 Pa. p = h ρ g = 5 × 1000 × 9.8 = 49 000 Pa.
@@ -112,6 +114,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 20. [2.6] Tutor asks: What is the difference in pressure between 2 m and 5 m below the surface, in Pa?
    She types a number.
    - Right (29400 Pa): Yes: 49 000 − 19 600 = 29 400 Pa.
+   - Her first wrong number: Check your working and have one more go: What is the difference in pressure between 2 m and 5 m below the surface, in Pa? (then the replies below, for her second wrong number)
    - She types 49000 (wrong idea deep): Not quite: 49 000 Pa is the pressure at 5 m. Take away the pressure at 2 m: 49 000 − 19 600 = 29 400 Pa.
    - She types 68600 (wrong idea add): Not quite: a difference means subtract: 49 000 − 19 600 = 29 400 Pa.
    - Any other wrong answer: Not quite: 29 400 Pa. 49 000 − 19 600 = 29 400 Pa.
@@ -129,9 +132,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Pressure depends only on depth, density and g, so at the same depth of water the pressure is the same in all three.
 
 22. [2.8] Tutor: In one line: why is the pressure bigger deeper in a liquid?
-   She types one line. The AI checks which of these points it makes: "Deeper down there is a taller column of liquid above, so more weight pushes down.".
-   - All of them: Yes: your line makes the point. You have this: Deeper down there is a taller column of liquid above, so more weight pushes down.
-   - None: Here is what a good line says. Deeper down there is a taller column of liquid above, so more weight pushes down.
+   She types one line. The AI checks which of these points it makes: "Deeper down there is a taller column of liquid above, so more weight pushes down".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Deeper down there is a taller column of liquid above, so more weight pushes down.
    - Don't know: A good line would be: pressure is bigger deeper in a liquid because there is a taller column of liquid above, so more weight pushes down on each square metre. (with the turn-taking opener)
 
 ## Key point 3: Upthrust, floating and sinking
@@ -148,7 +151,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 24. [3.1] Tutor: The upward push comes from depth. An object's bottom surface is deeper than its top surface, so the water pushes up on the bottom harder than it pushes down on the top.
    Button: Next
 
-25. [3.2] Tutor: The difference between the two pushes gives an overall force upwards on the object. This upward force from a liquid is called upthrust.
+25. [3.2] Tutor: The difference between the two pushes gives an overall force upwards on the object. This upward force from a liquid or a gas is called upthrust.
    Button: Next
 
 26. [3.4] Tutor: Push an object further under and its bottom goes deeper, so the upthrust grows, until the object is fully under.
@@ -170,9 +173,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 30. [3.7] Tutor: In one line: when does an object float?
-   She types one line. The AI checks which of these points it makes: "An object floats when the upthrust equals its weight.".
-   - All of them: Yes: your line makes the point. You have this: An object floats when the upthrust equals its weight.
-   - None: Here is what a good line says. An object floats when the upthrust equals its weight.
+   She types one line. The AI checks which of these points it makes: "An object floats when the upthrust equals its weight".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: An object floats when the upthrust equals its weight.
    - Don't know: A good line would be: an object floats when the upthrust equals its weight, which happens when it is less dense than the liquid. (with the turn-taking opener)
 
 ## Key point 4: Atmospheric pressure
@@ -199,9 +202,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 36. [4.5] Tutor: In one line: why does air pressure fall as you go higher?
-   She types one line. The AI checks which of these points it makes: "Higher up there is less air above, so less weight of air pushes down.".
-   - All of them: Yes: your line makes the point. You have this: Higher up there is less air above, so less weight of air pushes down.
-   - None: Here is what a good line says. Higher up there is less air above, so less weight of air pushes down.
+   She types one line. The AI checks which of these points it makes: "Higher up there is less air above, so less weight of air pushes down".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Higher up there is less air above, so less weight of air pushes down.
    - Don't know: A good line would be: air pressure falls as you go higher because there is less air above, so a smaller weight of air pushes down. (with the turn-taking opener)
 
 37. [4.6] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

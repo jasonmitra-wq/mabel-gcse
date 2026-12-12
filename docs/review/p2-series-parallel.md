@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, three quick questions from the last lesson. What is electric current?
-   Buttons: "The push that drives charge" / "The rate of flow of charge" / "How hard it is for charge to flow" (she can also type)
+   Buttons: "The rate of flow of charge" / "How hard it is for charge to flow" / "The push that drives charge" (she can also type)
    - Right ("The rate of flow of charge"): Yes: current is the rate of flow of charge, measured in amperes (A).
    - "The push that drives charge" (wrong idea push: ): Not quite: current is the rate of flow of charge. The push that drives the charge is the potential difference.
    - "How hard it is for charge to flow" (wrong idea hard: ): Not quite: current is the rate of flow of charge. How hard it is for charge to flow is the resistance.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Current is the rate of flow of charge, measured in amperes (A).
 
 3. [1.1b] Tutor asks: Second: what is potential difference?
-   Buttons: "How much charge flows each second" / "How hard it is for charge to flow" / "The push that drives charge round a circuit" (she can also type)
+   Buttons: "How hard it is for charge to flow" / "How much charge flows each second" / "The push that drives charge round a circuit" (she can also type)
    - Right ("The push that drives charge round a circuit"): Yes: potential difference is the push that drives charge round a circuit, measured in volts (V).
    - "How much charge flows each second" (wrong idea charge: ): Not quite: how much charge flows each second is the current. Potential difference is the push that drives charge round a circuit, measured in volts (V).
    - "How hard it is for charge to flow" (wrong idea hard: ): Not quite: how hard it is for charge to flow is the resistance. Potential difference is the push that drives charge round a circuit, measured in volts (V).
@@ -30,6 +30,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 4. [1.1c] Tutor asks: Third: V = I R links the potential difference V, in volts, the current I, in amperes, and the resistance R, in ohms (Ω). A resistor has 2 A through it and a resistance of 3 Ω. What is the potential difference across it, in volts?
    She types a number.
    - Right (6 V): Yes: 6 V. V = I R = 2 × 3 = 6 V. You will use V = I R a lot today.
+   - Her first wrong number: Check your working and have one more go: Third: V = I R links the potential difference V, in volts, the current I, in amperes, and the resistance R, in ohms (Ω). A resistor has 2 A through it and a resistance of 3 Ω. What is the potential difference across it, in volts? (then the replies below, for her second wrong number)
    - She types 0.67 (wrong idea divide): Not quite: 6 V. In V = I R the current and resistance are multiplied, not divided: V = 2 × 3 = 6 V.
    - She types 5 (wrong idea add): Not quite: 6 V. In V = I R the current and resistance are multiplied, not added: V = 2 × 3 = 6 V.
    - Any other wrong answer: Not quite: 6 V. V = I R = 2 × 3 = 6 V.
@@ -45,7 +46,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 7. [1.4] Tutor asks: Predict: two lamps are joined in series with a cell. The current through the first lamp is 0.3 A. What is the current through the second lamp?
-   Buttons: "More than 0.3 A" / "0.3 A, the same" / "Less than 0.3 A, because the first lamp used some up" (she can also type)
+   Buttons: "0.3 A, the same" / "Less than 0.3 A, because the first lamp used some up" / "More than 0.3 A" (she can also type)
    - Right ("0.3 A, the same"): Yes: 0.3 A. There is only one path, so all the charge that goes through the first lamp goes through the second.
    - "Less than 0.3 A, because the first lamp used some up" (wrong idea used: ): Not quite: 0.3 A, the same. The lamps do not use up charge: all of it comes back to the cell. There is one path, so the same 0.3 A flows through both lamps.
    - "More than 0.3 A" (wrong idea more: ): Not quite: 0.3 A, the same. There is only one path, so all the charge that goes through the first lamp goes through the second.
@@ -62,6 +63,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 10. [1.7] Tutor asks: A 9 V battery is joined in series with two lamps. The potential difference across one lamp is 6 V. What is the potential difference across the other lamp, in volts?
    She types a number.
    - Right (3 V): Yes: 3 V. The shares add up to the supply: 6 V + 3 V = 9 V.
+   - Her first wrong number: Check your working and have one more go: A 9 V battery is joined in series with two lamps. The potential difference across one lamp is 6 V. What is the potential difference across the other lamp, in volts? (then the replies below, for her second wrong number)
    - She types 9 (wrong idea all): Not quite: 3 V. In series the 9 V is shared, so the two must add up to 9 V: 9 − 6 = 3 V.
    - She types 15 (wrong idea added): Not quite: 3 V. The two shares add up to the supply, so take the 6 V away from 9 V: 9 − 6 = 3 V.
    - Any other wrong answer: Not quite: 3 V. The shares add up to the 9 V supply, so 9 − 6 = 3 V.
@@ -82,7 +84,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In series the supply is shared, and equal resistances get equal shares: 3 V each.
 
 13. [1.9b] Tutor asks: Now a 6 V cell is in series with a 10 Ω and a 20 Ω resistor. Which resistor has the bigger share of the potential difference?
-   Buttons: "They share it equally" / "The 20 Ω resistor" / "The 10 Ω resistor" (she can also type)
+   Buttons: "The 10 Ω resistor" / "The 20 Ω resistor" / "They share it equally" (she can also type)
    - Right ("The 20 Ω resistor"): Yes: the 20 Ω resistor. Same current, bigger resistance, so by V = I R a bigger potential difference: 4 V, against 2 V for the 10 Ω one.
    - "The 10 Ω resistor" (wrong idea smaller: ): Not quite: the 20 Ω resistor. The same current goes through both, so by V = I R the bigger resistance has the bigger potential difference across it.
    - "They share it equally" (wrong idea equal: ): Not quite: equal shares need equal resistances. Here the 20 Ω resistor has the bigger resistance, so it has the bigger share.
@@ -96,6 +98,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 15. [1.11] Tutor asks: A 4 Ω resistor and a 6 Ω resistor are joined in series. What is their total resistance, in ohms?
    She types a number.
    - Right (10 Ω): Yes: 10 Ω. In series, R total = 4 + 6 = 10 Ω.
+   - Her first wrong number: Check your working and have one more go: A 4 Ω resistor and a 6 Ω resistor are joined in series. What is their total resistance, in ohms? (then the replies below, for her second wrong number)
    - She types 24 (wrong idea times): Not quite: 10 Ω. In series you add the resistances, you do not multiply them: 4 + 6 = 10 Ω.
    - She types 2.4 (wrong idea parallel): Not quite: 10 Ω. In series the total is just the sum: 4 + 6 = 10 Ω.
    - Any other wrong answer: Not quite: 10 Ω. In series, R total = R1 + R2 = 4 + 6 = 10 Ω.
@@ -117,9 +120,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 18. [1.14] Tutor: In one line: what are the three series rules, for the current, the potential difference and the resistance?
    She types one line. The AI checks which of these points it makes: "the current is the same everywhere", "the supply potential difference is shared between the components", "the total resistance is the sum of the resistances".
-   - All of them: Yes: your line makes every point. You have this: the current is the same everywhere. You have this: the supply potential difference is shared between the components. You have this: the total resistance is the sum of the resistances.
-   - Some (for example the first only): Partly there. You have this: the current is the same everywhere. Still needed: the supply potential difference is shared between the components. Still needed: the total resistance is the sum of the resistances.
-   - None: Here is what a good line says. The current is the same everywhere. The supply potential difference is shared between the components. The total resistance is the sum of the resistances.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the supply potential difference is shared between the components. The total resistance is the sum of the resistances.
+   - None: Your line doesn't make the points yet. A good line says: the current is the same everywhere. The supply potential difference is shared between the components. The total resistance is the sum of the resistances.
    - Don't know: A good line would be: the current is the same everywhere, the supply potential difference is shared, and the total resistance is the sum of the resistances. (with the turn-taking opener)
 
 ## Key point 2: Parallel circuits — branches give choice
@@ -132,7 +135,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 21. [2.3] Tutor asks: Predict: two lamps are in parallel with a 6 V battery, each lamp on its own branch. What is the potential difference across each lamp?
-   Buttons: "3 V each" / "6 V each" / "12 V each" (she can also type)
+   Buttons: "12 V each" / "3 V each" / "6 V each" (she can also type)
    - Right ("6 V each"): Yes: 6 V each. Each branch is joined straight across the battery, from one end to the other, so each lamp has the full 6 V.
    - "3 V each" (wrong idea shared: ): Not quite: 6 V each. Sharing is the series rule. Here each branch is joined straight across the battery, from one end to the other, so each lamp gets the full 6 V.
    - "12 V each" (wrong idea double: ): Not quite: 6 V each. Each lamp is joined straight across the 6 V battery, so each gets 6 V, no more.
@@ -149,6 +152,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 24. [2.6] Tutor asks: In a parallel circuit, one branch has a current of 0.2 A and the other has 0.3 A. What is the total current from the supply, in amperes?
    She types a number.
    - Right (0.5 A): Yes: 0.5 A. The branch currents add up: 0.2 + 0.3 = 0.5 A.
+   - Her first wrong number: Check your working and have one more go: In a parallel circuit, one branch has a current of 0.2 A and the other has 0.3 A. What is the total current from the supply, in amperes? (then the replies below, for her second wrong number)
    - She types 0.3 (wrong idea same): Not quite: 0.5 A. The rule that the current is the same everywhere is for series. In parallel the branch currents add: 0.2 + 0.3 = 0.5 A.
    - She types 0.1 (wrong idea minus): Not quite: 0.5 A. The branch currents add up to the total: 0.2 + 0.3 = 0.5 A.
    - Any other wrong answer: Not quite: 0.5 A. The branch currents add up to the total: 0.2 + 0.3 = 0.5 A.
@@ -160,7 +164,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 26. [2.8] Tutor asks: Branch A has a 5 Ω resistor and branch B has a 10 Ω resistor, both across the same 6 V supply. Which branch carries the bigger current?
-   Buttons: "Branch B, with 10 Ω" / "Branch A, with 5 Ω" / "Both carry the same current" (she can also type)
+   Buttons: "Branch B, with 10 Ω" / "Both carry the same current" / "Branch A, with 5 Ω" (she can also type)
    - Right ("Branch A, with 5 Ω"): Yes: branch A. With the same push, the smaller resistance lets the bigger current through: 6 ÷ 5 = 1.2 A, against 6 ÷ 10 = 0.6 A.
    - "Branch B, with 10 Ω" (wrong idea bigR: ): Not quite: branch A. A bigger resistance lets less current through for the same push: 6 ÷ 10 = 0.6 A in B, against 6 ÷ 5 = 1.2 A in A.
    - "Both carry the same current" (wrong idea same: ): Not quite: branch A. Both have the same push, but A has less resistance, so more current: 6 ÷ 5 = 1.2 A, against 6 ÷ 10 = 0.6 A in B.
@@ -172,7 +176,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 28. [2.9a] Tutor asks: Predict: which is true about the total current from the cell, now there are two branches?
-   Buttons: "It stays the same: the cell gives a fixed current" / "It is smaller: the lamps share it" / "It is bigger" (she can also type)
+   Buttons: "It is smaller: the lamps share it" / "It stays the same: the cell gives a fixed current" / "It is bigger" (she can also type)
    - Right ("It is bigger"): Yes: bigger. The first lamp still has the full push, so its current does not change, and the new branch adds a current of its own.
    - "It stays the same: the cell gives a fixed current" (wrong idea fixed: ): Not quite: it is bigger. The first lamp still has the full push, so its current does not change, and the new branch adds a current of its own.
    - "It is smaller: the lamps share it" (wrong idea shared: ): Not quite: it is bigger. Each lamp has the full push across it, so the first lamp keeps its current and the new one adds its own.
@@ -181,7 +185,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The first lamp keeps its current and the new branch adds its own, so the total current is bigger.
 
 29. [2.10] Tutor asks: Adding the branch kept the push of the cell the same but made the total current bigger. Which is true about the total resistance of the circuit?
-   Buttons: "It is bigger: resistances always add" / "It is smaller than before" / "It stays the same" (she can also type)
+   Buttons: "It stays the same" / "It is bigger: resistances always add" / "It is smaller than before" (she can also type)
    - Right ("It is smaller than before"): Yes: smaller. The same push driving a bigger current means less resistance overall.
    - "It is bigger: resistances always add" (wrong idea add: ): Not quite: adding resistances is the series rule. Here the same push drives a bigger current, so the total resistance must be smaller.
    - "It stays the same" (wrong idea same: ): Not quite: the same push now drives a bigger current, so the total resistance must be smaller.
@@ -194,9 +198,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 31. [2.12] Tutor: In one line: why does adding a resistor in parallel make the total resistance smaller?
    She types one line. The AI checks which of these points it makes: "it gives the charge another path", "so the total current is bigger for the same potential difference".
-   - All of them: Yes: your line makes every point. You have this: it gives the charge another path. You have this: so the total current is bigger for the same potential difference.
-   - Some (for example the first only): Partly there. You have this: it gives the charge another path. Still needed: so the total current is bigger for the same potential difference.
-   - None: Here is what a good line says. It gives the charge another path. So the total current is bigger for the same potential difference.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so the total current is bigger for the same potential difference.
+   - None: Your line doesn't make the points yet. A good line says: it gives the charge another path. So the total current is bigger for the same potential difference.
    - Don't know: A good line would be: the new branch gives the charge another path, so more current flows for the same potential difference, and the total resistance is smaller. (with the turn-taking opener)
 
 ## Key point 3: Real-world circuits — why the wiring matters
@@ -205,7 +209,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 33. [3.2] Tutor asks: Some decorative lights have every bulb on its own branch, in parallel. One bulb breaks. Which is true about the other bulbs?
-   Buttons: "They all go out" / "They get dimmer" / "They stay lit" (she can also type)
+   Buttons: "They stay lit" / "They get dimmer" / "They all go out" (she can also type)
    - Right ("They stay lit"): Yes: they stay lit. Each bulb is on its own branch, so the other branches still have a complete path.
    - "They all go out" (wrong idea series: ): Not quite: they stay lit. All going out is the series case, with one loop. In parallel, each bulb has its own branch, so the other branches still have a complete path.
    - "They get dimmer" (wrong idea dimmer: ): Not quite: they stay lit as before. Each bulb has its own branch with the full supply potential difference across it, so a broken branch does not change the others.
@@ -223,7 +227,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 37. [3.6] Tutor asks: The third one: your toaster develops a fault and stops working. Which is true about the kettle on another socket?
-   Buttons: "It stops working too" / "It keeps working" / "It keeps working, but more weakly" (she can also type)
+   Buttons: "It stops working too" / "It keeps working, but more weakly" / "It keeps working" (she can also type)
    - Right ("It keeps working"): Yes: it keeps working. A fault in one appliance does not stop the others, because each is on its own branch.
    - "It keeps working, but more weakly" (wrong idea weaker: ): Not quite: it keeps working as before. The kettle still has the full supply potential difference across its own branch.
    - "It stops working too" (wrong idea series: ): Not quite: it keeps working. The kettle is on its own branch, with its own complete path and the full supply potential difference. A fault in the toaster's branch does not change that.
@@ -233,9 +237,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [3.7] Tutor: Why are homes wired in parallel? Write one line with as many reasons as you can.
    She types one line. The AI checks which of these points it makes: "each appliance gets the full supply potential difference", "each can be switched on and off on its own", "a fault in one does not stop the others".
-   - All of them: Yes: your line makes every point. You have this: each appliance gets the full supply potential difference. You have this: each can be switched on and off on its own. You have this: a fault in one does not stop the others.
-   - Some (for example the first only): Partly there. You have this: each appliance gets the full supply potential difference. Still needed: each can be switched on and off on its own. Still needed: a fault in one does not stop the others.
-   - None: Here is what a good line says. Each appliance gets the full supply potential difference. Each can be switched on and off on its own. A fault in one does not stop the others.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: each can be switched on and off on its own. A fault in one does not stop the others.
+   - None: Your line doesn't make the points yet. A good line says: each appliance gets the full supply potential difference. Each can be switched on and off on its own. A fault in one does not stop the others.
    - Don't know: A good line would be: each appliance gets the full supply potential difference, each can be switched on and off on its own, and a fault in one does not stop the others. (with the turn-taking opener)
 
 ## Key point 4: Calculating values in series circuits
@@ -252,11 +256,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Step 2: current I = V ÷ R = 12 ÷ 6 = 2 A, the same through both resistors.
    She taps "Next step": Step 3: for the 4 Ω resistor, V = I R = 2 × 4 = 8 V.
    She taps "Next step": Step 4: check: the 2 Ω resistor has 2 × 2 = 4 V, and 8 + 4 = 12 V, the supply.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 8 V." or "Not quite: it's 8 V. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 8 V." or "The answer is 8 V. The steps on the card show how.")
 
 42. [4.4] Tutor asks: Your turn, one step at a time. A 5 Ω and a 7 Ω resistor are in series with a 6 V supply. Step 1: what is the equivalent resistance, in ohms?
    She types a number.
    - Right (12 Ω): Yes: 12 Ω. In series, 5 + 7 = 12 Ω.
+   - Her first wrong number: Check your working and have one more go: Your turn, one step at a time. A 5 Ω and a 7 Ω resistor are in series with a 6 V supply. Step 1: what is the equivalent resistance, in ohms? (then the replies below, for her second wrong number)
    - She types 35 (wrong idea times): Not quite: 12 Ω. In series, add the resistances: 5 + 7 = 12 Ω.
    - Any other wrong answer: Not quite: 12 Ω. In series, the equivalent resistance is 5 + 7 = 12 Ω.
    - Don't know (first time): Step 1 is the series rule for resistance: add the two resistances.
@@ -266,6 +271,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 43. [4.5] Tutor asks: Step 2: the supply is 6 V and the equivalent resistance is 12 Ω. What is the current, in amperes?
    She types a number.
    - Right (0.5 A): Yes: 0.5 A. I = V ÷ R = 6 ÷ 12 = 0.5 A.
+   - Her first wrong number: Check your working and have one more go: Step 2: the supply is 6 V and the equivalent resistance is 12 Ω. What is the current, in amperes? (then the replies below, for her second wrong number)
    - She types 2 (wrong idea upside): Not quite: 0.5 A. Divide the potential difference by the resistance, not the other way up: I = 6 ÷ 12 = 0.5 A.
    - She types 72 (wrong idea times): Not quite: 0.5 A. For the current, divide: I = V ÷ R = 6 ÷ 12 = 0.5 A.
    - Any other wrong answer: Not quite: 0.5 A. I = V ÷ R = 6 ÷ 12 = 0.5 A.
@@ -276,6 +282,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 44. [4.6] Tutor asks: Step 3: the current is 0.5 A. What is the potential difference across the 5 Ω resistor, in volts?
    She types a number.
    - Right (2.5 V): Yes: 2.5 V. V = I R = 0.5 × 5 = 2.5 V.
+   - Her first wrong number: Check your working and have one more go: Step 3: the current is 0.5 A. What is the potential difference across the 5 Ω resistor, in volts? (then the replies below, for her second wrong number)
    - She types 6 (wrong idea supply): Not quite: 2.5 V. The 6 V is shared, so one resistor has only part of it. V = I R = 0.5 × 5 = 2.5 V.
    - She types 10 (wrong idea divide): Not quite: 2.5 V. Multiply the current by the resistance: V = 0.5 × 5 = 2.5 V.
    - Any other wrong answer: Not quite: 2.5 V. For the 5 Ω resistor, V = I R = 0.5 × 5 = 2.5 V.
@@ -286,6 +293,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 45. [4.7] Tutor asks: Step 4, the check: what is the potential difference across the 7 Ω resistor, in volts?
    She types a number.
    - Right (3.5 V): Yes: 3.5 V. V = I R = 0.5 × 7 = 3.5 V. And 2.5 + 3.5 = 6 V, the supply, so the answers check out.
+   - Her first wrong number: Check your working and have one more go: Step 4, the check: what is the potential difference across the 7 Ω resistor, in volts? (then the replies below, for her second wrong number)
    - She types 2.5 (wrong idea first): Not quite: 3.5 V. 2.5 V was the 5 Ω resistor. For the 7 Ω one, V = I R = 0.5 × 7 = 3.5 V.
    - Any other wrong answer: Not quite: 3.5 V. V = I R = 0.5 × 7 = 3.5 V. And 2.5 + 3.5 = 6 V, the supply.
    - Don't know (first time): Same current, 0.5 A, through the 7 Ω resistor. Use V = I R.
@@ -294,9 +302,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 46. [4.8] Tutor: In one line: how do you find the current in a series circuit from the supply and the resistances?
    She types one line. The AI checks which of these points it makes: "add the resistances to get the equivalent resistance", "divide the supply potential difference by it".
-   - All of them: Yes: your line makes every point. You have this: add the resistances to get the equivalent resistance. You have this: divide the supply potential difference by it.
-   - Some (for example the first only): Partly there. You have this: add the resistances to get the equivalent resistance. Still needed: divide the supply potential difference by it.
-   - None: Here is what a good line says. Add the resistances to get the equivalent resistance. Divide the supply potential difference by it.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: divide the supply potential difference by it.
+   - None: Your line doesn't make the points yet. A good line says: add the resistances to get the equivalent resistance. Divide the supply potential difference by it.
    - Don't know: A good line would be: add the resistances to get the equivalent resistance, then divide the supply potential difference by it. (with the turn-taking opener)
 
 ## Key point 5: Measuring circuits — ammeters and voltmeters
@@ -341,7 +349,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 54. [5.8] Tutor asks: Quiz, question 1 of 7: In a series circuit, how does the current compare at different points?
-   Buttons: "Biggest near the cell" / "The same at every point" / "Smaller after each component" (she can also type)
+   Buttons: "The same at every point" / "Biggest near the cell" / "Smaller after each component" (she can also type)
    - Right ("The same at every point"): Yes. In series the current is the same at every point.
    - "Biggest near the cell" (wrong idea w1: ): Not quite. In series the current is the same at every point: there is only one path.
    - "Smaller after each component" (wrong idea w2: ): Not quite. In series the current is the same at every point; components do not use it up.
@@ -349,7 +357,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In series the current is the same at every point.
 
 55. [5.9] Tutor asks: Quiz, question 2 of 7: In a parallel circuit, how does the potential difference across each branch compare with the supply?
-   Buttons: "The supply shared between the branches" / "Bigger than the supply" / "The same as the supply" (she can also type)
+   Buttons: "The same as the supply" / "The supply shared between the branches" / "Bigger than the supply" (she can also type)
    - Right ("The same as the supply"): Yes. Each branch has the same potential difference as the supply.
    - "The supply shared between the branches" (wrong idea w1: ): Not quite. Sharing is the series rule. In parallel each branch has the same potential difference as the supply.
    - "Bigger than the supply" (wrong idea w2: ): Not quite. In parallel each branch has the same potential difference as the supply.
@@ -364,7 +372,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In series, add them all: 3 + 5 + 2 = 10 Ω.
 
 57. [5.11] Tutor asks: Quiz, question 4 of 7: A 4 Ω resistor and a 12 Ω resistor are joined in parallel. Which is true about their total resistance?
-   Buttons: "It is between 4 Ω and 12 Ω" / "It is less than 4 Ω" / "It is 16 Ω" (she can also type)
+   Buttons: "It is 16 Ω" / "It is less than 4 Ω" / "It is between 4 Ω and 12 Ω" (she can also type)
    - Right ("It is less than 4 Ω"): Yes. In parallel the total resistance is less than the smaller resistor.
    - "It is 16 Ω" (wrong idea add: ): Not quite. Adding is the series rule. In parallel there is an extra path, so more current flows and the total resistance is less than 4 Ω.
    - "It is between 4 Ω and 12 Ω" (wrong idea average: ): Not quite. The total is not an average: the extra path lets more current flow, so the total is less than the smaller one, 4 Ω.
@@ -379,7 +387,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Equivalent resistance 2 + 4 = 6 Ω; I = V ÷ R = 3 ÷ 6 = 0.5 A.
 
 59. [5.13] Tutor asks: Quiz, question 6 of 7: Why are the sockets in a home wired in parallel?
-   Buttons: "So the current is the same in every appliance" / "So each gets an equal share of the supply potential difference" / "Each gets the full supply potential difference and can be switched on its own" (she can also type)
+   Buttons: "So each gets an equal share of the supply potential difference" / "So the current is the same in every appliance" / "Each gets the full supply potential difference and can be switched on its own" (she can also type)
    - Right ("Each gets the full supply potential difference and can be switched on its own"): Yes. Each gets the full supply potential difference and can be switched on its own.
    - "So the current is the same in every appliance" (wrong idea w1: ): Not quite. The same current everywhere is the series rule, and appliances take different currents. Each socket gets the full supply potential difference and can be switched on its own.
    - "So each gets an equal share of the supply potential difference" (wrong idea w2: ): Not quite. Sharing is the series rule. In parallel each socket gets the full supply potential difference, and each can be switched on its own.
@@ -387,7 +395,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Each gets the full supply potential difference and can be switched on its own.
 
 60. [5.14] Tutor asks: Quiz, question 7 of 7: How is an ammeter joined to measure the current through a lamp?
-   Buttons: "In parallel across the lamp" / "In series with the lamp" (she can also type)
+   Buttons: "In series with the lamp" / "In parallel across the lamp" (she can also type)
    - Right ("In series with the lamp"): Yes. An ammeter goes in series, so the current flows through it.
    - "In parallel across the lamp" (wrong idea w1: ): Not quite. An ammeter goes in series, in the loop, so the current flows through it. A voltmeter goes in parallel.
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") An ammeter goes in series, so the current flows through it.

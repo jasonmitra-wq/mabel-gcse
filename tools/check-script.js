@@ -12,13 +12,17 @@
  *    answer right) and, for each question, each wrong branch, each "don't know" level (the smaller question answered
  *    right and wrong) and "move on"; practice right, wrong and "don't know" twice; her own-words line with all, some
  *    and none of the points, and "don't know". tools/check-transcript.js runs on each path. Zero findings required.
+ *    A number question outside the quiz is also walked first wrong then right, and first wrong then wrong (brief
+ *    docs/briefs/2026-12-12-shared-fb-fix.md: one more go after her first wrong number).
+ * Options (env): CHECK_ENGINE=<file> walks another copy of the engine; DUMP=<file> writes every path's messages as JSON
+ * (used to prove a flag off gives byte-identical replies to an earlier engine).
  * Exit 1 on any failure.
  */
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const subjectOf = id => (fs.readdirSync(path.join(ROOT, 'lessons')).find(s => fs.existsSync(path.join(ROOT, 'lessons', s, id + '.json'))) || 'physics');
-const TS = require(path.join(ROOT, 'js', 'teach-script.js'));
+const TS = require(process.env.CHECK_ENGINE ? path.resolve(process.env.CHECK_ENGINE) : path.join(ROOT, 'js', 'teach-script.js'));
 const Practice = require(path.join(ROOT, 'js', 'practice', 'practice.js'));
 global.Practice = Practice;
 require(path.join(ROOT, 'js', 'practice', 'physics.js'));
@@ -177,6 +181,9 @@ function paths() {
         : s.kind === 'number' ? [...(s.wrongValues || []).map(w => ({ b: w.branch, input: String(w.value) })), { b: 'other', input: '99' }]
         : [{ b: 'other', input: 'something wrong' }];
       wrongs.forEach(w => out.push({ name: `${s.id} wrong (${w.b}): "${w.input}"`, plan: at(() => w.input) }));
+      // One more go after the first wrong number (outside the quiz): first wrong, then right. (First wrong, then wrong is
+      // the path above, which gives the same wrong number twice.)
+      if (s.kind === 'number' && !s.quiz) wrongs.forEach(w => out.push({ name: `${s.id} first wrong (${w.b}) then right`, plan: at((step, st) => (st.pend && st.pend.tried ? null : w.input)) }));
       // "don't know" every time: each level, then the answer with why; the smaller question answered right, then wrong.
       for (const subRight of [true, false]) {
         out.push({ name: `${s.id} don't know at every level (smaller question ${subRight ? 'right' : 'wrong'})`, plan: at((step, st) => {
@@ -201,9 +208,11 @@ function paths() {
   fails.forEach(f => console.log(`      ${f}`));
   let found = 0, walked = 0, unfinished = 0;
   const seen = new Map();
+  const dump = [];
   for (const p of paths()) {
     walked++;
     const r = await play(p.plan);
+    if (process.env.DUMP) dump.push({ name: p.name, done: !!r.done, T: r.T.map(e => [e.role, e.text || '', e.choices || null]) });
     if (!r.done) { unfinished++; console.log(`FAIL  path "${p.name}" did not reach the end`); }
     const f = X.check(X.readEntries(r.T), lesson);
     f.forEach(x => {
@@ -214,6 +223,7 @@ function paths() {
       console.log(`FAIL  ${x.check} (${x.id}) on path "${p.name}", ${x.n}: ${x.what}`);
     });
   }
+  if (process.env.DUMP) fs.writeFileSync(process.env.DUMP, JSON.stringify(dump));
   console.log(`${found || unfinished ? 'FAIL' : 'ok  '}  walk: ${walked} paths, ${found} distinct findings, ${unfinished} paths not finished`);
   process.exit(fails.length || found || unfinished ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

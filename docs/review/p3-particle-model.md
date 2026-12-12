@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from the energy lessons. A ball rolls across the floor. Which of its energy stores is filled by its movement?
-   Buttons: "Chemical" / "Kinetic" / "Elastic potential" (she can also type)
+   Buttons: "Elastic potential" / "Kinetic" / "Chemical" (she can also type)
    - Right ("Kinetic"): Yes: a moving object has energy in its kinetic store.
    - "Chemical" (wrong idea chem: ): Not quite: the chemical store is in fuels and food. A moving ball has energy in its kinetic store.
    - "Elastic potential" (wrong idea elastic: ): Not quite: nothing is stretched or squashed. A moving ball has energy in its kinetic store.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A moving object has energy in its kinetic store.
 
 3. [1.1b] Tutor asks: Second: a hot cup of tea cools down on the table. Which energy store of the tea empties as it cools?
-   Buttons: "Kinetic" / "Chemical" / "Thermal" (she can also type)
+   Buttons: "Chemical" / "Kinetic" / "Thermal" (she can also type)
    - Right ("Thermal"): Yes: as the tea cools, energy leaves its thermal store and warms the surroundings.
    - "Kinetic" (wrong idea kinetic: ): Not quite: the cup is not moving across the table. Energy leaves its thermal store as it cools; this lesson shows what that means for its particles.
    - "Chemical" (wrong idea chem: ): Not quite: nothing burns. Energy leaves the tea's thermal store as it cools.
@@ -61,7 +61,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 13. [1.9b] Tutor asks: Which state has particles that touch but can slide past each other?
-   Buttons: "Both solids and liquids" / "Liquid" / "Solid" (she can also type)
+   Buttons: "Solid" / "Liquid" / "Both solids and liquids" (she can also type)
    - Right ("Liquid"): Yes: a liquid. Its particles touch but can move past each other, so it flows.
    - "Solid" (wrong idea solid: ): Not quite: in a solid the particles only vibrate in place; they cannot slide past each other. That is a liquid.
    - "Both solids and liquids" (wrong idea gas: ): Not quite: in a solid the particles only vibrate in place. Touching but sliding past each other is a liquid only.
@@ -83,7 +83,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 18. [1.14] Tutor asks: A syringe is sealed at the end. You can push the plunger in when it holds air, but not when it holds water. Why?
-   Buttons: "Air particles are smaller and softer than water particles" / "Water particles are too heavy to move" / "Air particles are far apart, with empty space between them" (she can also type)
+   Buttons: "Air particles are smaller and softer than water particles" / "Air particles are far apart, with empty space between them" / "Water particles are too heavy to move" (she can also type)
    - Right ("Air particles are far apart, with empty space between them"): Yes: the air particles have empty space between them to close up. Water particles are already touching.
    - "Air particles are smaller and softer than water particles" (wrong idea soft: ): Not quite: size and softness are not the reason. Air particles are far apart, so there is space to close up; water particles already touch.
    - "Water particles are too heavy to move" (wrong idea heavy: ): Not quite: weight is not the reason. Water particles are already touching, while air particles have empty space between them.
@@ -93,9 +93,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 19. [1.16] Tutor: In one line: how are the particles arranged in a solid, and how do they move?
    She types one line. The AI checks which of these points it makes: "close together in a regular pattern", "vibrate about fixed positions".
-   - All of them: Yes: your line makes every point. You have this: close together in a regular pattern. You have this: vibrate about fixed positions.
-   - Some (for example the first only): Partly there. You have this: close together in a regular pattern. Still needed: vibrate about fixed positions.
-   - None: Here is what a good line says. Close together in a regular pattern. Vibrate about fixed positions.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: vibrate about fixed positions.
+   - None: Your line doesn't make the points yet. A good line says: close together in a regular pattern. Vibrate about fixed positions.
    - Don't know: A good line would be: in a solid the particles are close together in a regular pattern, and they vibrate about fixed positions. (with the turn-taking opener)
 
 ## Key point 2: Internal energy and the particle model
@@ -110,7 +110,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 23. [2.4] Tutor asks: A cup of water and a bath of water are both at 20 °C. Which has more internal energy?
-   Buttons: "Neither: they are at the same temperature" / "The cup: its particles are closer together" / "The bath: it has far more particles" (she can also type)
+   Buttons: "The bath: it has far more particles" / "Neither: they are at the same temperature" / "The cup: its particles are closer together" (she can also type)
    - Right ("The bath: it has far more particles"): Yes: the particles in both move at the same average speed, but the bath has far more of them, so far more internal energy.
    - "Neither: they are at the same temperature" (wrong idea same: ): Not quite: at the same temperature the particles move at the same average speed, but that is not the total. The bath has far more particles, so far more internal energy.
    - "The cup: its particles are closer together" (wrong idea cup: ): Not quite: the particles are just as close in both. The bath has far more particles, so far more internal energy.
@@ -131,7 +131,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 28. [2.8] Tutor asks: You have 1 kg of ice at 0 °C and 1 kg of water at 0 °C. Which has more internal energy?
-   Buttons: "The ice" / "The water" / "Neither: they are at the same temperature" (she can also type)
+   Buttons: "The water" / "Neither: they are at the same temperature" / "The ice" (she can also type)
    - Right ("The water"): Yes: melting the ice took in energy that raised its particles' potential energy, so the water has more internal energy, at the same temperature.
    - "The ice" (wrong idea ice: ): Not quite: to turn the ice into water you must supply energy, which raises the particles' potential energy. So the water has more.
    - "Neither: they are at the same temperature" (wrong idea same: ): Not quite: their kinetic energy is the same, but melting raised the particles' potential energy. So the water has more internal energy.
@@ -140,7 +140,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Melting the ice needs energy, which raises the particles' potential energy, so the water has more internal energy.
 
 29. [2.9] Tutor asks: Water in a pan is heated from 20 °C to 60 °C. Which energy of its particles rises?
-   Buttons: "Potential energy only" / "Neither" / "Kinetic energy" (she can also type)
+   Buttons: "Potential energy only" / "Kinetic energy" / "Neither" (she can also type)
    - Right ("Kinetic energy"): Yes: the temperature rises, so the particles move faster and their kinetic energy rises.
    - "Potential energy only" (wrong idea pot: ): Not quite: the water does not boil here; its temperature rises. Rising temperature means faster particles: more kinetic energy.
    - "Neither" (wrong idea none: ): Not quite: energy is going in and the temperature rises, so the particles' kinetic energy rises.
@@ -150,8 +150,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 30. [2.10] Tutor: In one line: what is internal energy?
    She types one line. The AI checks which of these points it makes: "the total kinetic and potential energy of all the particles".
-   - All of them: Yes: your line makes the point. You have this: the total kinetic and potential energy of all the particles.
-   - None: Here is what a good line says. The total kinetic and potential energy of all the particles.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the total kinetic and potential energy of all the particles.
    - Don't know: A good line would be: internal energy is the total kinetic and potential energy of all the particles in a substance. (with the turn-taking opener)
 
 ## Key point 3: Changes of state
@@ -188,7 +188,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 41. [3.7] Tutor asks: A puddle dries up on a cold day, without ever getting near 100 °C. Which change of state is this?
-   Buttons: "Boiling" / "Condensing" / "Evaporation" (she can also type)
+   Buttons: "Condensing" / "Evaporation" / "Boiling" (she can also type)
    - Right ("Evaporation"): Yes: evaporation. Water escapes from the puddle's surface even when it is cold.
    - "Boiling" (wrong idea boil: ): Not quite: boiling needs the water to reach 100 °C, all through it. Liquid escaping from the surface at a low temperature is evaporation.
    - "Condensing" (wrong idea cond: ): Not quite: condensing is gas turning into liquid. The puddle turns from liquid into gas: evaporation.
@@ -197,7 +197,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Evaporation happens at the surface of a liquid at any temperature; boiling happens all through it at the boiling point.
 
 42. [3.10] Tutor asks: 100 g of ice melts completely in a sealed bag. Predict: what is the mass of the water?
-   Buttons: "Less than 100 g" / "100 g" / "More than 100 g" (she can also type)
+   Buttons: "More than 100 g" / "Less than 100 g" / "100 g" (she can also type)
    - Right ("100 g"): Yes: 100 g. Nothing enters or leaves the bag.
    - "Less than 100 g" (wrong idea less: ): Not quite: nothing escapes from the sealed bag, so the water is still 100 g.
    - "More than 100 g" (wrong idea more: ): Not quite: nothing is added to the bag, so the water is still 100 g.
@@ -215,7 +215,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 46. [3.12] Tutor asks: Which of these is a physical change?
-   Buttons: "A cake baking" / "Iron rusting" / "Butter melting in a pan" (she can also type)
+   Buttons: "Iron rusting" / "Butter melting in a pan" / "A cake baking" (she can also type)
    - Right ("Butter melting in a pan"): Yes: cool the melted butter and it sets as butter again.
    - "A cake baking" (wrong idea bake: ): Not quite: baking makes new substances, so it is a chemical change. Butter melting is physical: cool it and it sets again.
    - "Iron rusting" (wrong idea rust: ): Not quite: rust is a new substance, so rusting is a chemical change. Butter melting is physical.
@@ -227,7 +227,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 48. [3.13] Tutor asks: Ethanol, the alcohol in hand gel, melts at −114 °C and boils at 78 °C. What state is it in at 20 °C?
-   Buttons: "Gas" / "Liquid" / "Solid" (she can also type)
+   Buttons: "Liquid" / "Solid" / "Gas" (she can also type)
    - Right ("Liquid"): Yes: 20 °C is above its melting point but below its boiling point, so it is a liquid.
    - "Solid" (wrong idea solid: ): Not quite: 20 °C is far above its melting point of −114 °C, so it has melted. It is below its boiling point, so it is a liquid.
    - "Gas" (wrong idea gas: ): Not quite: 20 °C is below its boiling point of 78 °C, so it has not boiled. It is a liquid.
@@ -237,9 +237,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 49. [3.14] Tutor: In one line: what is the difference between evaporation and boiling?
    She types one line. The AI checks which of these points it makes: "evaporation happens only at the surface, at any temperature", "boiling happens all through the liquid, at the boiling point".
-   - All of them: Yes: your line makes every point. You have this: evaporation happens only at the surface, at any temperature. You have this: boiling happens all through the liquid, at the boiling point.
-   - Some (for example the first only): Partly there. You have this: evaporation happens only at the surface, at any temperature. Still needed: boiling happens all through the liquid, at the boiling point.
-   - None: Here is what a good line says. Evaporation happens only at the surface, at any temperature. Boiling happens all through the liquid, at the boiling point.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: boiling happens all through the liquid, at the boiling point.
+   - None: Your line doesn't make the points yet. A good line says: evaporation happens only at the surface, at any temperature. Boiling happens all through the liquid, at the boiling point.
    - Don't know: A good line would be: evaporation happens only at the surface, at any temperature; boiling happens all through the liquid, at the boiling point. (with the turn-taking opener)
 
 ## Key point 4: Limitations of the particle model
@@ -260,7 +260,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 55. [4.6] Tutor asks: A textbook draws the particles of a gas about two particle-widths apart. What is wrong with the drawing?
-   Buttons: "Gas particles should be touching" / "Real gas particles are much further apart than that" / "Gas particles should be in a regular pattern" (she can also type)
+   Buttons: "Gas particles should be in a regular pattern" / "Gas particles should be touching" / "Real gas particles are much further apart than that" (she can also type)
    - Right ("Real gas particles are much further apart than that"): Yes: drawings are not to scale. In a real gas the gaps are far bigger than any page can show.
    - "Gas particles should be touching" (wrong idea touch: ): Not quite: touching particles are a solid or a liquid. Real gas particles are much further apart than any drawing shows.
    - "Gas particles should be in a regular pattern" (wrong idea pattern: ): Not quite: a regular pattern is a solid. Real gas particles are far apart, much further than any drawing shows.
@@ -270,16 +270,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 56. [4.7] Tutor: In one line: name one thing the particle model explains, and one way real particles differ from its pictures.
    She types one line. The AI checks which of these points it makes: "something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape)", "real particles are not identical solid balls, or the pictures are not to scale".
-   - All of them: Yes: your line makes every point. You have this: something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). You have this: real particles are not identical solid balls, or the pictures are not to scale.
-   - Some (for example the first only): Partly there. You have this: something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). Still needed: real particles are not identical solid balls, or the pictures are not to scale.
-   - None: Here is what a good line says. Something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). Real particles are not identical solid balls, or the pictures are not to scale.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: real particles are not identical solid balls, or the pictures are not to scale.
+   - None: Your line doesn't make the points yet. A good line says: something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). Real particles are not identical solid balls, or the pictures are not to scale.
    - Don't know: A good line would be: the particle model explains why a gas can be squashed, but real particles are not identical solid balls. (with the turn-taking opener)
 
 57. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 58. [4.9] Tutor asks: Quiz, question 1 of 6: which state has particles far apart, moving fast in random directions?
-   Buttons: "Liquid" / "Gas" / "Solid" (she can also type)
+   Buttons: "Solid" / "Liquid" / "Gas" (she can also type)
    - Right ("Gas"): Yes: a gas.
    - "Liquid" (wrong idea w1: ): Not quite: liquid particles touch each other. Far apart and fast is a gas.
    - "Solid" (wrong idea w2: ): Not quite: solid particles are close together and vibrate in place. Far apart and fast is a gas.
@@ -287,7 +287,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In a gas the particles are far apart and move fast in random directions.
 
 59. [4.10] Tutor asks: Quiz, question 2 of 6: what is internal energy?
-   Buttons: "The temperature of a substance" / "The total kinetic and potential energy of all the particles" / "The kinetic energy of one particle" (she can also type)
+   Buttons: "The temperature of a substance" / "The kinetic energy of one particle" / "The total kinetic and potential energy of all the particles" (she can also type)
    - Right ("The total kinetic and potential energy of all the particles"): Yes: the total kinetic and potential energy of all the particles.
    - "The temperature of a substance" (wrong idea w1: ): Not quite: temperature is linked to the particles' kinetic energy. Internal energy is the total kinetic and potential energy of all the particles.
    - "The kinetic energy of one particle" (wrong idea w2: ): Not quite: internal energy adds up the energy of all the particles, potential energy included.
@@ -295,7 +295,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Internal energy is the total kinetic and potential energy of all the particles.
 
 60. [4.11] Tutor asks: Quiz, question 3 of 6: a tray of ice is melting. Which is true of its temperature while it melts?
-   Buttons: "It falls" / "It stays the same until all the ice has melted" / "It rises steadily" (she can also type)
+   Buttons: "It falls" / "It rises steadily" / "It stays the same until all the ice has melted" (she can also type)
    - Right ("It stays the same until all the ice has melted"): Yes: it stays at 0 °C until all the ice has melted.
    - "It rises steadily" (wrong idea w1: ): Not quite: the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays at 0 °C.
    - "It falls" (wrong idea w2: ): Not quite: energy is going in, and the temperature stays at 0 °C while it melts.
@@ -303,7 +303,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: While a substance changes state its temperature stays the same.
 
 61. [4.12] Tutor asks: Quiz, question 4 of 6: a 50 g block of wax melts. What is the mass of the liquid wax?
-   Buttons: "More than 50 g" / "50 g" / "Less than 50 g" (she can also type)
+   Buttons: "50 g" / "More than 50 g" / "Less than 50 g" (she can also type)
    - Right ("50 g"): Yes: 50 g. Mass stays the same in a change of state.
    - "Less than 50 g" (wrong idea w1: ): Not quite: 50 g. No particles are lost when wax melts, so the mass stays the same.
    - "More than 50 g" (wrong idea w2: ): Not quite: 50 g. No particles are added when wax melts, so the mass stays the same.
@@ -311,7 +311,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Mass stays the same in a change of state, so the liquid wax is 50 g.
 
 62. [4.13] Tutor asks: Quiz, question 5 of 6: which change turns a solid straight into a gas?
-   Buttons: "Melting" / "Condensing" / "Sublimation" (she can also type)
+   Buttons: "Condensing" / "Sublimation" / "Melting" (she can also type)
    - Right ("Sublimation"): Yes: sublimation.
    - "Melting" (wrong idea w1: ): Not quite: melting turns a solid into a liquid. Solid straight to gas is sublimation.
    - "Condensing" (wrong idea w2: ): Not quite: condensing is gas to liquid. Solid straight to gas is sublimation.
@@ -319,7 +319,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Sublimation turns a solid straight into a gas, as dry ice does.
 
 63. [4.14] Tutor asks: Quiz, question 6 of 6: mercury melts at −39 °C and boils at 357 °C. What state is it in at 400 °C?
-   Buttons: "Liquid" / "Solid" / "Gas" (she can also type)
+   Buttons: "Gas" / "Solid" / "Liquid" (she can also type)
    - Right ("Gas"): Yes: 400 °C is above its boiling point, so it is a gas.
    - "Liquid" (wrong idea w1: ): Not quite: 400 °C is above its boiling point of 357 °C, so it has boiled: it is a gas.
    - "Solid" (wrong idea w2: ): Not quite: 400 °C is far above both temperatures, so it is a gas.

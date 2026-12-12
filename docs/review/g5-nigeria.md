@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from the last lesson, on development. What do we call a country whose economy has started to grow fast as it builds up industry?
-   Buttons: "A low income country (LIC)" / "A high income country (HIC)" / "A newly emerging economy (NEE)" (she can also type)
+   Buttons: "A low income country (LIC)" / "A newly emerging economy (NEE)" / "A high income country (HIC)" (she can also type)
    - Right ("A newly emerging economy (NEE)"): Yes: an NEE, a newly emerging economy.
    - "A low income country (LIC)" (wrong idea lic: ): Not quite: an LIC is one of the poorest countries. Fast growth through industry makes an NEE.
    - "A high income country (HIC)" (wrong idea hic: ): Not quite: an HIC is already rich. Fast growth through industry makes an NEE.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A country growing fast as it builds up industry is a newly emerging economy, an NEE.
 
 3. [1.1b] Tutor asks: Second: GNI per head measures…?
-   Buttons: "How long people live" / "How many babies die" / "The mean income per person" (she can also type)
+   Buttons: "The mean income per person" / "How long people live" / "How many babies die" (she can also type)
    - Right ("The mean income per person"): Yes: a country's yearly income shared out equally between its people.
    - "How long people live" (wrong idea life: ): Not quite: that is life expectancy. GNI per head is the mean income per person.
    - "How many babies die" (wrong idea imr: ): Not quite: that is infant mortality. GNI per head is the mean income per person.
@@ -30,7 +30,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 4. [1.2] Tutor: Now this lesson. Nigeria is in West Africa, on the coast of the Gulf of Guinea, the part of the Atlantic Ocean south of West Africa. With about 238 million people, it has more people than any other African country.
    Button: Next
 
-5. [1.3] Tutor: Nigeria is an NEE. Its economy is worth about $291 billion a year, but its GNI per head is only $1,360 a year, compared with $54,550 in the UK. So many Nigerians are still poor.
+5. [1.3] Tutor: Nigeria is an NEE. Its economy is worth about $291 billion a year, but its GNI per head is only $1,360 a year in 2025, compared with $54,550 in the UK. So many Nigerians are still poor.
    Button: Next
 
 6. [1.4] Tutor: How much a country matters within its own part of the world is its regional importance. Within West Africa, Nigeria has the biggest economy.
@@ -43,7 +43,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 9. [1.7] Tutor asks: An exam asks: "Outline one way in which Nigeria is regionally important." Which answer fits?
-   Buttons: "Its oil is sold all over the world" / "It has a long coastline" / "It has the biggest economy in West Africa" (she can also type)
+   Buttons: "It has the biggest economy in West Africa" / "It has a long coastline" / "Its oil is sold all over the world" (she can also type)
    - Right ("It has the biggest economy in West Africa"): Yes: regional means within its part of the world, West Africa.
    - "Its oil is sold all over the world" (wrong idea global: ): Selling oil worldwide is global importance. Regional means within West Africa: it has the biggest economy there.
    - "It has a long coastline" (wrong idea coast: ): Not quite: a coastline is a fact about its location, not its importance. Regionally, it has the biggest economy in West Africa.
@@ -64,7 +64,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 14. [1.11] Tutor asks: Which of these is part of Nigeria's political context?
-   Buttons: "Its north is dry grassland" / "It has hundreds of ethnic groups" / "It has had military governments as well as elected ones" (she can also type)
+   Buttons: "It has hundreds of ethnic groups" / "It has had military governments as well as elected ones" / "Its north is dry grassland" (she can also type)
    - Right ("It has had military governments as well as elected ones"): Yes: who governs, and how, is the political context.
    - "Its north is dry grassland" (wrong idea env: ): Not quite: that is its environmental context. Political is about government: military and elected governments.
    - "It has hundreds of ethnic groups" (wrong idea cult: ): Not quite: that is its social and cultural context. Political is about government: military and elected governments.
@@ -74,9 +74,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 15. [1.12] Tutor: In one line: give one reason Nigeria is important regionally and one reason it is important globally.
    She types one line. The AI checks which of these points it makes: "it has the biggest economy in West Africa", "it exports oil around the world".
-   - All of them: Yes: your line makes every point. You have this: it has the biggest economy in West Africa. You have this: it exports oil around the world.
-   - Some (for example the first only): Partly there. You have this: it has the biggest economy in West Africa. Still needed: it exports oil around the world.
-   - None: Here is what a good line says. It has the biggest economy in West Africa. It exports oil around the world.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it exports oil around the world.
+   - None: Your line doesn't make the points yet. A good line says: it has the biggest economy in West Africa. It exports oil around the world.
    - Don't know: A good line would be: Nigeria is regionally important with West Africa's biggest economy, and globally important as a big oil exporter. (with the turn-taking opener)
 
 ## Key point 2: Nigeria's changing economy
@@ -108,7 +108,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 22. [2.6] Tutor: When the world oil price falls, Nigeria's income falls with it, so depending on oil is risky.
    Button: Next
 
-23. [2.7] Tutor: The balance between sectors is shifting. In 2025 services made up about 58% of Nigeria's economy. Industry, which in these figures includes oil as well as factories and building, made up about 16%, and farming about 23%.
+23. [2.7] Tutor: Most of Nigeria's economy is now services. In 2025 services made up about 58% of Nigeria's economy. Industry, which in these figures includes oil as well as factories and building, made up about 16%, and farming about 23%.
    Button: Next
 
 24. [2.7b] Tutor: Farming still gave about a third of all jobs.
@@ -124,7 +124,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 28. [2.11] Tutor asks: A new cement factory opens near Lagos and pays its workers. What is the next link in the multiplier chain?
-   Buttons: "The factory closes" / "The workers move abroad" / "The workers spend their wages in local shops" (she can also type)
+   Buttons: "The workers move abroad" / "The factory closes" / "The workers spend their wages in local shops" (she can also type)
    - Right ("The workers spend their wages in local shops"): Yes: their spending means shops need more staff, so jobs multiply.
    - "The factory closes" (wrong idea close: ): Not quite: the chain is about growth. The workers spend their wages in local shops, which then need more staff.
    - "The workers move abroad" (wrong idea abroad: ): Not quite: the chain stays local. The workers spend their wages in local shops, which then need more staff.
@@ -134,9 +134,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 29. [2.12] Tutor: In one line: how can a new factory help a country develop?
    She types one line. The AI checks which of these points it makes: "it gives jobs and wages", "the wages and taxes create more jobs and services".
-   - All of them: Yes: your line makes every point. You have this: it gives jobs and wages. You have this: the wages and taxes create more jobs and services.
-   - Some (for example the first only): Partly there. You have this: it gives jobs and wages. Still needed: the wages and taxes create more jobs and services.
-   - None: Here is what a good line says. It gives jobs and wages. The wages and taxes create more jobs and services.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the wages and taxes create more jobs and services.
+   - None: Your line doesn't make the points yet. A good line says: it gives jobs and wages. The wages and taxes create more jobs and services.
    - Don't know: A good line would be: Nigeria's new factories give jobs, and the wages and taxes they bring create more jobs and services: the multiplier effect. (with the turn-taking opener)
 
 ## Key point 3: TNCs in Nigeria: Shell and Unilever
@@ -157,7 +157,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 35. [3.5] Tutor asks: Which of these is an advantage of TNCs for Nigeria?
-   Buttons: "They send profits abroad" / "Their pipelines can leak" / "They pay taxes that can fund schools and clinics" (she can also type)
+   Buttons: "Their pipelines can leak" / "They send profits abroad" / "They pay taxes that can fund schools and clinics" (she can also type)
    - Right ("They pay taxes that can fund schools and clinics"): Yes: tax money can pay for public services.
    - "They send profits abroad" (wrong idea profit: ): Not quite: sending profits abroad takes money away from Nigeria. Taxes for schools and clinics are an advantage.
    - "Their pipelines can leak" (wrong idea leak: ): Not quite: leaks are a disadvantage. Taxes for schools and clinics are an advantage.
@@ -179,7 +179,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 40. [3.10] Tutor asks: An exam answer says "Shell brings jobs and money." How can it be improved?
-   Buttons: "Add an opinion: Shell is good for Nigeria" / "Explain how: for example, taxes from Shell pay for schools and clinics" / "Add another fact: Shell is a UK company" (she can also type)
+   Buttons: "Add an opinion: Shell is good for Nigeria" / "Add another fact: Shell is a UK company" / "Explain how: for example, taxes from Shell pay for schools and clinics" (she can also type)
    - Right ("Explain how: for example, taxes from Shell pay for schools and clinics"): Yes: examiners want the link to development explained, not just stated.
    - "Add another fact: Shell is a UK company" (wrong idea fact: ): Not quite: a new fact does not explain the effect. Explain how: taxes from Shell pay for schools and clinics.
    - "Add an opinion: Shell is good for Nigeria" (wrong idea opinion: ): Not quite: an opinion is not an explanation. Explain how: taxes from Shell pay for schools and clinics.
@@ -189,9 +189,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 41. [3.11] Tutor: In one line: give one advantage and one disadvantage of TNCs for Nigeria.
    She types one line. The AI checks which of these points it makes: "an advantage, such as jobs or taxes", "a disadvantage, such as profits leaving the country or pollution".
-   - All of them: Yes: your line makes every point. You have this: an advantage, such as jobs or taxes. You have this: a disadvantage, such as profits leaving the country or pollution.
-   - Some (for example the first only): Partly there. You have this: an advantage, such as jobs or taxes. Still needed: a disadvantage, such as profits leaving the country or pollution.
-   - None: Here is what a good line says. An advantage, such as jobs or taxes. A disadvantage, such as profits leaving the country or pollution.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a disadvantage, such as profits leaving the country or pollution.
+   - None: Your line doesn't make the points yet. A good line says: an advantage, such as jobs or taxes. A disadvantage, such as profits leaving the country or pollution.
    - Don't know: A good line would be: TNCs in Nigeria give jobs and pay taxes, but much of the profit leaves the country and oil spills pollute the Niger Delta. (with the turn-taking opener)
 
 ## Key point 4: Trade and aid
@@ -221,7 +221,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 50. [4.7] Tutor asks: The government of Japan pays for a new water supply in a Nigerian town. What type of aid is this?
-   Buttons: "Multilateral aid" / "NGO aid" / "Bilateral aid" (she can also type)
+   Buttons: "Multilateral aid" / "Bilateral aid" / "NGO aid" (she can also type)
    - Right ("Bilateral aid"): Yes: one government directly to another is bilateral.
    - "Multilateral aid" (wrong idea multi: ): Not quite: multilateral goes through an international organisation. This is one government to another: bilateral.
    - "NGO aid" (wrong idea ngo: ): Not quite: NGOs are charities. This is one government to another: bilateral.
@@ -234,9 +234,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 52. [4.9] Tutor: In one line: give one good impact of aid in Nigeria and one problem with it.
    She types one line. The AI checks which of these points it makes: "a good impact, such as schools, clinics or mosquito nets", "a problem, such as corruption or not reaching the poorest".
-   - All of them: Yes: your line makes every point. You have this: a good impact, such as schools, clinics or mosquito nets. You have this: a problem, such as corruption or not reaching the poorest.
-   - Some (for example the first only): Partly there. You have this: a good impact, such as schools, clinics or mosquito nets. Still needed: a problem, such as corruption or not reaching the poorest.
-   - None: Here is what a good line says. A good impact, such as schools, clinics or mosquito nets. A problem, such as corruption or not reaching the poorest.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a problem, such as corruption or not reaching the poorest.
+   - None: Your line doesn't make the points yet. A good line says: a good impact, such as schools, clinics or mosquito nets. A problem, such as corruption or not reaching the poorest.
    - Don't know: A good line would be: aid in Nigeria pays for schools and mosquito nets, but some is lost to corruption. (with the turn-taking opener)
 
 ## Key point 5: Environmental impacts and quality of life
@@ -254,7 +254,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 57. [5.5] Tutor asks: What do longer lives suggest about health care, food and clean water in Nigeria?
-   Buttons: "They have got worse" / "They have improved for many people" / "Nothing at all" (she can also type)
+   Buttons: "They have improved for many people" / "They have got worse" / "Nothing at all" (she can also type)
    - Right ("They have improved for many people"): Yes: people living longer is a sign of better health care, food and water.
    - "They have got worse" (wrong idea worse: ): Not quite: if they had got worse, people would live shorter lives. They have improved for many.
    - "Nothing at all" (wrong idea nothing: ): Longer lives are a strong clue: people live longer when health care, food and water improve.
@@ -262,28 +262,28 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Living longer suggests health care, food and clean water have improved for many people.
    - She asks to move on or skip: Living longer suggests health care, food and clean water have improved for many people.
 
-58. [5.6] Tutor: But the gains are uneven. The south, with the oil and Lagos, is richer. The north is drier and mainly farming, with more poverty and fewer girls finishing school.
+58. [5.6] Tutor: But the gains are uneven. The south, with the oil and Lagos, is richer. The north is drier and mainly farming, with more poverty and fewer children in school.
    Button: Next
 
 59. [5.7] Tutor: Boko Haram, an armed extremist group in the north-east, has attacked towns and forced many people from their homes.
    Button: Next
 
 60. [5.7b] Tutor: The picture shows Nigeria's two halves: the drier, poorer north, and the south with the oil, the ports and the big cities.
-   (Under it, a picture: "Nigeria: a drier, poorer north and a south with the oil, ports and big cities.", labelled NORTH, SOUTH, Lagos, Niger Delta, Drier, mainly farming, Fewer girls finish school, Conflict has forced people from their homes, Oil, ports and big cities, Film and service industries, Higher incomes, worse pollution.)
+   (Under it, a picture: "Nigeria: a drier, poorer north and a south with the oil, ports and big cities.", labelled NORTH, SOUTH, Lagos, Niger Delta, Drier, mainly farming, Fewer children in school, Conflict has forced people from their homes, Oil, ports and big cities, Film and service industries, Higher incomes, worse pollution.)
    Button: Next
 
 61. [5.8] Tutor: In one line: how has economic development affected Nigeria? Give one gain and one cost.
    She types one line. The AI checks which of these points it makes: "a gain, such as longer lives", "a cost, such as pollution or uneven gains between north and south".
-   - All of them: Yes: your line makes every point. You have this: a gain, such as longer lives. You have this: a cost, such as pollution or uneven gains between north and south.
-   - Some (for example the first only): Partly there. You have this: a gain, such as longer lives. Still needed: a cost, such as pollution or uneven gains between north and south.
-   - None: Here is what a good line says. A gain, such as longer lives. A cost, such as pollution or uneven gains between north and south.
-   - Don't know: A good line would be: development has helped Nigerians live longer, but the gains are uneven, with the north gaining less than the south. (with the turn-taking opener)
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a cost, such as pollution or uneven gains between north and south.
+   - None: Your line doesn't make the points yet. A good line says: a gain, such as longer lives. A cost, such as pollution or uneven gains between north and south.
+   - Don't know: A good line would be: development has helped Nigerians live longer, but the gains are uneven. The north is poorer than the south. (with the turn-taking opener)
 
 62. [5.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 63. [5.10] Tutor asks: Quiz, question 1 of 6: what kind of country is Nigeria?
-   Buttons: "An HIC" / "An NEE" / "An LIC" (she can also type)
+   Buttons: "An LIC" / "An NEE" / "An HIC" (she can also type)
    - Right ("An NEE"): Yes: an NEE, a newly emerging economy growing as industry builds up.
    - "An HIC" (wrong idea w1: ): Not quite: Nigeria is not rich enough to be an HIC. It is an NEE.
    - "An LIC" (wrong idea w2: ): Not quite: its economy is growing as industry builds up, so it is an NEE.
@@ -291,7 +291,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Nigeria is an NEE, a newly emerging economy.
 
 64. [5.11] Tutor asks: Quiz, question 2 of 6: where does most of Nigeria's oil come from?
-   Buttons: "Lagos" / "The Niger Delta" / "The dry north" (she can also type)
+   Buttons: "The Niger Delta" / "Lagos" / "The dry north" (she can also type)
    - Right ("The Niger Delta"): Yes: the Niger Delta, the wetland where the River Niger reaches the sea.
    - "The dry north" (wrong idea w1: ): Not quite: the north is dry grassland. The oil is in the Niger Delta.
    - "Lagos" (wrong idea w2: ): Not quite: Lagos is the biggest city. The oil is in the Niger Delta.
@@ -299,7 +299,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Most of Nigeria's oil comes from the Niger Delta.
 
 65. [5.12] Tutor asks: Quiz, question 3 of 6: a soap factory is in which sector?
-   Buttons: "Primary" / "Tertiary" / "Secondary" (she can also type)
+   Buttons: "Secondary" / "Tertiary" / "Primary" (she can also type)
    - Right ("Secondary"): Yes: it makes things, so secondary.
    - "Primary" (wrong idea w1: ): Not quite: primary takes raw materials. A factory makes things: secondary.
    - "Tertiary" (wrong idea w2: ): Not quite: tertiary is services. A factory makes things: secondary.
@@ -307,7 +307,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Making things in factories is the secondary sector.
 
 66. [5.13] Tutor asks: Quiz, question 4 of 6: what is profit repatriation?
-   Buttons: "Paying more tax in Nigeria" / "Giving workers a pay rise" / "Sending profits back to the company's home country" (she can also type)
+   Buttons: "Giving workers a pay rise" / "Sending profits back to the company's home country" / "Paying more tax in Nigeria" (she can also type)
    - Right ("Sending profits back to the company's home country"): Yes: the profit leaves the country where it was earned.
    - "Paying more tax in Nigeria" (wrong idea w1: ): Not quite: paying tax keeps money in Nigeria. Repatriation sends profits back to the home country.
    - "Giving workers a pay rise" (wrong idea w2: ): Not quite: a pay rise stays in Nigeria. Repatriation sends profits back to the home country.
@@ -315,7 +315,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Profit repatriation is a foreign company sending its profits back home.
 
 67. [5.14] Tutor asks: Quiz, question 5 of 6: aid given through the World Bank is…?
-   Buttons: "NGO aid" / "Multilateral aid" / "Bilateral aid" (she can also type)
+   Buttons: "Multilateral aid" / "NGO aid" / "Bilateral aid" (she can also type)
    - Right ("Multilateral aid"): Yes: through an international organisation, so multilateral.
    - "Bilateral aid" (wrong idea w1: ): Not quite: bilateral is one government to another. Through the World Bank is multilateral.
    - "NGO aid" (wrong idea w2: ): Not quite: NGOs are charities. Through the World Bank is multilateral.
@@ -323,7 +323,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Aid through an international organisation is multilateral.
 
 68. [5.15] Tutor asks: Quiz, question 6 of 6: which is an environmental cost of development in Nigeria?
-   Buttons: "More jobs in services" / "Air pollution in Lagos" / "Higher tax income" (she can also type)
+   Buttons: "Higher tax income" / "Air pollution in Lagos" / "More jobs in services" (she can also type)
    - Right ("Air pollution in Lagos"): Yes: air pollution, from factories and traffic.
    - "More jobs in services" (wrong idea w1: ): Not quite: jobs are a benefit. Air pollution is an environmental cost.
    - "Higher tax income" (wrong idea w2: ): Not quite: tax is a benefit. Air pollution is an environmental cost.
@@ -339,7 +339,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 71. Tutor: Summary, point 2 of 5: Nigeria's new factories give jobs, and the wages and taxes they bring create more jobs and services: the multiplier effect.
 72. Tutor: Summary, point 3 of 5: TNCs in Nigeria give jobs and pay taxes, but much of the profit leaves the country and oil spills pollute the Niger Delta.
 73. Tutor: Summary, point 4 of 5: Aid in Nigeria pays for schools and mosquito nets, but some is lost to corruption.
-74. Tutor: Summary, point 5 of 5: Development has helped Nigerians live longer, but the gains are uneven, with the north gaining less than the south.
+74. Tutor: Summary, point 5 of 5: Development has helped Nigerians live longer, but the gains are uneven. The north is poorer than the south.
 
 75. Tutor: The lesson is finished. Tap a button to go on.
    Buttons: "Go to the slides" / "Home"

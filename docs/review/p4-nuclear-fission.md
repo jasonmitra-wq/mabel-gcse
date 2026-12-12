@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from earlier lessons. What charge does a neutron have?
-   Buttons: "No charge" / "Negative" / "Positive" (she can also type)
+   Buttons: "Negative" / "Positive" / "No charge" (she can also type)
    - Right ("No charge"): Yes: a neutron has no charge.
    - "Positive" (wrong idea positive: ): Not quite: protons are positive. A neutron has no charge.
    - "Negative" (wrong idea negative: ): Not quite: electrons are negative. A neutron has no charge.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A neutron has no charge.
 
 3. [1.1b] Tutor asks: Second: what are gamma rays?
-   Buttons: "Helium nuclei" / "Electromagnetic radiation from a nucleus" / "Fast electrons from a nucleus" (she can also type)
+   Buttons: "Fast electrons from a nucleus" / "Electromagnetic radiation from a nucleus" / "Helium nuclei" (she can also type)
    - Right ("Electromagnetic radiation from a nucleus"): Yes: gamma rays are electromagnetic radiation, like light but with far more energy.
    - "Fast electrons from a nucleus" (wrong idea beta: ): Not quite: fast electrons are beta particles. Gamma rays are electromagnetic radiation from a nucleus.
    - "Helium nuclei" (wrong idea alpha: ): Not quite: helium nuclei are alpha particles. Gamma rays are electromagnetic radiation from a nucleus.
@@ -40,7 +40,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 8. [1.3b] Tutor asks: In fission, how do the two smaller nuclei compare with each other?
-   Buttons: "One is far bigger than the other" / "One of them is a single proton" / "They are roughly equal in size" (she can also type)
+   Buttons: "They are roughly equal in size" / "One is far bigger than the other" / "One of them is a single proton" (she can also type)
    - Right ("They are roughly equal in size"): Yes: the two smaller nuclei are roughly equal in size.
    - "One is far bigger than the other" (wrong idea unequal: ): Not quite: the nucleus splits roughly down the middle: the two smaller nuclei are roughly equal in size.
    - "One of them is a single proton" (wrong idea proton: ): Not quite: a single proton is not a nucleus split in two. The two smaller nuclei are roughly equal in size.
@@ -55,7 +55,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 11. [1.6b] Tutor asks: Why do the 2 or 3 neutrons from one fission matter?
-   Buttons: "They can make more nuclei split" / "They turn into gamma rays" / "They stop any more fission" (she can also type)
+   Buttons: "They stop any more fission" / "They can make more nuclei split" / "They turn into gamma rays" (she can also type)
    - Right ("They can make more nuclei split"): Yes: each can be absorbed by another nucleus and make it split. The next key point is about this.
    - "They stop any more fission" (wrong idea stop: ): Not quite: free neutrons do the opposite: each can be absorbed by another nucleus and make it split.
    - "They turn into gamma rays" (wrong idea gamma: ): Not quite: neutrons stay neutrons. Each can be absorbed by another nucleus and make it split.
@@ -78,9 +78,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 16. [1.10] Tutor: In one line: what happens in nuclear fission?
    She types one line. The AI checks which of these points it makes: "a large unstable nucleus absorbs a neutron", "it splits into two smaller nuclei".
-   - All of them: Yes: your line makes every point. You have this: a large unstable nucleus absorbs a neutron. You have this: it splits into two smaller nuclei.
-   - Some (for example the first only): Partly there. You have this: a large unstable nucleus absorbs a neutron. Still needed: it splits into two smaller nuclei.
-   - None: Here is what a good line says. A large unstable nucleus absorbs a neutron. It splits into two smaller nuclei.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it splits into two smaller nuclei.
+   - None: Your line doesn't make the points yet. A good line says: a large unstable nucleus absorbs a neutron. It splits into two smaller nuclei.
    - Don't know: A good line would be: in nuclear fission, a large unstable nucleus absorbs a neutron and splits into two smaller nuclei. (with the turn-taking opener)
 
 ## Key point 2: Chain reactions and controlling fission
@@ -91,6 +91,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 18. [2.4] Tutor asks: One fission gives out 3 neutrons, and each causes a new fission: that is 3 fissions in the second step. If each of those causes 3 more, how many fissions are in the step after that?
    She types a number.
    - Right (9 fissions): Yes: 3 × 3 = 9. The number grows fast: 1, 3, 9, 27…
+   - Her first wrong number: Check your working and have one more go: One fission gives out 3 neutrons, and each causes a new fission: that is 3 fissions in the second step. If each of those causes 3 more, how many fissions are in the step after that? (then the replies below, for her second wrong number)
    - She types 6 (wrong idea add): Not quite: 9. Each of the 3 fissions causes 3 more, so multiply: 3 × 3 = 9.
    - She types 3 (wrong idea same): Not quite: 9. Each of the 3 fissions causes 3 more: 3 × 3 = 9.
    - She types 27 (wrong idea next): Not quite: 9. 27 is one step later. Each of the 3 fissions causes 3 more, so the next step has 3 × 3 = 9.
@@ -117,7 +118,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 24. [2.8] Tutor asks: In a reactor, the materials that absorb neutrons start taking in fewer than usual. What happens to the rate at which energy is released?
-   Buttons: "It stays the same" / "It rises" / "It falls" (she can also type)
+   Buttons: "It falls" / "It stays the same" / "It rises" (she can also type)
    - Right ("It rises"): Yes: more neutrons are left to split uranium nuclei, so energy is released faster. That is why the materials must keep absorbing them.
    - "It stays the same" (wrong idea same: ): Not quite: more neutrons are left free to split uranium nuclei, so there are more fissions each second and the energy is released faster.
    - "It falls" (wrong idea falls: ): Not quite: the neutrons those materials take in cannot cause fissions. Fewer taken in leaves more free to split uranium, so the energy is released faster.
@@ -127,9 +128,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 25. [2.9] Tutor: In one line: what is the difference between a reactor and a nuclear weapon?
    She types one line. The AI checks which of these points it makes: "in a reactor the chain reaction is controlled", "in a weapon the chain reaction is uncontrolled".
-   - All of them: Yes: your line makes every point. You have this: in a reactor the chain reaction is controlled. You have this: in a weapon the chain reaction is uncontrolled.
-   - Some (for example the first only): Partly there. You have this: in a reactor the chain reaction is controlled. Still needed: in a weapon the chain reaction is uncontrolled.
-   - None: Here is what a good line says. In a reactor the chain reaction is controlled. In a weapon the chain reaction is uncontrolled.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in a weapon the chain reaction is uncontrolled.
+   - None: Your line doesn't make the points yet. A good line says: in a reactor the chain reaction is controlled. In a weapon the chain reaction is uncontrolled.
    - Don't know: A good line would be: in a reactor the chain reaction is controlled, so energy comes out steadily; in a nuclear weapon it is uncontrolled. (with the turn-taking opener)
 
 ## Key point 3: Nuclear fusion
@@ -141,7 +142,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 28. [3.5] Tutor asks: Hydrogen has the lightest nucleus of all. Which of these could be a fusion reaction?
-   Buttons: "A radium nucleus gives out an alpha particle" / "A uranium nucleus becomes two smaller nuclei" / "Two hydrogen nuclei become one helium nucleus" (she can also type)
+   Buttons: "A uranium nucleus becomes two smaller nuclei" / "Two hydrogen nuclei become one helium nucleus" / "A radium nucleus gives out an alpha particle" (she can also type)
    - Right ("Two hydrogen nuclei become one helium nucleus"): Yes: two light hydrogen nuclei join into a heavier helium nucleus.
    - "A uranium nucleus becomes two smaller nuclei" (wrong idea fission: ): Not quite: one nucleus becoming two is fission. Fusion is light nuclei joining, such as two hydrogen nuclei becoming a helium nucleus.
    - "A radium nucleus gives out an alpha particle" (wrong idea alpha: ): Not quite: that is radioactive decay. Fusion is light nuclei joining, such as two hydrogen nuclei becoming a helium nucleus.
@@ -173,8 +174,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 34. [3.8] Tutor: In one line: where does the energy released in fusion come from?
    She types one line. The AI checks which of these points it makes: "some of the mass of the nuclei is turned into energy".
-   - All of them: Yes: your line makes the point. You have this: some of the mass of the nuclei is turned into energy.
-   - None: Here is what a good line says. Some of the mass of the nuclei is turned into energy.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: some of the mass of the nuclei is turned into energy.
    - Don't know: A good line would be: in nuclear fusion, some of the mass of the light nuclei is turned into energy, given out as radiation. (with the turn-taking opener)
 
 ## Key point 4: Comparing fission and fusion
@@ -184,9 +185,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 36. [4.5] Tutor: In one line: how are fission and fusion different?
    She types one line. The AI checks which of these points it makes: "fission splits a large nucleus", "fusion joins two light nuclei".
-   - All of them: Yes: your line makes every point. You have this: fission splits a large nucleus. You have this: fusion joins two light nuclei.
-   - Some (for example the first only): Partly there. You have this: fission splits a large nucleus. Still needed: fusion joins two light nuclei.
-   - None: Here is what a good line says. Fission splits a large nucleus. Fusion joins two light nuclei.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: fusion joins two light nuclei.
+   - None: Your line doesn't make the points yet. A good line says: fission splits a large nucleus. Fusion joins two light nuclei.
    - Don't know: A good line would be: fission splits one large nucleus into two smaller ones, while fusion joins two light nuclei into a heavier one. (with the turn-taking opener)
 
 37. [4.4] Tutor asks: Which is true of both fission and fusion?
@@ -202,7 +203,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 39. [4.7] Tutor asks: Quiz, question 1 of 6: in fission, what does the nucleus split into?
-   Buttons: "One proton and one neutron" / "Many tiny pieces" / "Two smaller nuclei, roughly equal in size" (she can also type)
+   Buttons: "Many tiny pieces" / "One proton and one neutron" / "Two smaller nuclei, roughly equal in size" (she can also type)
    - Right ("Two smaller nuclei, roughly equal in size"): Yes: two smaller nuclei, roughly equal in size.
    - "Many tiny pieces" (wrong idea w1: ): Not quite: it splits into two smaller nuclei, roughly equal in size.
    - "One proton and one neutron" (wrong idea w2: ): Not quite: it splits into two smaller nuclei, roughly equal in size.
@@ -210,7 +211,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In fission a large nucleus splits into two smaller nuclei, roughly equal in size.
 
 40. [4.8] Tutor asks: Quiz, question 2 of 6: how many neutrons does each fission give out?
-   Buttons: "2 or 3" / "None" / "About 100" (she can also type)
+   Buttons: "None" / "About 100" / "2 or 3" (she can also type)
    - Right ("2 or 3"): Yes: 2 or 3 neutrons.
    - "None" (wrong idea w1: ): Not quite: each fission gives out 2 or 3 neutrons, which can cause more fissions.
    - "About 100" (wrong idea w2: ): Not quite: each fission gives out 2 or 3 neutrons.
@@ -218,7 +219,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Each fission gives out 2 or 3 neutrons.
 
 41. [4.9] Tutor asks: Quiz, question 3 of 6: what does an uncontrolled chain reaction cause?
-   Buttons: "Nuclear fusion" / "The explosion of a nuclear weapon" / "A steady supply of energy" (she can also type)
+   Buttons: "The explosion of a nuclear weapon" / "Nuclear fusion" / "A steady supply of energy" (she can also type)
    - Right ("The explosion of a nuclear weapon"): Yes: the number of fissions grows so fast that the energy comes out all at once.
    - "A steady supply of energy" (wrong idea w1: ): Not quite: that is a controlled chain reaction, in a reactor. An uncontrolled one is a nuclear weapon's explosion.
    - "Nuclear fusion" (wrong idea w2: ): Not quite: fusion is joining nuclei, a different reaction. An uncontrolled chain reaction is a nuclear weapon's explosion.
@@ -226,7 +227,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The explosion of a nuclear weapon comes from an uncontrolled chain reaction.
 
 42. [4.10] Tutor asks: Quiz, question 4 of 6: which is a fuel for nuclear fission?
-   Buttons: "Hydrogen" / "Coal" / "Uranium-235" (she can also type)
+   Buttons: "Coal" / "Uranium-235" / "Hydrogen" (she can also type)
    - Right ("Uranium-235"): Yes: uranium-235, or plutonium-239.
    - "Coal" (wrong idea w1: ): Not quite: coal is burned, a chemical change. Fission splits nuclei of uranium-235 or plutonium-239.
    - "Hydrogen" (wrong idea w2: ): Not quite: hydrogen has light nuclei, which are joined in fusion. Fission uses uranium-235 or plutonium-239.
@@ -234,7 +235,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The common fission fuels are uranium-235 and plutonium-239.
 
 43. [4.11] Tutor asks: Quiz, question 5 of 6: how does a reactor keep its chain reaction steady?
-   Buttons: "Materials absorb some of the neutrons" / "Lead stops the gamma rays" / "The uranium is kept cold" (she can also type)
+   Buttons: "The uranium is kept cold" / "Materials absorb some of the neutrons" / "Lead stops the gamma rays" (she can also type)
    - Right ("Materials absorb some of the neutrons"): Yes: absorbing some neutrons means each fission causes, on average, one more.
    - "The uranium is kept cold" (wrong idea w1: ): Not quite: temperature is not how it is controlled. Materials that do not split absorb some of the neutrons.
    - "Lead stops the gamma rays" (wrong idea w2: ): Not quite: that keeps people safe but does not control the reaction. Materials absorb some of the neutrons.
@@ -242,7 +243,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: In a reactor, materials that do not split absorb some neutrons, so on average each fission causes just one more.
 
 44. [4.12] Tutor asks: Quiz, question 6 of 6: what usually starts a uranium-235 nucleus splitting?
-   Buttons: "It gives out a gamma ray" / "It absorbs a neutron" / "It is heated" (she can also type)
+   Buttons: "It absorbs a neutron" / "It is heated" / "It gives out a gamma ray" (she can also type)
    - Right ("It absorbs a neutron"): Yes: the nucleus absorbs a neutron, then splits.
    - "It is heated" (wrong idea w1: ): Not quite: heating does not split a nucleus. It usually splits after it absorbs a neutron.
    - "It gives out a gamma ray" (wrong idea w2: ): Not quite: gamma rays come out during fission; they do not start it. It usually splits after it absorbs a neutron.

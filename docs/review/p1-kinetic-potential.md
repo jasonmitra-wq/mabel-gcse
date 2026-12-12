@@ -48,11 +48,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Square the speed first: v² = 3 × 3 = 9.
    She taps "Next step": Put in the numbers: Ek = ½ × 4 × 9.
    She taps "Next step": Multiply 4 × 9 = 36, then halve it: Ek = 18 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 J." or "Not quite: it's 18 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 18 J." or "The answer is 18 J. The steps on the card show how.")
 
 10. [1.7] Tutor asks: Your turn. A 6 kg dog runs at 5 m/s. What is the energy in its kinetic store, in joules?
    She types a number.
    - Right (75 J): Yes: 75 J. Ek = ½ m v² = ½ × 6 × 5² = ½ × 6 × 25 = 75 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 6 kg dog runs at 5 m/s. What is the energy in its kinetic store, in joules? (then the replies below, for her second wrong number)
    - She types 15 (wrong idea nosquare): Not quite: 75 J. The speed must be squared first: 5² = 25. Then ½ × 6 × 25 = 75 J.
    - She types 150 (wrong idea nohalf): Nearly: 6 × 25 = 150, but the equation has a half in it. ½ × 150 = 75 J.
    - Any other wrong answer: Not quite: 75 J. Ek = ½ × 6 × 5² = ½ × 6 × 25 = 75 J.
@@ -64,7 +65,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 12. [1.9] Tutor asks: A car speeds up from 10 m/s to 30 m/s, three times as fast. What happens to the energy in its kinetic store?
-   Buttons: "It becomes 6 times as big" / "It becomes 9 times as big" / "It becomes 3 times as big" (she can also type)
+   Buttons: "It becomes 9 times as big" / "It becomes 6 times as big" / "It becomes 3 times as big" (she can also type)
    - Right ("It becomes 9 times as big"): Yes: 3² = 9, so three times the speed gives nine times the kinetic energy.
    - "It becomes 3 times as big" (wrong idea three: ): Not quite: 9 times. The speed is squared in Ek = ½ m v², so three times the speed gives 3² = 9 times the energy.
    - "It becomes 6 times as big" (wrong idea six: ): Not quite: 9 times. Squaring means multiplying by itself: 3² = 3 × 3 = 9, not 3 × 2.
@@ -74,9 +75,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 13. [1.10] Tutor: In one line: what is the equation for kinetic energy, and which quantity in it is squared?
    She types one line. The AI checks which of these points it makes: "Ek = ½ m v²", "the speed is squared".
-   - All of them: Yes: your line makes every point. You have this: Ek = ½ m v². You have this: the speed is squared.
-   - Some (for example the first only): Partly there. You have this: Ek = ½ m v². Still needed: the speed is squared.
-   - None: Here is what a good line says. Ek = ½ m v². The speed is squared.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the speed is squared.
+   - None: Your line doesn't make the points yet. A good line says: Ek = ½ m v². The speed is squared.
    - Don't know: A good line would be: Ek = ½ m v², and the speed is squared. (with the turn-taking opener)
 
 ## Key point 2: Gravitational potential energy — the energy of height
@@ -101,11 +102,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: Ep = m g h.
    She taps "Next step": Put in the numbers: Ep = 5 × 9.8 × 2.
    She taps "Next step": Ep = 98 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 98 J." or "Not quite: it's 98 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 98 J." or "The answer is 98 J. The steps on the card show how.")
 
 20. [2.5] Tutor asks: Your turn. A 60 kg climber goes up 10 m. g = 9.8 N/kg. How much energy goes into the climber's gravitational potential store, in joules?
    She types a number.
    - Right (5880 J): Yes: 5880 J. Ep = m g h = 60 × 9.8 × 10 = 5880 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 60 kg climber goes up 10 m. g = 9.8 N/kg. How much energy goes into the climber's gravitational potential store, in joules? (then the replies below, for her second wrong number)
    - She types 600 (wrong idea nog): Not quite: 5880 J. 60 × 10 = 600 leaves out g. Multiply all three: 60 × 9.8 × 10 = 5880 J.
    - She types 79.8 (wrong idea add): Not quite: 5880 J. Multiply the three numbers, do not add them: 60 × 9.8 × 10 = 5880 J.
    - Any other wrong answer: Not quite: 5880 J. Ep = m g h = 60 × 9.8 × 10 = 5880 J.
@@ -119,6 +121,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 22. [2.7] Tutor asks: A 0.5 kg book is lifted onto a shelf 80 cm high. g = 9.8 N/kg. How much energy goes into its gravitational potential store, in joules?
    She types a number.
    - Right (3.92 J): Yes: 3.92 J. 80 cm is 0.8 m, and Ep = 0.5 × 9.8 × 0.8 = 3.92 J.
+   - Her first wrong number: Check your working and have one more go: A 0.5 kg book is lifted onto a shelf 80 cm high. g = 9.8 N/kg. How much energy goes into its gravitational potential store, in joules? (then the replies below, for her second wrong number)
    - She types 392 (wrong idea cm): Not quite: 3.92 J. The height must be in metres: 80 cm is 0.8 m. Then Ep = 0.5 × 9.8 × 0.8 = 3.92 J.
    - Any other wrong answer: Not quite: 3.92 J. 80 cm is 0.8 m, and Ep = m g h = 0.5 × 9.8 × 0.8 = 3.92 J.
    - Don't know (first time): First change 80 cm into metres by dividing by 100. Then multiply 0.5 × 9.8 × that height.
@@ -131,6 +134,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 24. [2.7c] Tutor asks: A 400 g ball is lifted 2 m. g = 9.8 N/kg. How much energy goes into its gravitational potential store, in joules?
    She types a number.
    - Right (7.84 J): Yes: 7.84 J. 400 g is 0.4 kg, and Ep = 0.4 × 9.8 × 2 = 7.84 J.
+   - Her first wrong number: Check your working and have one more go: A 400 g ball is lifted 2 m. g = 9.8 N/kg. How much energy goes into its gravitational potential store, in joules? (then the replies below, for her second wrong number)
    - She types 7840 (wrong idea grams): Not quite: 7.84 J. The mass must be in kilograms: 400 g is 0.4 kg. Then Ep = 0.4 × 9.8 × 2 = 7.84 J.
    - Any other wrong answer: Not quite: 7.84 J. 400 g is 0.4 kg, and Ep = m g h = 0.4 × 9.8 × 2 = 7.84 J.
    - Don't know (first time): First change 400 g into kilograms by dividing by 1000. Then multiply by 9.8 and by 2.
@@ -143,6 +147,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 26. [2.9] Tutor asks: A 2 kg box gains 196 J in its gravitational potential store. g = 9.8 N/kg. How high was it lifted, in metres?
    She types a number.
    - Right (10 m): Yes: 10 m. 196 = 2 × 9.8 × h = 19.6 × h, so h = 196 ÷ 19.6 = 10 m.
+   - Her first wrong number: Check your working and have one more go: A 2 kg box gains 196 J in its gravitational potential store. g = 9.8 N/kg. How high was it lifted, in metres? (then the replies below, for her second wrong number)
    - She types 3841.6 (wrong idea times): Not quite: 10 m. To find h, divide, do not multiply: 2 × 9.8 = 19.6, and h = 196 ÷ 19.6 = 10 m.
    - Any other wrong answer: Not quite: 10 m. 196 = 2 × 9.8 × h = 19.6 × h, so h = 196 ÷ 19.6 = 10 m.
    - Don't know (first time): Put the numbers in: 196 = 2 × 9.8 × h. Work out 2 × 9.8, then divide 196 by it.
@@ -154,9 +159,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 28. [2.10] Tutor: In one line: what is the equation for gravitational potential energy, and what unit must the height be in?
    She types one line. The AI checks which of these points it makes: "Ep = m g h", "height in metres".
-   - All of them: Yes: your line makes every point. You have this: Ep = m g h. You have this: height in metres.
-   - Some (for example the first only): Partly there. You have this: Ep = m g h. Still needed: height in metres.
-   - None: Here is what a good line says. Ep = m g h. Height in metres.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: height in metres.
+   - None: Your line doesn't make the points yet. A good line says: Ep = m g h. Height in metres.
    - Don't know: A good line would be: Ep = m g h, with the height in metres. (with the turn-taking opener)
 
 ## Key point 3: Conservation of energy — GPE becomes KE
@@ -182,11 +187,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": All of it goes into the kinetic store: 196 = ½ × 4 × v².
    She taps "Next step": ½ × 4 = 2, so 196 = 2 × v², and v² = 196 ÷ 2 = 98.
    She taps "Next step": v = √98 = 9.9 m/s, using the √ key.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 9.9 m/s." or "Not quite: it's 9.9 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 9.9 m/s." or "The answer is 9.9 m/s. The steps on the card show how.")
 
 35. [3.4] Tutor asks: Your turn, in two steps. A 1 kg stone falls 10 m. g = 9.8 N/kg. Ignore air resistance. Step 1: how much energy leaves its gravitational potential store, in joules?
    She types a number.
    - Right (98 J): Yes: 98 J. Ep = m g h = 1 × 9.8 × 10 = 98 J.
+   - Her first wrong number: Check your working and have one more go: Your turn, in two steps. A 1 kg stone falls 10 m. g = 9.8 N/kg. Ignore air resistance. Step 1: how much energy leaves its gravitational potential store, in joules? (then the replies below, for her second wrong number)
    - She types 10 (wrong idea nog): Not quite: 98 J. Remember g: Ep = 1 × 9.8 × 10 = 98 J.
    - Any other wrong answer: Not quite: 98 J. Ep = m g h = 1 × 9.8 × 10 = 98 J.
    - Don't know (first time): Use Ep = m g h: multiply 1 × 9.8 × 10.
@@ -196,6 +202,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 36. [3.5] Tutor asks: Step 2: all 98 J goes into the stone's kinetic store. Use Ek = ½ m v² to find its speed just before it lands, in metres per second.
    She types a number.
    - Right (14 m/s): Yes: 14 m/s. 98 = ½ × 1 × v², so v² = 196 and v = √196 = 14 m/s.
+   - Her first wrong number: Check your working and have one more go: Step 2: all 98 J goes into the stone's kinetic store. Use Ek = ½ m v² to find its speed just before it lands, in metres per second. (then the replies below, for her second wrong number)
    - She types 196 (wrong idea nosqrt): Nearly: 196 is v², the speed squared. Take the square root: v = √196 = 14 m/s.
    - She types 9.9 (wrong idea nohalf): Not quite: 14 m/s. Keep the half: 98 = ½ × 1 × v², so v² = 196 and v = √196 = 14 m/s.
    - Any other wrong answer: Not quite: 14 m/s. 98 = ½ × 1 × v², so v² = 196 and v = √196 = 14 m/s.
@@ -207,7 +214,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 38. [3.6] Tutor asks: A real falling stone does push through air. How does air resistance change its speed when it lands?
-   Buttons: "It lands faster" / "It lands a bit slower" / "It lands at the same speed" (she can also type)
+   Buttons: "It lands a bit slower" / "It lands faster" / "It lands at the same speed" (she can also type)
    - Right ("It lands a bit slower"): Yes. Some energy is transferred to the thermal stores of the stone and the air, so less reaches the kinetic store.
    - "It lands at the same speed" (wrong idea same: ): Not quite: pushing through air warms the stone and the air a little, so some energy goes to thermal stores. Less reaches the kinetic store, and it lands slower.
    - "It lands faster" (wrong idea faster: ): Not quite: energy cannot be created, so it cannot land faster. Some energy goes to thermal stores, so it lands slower.
@@ -217,8 +224,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 39. [3.7] Tutor: In one line: for something falling with no air resistance, how are its gravitational potential store and its kinetic store linked?
    She types one line. The AI checks which of these points it makes: "the energy lost from the gravitational potential store equals the energy gained by the kinetic store".
-   - All of them: Yes: your line makes the point. You have this: the energy lost from the gravitational potential store equals the energy gained by the kinetic store.
-   - None: Here is what a good line says. The energy lost from the gravitational potential store equals the energy gained by the kinetic store.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the energy lost from the gravitational potential store equals the energy gained by the kinetic store.
    - Don't know: A good line would be: the energy lost from the gravitational potential store equals the energy gained by the kinetic store. (with the turn-taking opener)
 
 ## Key point 4: Elastic potential energy — energy stored in a stretched spring
@@ -227,7 +234,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 41. [4.2] Tutor asks: A spring is 10 cm long. It is pulled until it is 14 cm long. What is its extension?
-   Buttons: "24 cm" / "4 cm" / "14 cm" (she can also type)
+   Buttons: "24 cm" / "14 cm" / "4 cm" (she can also type)
    - Right ("4 cm"): Yes: 4 cm. Extension = stretched length − original length = 14 − 10 = 4 cm.
    - "14 cm" (wrong idea length: ): Not quite: 14 cm is its new length. The extension is how much longer it got: 14 − 10 = 4 cm.
    - "24 cm" (wrong idea added: ): Not quite: take the lengths away, do not add them. Extension = 14 − 10 = 4 cm.
@@ -249,11 +256,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: Ee = ½ k e².
    She taps "Next step": Square the extension first: e² = 0.05 × 0.05 = 0.0025.
    She taps "Next step": Ee = ½ × 400 × 0.0025 = 0.5 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.5 J." or "Not quite: it's 0.5 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.5 J." or "The answer is 0.5 J. The steps on the card show how.")
 
 46. [4.7] Tutor asks: Your turn. A spring with k = 200 N/m has an extension of 0.1 m. How much energy is stored in it, in joules?
    She types a number.
    - Right (1 J): Yes: 1 J. Ee = ½ × 200 × 0.1² = ½ × 200 × 0.01 = 1 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A spring with k = 200 N/m has an extension of 0.1 m. How much energy is stored in it, in joules? (then the replies below, for her second wrong number)
    - She types 10 (wrong idea nosquare): Not quite: 1 J. Square the extension first: 0.1 × 0.1 = 0.01. Then ½ × 200 × 0.01 = 1 J.
    - She types 2 (wrong idea nohalf): Nearly: 200 × 0.01 = 2, but the equation has a half in it. ½ × 2 = 1 J.
    - Any other wrong answer: Not quite: 1 J. Ee = ½ × 200 × 0.1² = ½ × 200 × 0.01 = 1 J.
@@ -264,6 +272,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 47. [4.8] Tutor asks: A spring with k = 400 N/m is stretched from 20 cm long to 30 cm long. How much energy is stored in it, in joules?
    She types a number.
    - Right (2 J): Yes: 2 J. The extension is 30 − 20 = 10 cm = 0.1 m, and Ee = ½ × 400 × 0.1² = ½ × 400 × 0.01 = 2 J.
+   - Her first wrong number: Check your working and have one more go: A spring with k = 400 N/m is stretched from 20 cm long to 30 cm long. How much energy is stored in it, in joules? (then the replies below, for her second wrong number)
    - She types 18 (wrong idea length): Not quite: 2 J. 0.3 m is the stretched length. The extension is 30 − 20 = 10 cm = 0.1 m, so Ee = ½ × 400 × 0.01 = 2 J.
    - She types 20000 (wrong idea cm): Not quite: 2 J. The extension must be in metres: 10 cm = 0.1 m. Then Ee = ½ × 400 × 0.01 = 2 J.
    - Any other wrong answer: Not quite: 2 J. The extension is 10 cm = 0.1 m, and Ee = ½ × 400 × 0.01 = 2 J.
@@ -279,9 +288,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 50. [4.9] Tutor: In one line: what is e in Ee = ½ k e², and what unit must it be in?
    She types one line. The AI checks which of these points it makes: "the extension: stretched length minus original length", "in metres".
-   - All of them: Yes: your line makes every point. You have this: the extension: stretched length minus original length. You have this: in metres.
-   - Some (for example the first only): Partly there. You have this: the extension: stretched length minus original length. Still needed: in metres.
-   - None: Here is what a good line says. The extension: stretched length minus original length. In metres.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in metres.
+   - None: Your line doesn't make the points yet. A good line says: the extension: stretched length minus original length. In metres.
    - Don't know: A good line would be: e is the extension, the stretched length minus the original length, in metres. (with the turn-taking opener)
 
 51. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
@@ -302,7 +311,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Ep = m g h = 3 × 9.8 × 4 = 117.6 J.
 
 54. [4.13] Tutor asks: Quiz, question 3 of 6: which quantity is squared in Ek = ½ m v²?
-   Buttons: "The mass" / "The energy" / "The speed" (she can also type)
+   Buttons: "The speed" / "The energy" / "The mass" (she can also type)
    - Right ("The speed"): Yes: v, the speed, is squared.
    - "The mass" (wrong idea w1: ): Not quite: the speed. The little 2 sits on v, and v is the speed; the mass, m, is not squared.
    - "The energy" (wrong idea w2: ): Not quite: the speed. Ek is the energy you work out; the little 2 sits on v, the speed.
@@ -317,7 +326,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Ee = ½ k e² = ½ × 100 × 0.04 = 2 J.
 
 56. [4.15] Tutor asks: Quiz, question 5 of 6: a spring 12 cm long is stretched to 15 cm. What is its extension?
-   Buttons: "27 cm" / "3 cm" / "15 cm" (she can also type)
+   Buttons: "3 cm" / "15 cm" / "27 cm" (she can also type)
    - Right ("3 cm"): Yes: 15 − 12 = 3 cm.
    - "15 cm" (wrong idea w1: ): Not quite: 15 cm is its new length. The extension is how much longer it got: 15 − 12 = 3 cm.
    - "27 cm" (wrong idea w2: ): Not quite: take the lengths away, do not add them. Extension = 15 − 12 = 3 cm.

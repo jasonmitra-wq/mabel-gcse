@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from the last lesson. An economy has sectors: primary takes raw materials, secondary makes things, tertiary provides services. Which sector is a car factory in?
-   Buttons: "Primary" / "Secondary" / "Tertiary" (she can also type)
+   Buttons: "Secondary" / "Primary" / "Tertiary" (she can also type)
    - Right ("Secondary"): Yes: secondary, or manufacturing.
    - "Primary" (wrong idea primary: ): Not quite: primary takes raw materials from the land or sea. A factory makes things: secondary.
    - "Tertiary" (wrong idea tertiary: ): Not quite: tertiary provides services. A factory makes things: secondary.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A car factory makes things, so it is in the secondary sector.
 
 3. [1.1b] Tutor asks: Second: a nurse works in which sector?
-   Buttons: "Primary" / "Secondary" / "Tertiary" (she can also type)
+   Buttons: "Tertiary" / "Secondary" / "Primary" (she can also type)
    - Right ("Tertiary"): Yes: a nurse provides a service, so tertiary.
    - "Primary" (wrong idea primary: ): Not quite: a nurse does not take raw materials. Health care is a service: tertiary.
    - "Secondary" (wrong idea secondary: ): Not quite: a nurse does not make things. Health care is a service: tertiary.
@@ -37,7 +37,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 7. [1.4b] Tutor asks: Predict: with globalisation, goods made abroad could easily be shipped to the UK. What would that do to many UK factories?
-   Buttons: "They all grew bigger" / "Nothing changed" / "Many closed, because goods were made more cheaply abroad" (she can also type)
+   Buttons: "Nothing changed" / "They all grew bigger" / "Many closed, because goods were made more cheaply abroad" (she can also type)
    - Right ("Many closed, because goods were made more cheaply abroad"): Yes: factories abroad paid lower wages, so they could make goods more cheaply, and many UK factories closed.
    - "They all grew bigger" (wrong idea grew: ): Not quite: they faced cheaper goods from abroad, so many closed.
    - "Nothing changed" (wrong idea same: ): Not quite: cheaper goods from abroad meant many UK factories closed.
@@ -56,9 +56,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 11. [1.8] Tutor: In one line: give the three causes of economic change in the UK.
    She types one line. The AI checks which of these points it makes: "deindustrialisation", "globalisation", "government policies".
-   - All of them: Yes: your line makes every point. You have this: deindustrialisation. You have this: globalisation. You have this: government policies.
-   - Some (for example the first only): Partly there. You have this: deindustrialisation. Still needed: globalisation. Still needed: government policies.
-   - None: Here is what a good line says. Deindustrialisation. Globalisation. Government policies.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: globalisation. Government policies.
+   - None: Your line doesn't make the points yet. A good line says: deindustrialisation. Globalisation. Government policies.
    - Don't know: A good line would be: the UK's economy changed because of deindustrialisation, globalisation and government policies. (with the turn-taking opener)
 
 ## Key point 2: Towards a post-industrial economy
@@ -79,7 +79,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 17. [2.4b] Tutor asks: Which job is in the quaternary sector?
-   Buttons: "A farmer" / "A scientist researching new medicines" / "A worker in a car factory" (she can also type)
+   Buttons: "A farmer" / "A worker in a car factory" / "A scientist researching new medicines" (she can also type)
    - Right ("A scientist researching new medicines"): Yes: research is knowledge work, the quaternary sector.
    - "A worker in a car factory" (wrong idea factory: ): Not quite: a car factory makes things, the secondary sector. Research is quaternary.
    - "A farmer" (wrong idea farmer: ): Not quite: farming is primary. Research is quaternary.
@@ -100,7 +100,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 22. [2.8] Tutor asks: Which site would suit a new science park best?
-   Buttons: "In a remote valley far from any road" / "In a crowded old town centre with no space" / "Next to a university, beside a motorway junction" (she can also type)
+   Buttons: "Next to a university, beside a motorway junction" / "In a crowded old town centre with no space" / "In a remote valley far from any road" (she can also type)
    - Right ("Next to a university, beside a motorway junction"): Yes: the university gives ideas and graduates, and the motorway makes it easy to reach.
    - "In a remote valley far from any road" (wrong idea remote: ): Not quite: staff and visitors need to reach it. A site by a university and a motorway is best.
    - "In a crowded old town centre with no space" (wrong idea nospace: ): Not quite: science parks need space to grow. A site by a university and a motorway is best.
@@ -110,9 +110,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 23. [2.10] Tutor: In one line: what is the UK's post-industrial economy based on?
    She types one line. The AI checks which of these points it makes: "services", "knowledge and research work (the quaternary sector)".
-   - All of them: Yes: your line makes every point. You have this: services. You have this: knowledge and research work (the quaternary sector).
-   - Some (for example the first only): Partly there. You have this: services. Still needed: knowledge and research work (the quaternary sector).
-   - None: Here is what a good line says. Services. Knowledge and research work (the quaternary sector).
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: knowledge and research work (the quaternary sector).
+   - None: Your line doesn't make the points yet. A good line says: services. Knowledge and research work (the quaternary sector).
    - Don't know: A good line would be: the UK's post-industrial economy is mostly services, with growing knowledge and research work in places such as science parks. (with the turn-taking opener)
 
 ## Key point 3: Industry and the environment
@@ -149,9 +149,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 32. [3.8] Tutor: In one line: give one way modern industry can be more environmentally sustainable, and say how it helps.
    She types one line. The AI checks which of these points it makes: "a way, such as renewable energy, less waste or a wildlife reserve", "how it helps, such as less carbon dioxide or more wildlife".
-   - All of them: Yes: your line makes every point. You have this: a way, such as renewable energy, less waste or a wildlife reserve. You have this: how it helps, such as less carbon dioxide or more wildlife.
-   - Some (for example the first only): Partly there. You have this: a way, such as renewable energy, less waste or a wildlife reserve. Still needed: how it helps, such as less carbon dioxide or more wildlife.
-   - None: Here is what a good line says. A way, such as renewable energy, less waste or a wildlife reserve. How it helps, such as less carbon dioxide or more wildlife.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how it helps, such as less carbon dioxide or more wildlife.
+   - None: Your line doesn't make the points yet. A good line says: a way, such as renewable energy, less waste or a wildlife reserve. How it helps, such as less carbon dioxide or more wildlife.
    - Don't know: A good line would be: a factory such as Toyota at Burnaston can use solar and wind power, which means less carbon dioxide from burning fuel. (with the turn-taking opener)
 
 ## Key point 4: Change in the countryside
@@ -172,7 +172,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 38. [4.5] Tutor asks: A village has a growing number of empty homes, and its bus service has just been cut. Which kind of area is it more likely to be?
-   Buttons: "A busy city centre" / "An area of population decline, like the Outer Hebrides" / "An area of population growth, like South Cambridgeshire" (she can also type)
+   Buttons: "An area of population growth, like South Cambridgeshire" / "An area of population decline, like the Outer Hebrides" / "A busy city centre" (she can also type)
    - Right ("An area of population decline, like the Outer Hebrides"): Yes: empty homes and fewer services are signs of people leaving.
    - "An area of population growth, like South Cambridgeshire" (wrong idea growth: ): Not quite: in growing areas homes fill up and services gain users. Empty homes and a cut bus point to decline, like the Outer Hebrides.
    - "A busy city centre" (wrong idea city: ): Not quite: the question is about a village, a rural area. Empty homes and a cut bus point to decline, like the Outer Hebrides.
@@ -185,9 +185,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 40. [4.7] Tutor: In one line: give one change where the rural population is growing and one where it is falling.
    She types one line. The AI checks which of these points it makes: "where it is growing, such as rising house prices or new estates", "where it is falling, such as schools, shops or buses closing".
-   - All of them: Yes: your line makes every point. You have this: where it is growing, such as rising house prices or new estates. You have this: where it is falling, such as schools, shops or buses closing.
-   - Some (for example the first only): Partly there. You have this: where it is growing, such as rising house prices or new estates. Still needed: where it is falling, such as schools, shops or buses closing.
-   - None: Here is what a good line says. Where it is growing, such as rising house prices or new estates. Where it is falling, such as schools, shops or buses closing.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: where it is falling, such as schools, shops or buses closing.
+   - None: Your line doesn't make the points yet. A good line says: where it is growing, such as rising house prices or new estates. Where it is falling, such as schools, shops or buses closing.
    - Don't know: A good line would be: in growing South Cambridgeshire house prices rise, while in the shrinking Outer Hebrides schools close as young people leave. (with the turn-taking opener)
 
 ## Key point 5: Transport and the north–south divide
@@ -208,7 +208,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 46. [5.3b] Tutor asks: Why could Liverpool2 help the economy of north-west England?
-   Buttons: "It will mainly be used by holiday cruises" / "Bigger ships can bring and take goods, so firms nearby can trade more cheaply" / "It moves jobs from Liverpool to London" (she can also type)
+   Buttons: "Bigger ships can bring and take goods, so firms nearby can trade more cheaply" / "It will mainly be used by holiday cruises" / "It moves jobs from Liverpool to London" (she can also type)
    - Right ("Bigger ships can bring and take goods, so firms nearby can trade more cheaply"): Yes: cheaper, easier trade attracts firms and jobs to the area.
    - "It will mainly be used by holiday cruises" (wrong idea cruise: ): Not quite: it is built for container ships carrying goods. Cheaper trade attracts firms and jobs.
    - "It moves jobs from Liverpool to London" (wrong idea london: ): Not quite: it brings trade to Liverpool. Cheaper trade attracts firms and jobs to the north-west.
@@ -232,7 +232,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 52. [5.8] Tutor asks: The government wants a car parts firm to open in a poor northern town. Which strategy would help most?
-   Buttons: "Building new offices in London" / "Making the town an enterprise zone" / "Raising business taxes in the north" (she can also type)
+   Buttons: "Raising business taxes in the north" / "Building new offices in London" / "Making the town an enterprise zone" (she can also type)
    - Right ("Making the town an enterprise zone"): Yes: lower taxes there make the town more attractive to the firm.
    - "Building new offices in London" (wrong idea london: ): Not quite: that would pull jobs south. An enterprise zone makes the northern town more attractive.
    - "Raising business taxes in the north" (wrong idea tax: ): Not quite: higher taxes would put the firm off. An enterprise zone lowers them.
@@ -242,9 +242,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 53. [5.9] Tutor: In one line: name two strategies to reduce the north–south divide.
    She types one line. The AI checks which of these points it makes: "one strategy, such as devolution, enterprise zones or better transport", "a second, different strategy".
-   - All of them: Yes: your line makes every point. You have this: one strategy, such as devolution, enterprise zones or better transport. You have this: a second, different strategy.
-   - Some (for example the first only): Partly there. You have this: one strategy, such as devolution, enterprise zones or better transport. Still needed: a second, different strategy.
-   - None: Here is what a good line says. One strategy, such as devolution, enterprise zones or better transport. A second, different strategy.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a second, different strategy.
+   - None: Your line doesn't make the points yet. A good line says: one strategy, such as devolution, enterprise zones or better transport. A second, different strategy.
    - Don't know: A good line would be: two strategies to reduce the north–south divide are devolution to city mayors and enterprise zones with lower taxes. (with the turn-taking opener)
 
 ## Key point 6: The UK's place in the wider world
@@ -271,7 +271,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 61. [6.6] Tutor asks: Which of these is a political link between the UK and other countries?
-   Buttons: "Heathrow airport" / "Membership of the Commonwealth" / "Undersea internet cables" (she can also type)
+   Buttons: "Undersea internet cables" / "Heathrow airport" / "Membership of the Commonwealth" (she can also type)
    - Right ("Membership of the Commonwealth"): Yes: the Commonwealth is a group of countries working together, a political and economic link.
    - "Undersea internet cables" (wrong idea cable: ): Not quite: cables are an electronic communication link. The Commonwealth is a political link.
    - "Heathrow airport" (wrong idea air: ): Not quite: Heathrow is a transport link. The Commonwealth is a political link.
@@ -281,15 +281,15 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 62. [6.7] Tutor: In one line: how has leaving the EU changed the UK's trade with the EU?
    She types one line. The AI checks which of these points it makes: "trade with the EU now has more checks and paperwork".
-   - All of them: Yes: your line makes the point. You have this: trade with the EU now has more checks and paperwork.
-   - None: Here is what a good line says. Trade with the EU now has more checks and paperwork.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: trade with the EU now has more checks and paperwork.
    - Don't know: A good line would be: since leaving the EU, UK trade with the EU has more checks and paperwork, though the EU is still a major partner. (with the turn-taking opener)
 
 63. [6.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 64. [6.9] Tutor asks: Quiz, question 1 of 6: which of these is a traditional industry?
-   Buttons: "Software design" / "Coal mining" / "Banking" (she can also type)
+   Buttons: "Coal mining" / "Software design" / "Banking" (she can also type)
    - Right ("Coal mining"): Yes: coal mining.
    - "Software design" (wrong idea w1: ): Not quite: software design is new knowledge work. Coal mining is traditional.
    - "Banking" (wrong idea w2: ): Not quite: banking is a service. Coal mining is traditional.
@@ -297,7 +297,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Coal mining is one of the UK's traditional industries.
 
 65. [6.10] Tutor asks: Quiz, question 2 of 6: what is a post-industrial economy?
-   Buttons: "One with no factories at all" / "One where most people farm" / "One where most people work in services" (she can also type)
+   Buttons: "One where most people farm" / "One where most people work in services" / "One with no factories at all" (she can also type)
    - Right ("One where most people work in services"): Yes: most people work in services.
    - "One with no factories at all" (wrong idea w1: ): Not quite: some factories remain. Most people work in services.
    - "One where most people farm" (wrong idea w2: ): Not quite: farming is under 1% of the UK economy. Most people work in services.
@@ -305,7 +305,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A post-industrial economy is one where most people work in services.
 
 66. [6.11] Tutor asks: Quiz, question 3 of 6: what is the north–south divide?
-   Buttons: "The border between England and Scotland" / "The difference between towns and the countryside" / "The gap in wealth and health between the south-east and much of the rest of the UK" (she can also type)
+   Buttons: "The difference between towns and the countryside" / "The gap in wealth and health between the south-east and much of the rest of the UK" / "The border between England and Scotland" (she can also type)
    - Right ("The gap in wealth and health between the south-east and much of the rest of the UK"): Yes: on average the south-east is richer and people live longer.
    - "The border between England and Scotland" (wrong idea w1: ): Not quite: it is a gap in wealth and health, not a border.
    - "The difference between towns and the countryside" (wrong idea w2: ): Not quite: it is a gap between the south-east and much of the rest of the UK, not between town and country.
@@ -313,7 +313,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The north–south divide is the gap in wealth and health between the south-east and much of the UK.
 
 67. [6.12] Tutor asks: Quiz, question 4 of 6: which is an example of more sustainable industry?
-   Buttons: "A new motorway" / "Toyota at Burnaston using solar and wind power" / "A coal mine" (she can also type)
+   Buttons: "Toyota at Burnaston using solar and wind power" / "A new motorway" / "A coal mine" (she can also type)
    - Right ("Toyota at Burnaston using solar and wind power"): Yes: Toyota at Burnaston.
    - "A coal mine" (wrong idea w1: ): Not quite: coal mining causes pollution. Toyota at Burnaston uses solar and wind power.
    - "A new motorway" (wrong idea w2: ): Not quite: a road is infrastructure. Toyota at Burnaston is the sustainable industry example.
@@ -321,7 +321,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Toyota at Burnaston uses renewable energy, a sustainable example.
 
 68. [6.13] Tutor asks: Quiz, question 5 of 6: what is rural depopulation?
-   Buttons: "People moving into villages" / "Building on farmland" / "People leaving the countryside for towns and cities" (she can also type)
+   Buttons: "Building on farmland" / "People leaving the countryside for towns and cities" / "People moving into villages" (she can also type)
    - Right ("People leaving the countryside for towns and cities"): Yes: people, especially the young, leaving the countryside.
    - "People moving into villages" (wrong idea w1: ): Not quite: that is rural growth. Depopulation is people leaving.
    - "Building on farmland" (wrong idea w2: ): Not quite: depopulation is about people leaving the countryside.
@@ -329,7 +329,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Rural depopulation is people leaving the countryside.
 
 69. [6.14] Tutor asks: Quiz, question 6 of 6: which group is the UK still a member of?
-   Buttons: "Neither" / "The Commonwealth" / "The European Union" (she can also type)
+   Buttons: "The European Union" / "The Commonwealth" / "Neither" (she can also type)
    - Right ("The Commonwealth"): Yes: the Commonwealth.
    - "The European Union" (wrong idea w1: ): Not quite: the UK left the EU. It is still in the Commonwealth.
    - "Neither" (wrong idea w2: ): Not quite: the UK is still in the Commonwealth.

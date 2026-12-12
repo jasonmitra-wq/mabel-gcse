@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from earlier lessons. Which store does a hot cup of tea have a lot of energy in?
-   Buttons: "Kinetic" / "Thermal" / "Elastic potential" (she can also type)
+   Buttons: "Thermal" / "Kinetic" / "Elastic potential" (she can also type)
    - Right ("Thermal"): Yes: hot things have a lot of energy in their thermal store.
    - "Kinetic" (wrong idea kinetic: ): Not quite: thermal. The tea is not moving; it is hot, and the thermal store depends on how hot something is.
    - "Elastic potential" (wrong idea elastic: ): Not quite: thermal. Nothing is stretched; the tea is hot, and the thermal store depends on how hot something is.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The thermal store depends on how hot something is.
 
 3. [1.1b] Tutor asks: Second: a car brakes and slows down. Which store of the brakes gets more energy?
-   Buttons: "Their elastic potential store" / "Their thermal store" / "Their kinetic store" (she can also type)
+   Buttons: "Their kinetic store" / "Their elastic potential store" / "Their thermal store" (she can also type)
    - Right ("Their thermal store"): Yes: rubbing makes the brakes hot, so their thermal store rises.
    - "Their kinetic store" (wrong idea kinetic: ): Not quite: the brakes get hot, so their thermal store gets more energy. It is the car's kinetic store that loses energy.
    - "Their elastic potential store" (wrong idea elastic: ): Not quite: nothing is stretched or squashed. The brakes get hot, so their thermal store rises.
@@ -37,7 +37,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 7. [1.4] Tutor asks: Each bounce is a little lower than the one before. Why?
-   Buttons: "Gravity gets weaker each time" / "Some energy goes to warming and sound" / "The ball's energy is slowly destroyed" (she can also type)
+   Buttons: "Some energy goes to warming and sound" / "The ball's energy is slowly destroyed" / "Gravity gets weaker each time" (she can also type)
    - Right ("Some energy goes to warming and sound"): Yes. Each bounce makes a sound and warms the ball and floor very slightly, so less energy is left to lift the ball next time.
    - "The ball's energy is slowly destroyed" (wrong idea destroyed: ): Not quite: energy is never destroyed. On each bounce, some of it warms the ball and floor or leaves as sound, so less is left to lift the ball.
    - "Gravity gets weaker each time" (wrong idea gravity: ): Not quite: gravity stays the same. On each bounce, some energy warms the ball and floor or leaves as sound, so less is left to lift the ball.
@@ -55,7 +55,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 11. [1.7] Tutor asks: A ball bounces until it stops. Take the ball, the floor and the air around them as a closed system. Where is the energy the ball started with now?
-   Buttons: "Nowhere: the ball has stopped" / "In the thermal stores of the ball, floor and air" / "Still in the ball's gravitational potential store" (she can also type)
+   Buttons: "In the thermal stores of the ball, floor and air" / "Still in the ball's gravitational potential store" / "Nowhere: the ball has stopped" (she can also type)
    - Right ("In the thermal stores of the ball, floor and air"): Yes. The total is the same as at the start; it is now spread through the thermal stores of the ball, the floor and the air.
    - "Nowhere: the ball has stopped" (wrong idea zero: ): Not quite: energy is never destroyed. The ball has stopped, but its energy is now in the thermal stores of the ball, floor and air.
    - "Still in the ball's gravitational potential store" (wrong idea gpe: ): Not quite: the ball is lying on the floor, so it is no longer raised up. Its energy is now in the thermal stores of the ball, floor and air.
@@ -65,9 +65,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 12. [1.8] Tutor: In one line: why does a bouncing ball bounce lower each time, and is any energy destroyed?
    She types one line. The AI checks which of these points it makes: "on each bounce some energy is dissipated to the surroundings (heating, sound)", "no energy is destroyed".
-   - All of them: Yes: your line makes every point. You have this: on each bounce some energy is dissipated to the surroundings (heating, sound). You have this: no energy is destroyed.
-   - Some (for example the first only): Partly there. You have this: on each bounce some energy is dissipated to the surroundings (heating, sound). Still needed: no energy is destroyed.
-   - None: Here is what a good line says. On each bounce some energy is dissipated to the surroundings (heating, sound). No energy is destroyed.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: no energy is destroyed.
+   - None: Your line doesn't make the points yet. A good line says: on each bounce some energy is dissipated to the surroundings (heating, sound). No energy is destroyed.
    - Don't know: A good line would be: on each bounce some energy is dissipated to the surroundings by heating and sound, but none is destroyed. (with the turn-taking opener)
 
 ## Key point 2: Useful and wasted energy
@@ -94,7 +94,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 18. [2.6] Tutor asks: A bicycle chain is squeaky and gets warm as you ride. After it is oiled, what changes?
-   Buttons: "Nothing: oil only stops the squeak" / "Less energy is wasted heating the chain, because friction is smaller" / "The chain gets hotter, because oil burns" (she can also type)
+   Buttons: "Less energy is wasted heating the chain, because friction is smaller" / "The chain gets hotter, because oil burns" / "Nothing: oil only stops the squeak" (she can also type)
    - Right ("Less energy is wasted heating the chain, because friction is smaller"): Yes: the oil reduces friction, so less energy is wasted heating the chain, and less is wasted as squeaks too.
    - "The chain gets hotter, because oil burns" (wrong idea hotter: ): Not quite: the oil does not burn. It lets the parts slide more easily, so friction is smaller and less energy is wasted heating the chain.
    - "Nothing: oil only stops the squeak" (wrong idea nothing: ): Not quite: the squeak goes, but there is more to it. The oil reduces friction, so less energy is wasted heating the chain.
@@ -104,9 +104,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 19. [2.7] Tutor: In one line: what is useful energy, and what is wasted energy?
    She types one line. The AI checks which of these points it makes: "useful energy does the job you want", "wasted energy goes somewhere you did not want".
-   - All of them: Yes: your line makes every point. You have this: useful energy does the job you want. You have this: wasted energy goes somewhere you did not want.
-   - Some (for example the first only): Partly there. You have this: useful energy does the job you want. Still needed: wasted energy goes somewhere you did not want.
-   - None: Here is what a good line says. Useful energy does the job you want. Wasted energy goes somewhere you did not want.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: wasted energy goes somewhere you did not want.
+   - None: Your line doesn't make the points yet. A good line says: useful energy does the job you want. Wasted energy goes somewhere you did not want.
    - Don't know: A good line would be: useful energy does the job you want, and wasted energy goes somewhere you did not want, usually warming the surroundings. (with the turn-taking opener)
 
 ## Key point 3: Energy dissipation
@@ -127,7 +127,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 25. [3.5] Tutor asks: Which of these wastes energy because of friction?
-   Buttons: "A laptop charger getting warm" / "A curtain soaking up the sound of a TV" / "A door hinge getting warm as it squeaks" (she can also type)
+   Buttons: "A laptop charger getting warm" / "A door hinge getting warm as it squeaks" / "A curtain soaking up the sound of a TV" (she can also type)
    - Right ("A door hinge getting warm as it squeaks"): Yes: the parts of the hinge rub against each other as the door swings, and friction transfers energy to their thermal store.
    - "A laptop charger getting warm" (wrong idea wire: ): Not quite: the charger warms because a current flows through it, not because of friction. The parts of the door hinge rub together.
    - "A curtain soaking up the sound of a TV" (wrong idea sound: ): Not quite: the curtain absorbs sound; nothing rubs. The parts of the door hinge rub together, and friction warms them.
@@ -137,9 +137,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 26. [3.6] Tutor: In one line: give one way energy gets dissipated, and say where it ends up.
    She types one line. The AI checks which of these points it makes: "friction, a current in a wire, or sound being absorbed", "it ends up in a thermal store: of the surroundings, or of the wall".
-   - All of them: Yes: your line makes every point. You have this: friction, a current in a wire, or sound being absorbed. You have this: it ends up in a thermal store: of the surroundings, or of the wall.
-   - Some (for example the first only): Partly there. You have this: friction, a current in a wire, or sound being absorbed. Still needed: it ends up in a thermal store: of the surroundings, or of the wall.
-   - None: Here is what a good line says. Friction, a current in a wire, or sound being absorbed. It ends up in a thermal store: of the surroundings, or of the wall.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it ends up in a thermal store: of the surroundings, or of the wall.
+   - None: Your line doesn't make the points yet. A good line says: friction, a current in a wire, or sound being absorbed. It ends up in a thermal store: of the surroundings, or of the wall.
    - Don't know: A good line would be: friction dissipates energy, and it ends up in the thermal store of the surroundings. (with the turn-taking opener)
 
 ## Key point 4: Reducing unwanted energy transfers
@@ -154,7 +154,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 30. [4.4] Tutor asks: A pan handle is made of plastic, not metal. Why?
-   Buttons: "Plastic stops all energy getting through" / "Plastic has a lower thermal conductivity" / "Plastic has a higher thermal conductivity" (she can also type)
+   Buttons: "Plastic has a lower thermal conductivity" / "Plastic stops all energy getting through" / "Plastic has a higher thermal conductivity" (she can also type)
    - Right ("Plastic has a lower thermal conductivity"): Yes: energy passes through plastic much more slowly than through metal, so the handle stays cool enough to hold.
    - "Plastic has a higher thermal conductivity" (wrong idea higher: ): Not quite: the other way round. Plastic has a lower thermal conductivity than metal, so energy passes through it more slowly.
    - "Plastic stops all energy getting through" (wrong idea stops: ): Not quite: no material stops energy completely. Plastic has a low thermal conductivity, so it slows the energy down.
@@ -178,7 +178,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 36. [4.8] Tutor asks: Three houses are the same except for their walls. Which one cools down fastest on a cold night?
-   Buttons: "Thick walls of a material with a low thermal conductivity" / "Thin walls of a material with a high thermal conductivity" / "Thick walls of a material with a high thermal conductivity" (she can also type)
+   Buttons: "Thick walls of a material with a low thermal conductivity" / "Thick walls of a material with a high thermal conductivity" / "Thin walls of a material with a high thermal conductivity" (she can also type)
    - Right ("Thin walls of a material with a high thermal conductivity"): Yes: thin walls and a high thermal conductivity both let energy out faster.
    - "Thick walls of a material with a low thermal conductivity" (wrong idea thicklow: ): Not quite: thick walls of a low thermal conductivity material keep a house warm longest. The fastest to cool has thin walls with a high thermal conductivity.
    - "Thick walls of a material with a high thermal conductivity" (wrong idea thickhigh: ): Not quite: thick walls slow the energy down. The fastest to cool has thin walls and a high thermal conductivity.
@@ -199,7 +199,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 41. [4.12b] Tutor asks: In this test, what is the dependent variable?
-   Buttons: "The material" / "The volume of water" / "The fall in temperature" (she can also type)
+   Buttons: "The volume of water" / "The fall in temperature" / "The material" (she can also type)
    - Right ("The fall in temperature"): Yes: it is what you measure.
    - "The material" (wrong idea indep: ): Not quite: the material is what you change on purpose, the independent variable. What you measure, the fall in temperature, is the dependent variable.
    - "The volume of water" (wrong idea control: ): Not quite: the volume of water is kept the same, so it is a control variable. What you measure, the fall in temperature, is the dependent variable.
@@ -226,7 +226,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 46. [4.14c] Tutor asks: A delivery van has a flat, square front. Engineers give it a smooth, rounded front. Why does that waste less energy?
-   Buttons: "The engine makes more energy" / "Less air resistance, so less energy wasted pushing the air" / "Less friction between the tyres and road" (she can also type)
+   Buttons: "Less friction between the tyres and road" / "Less air resistance, so less energy wasted pushing the air" / "The engine makes more energy" (she can also type)
    - Right ("Less air resistance, so less energy wasted pushing the air"): Yes: the rounded shape is streamlined, so the air pushes back less and less energy is wasted.
    - "Less friction between the tyres and road" (wrong idea friction: ): Not quite: the shape of the front does not change the tyres. It reduces air resistance, so less energy is wasted pushing the air.
    - "The engine makes more energy" (wrong idea more: ): Not quite: no engine makes energy. The streamlined shape reduces air resistance, so less energy is wasted pushing the air.
@@ -236,16 +236,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 47. [4.15] Tutor: In one line: name the three ways in this lesson to reduce wasted energy.
    She types one line. The AI checks which of these points it makes: "lubrication, to reduce friction", "thermal insulation", "streamlining".
-   - All of them: Yes: your line makes every point. You have this: lubrication, to reduce friction. You have this: thermal insulation. You have this: streamlining.
-   - Some (for example the first only): Partly there. You have this: lubrication, to reduce friction. Still needed: thermal insulation. Still needed: streamlining.
-   - None: Here is what a good line says. Lubrication, to reduce friction. Thermal insulation. Streamlining.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: thermal insulation. Streamlining.
+   - None: Your line doesn't make the points yet. A good line says: lubrication, to reduce friction. Thermal insulation. Streamlining.
    - Don't know: A good line would be: lubrication to reduce friction, thermal insulation to slow energy escaping, and streamlining to reduce air resistance. (with the turn-taking opener)
 
 48. [4.16] Tutor: Now for a short quiz: six questions across the lesson. Take your time.
    Button: Next
 
 49. [4.17] Tutor asks: Quiz, question 1 of 6: which is true about energy?
-   Buttons: "Machines make new energy" / "It cannot be created or destroyed" / "It is used up when things stop" (she can also type)
+   Buttons: "It cannot be created or destroyed" / "Machines make new energy" / "It is used up when things stop" (she can also type)
    - Right ("It cannot be created or destroyed"): Yes: that is the law of conservation of energy.
    - "It is used up when things stop" (wrong idea w1: ): Not quite: energy is not used up when things stop. It is dissipated into the surroundings; the total stays the same.
    - "Machines make new energy" (wrong idea w2: ): Not quite: no machine makes new energy. Machines only transfer energy from one store to another.
@@ -253,7 +253,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Energy cannot be created or destroyed: the law of conservation of energy.
 
 50. [4.18] Tutor asks: Quiz, question 2 of 6: what does lubrication reduce?
-   Buttons: "Air resistance" / "Friction" / "Thermal conductivity" (she can also type)
+   Buttons: "Friction" / "Air resistance" / "Thermal conductivity" (she can also type)
    - Right ("Friction"): Yes: oil reduces friction between moving parts.
    - "Air resistance" (wrong idea w1: ): Not quite: friction. Air resistance is reduced by streamlining, not oil.
    - "Thermal conductivity" (wrong idea w2: ): Not quite: friction. Thermal conductivity belongs to a material; oil cannot change it. Oil reduces friction between moving parts.
@@ -261,7 +261,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Lubrication reduces friction between moving parts.
 
 51. [4.19] Tutor asks: Quiz, question 3 of 6: a material with a high thermal conductivity…
-   Buttons: "…is a good insulator" / "…stops energy passing through" / "…lets energy pass through it quickly" (she can also type)
+   Buttons: "…lets energy pass through it quickly" / "…is a good insulator" / "…stops energy passing through" (she can also type)
    - Right ("…lets energy pass through it quickly"): Yes: the higher the thermal conductivity, the faster energy passes through.
    - "…is a good insulator" (wrong idea w1: ): Not quite: a good insulator has a low thermal conductivity. A high one means energy passes through quickly.
    - "…stops energy passing through" (wrong idea w2: ): Not quite: nothing stops energy completely. A high thermal conductivity means energy passes through quickly.
@@ -269,7 +269,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The higher the thermal conductivity, the faster energy passes through.
 
 52. [4.20] Tutor asks: Quiz, question 4 of 6: why do thicker walls keep a house warm for longer?
-   Buttons: "They make extra energy" / "They stop all energy escaping" / "Energy passes through them more slowly" (she can also type)
+   Buttons: "They stop all energy escaping" / "Energy passes through them more slowly" / "They make extra energy" (she can also type)
    - Right ("Energy passes through them more slowly"): Yes: thicker walls slow the energy escaping.
    - "They make extra energy" (wrong idea w1: ): Not quite: thicker walls slow the energy escaping; they do not stop it or make energy.
    - "They stop all energy escaping" (wrong idea w2: ): Not quite: thicker walls slow the energy escaping; they do not stop it or make energy.
@@ -277,7 +277,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Thicker walls make energy pass through more slowly.
 
 53. [4.21] Tutor asks: Quiz, question 5 of 6: in the insulation test, which is a control variable?
-   Buttons: "The fall in temperature" / "The volume of hot water" / "The material" (she can also type)
+   Buttons: "The material" / "The fall in temperature" / "The volume of hot water" (she can also type)
    - Right ("The volume of hot water"): Yes: it is kept the same so the test is fair.
    - "The material" (wrong idea w1: ): Not quite: the volume of hot water is kept the same, so it is a control variable. The material is changed, and the fall in temperature is measured.
    - "The fall in temperature" (wrong idea w2: ): Not quite: the volume of hot water is kept the same, so it is a control variable. The material is changed, and the fall in temperature is measured.
@@ -285,7 +285,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The volume of hot water is kept the same, so it is a control variable.
 
 54. [4.22] Tutor asks: Quiz, question 6 of 6: which reduces the air resistance on a car?
-   Buttons: "Lubrication" / "Double glazing" / "Streamlining" (she can also type)
+   Buttons: "Streamlining" / "Double glazing" / "Lubrication" (she can also type)
    - Right ("Streamlining"): Yes: a streamlined shape lets the air flow round it smoothly.
    - "Lubrication" (wrong idea w1: ): Not quite: lubrication reduces friction between moving parts. Streamlining, a smooth shape, reduces air resistance.
    - "Double glazing" (wrong idea w2: ): Not quite: double glazing slows energy escaping through windows. Streamlining, a smooth shape, reduces air resistance.

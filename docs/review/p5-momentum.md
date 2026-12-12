@@ -41,11 +41,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: p = m v.
    She taps "Next step": Put in the numbers: p = 1500 × 20.
    She taps "Next step": p = 30 000 kg m/s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 30000 kg m/s." or "Not quite: it's 30000 kg m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 30000 kg m/s." or "The answer is 30000 kg m/s. The steps on the card show how.")
 
 8. [1.5] Tutor asks: Your turn. A 60 kg runner moves at 5 m/s. What is the runner's momentum, in kg m/s?
    She types a number.
    - Right (300 kg m/s): Yes: p = m v = 60 × 5 = 300 kg m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 60 kg runner moves at 5 m/s. What is the runner's momentum, in kg m/s? (then the replies below, for her second wrong number)
    - She types 12 (wrong idea divide): Not quite: 300 kg m/s. Multiply the mass by the velocity: 60 × 5 = 300 kg m/s.
    - She types 65 (wrong idea add): Not quite: 300 kg m/s. Multiply, do not add: 60 × 5 = 300 kg m/s.
    - Any other wrong answer: Not quite: 300 kg m/s. p = m v = 60 × 5 = 300 kg m/s.
@@ -56,6 +57,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 9. [1.6] Tutor asks: A 50 g ball moves at 20 m/s. What is its momentum, in kg m/s? (1000 g = 1 kg.)
    She types a number.
    - Right (1 kg m/s): Yes: 50 g = 0.05 kg, and 0.05 × 20 = 1 kg m/s.
+   - Her first wrong number: Check your working and have one more go: A 50 g ball moves at 20 m/s. What is its momentum, in kg m/s? (1000 g = 1 kg.) (then the replies below, for her second wrong number)
    - She types 1000 (wrong idea grams): Not quite: 1 kg m/s. Change grams to kilograms first: 50 g = 0.05 kg. Then 0.05 × 20 = 1 kg m/s.
    - She types 2.5 (wrong idea divide): Not quite: 1 kg m/s. Multiply the mass in kg by the velocity: 0.05 × 20 = 1 kg m/s.
    - Any other wrong answer: Not quite: 1 kg m/s. 50 g = 0.05 kg, and p = 0.05 × 20 = 1 kg m/s.
@@ -78,6 +80,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 14. [1.8b] Tutor asks: A 2 kg ball moves right at 3 m/s. A 1 kg ball moves left at 4 m/s. Taking right as positive, what is their total momentum, in kg m/s?
    She types a number.
    - Right (2 kg m/s): Yes: 2 × 3 = +6 kg m/s and 1 × 4 = 4 kg m/s to the left, which is −4. Total: 6 − 4 = 2 kg m/s, to the right.
+   - Her first wrong number: Check your working and have one more go: A 2 kg ball moves right at 3 m/s. A 1 kg ball moves left at 4 m/s. Taking right as positive, what is their total momentum, in kg m/s? (then the replies below, for her second wrong number)
    - She types 10 (wrong idea add): Not quite: 2 kg m/s. The balls move in opposite directions, so one momentum is negative: 6 − 4 = 2 kg m/s.
    - She types -2 (wrong idea sign): Not quite: 2 kg m/s. Right is positive, and the bigger momentum, 6 kg m/s, is to the right: 6 − 4 = +2 kg m/s.
    - Any other wrong answer: Not quite: 2 kg m/s. Right is +6 kg m/s and left is −4 kg m/s, so the total is 6 − 4 = 2 kg m/s.
@@ -95,10 +98,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The first car has 10 000 kg m/s. The second needs v = 10 000 ÷ 500 = 20 m/s.
 
 16. [1.10] Tutor: In one line: what is momentum?
-   She types one line. The AI checks which of these points it makes: "Momentum is mass × velocity.", "Momentum has a direction.".
-   - All of them: Yes: your line makes every point. You have this: Momentum is mass × velocity. You have this: Momentum has a direction.
-   - Some (for example the first only): Partly there. You have this: Momentum is mass × velocity. Still needed: Momentum has a direction.
-   - None: Here is what a good line says. Momentum is mass × velocity. Momentum has a direction.
+   She types one line. The AI checks which of these points it makes: "Momentum is mass × velocity", "Momentum has a direction".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Momentum has a direction.
+   - None: Your line doesn't make the points yet. A good line says: Momentum is mass × velocity. Momentum has a direction.
    - Don't know: A good line would be: momentum is mass × velocity, p = m v, measured in kg m/s, and like velocity it has a direction. (with the turn-taking opener)
 
 ## Key point 2: Conservation of momentum
@@ -118,11 +121,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": The total after is the same: 6 kg m/s.
    She taps "Next step": The combined mass is 2 + 1 = 3 kg.
    She taps "Next step": v = 6 ÷ 3 = 2 m/s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2 m/s." or "Not quite: it's 2 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2 m/s." or "The answer is 2 m/s. The steps on the card show how.")
 
 21. [2.5] Tutor asks: Your turn. A 4 kg trolley at 5 m/s hits a still 1 kg trolley, and they stick together. How fast do they move off, in m/s?
    She types a number.
    - Right (4 m/s): Yes: momentum 4 × 5 = 20 kg m/s, shared by 5 kg: 20 ÷ 5 = 4 m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 4 kg trolley at 5 m/s hits a still 1 kg trolley, and they stick together. How fast do they move off, in m/s? (then the replies below, for her second wrong number)
    - She types 5 (wrong idea same): Not quite: 4 m/s. The same momentum is now carried by more mass, so they move more slowly: 20 ÷ 5 = 4 m/s.
    - She types 20 (wrong idea momentum): Not quite: 20 kg m/s is the momentum. Divide by the combined mass, 5 kg: 20 ÷ 5 = 4 m/s.
    - Any other wrong answer: Not quite: 4 m/s. Momentum before is 4 × 5 = 20 kg m/s. After, 5 kg carries it: 20 ÷ 5 = 4 m/s.
@@ -148,11 +152,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Ball's momentum after: 0.05 × 100 = 5 kg m/s forwards.
    She taps "Next step": The cannon must have 5 kg m/s backwards, so the total stays 0.
    She taps "Next step": v = 5 ÷ 2 = 2.5 m/s backwards.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2.5 m/s." or "Not quite: it's 2.5 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 2.5 m/s." or "The answer is 2.5 m/s. The steps on the card show how.")
 
 25. [2.8] Tutor asks: Your turn. A 0.02 kg bullet leaves a still 4 kg rifle at 400 m/s. How fast does the rifle move backwards (recoil), in m/s?
    She types a number.
    - Right (2 m/s): Yes: the bullet has 0.02 × 400 = 8 kg m/s, so the rifle has 8 kg m/s backwards: 8 ÷ 4 = 2 m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 0.02 kg bullet leaves a still 4 kg rifle at 400 m/s. How fast does the rifle move backwards (recoil), in m/s? (then the replies below, for her second wrong number)
    - She types 400 (wrong idea same): Not quite: 2 m/s. The rifle has the same momentum as the bullet, not the same speed. 8 ÷ 4 = 2 m/s.
    - She types 8 (wrong idea momentum): Not quite: 8 kg m/s is the momentum. Divide by the rifle's mass: 8 ÷ 4 = 2 m/s.
    - Any other wrong answer: Not quite: 2 m/s. The bullet has 0.02 × 400 = 8 kg m/s, so the rifle has 8 kg m/s back: 8 ÷ 4 = 2 m/s.
@@ -164,9 +169,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 27. [2.10] Tutor: In one line: what does conservation of momentum say?
-   She types one line. The AI checks which of these points it makes: "In a closed system, the total momentum before an event equals the total momentum after it.".
-   - All of them: Yes: your line makes the point. You have this: In a closed system, the total momentum before an event equals the total momentum after it.
-   - None: Here is what a good line says. In a closed system, the total momentum before an event equals the total momentum after it.
+   She types one line. The AI checks which of these points it makes: "In a closed system, the total momentum before an event equals the total momentum after it".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: In a closed system, the total momentum before an event equals the total momentum after it.
    - Don't know: A good line would be: in a closed system, the total momentum before an event equals the total momentum after it. (with the turn-taking opener)
 
 ## Key point 3: Force and change in momentum
@@ -195,11 +200,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Write the equation: F = m Δv ÷ Δt.
    She taps "Next step": Put in the numbers: F = 5 ÷ 0.1.
    She taps "Next step": F = 50 N.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 50 N." or "Not quite: it's 50 N. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 50 N." or "The answer is 50 N. The steps on the card show how.")
 
 35. [3.5] Tutor asks: Your turn. The same 0.5 kg ball at 10 m/s is caught with soft hands that stop it in 0.5 s. What force stops it now, in N?
    She types a number.
    - Right (10 N): Yes: F = 5 ÷ 0.5 = 10 N, much less than 50 N.
+   - Her first wrong number: Check your working and have one more go: Your turn. The same 0.5 kg ball at 10 m/s is caught with soft hands that stop it in 0.5 s. What force stops it now, in N? (then the replies below, for her second wrong number)
    - She types 2.5 (wrong idea times): Not quite: 10 N. Divide the change in momentum by the time: 5 ÷ 0.5 = 10 N.
    - She types 50 (wrong idea same): Not quite: 10 N. The longer time means a smaller force: 5 ÷ 0.5 = 10 N.
    - Any other wrong answer: Not quite: 10 N. The change in momentum is still 5 kg m/s, so F = 5 ÷ 0.5 = 10 N.
@@ -220,9 +226,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 38. [3.8] Tutor: In one line: what does force equal, in terms of momentum?
-   She types one line. The AI checks which of these points it makes: "Force equals the change in momentum divided by the time taken.".
-   - All of them: Yes: your line makes the point. You have this: Force equals the change in momentum divided by the time taken.
-   - None: Here is what a good line says. Force equals the change in momentum divided by the time taken.
+   She types one line. The AI checks which of these points it makes: "Force equals the change in momentum divided by the time taken".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Force equals the change in momentum divided by the time taken.
    - Don't know: A good line would be: force equals the change in momentum divided by the time taken, so a longer collision means a smaller force. (with the turn-taking opener)
 
 39. [3.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

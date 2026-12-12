@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from the last lesson. What is in the nucleus of an atom?
-   Buttons: "Protons and neutrons" / "Protons and electrons" / "Only electrons" (she can also type)
+   Buttons: "Only electrons" / "Protons and electrons" / "Protons and neutrons" (she can also type)
    - Right ("Protons and neutrons"): Yes: protons and neutrons are in the nucleus; electrons are outside it.
    - "Protons and electrons" (wrong idea electrons: ): Not quite: electrons are outside the nucleus. The nucleus holds protons and neutrons.
    - "Only electrons" (wrong idea only: ): Not quite: electrons are outside the nucleus. The nucleus holds protons and neutrons.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The nucleus holds protons and neutrons; electrons are outside it.
 
 3. [1.1b] Tutor asks: Second: what does the atomic number of an atom count?
-   Buttons: "Its neutrons" / "Its protons" / "Its protons and neutrons" (she can also type)
+   Buttons: "Its protons" / "Its neutrons" / "Its protons and neutrons" (she can also type)
    - Right ("Its protons"): Yes: the atomic number counts the protons.
    - "Its protons and neutrons" (wrong idea both: ): Not quite: protons plus neutrons is the mass number. The atomic number counts the protons only.
    - "Its neutrons" (wrong idea neutrons: ): Not quite: the atomic number counts the protons.
@@ -40,7 +40,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 8. [1.4b] Tutor asks: A stable nucleus and an unstable nucleus sit side by side. Which one will give out radiation?
-   Buttons: "The stable one" / "Both of them" / "The unstable one" (she can also type)
+   Buttons: "Both of them" / "The stable one" / "The unstable one" (she can also type)
    - Right ("The unstable one"): Yes: only an unstable nucleus decays, giving out radiation.
    - "The stable one" (wrong idea stable: ): Not quite: a stable nucleus stays as it is. Only an unstable nucleus gives out radiation as it changes.
    - "Both of them" (wrong idea both: ): Not quite: a stable nucleus stays as it is. Only the unstable one gives out radiation.
@@ -60,6 +60,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 12. [1.7] Tutor asks: A source has an activity of 300 Bq. How many of its nuclei decay in one minute (60 seconds)?
    She types a number.
    - Right (18000 nuclei): Yes: 300 each second × 60 seconds = 18000.
+   - Her first wrong number: Check your working and have one more go: A source has an activity of 300 Bq. How many of its nuclei decay in one minute (60 seconds)? (then the replies below, for her second wrong number)
    - She types 300 (wrong idea second): Not quite: 18000. 300 decay each second, and a minute is 60 seconds: 300 × 60 = 18000.
    - She types 5 (wrong idea divide): Not quite: 18000. Multiply, do not divide: 300 each second × 60 seconds = 18000.
    - Any other wrong answer: Not quite: 18000. 300 × 60 = 18000.
@@ -74,7 +75,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 15. [1.6c] Tutor asks: A source has an activity of 500 Bq. A Geiger-Muller tube beside it records a count rate of 40 each second. Why is the count rate lower?
-   Buttons: "The tube only catches some of the radiation" / "The tube is broken" / "The source has stopped decaying" (she can also type)
+   Buttons: "The tube is broken" / "The source has stopped decaying" / "The tube only catches some of the radiation" (she can also type)
    - Right ("The tube only catches some of the radiation"): Yes: radiation goes out in all directions, and the tube only catches the part that comes its way.
    - "The source has stopped decaying" (wrong idea stopped: ): Not quite: it is still decaying 500 times a second. Radiation goes out in all directions, and the tube only catches the part that comes its way.
    - "The tube is broken" (wrong idea broken: ): Not quite: a working tube reads less too. Radiation goes out in all directions, and the tube only catches the part that comes its way.
@@ -97,6 +98,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 20. [1.11] Tutor asks: A nucleus with mass number 226 gives out an alpha particle. What is the mass number of the new nucleus?
    She types a number.
    - Right (222 mass number): Yes: 222. It loses 2 protons and 2 neutrons, so 226 − 4 = 222.
+   - Her first wrong number: Check your working and have one more go: A nucleus with mass number 226 gives out an alpha particle. What is the mass number of the new nucleus? (then the replies below, for her second wrong number)
    - She types 224 (wrong idea two): Not quite: 222. An alpha particle holds 2 protons and 2 neutrons, so the mass number falls by 4: 226 − 4 = 222.
    - She types 230 (wrong idea add): Not quite: 222. The nucleus loses the alpha particle, so take 4 away: 226 − 4 = 222.
    - Any other wrong answer: Not quite: 222. The mass number falls by 4: 226 − 4 = 222.
@@ -133,9 +135,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 28. [1.16] Tutor: In one line: what is an alpha particle, and what stops it?
    She types one line. The AI checks which of these points it makes: "an alpha particle is 2 protons and 2 neutrons", "a sheet of paper stops it".
-   - All of them: Yes: your line makes every point. You have this: an alpha particle is 2 protons and 2 neutrons. You have this: a sheet of paper stops it.
-   - Some (for example the first only): Partly there. You have this: an alpha particle is 2 protons and 2 neutrons. Still needed: a sheet of paper stops it.
-   - None: Here is what a good line says. An alpha particle is 2 protons and 2 neutrons. A sheet of paper stops it.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a sheet of paper stops it.
+   - None: Your line doesn't make the points yet. A good line says: an alpha particle is 2 protons and 2 neutrons. A sheet of paper stops it.
    - Don't know: A good line would be: an alpha particle is 2 protons and 2 neutrons, like a helium nucleus, and a sheet of paper stops it. (with the turn-taking opener)
 
 ## Key point 2: Beta radiation (β)
@@ -150,7 +152,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 32. [2.4] Tutor asks: Carbon-14 (mass number 14) has atomic number 6. It gives out a beta particle. What is the atomic number of the new nucleus?
-   Buttons: "5" / "6" / "7" (she can also type)
+   Buttons: "7" / "6" / "5" (she can also type)
    - Right ("7"): Yes: 7. A neutron became a proton, so 6 + 1 = 7. Atomic number 7 is nitrogen.
    - "5" (wrong idea down: ): Not quite: in beta decay a neutron turns into a proton, so the nucleus gains a proton: 6 + 1 = 7.
    - "6" (wrong idea same: ): Not quite: the nucleus gains a proton, because a neutron became a proton: 6 + 1 = 7.
@@ -165,7 +167,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 35. [2.6] Tutor asks: Beta gets through paper. Which of these could stop it?
-   Buttons: "Aluminium a few mm thick" / "A thin sheet of card" / "Nothing can stop it" (she can also type)
+   Buttons: "A thin sheet of card" / "Nothing can stop it" / "Aluminium a few mm thick" (she can also type)
    - Right ("Aluminium a few mm thick"): Yes: a sheet of aluminium a few millimetres thick stops beta.
    - "A thin sheet of card" (wrong idea card: ): Not quite: card is hardly more than paper. A sheet of aluminium a few millimetres thick stops beta.
    - "Nothing can stop it" (wrong idea nothing: ): Not quite: beta can be stopped: a sheet of aluminium a few millimetres thick does it.
@@ -175,9 +177,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 36. [2.7] Tutor: In one line: how does a nucleus change when it gives out a beta particle?
    She types one line. The AI checks which of these points it makes: "a neutron turns into a proton", "the atomic number goes up by 1", "the mass number stays the same".
-   - All of them: Yes: your line makes every point. You have this: a neutron turns into a proton. You have this: the atomic number goes up by 1. You have this: the mass number stays the same.
-   - Some (for example the first only): Partly there. You have this: a neutron turns into a proton. Still needed: the atomic number goes up by 1. Still needed: the mass number stays the same.
-   - None: Here is what a good line says. A neutron turns into a proton. The atomic number goes up by 1. The mass number stays the same.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the atomic number goes up by 1. The mass number stays the same.
+   - None: Your line doesn't make the points yet. A good line says: a neutron turns into a proton. The atomic number goes up by 1. The mass number stays the same.
    - Don't know: A good line would be: in beta decay a neutron turns into a proton, so the atomic number goes up by 1 and the mass number stays the same. (with the turn-taking opener)
 
 ## Key point 3: Gamma radiation (γ)
@@ -210,7 +212,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 44. [3.5] Tutor asks: A detector picks up radiation that has come through a few millimetres of aluminium. Which kind is it?
-   Buttons: "Beta" / "Alpha" / "Gamma" (she can also type)
+   Buttons: "Gamma" / "Beta" / "Alpha" (she can also type)
    - Right ("Gamma"): Yes: aluminium stops alpha and beta, so only gamma gets through.
    - "Beta" (wrong idea beta: ): Not quite: a few mm of aluminium stops beta. Only gamma gets through.
    - "Alpha" (wrong idea alpha: ): Not quite: paper stops alpha, so it could never get through aluminium. Only gamma does.
@@ -229,7 +231,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 48. [3.7b] Tutor asks: A paper mill checks the thickness of its paper by sending radiation through it to a detector. Which kind should it use?
-   Buttons: "Beta" / "Gamma" / "Alpha" (she can also type)
+   Buttons: "Gamma" / "Beta" / "Alpha" (she can also type)
    - Right ("Beta"): Yes: beta gets through paper, and thicker paper lets less through, so the reading shows the thickness.
    - "Alpha" (wrong idea alpha: ): Not quite: paper stops alpha completely, so the reading would not change with thickness. Beta gets through, and thicker paper lets less through.
    - "Gamma" (wrong idea gamma: ): Not quite: gamma passes through paper almost unchanged, so the reading would hardly move. Beta gets through, and thicker paper lets less through.
@@ -238,7 +240,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Beta gets through paper, and thicker paper absorbs more of it, so the count shows the thickness.
 
 49. [3.8] Tutor asks: Which radiation is the most strongly ionising?
-   Buttons: "Beta" / "Alpha" / "Gamma" (she can also type)
+   Buttons: "Gamma" / "Alpha" / "Beta" (she can also type)
    - Right ("Alpha"): Yes: alpha is the most ionising, then beta, then gamma.
    - "Gamma" (wrong idea gamma: ): Not quite: gamma is the least ionising, which is why it travels so far. Alpha is the most ionising.
    - "Beta" (wrong idea beta: ): Not quite: beta is in the middle. Alpha is the most ionising, which is why it is stopped so easily.
@@ -248,9 +250,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 50. [3.9] Tutor: In one line: what is gamma radiation, and what does lead do to it?
    She types one line. The AI checks which of these points it makes: "gamma is electromagnetic radiation (waves from the nucleus)", "thick lead reduces it but does not stop it completely".
-   - All of them: Yes: your line makes every point. You have this: gamma is electromagnetic radiation (waves from the nucleus). You have this: thick lead reduces it but does not stop it completely.
-   - Some (for example the first only): Partly there. You have this: gamma is electromagnetic radiation (waves from the nucleus). Still needed: thick lead reduces it but does not stop it completely.
-   - None: Here is what a good line says. Gamma is electromagnetic radiation (waves from the nucleus). Thick lead reduces it but does not stop it completely.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: thick lead reduces it but does not stop it completely.
+   - None: Your line doesn't make the points yet. A good line says: gamma is electromagnetic radiation (waves from the nucleus). Thick lead reduces it but does not stop it completely.
    - Don't know: A good line would be: gamma is electromagnetic radiation from the nucleus, and thick lead reduces it but never stops it completely. (with the turn-taking opener)
 
 ## Key point 4: Background radiation and nuclear equations
@@ -265,7 +267,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 54. [4.4] Tutor asks: Which of these is man-made?
-   Buttons: "Radon gas from rocks" / "Cosmic rays from space" / "Medical X-rays" (she can also type)
+   Buttons: "Cosmic rays from space" / "Medical X-rays" / "Radon gas from rocks" (she can also type)
    - Right ("Medical X-rays"): Yes: X-rays are made by machines, so they are man-made.
    - "Radon gas from rocks" (wrong idea radon: ): Not quite: radon seeps out of rocks, so it is natural. X-rays are made by machines in hospitals: man-made.
    - "Cosmic rays from space" (wrong idea cosmic: ): Not quite: cosmic rays come from space, so they are natural. X-rays are made by machines in hospitals: man-made.
@@ -288,6 +290,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 59. [4.5c] Tutor asks: A hospital worker receives a dose of 2.5 mSv. What is that in sieverts (Sv)?
    She types a number.
    - Right (0.0025 Sv): Yes: 2.5 ÷ 1000 = 0.0025 Sv.
+   - Her first wrong number: Check your working and have one more go: A hospital worker receives a dose of 2.5 mSv. What is that in sieverts (Sv)? (then the replies below, for her second wrong number)
    - She types 2500 (wrong idea times): Not quite: 0.0025 Sv. A sievert is the bigger unit, so divide: 2.5 ÷ 1000 = 0.0025 Sv.
    - Any other wrong answer: Not quite: 0.0025 Sv. 2.5 ÷ 1000 = 0.0025.
    - Don't know (first time): 1000 mSv make 1 Sv, so divide the number of mSv by 1000.
@@ -295,7 +298,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 1000 mSv = 1 Sv, so 2.5 mSv = 2.5 ÷ 1000 = 0.0025 Sv.
 
 60. [4.6] Tutor asks: Two people live in different parts of the UK. Why might one of them get a bigger background dose?
-   Buttons: "More radon comes out of the rocks where they live" / "More people live near them" / "They use more electricity" (she can also type)
+   Buttons: "They use more electricity" / "More people live near them" / "More radon comes out of the rocks where they live" (she can also type)
    - Right ("More radon comes out of the rocks where they live"): Yes: some rocks give out more radon than others.
    - "More people live near them" (wrong idea people: ): Not quite: other people do not give out radiation. Some rocks give out more radon, so where you live matters.
    - "They use more electricity" (wrong idea electric: ): Not quite: using electricity does not add radiation. Some rocks give out more radon, so where you live matters.
@@ -324,6 +327,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 67. [4.11] Tutor asks: Now radon-222, ²²²₈₆Rn, decays in the same way. What is the atomic number of the nucleus it becomes?
    She types a number.
    - Right (84 atomic number): Yes: 84. The alpha particle takes 2 protons: 86 − 2 = 84.
+   - Her first wrong number: Check your working and have one more go: Now radon-222, ²²²₈₆Rn, decays in the same way. What is the atomic number of the nucleus it becomes? (then the replies below, for her second wrong number)
    - She types 88 (wrong idea add): Not quite: 84. The nucleus loses the alpha particle, so take 2 away: 86 − 2 = 84.
    - She types 82 (wrong idea four): Not quite: 84. Take 2 off the atomic number (the 2 protons) and 4 off the mass number: 86 − 2 = 84.
    - She types 218 (wrong idea mass): Not quite: 84. 218 is the new mass number, 222 − 4. The atomic number is 86 − 2 = 84.
@@ -339,7 +343,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 70. [4.10] Tutor asks: Potassium-40, ⁴⁰₁₉K, gives out a beta particle. Ca is calcium, Cl is chlorine and Ar is argon. Which is the new nucleus?
-   Buttons: "⁴⁰₁₈Ar" / "⁴⁰₂₀Ca" / "³⁶₁₇Cl" (she can also type)
+   Buttons: "⁴⁰₂₀Ca" / "⁴⁰₁₈Ar" / "³⁶₁₇Cl" (she can also type)
    - Right ("⁴⁰₂₀Ca"): Yes: ⁴⁰₂₀Ca. Top: 40 = 40 + 0. Bottom: 19 = 20 + (−1).
    - "³⁶₁₇Cl" (wrong idea alpha: ): Not quite: that is what alpha decay would give. In beta decay the top number stays 40 and the bottom goes up by 1: ⁴⁰₂₀Ca.
    - "⁴⁰₁₈Ar" (wrong idea down: ): Not quite: the atomic number goes up in beta decay, not down: 19 + 1 = 20, so ⁴⁰₂₀Ca.
@@ -349,16 +353,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 71. [4.12] Tutor: In one line: what must be true of the numbers in a nuclear equation?
    She types one line. The AI checks which of these points it makes: "the top numbers (mass numbers) add up the same on each side", "the bottom numbers (atomic numbers) add up the same on each side".
-   - All of them: Yes: your line makes every point. You have this: the top numbers (mass numbers) add up the same on each side. You have this: the bottom numbers (atomic numbers) add up the same on each side.
-   - Some (for example the first only): Partly there. You have this: the top numbers (mass numbers) add up the same on each side. Still needed: the bottom numbers (atomic numbers) add up the same on each side.
-   - None: Here is what a good line says. The top numbers (mass numbers) add up the same on each side. The bottom numbers (atomic numbers) add up the same on each side.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the bottom numbers (atomic numbers) add up the same on each side.
+   - None: Your line doesn't make the points yet. A good line says: the top numbers (mass numbers) add up the same on each side. The bottom numbers (atomic numbers) add up the same on each side.
    - Don't know: A good line would be: in a nuclear equation, the mass numbers on each side add up to the same total, and so do the atomic numbers. (with the turn-taking opener)
 
 72. [4.13] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 73. [4.14] Tutor asks: Quiz, question 1 of 6: what is an alpha particle made of?
-   Buttons: "A helium atom with its electrons" / "A fast electron" / "2 protons and 2 neutrons" (she can also type)
+   Buttons: "A helium atom with its electrons" / "2 protons and 2 neutrons" / "A fast electron" (she can also type)
    - Right ("2 protons and 2 neutrons"): Yes: 2 protons and 2 neutrons, a helium nucleus.
    - "A fast electron" (wrong idea w1: ): Not quite: that is a beta particle. An alpha particle is 2 protons and 2 neutrons.
    - "A helium atom with its electrons" (wrong idea w2: ): Not quite: it has no electrons: it is a helium nucleus, 2 protons and 2 neutrons.
@@ -366,7 +370,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: An alpha particle is 2 protons and 2 neutrons: a helium nucleus.
 
 74. [4.15] Tutor asks: Quiz, question 2 of 6: which radiation is stopped by a sheet of paper?
-   Buttons: "Alpha" / "Gamma" / "Beta" (she can also type)
+   Buttons: "Alpha" / "Beta" / "Gamma" (she can also type)
    - Right ("Alpha"): Yes: paper stops alpha.
    - "Beta" (wrong idea w1: ): Not quite: beta needs a few mm of aluminium. Paper stops alpha.
    - "Gamma" (wrong idea w2: ): Not quite: gamma is only reduced, by thick lead. Paper stops alpha.
@@ -374,7 +378,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Alpha is stopped by a sheet of paper.
 
 75. [4.16] Tutor asks: Quiz, question 3 of 6: in beta decay, what happens to the mass number?
-   Buttons: "It goes up by 1" / "It stays the same" / "It falls by 4" (she can also type)
+   Buttons: "It falls by 4" / "It goes up by 1" / "It stays the same" (she can also type)
    - Right ("It stays the same"): Yes: it stays the same; the atomic number goes up by 1.
    - "It falls by 4" (wrong idea w1: ): Not quite: that is alpha decay. In beta decay a neutron becomes a proton, so the mass number stays the same.
    - "It goes up by 1" (wrong idea w2: ): Not quite: the atomic number goes up by 1. The mass number stays the same.
@@ -390,7 +394,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Medical X-rays are man-made; cosmic rays and radon are natural.
 
 77. [4.18] Tutor asks: Quiz, question 5 of 6: a nucleus gives out a gamma ray. What happens to its atomic number?
-   Buttons: "It stays the same" / "It goes up by 1" / "It falls by 2" (she can also type)
+   Buttons: "It falls by 2" / "It goes up by 1" / "It stays the same" (she can also type)
    - Right ("It stays the same"): Yes: gamma has no mass and no charge, so both numbers stay the same.
    - "It falls by 2" (wrong idea w1: ): Not quite: that is alpha decay. Gamma has no mass and no charge, so the atomic number stays the same.
    - "It goes up by 1" (wrong idea w2: ): Not quite: that is beta decay. Gamma has no mass and no charge, so the atomic number stays the same.

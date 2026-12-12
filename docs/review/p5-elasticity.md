@@ -58,10 +58,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The bag stays longer when the force is removed, so it has deformed inelastically.
 
 10. [1.8] Tutor: In one line: what is the difference between elastic and inelastic deformation?
-   She types one line. The AI checks which of these points it makes: "After elastic deformation, an object goes back to its first shape.", "After inelastic deformation, it stays changed.".
-   - All of them: Yes: your line makes every point. You have this: After elastic deformation, an object goes back to its first shape. You have this: After inelastic deformation, it stays changed.
-   - Some (for example the first only): Partly there. You have this: After elastic deformation, an object goes back to its first shape. Still needed: After inelastic deformation, it stays changed.
-   - None: Here is what a good line says. After elastic deformation, an object goes back to its first shape. After inelastic deformation, it stays changed.
+   She types one line. The AI checks which of these points it makes: "After elastic deformation, an object goes back to its first shape", "After inelastic deformation, it stays changed".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: After inelastic deformation, it stays changed.
+   - None: Your line doesn't make the points yet. A good line says: After elastic deformation, an object goes back to its first shape. After inelastic deformation, it stays changed.
    - Don't know: A good line would be: after elastic deformation an object goes back to its first shape, but after inelastic deformation it stays changed. (with the turn-taking opener)
 
 ## Key point 2: Force and extension: F = ke
@@ -72,6 +72,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 12. [2.2] Tutor asks: A spring is 20 cm long. With a mass hung on it, it is 26 cm long. What is the extension, in cm?
    She types a number.
    - Right (6 cm): Yes: 26 − 20 = 6 cm.
+   - Her first wrong number: Check your working and have one more go: A spring is 20 cm long. With a mass hung on it, it is 26 cm long. What is the extension, in cm? (then the replies below, for her second wrong number)
    - She types 26 (wrong idea length): Not quite: 26 cm is the stretched length. The extension is how much longer it got: 26 − 20 = 6 cm.
    - She types 46 (wrong idea add): Not quite: take the original length away: 26 − 20 = 6 cm.
    - Any other wrong answer: Not quite: 6 cm. Extension = stretched length − original length = 26 − 20 = 6 cm.
@@ -85,6 +86,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 14. [2.3b] Tutor asks: A spring stretches 2 cm with a force of 1 N. If it stays proportional, how far does it stretch with a force of 3 N, in cm?
    She types a number.
    - Right (6 cm): Yes: three times the force gives three times the extension: 3 × 2 = 6 cm.
+   - Her first wrong number: Check your working and have one more go: A spring stretches 2 cm with a force of 1 N. If it stays proportional, how far does it stretch with a force of 3 N, in cm? (then the replies below, for her second wrong number)
    - She types 4 (wrong idea add): Not quite: 6 cm. Proportional means multiply, not add: three times the force gives 3 × 2 = 6 cm.
    - She types 5 (wrong idea add2): Not quite: 6 cm. Proportional means multiply: three times the force gives 3 × 2 = 6 cm.
    - Any other wrong answer: Not quite: 6 cm. Three times the force gives three times the extension: 3 × 2 = 6 cm.
@@ -107,11 +109,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Divide both sides by e: k = F ÷ e.
    She taps "Next step": Put in the numbers: k = 4 ÷ 0.08.
    She taps "Next step": k = 50 N/m.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 50 N/m." or "Not quite: it's 50 N/m. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 50 N/m." or "The answer is 50 N/m. The steps on the card show how.")
 
 19. [2.8] Tutor asks: Your turn. A force of 6 N stretches a spring by 3 cm. What is its spring constant, in N/m? (100 cm = 1 m.)
    She types a number.
    - Right (200 N/m): Yes: 3 cm = 0.03 m, and k = 6 ÷ 0.03 = 200 N/m.
+   - Her first wrong number: Check your working and have one more go: Your turn. A force of 6 N stretches a spring by 3 cm. What is its spring constant, in N/m? (100 cm = 1 m.) (then the replies below, for her second wrong number)
    - She types 2 (wrong idea cm): Not quite: 200 N/m. Change centimetres to metres first: 3 cm = 0.03 m. Then 6 ÷ 0.03 = 200 N/m.
    - She types 0.18 (wrong idea times): Not quite: 200 N/m. Divide the force by the extension: 6 ÷ 0.03 = 200 N/m.
    - She types 0.005 (wrong idea flip): Not quite: 200 N/m. Divide the force by the extension, not the other way round: 6 ÷ 0.03 = 200 N/m.
@@ -124,9 +127,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 21. [2.10] Tutor: In one line: what does F = k e tell you about a spring?
-   She types one line. The AI checks which of these points it makes: "The extension is proportional to the force.".
-   - All of them: Yes: your line makes the point. You have this: The extension is proportional to the force.
-   - None: Here is what a good line says. The extension is proportional to the force.
+   She types one line. The AI checks which of these points it makes: "The extension is proportional to the force".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: The extension is proportional to the force.
    - Don't know: A good line would be: for a spring, force = spring constant × extension, so the extension is proportional to the force up to the limit of proportionality. (with the turn-taking opener)
 
 ## Key point 3: Investigating force and extension
@@ -182,6 +185,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 32. [3.8] Tutor asks: Between two points on the straight part, the force goes up by 10 N and the extension by 0.25 m. What is the spring constant, in N/m?
    She types a number.
    - Right (40 N/m): Yes: 10 ÷ 0.25 = 40 N/m.
+   - Her first wrong number: Check your working and have one more go: Between two points on the straight part, the force goes up by 10 N and the extension by 0.25 m. What is the spring constant, in N/m? (then the replies below, for her second wrong number)
    - She types 2.5 (wrong idea times): Not quite: 40 N/m. Divide the force by the extension: 10 ÷ 0.25 = 40 N/m.
    - She types 0.025 (wrong idea flip): Not quite: 40 N/m. Divide the force by the extension, not the other way round: 10 ÷ 0.25 = 40 N/m.
    - Any other wrong answer: Not quite: 40 N/m. Gradient = rise in force ÷ rise in extension = 10 ÷ 0.25 = 40 N/m.
@@ -190,9 +194,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The gradient is 10 ÷ 0.25 = 40, so k = 40 N/m.
 
 33. [3.9] Tutor: In one line: what does a straight line through the origin on a force-extension graph show?
-   She types one line. The AI checks which of these points it makes: "It shows that force and extension are directly proportional.".
-   - All of them: Yes: your line makes the point. You have this: It shows that force and extension are directly proportional.
-   - None: Here is what a good line says. It shows that force and extension are directly proportional.
+   She types one line. The AI checks which of these points it makes: "It shows that force and extension are directly proportional".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: It shows that force and extension are directly proportional.
    - Don't know: A good line would be: a straight line through the origin on a force-extension graph shows that force and extension are directly proportional; its gradient is the spring constant. (with the turn-taking opener)
 
 ## Key point 4: Work done and elastic potential energy
@@ -215,11 +219,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Square the extension first: 0.08² = 0.0064.
    She taps "Next step": Ee = 0.5 × 50 × 0.0064.
    She taps "Next step": Ee = 0.16 J.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.16 J." or "Not quite: it's 0.16 J. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.16 J." or "The answer is 0.16 J. The steps on the card show how.")
 
 39. [4.5] Tutor asks: Your turn. A spring with k = 200 N/m is stretched by 0.1 m. How much elastic potential energy does it store, in J?
    She types a number.
    - Right (1 J): Yes: 0.1² = 0.01, and 0.5 × 200 × 0.01 = 1 J.
+   - Her first wrong number: Check your working and have one more go: Your turn. A spring with k = 200 N/m is stretched by 0.1 m. How much elastic potential energy does it store, in J? (then the replies below, for her second wrong number)
    - She types 10 (wrong idea nosquare): Not quite: 1 J. Square the extension: 0.1² = 0.01. Then 0.5 × 200 × 0.01 = 1 J.
    - She types 2 (wrong idea nohalf): Not quite: 1 J. Remember the ½: 0.5 × 200 × 0.01 = 1 J.
    - She types 20 (wrong idea neither): Not quite: 1 J. Square the extension and take half: 0.5 × 200 × 0.1² = 1 J.
@@ -231,6 +236,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 40. [4.6] Tutor asks: A spring with k = 400 N/m is stretched by 5 cm. How much energy does it store, in J?
    She types a number.
    - Right (0.5 J): Yes: 5 cm = 0.05 m, 0.05² = 0.0025, and 0.5 × 400 × 0.0025 = 0.5 J.
+   - Her first wrong number: Check your working and have one more go: A spring with k = 400 N/m is stretched by 5 cm. How much energy does it store, in J? (then the replies below, for her second wrong number)
    - She types 5000 (wrong idea cm): Not quite: 0.5 J. Change 5 cm to 0.05 m first. Then 0.5 × 400 × 0.05² = 0.5 J.
    - She types 10 (wrong idea nosquare): Not quite: 0.5 J. Square the extension: 0.05² = 0.0025. Then 0.5 × 400 × 0.0025 = 0.5 J.
    - Any other wrong answer: Not quite: 0.5 J. 5 cm = 0.05 m, so Ee = 0.5 × 400 × 0.0025 = 0.5 J.
@@ -239,10 +245,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 5 cm = 0.05 m, so Ee = 0.5 × 400 × 0.05² = 0.5 × 400 × 0.0025 = 0.5 J.
 
 41. [4.7] Tutor: In one line: what is elastic potential energy, and how do you work it out?
-   She types one line. The AI checks which of these points it makes: "It is energy stored in a stretched or squashed object.", "It is worked out with Ee = ½ k e².".
-   - All of them: Yes: your line makes every point. You have this: It is energy stored in a stretched or squashed object. You have this: It is worked out with Ee = ½ k e².
-   - Some (for example the first only): Partly there. You have this: It is energy stored in a stretched or squashed object. Still needed: It is worked out with Ee = ½ k e².
-   - None: Here is what a good line says. It is energy stored in a stretched or squashed object. It is worked out with Ee = ½ k e².
+   She types one line. The AI checks which of these points it makes: "It is energy stored in a stretched or squashed object", "It is worked out with Ee = ½ k e²".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It is worked out with Ee = ½ k e².
+   - None: Your line doesn't make the points yet. A good line says: It is energy stored in a stretched or squashed object. It is worked out with Ee = ½ k e².
    - Don't know: A good line would be: elastic potential energy is the energy stored in a stretched or squashed object: Ee = ½ k e². (with the turn-taking opener)
 
 42. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

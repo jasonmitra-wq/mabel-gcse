@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Current is the rate of flow of charge, measured in amperes.
 
 3. [1.1b] Tutor asks: Second: for the same potential difference, what does a bigger resistance do to the current?
-   Buttons: "It does not change the current" / "It makes the current smaller" / "It makes the current bigger" (she can also type)
+   Buttons: "It makes the current smaller" / "It does not change the current" / "It makes the current bigger" (she can also type)
    - Right ("It makes the current smaller"): Yes: a bigger resistance makes the current smaller, and a smaller resistance makes it bigger. You will need that later in this lesson.
    - "It makes the current bigger" (wrong idea bigger: ): Not quite: a bigger resistance makes the current smaller, and a smaller resistance makes it bigger. Resistance is how hard it is for charge to flow.
    - "It does not change the current" (wrong idea same: ): Not quite: the current is not fixed. Resistance is how hard it is for charge to flow, so a bigger resistance makes the current smaller.
@@ -28,7 +28,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A bigger resistance makes the current smaller, and a smaller resistance makes it bigger.
 
 4. [1.1c] Tutor asks: Third: why does a filament lamp's I-V graph curve?
-   Buttons: "Its resistance falls as it gets hotter" / "Its resistance increases as it gets hotter" / "It lets current flow one way only" (she can also type)
+   Buttons: "Its resistance increases as it gets hotter" / "It lets current flow one way only" / "Its resistance falls as it gets hotter" (she can also type)
    - Right ("Its resistance increases as it gets hotter"): Yes: as the filament gets hotter, its resistance increases, so each extra volt adds less current than the one before.
    - "It lets current flow one way only" (wrong idea diode: ): Not quite: as the filament gets hotter, its resistance increases. Letting current flow one way only is what a diode does.
    - "Its resistance falls as it gets hotter" (wrong idea falls: ): Not quite: it is the other way round. As the filament gets hotter, its resistance increases, so each extra volt adds less current than the one before.
@@ -53,7 +53,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 10. [1.4b] Tutor asks: Which symbol is a long thin line next to a short thick one?
-   Buttons: "A battery" / "A cell" / "A lamp" (she can also type)
+   Buttons: "A cell" / "A battery" / "A lamp" (she can also type)
    - Right ("A cell"): Yes: a cell.
    - "A lamp" (wrong idea lamp: ): Not quite: that is a cell. A lamp is a circle with a cross in it.
    - "A battery" (wrong idea battery: ): Not quite: that is one cell. A battery is two or more of them side by side.
@@ -74,7 +74,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 15. [1.9b] Tutor asks: In a torch, a cell, a switch and a lamp make one loop with no branches. Are the switch and the lamp in series or in parallel?
-   Buttons: "Neither" / "In series" / "In parallel" (she can also type)
+   Buttons: "In parallel" / "Neither" / "In series" (she can also type)
    - Right ("In series"): Yes: in series, so the same current flows through the switch and the lamp.
    - "In parallel" (wrong idea par: ): Not quite: in series. Parallel means on separate branches; one after another in a single loop is series.
    - "Neither" (wrong idea neither: ): Not quite: in series. One after another in a single loop is what series means.
@@ -89,7 +89,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 18. [1.5e] Tutor asks: Which meter measures the current?
-   Buttons: "The voltmeter, a circle with V in it" / "The lamp, a circle with a cross in it" / "The ammeter, a circle with A in it" (she can also type)
+   Buttons: "The lamp, a circle with a cross in it" / "The voltmeter, a circle with V in it" / "The ammeter, a circle with A in it" (she can also type)
    - Right ("The ammeter, a circle with A in it"): Yes: the ammeter, a circle with A in it.
    - "The voltmeter, a circle with V in it" (wrong idea volt: ): Not quite: the ammeter, a circle with A in it. The voltmeter measures the potential difference.
    - "The lamp, a circle with a cross in it" (wrong idea lamp: ): Not quite: the ammeter, a circle with A in it. A lamp gives out light; it does not measure anything.
@@ -114,7 +114,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 24. [1.8a] Tutor asks: Which symbol is a resistor with an arrow through it?
-   Buttons: "A fuse" / "A variable resistor" / "A diode" (she can also type)
+   Buttons: "A diode" / "A fuse" / "A variable resistor" (she can also type)
    - Right ("A variable resistor"): Yes: a variable resistor. The arrow shows that its resistance can be changed.
    - "A diode" (wrong idea diode: ): Not quite: a variable resistor. A diode is a triangle with a bar across its tip.
    - "A fuse" (wrong idea fuse: ): Not quite: a variable resistor. A fuse is a rectangle with a line through it, not an arrow.
@@ -133,13 +133,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 26. [1.13] Tutor: In one line: how can you tell whether two components are in series or in parallel?
    She types one line. The AI checks which of these points it makes: "in series they are one after another in a single loop", "in parallel they are on separate branches".
-   - All of them: Yes: your line makes every point. You have this: in series they are one after another in a single loop. You have this: in parallel they are on separate branches.
-   - Some (for example the first only): Partly there. You have this: in series they are one after another in a single loop. Still needed: in parallel they are on separate branches.
-   - None: Here is what a good line says. In series they are one after another in a single loop. In parallel they are on separate branches.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in parallel they are on separate branches.
+   - None: Your line doesn't make the points yet. A good line says: in series they are one after another in a single loop. In parallel they are on separate branches.
    - Don't know: A good line would be: in series they are one after another in a single loop; in parallel they are on separate branches. (with the turn-taking opener)
 
 27. [1.14] Tutor asks: What does a diode do?
-   Buttons: "It gives out light" / "It lets current flow in one direction only" / "It measures the current" (she can also type)
+   Buttons: "It measures the current" / "It gives out light" / "It lets current flow in one direction only" (she can also type)
    - Right ("It lets current flow in one direction only"): Yes: a diode lets current flow in one direction only. Its triangle points the way the current can flow.
    - "It gives out light" (wrong idea led: ): Not quite: a diode lets current flow in one direction only. A diode that also gives out light is an LED.
    - "It measures the current" (wrong idea meter: ): Not quite: a diode lets current flow in one direction only. The ammeter measures the current.
@@ -156,7 +156,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 30. [2.3] Tutor asks: Have a guess: as a thermistor gets warmer, what do you think happens to its resistance?
-   Buttons: "It goes up" / "It stays the same" / "It goes down" (she can also type)
+   Buttons: "It stays the same" / "It goes up" / "It goes down" (she can also type)
    - Right ("It goes down"): Yes: as a thermistor gets warmer, its resistance goes down.
    - "It goes up": In fact it goes down: as a thermistor gets warmer, its resistance falls. That is the opposite of a filament lamp.
    - "It stays the same" (wrong idea same: ): In fact it goes down: a thermistor's resistance does not stay the same as its temperature changes.
@@ -168,7 +168,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 32. [2.5] Tutor asks: A thermistor has the same potential difference across it all the time. It warms up. What happens to the current through it?
-   Buttons: "It stays the same" / "It goes up" / "It goes down" (she can also type)
+   Buttons: "It stays the same" / "It goes down" / "It goes up" (she can also type)
    - Right ("It goes up"): Yes. Its resistance falls, and a smaller resistance makes the current bigger.
    - "It goes down": Not quite: it goes up. A warmer thermistor has a lower resistance, and for the same potential difference a lower resistance lets a bigger current through.
    - "It stays the same" (wrong idea M5: A cell or battery always gives the same current, whatever circuit it is in.): Not quite: it goes up. The current is not fixed: a warmer thermistor has a lower resistance, so a bigger current flows.
@@ -200,9 +200,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [2.11] Tutor: In one line: what does a thermistor do, and what is it used for?
    She types one line. The AI checks which of these points it makes: "as it gets hotter, its resistance decreases", "it senses temperature, for example in a thermostat".
-   - All of them: Yes: your line makes every point. You have this: as it gets hotter, its resistance decreases. You have this: it senses temperature, for example in a thermostat.
-   - Some (for example the first only): Partly there. You have this: as it gets hotter, its resistance decreases. Still needed: it senses temperature, for example in a thermostat.
-   - None: Here is what a good line says. As it gets hotter, its resistance decreases. It senses temperature, for example in a thermostat.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it senses temperature, for example in a thermostat.
+   - None: Your line doesn't make the points yet. A good line says: as it gets hotter, its resistance decreases. It senses temperature, for example in a thermostat.
    - Don't know: A good line would be: as a thermistor gets hotter, its resistance decreases, so it can sense temperature, for example in a thermostat. (with the turn-taking opener)
 
 39. [2.12] Tutor asks: Which symbol is a diode with two arrows coming out of it?
@@ -223,7 +223,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 42. [3.3] Tutor asks: Have a guess: as the light on an LDR gets brighter, what do you think happens to its resistance?
-   Buttons: "It goes up" / "It stays the same" / "It goes down" (she can also type)
+   Buttons: "It stays the same" / "It goes up" / "It goes down" (she can also type)
    - Right ("It goes down"): Noted. Now test your guess.
    - "It goes up": Noted. Now test your guess.
    - "It stays the same" (wrong idea same: ): Noted. Now test your guess.
@@ -239,7 +239,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 45. [3.6] Tutor asks: Which component would you use to switch a fan on when a room gets too hot?
-   Buttons: "An LDR" / "A diode" / "A thermistor" (she can also type)
+   Buttons: "A thermistor" / "An LDR" / "A diode" (she can also type)
    - Right ("A thermistor"): Yes: a thermistor, because it senses temperature.
    - "An LDR" (wrong idea ldr: ): Not quite: a thermistor. It senses temperature; an LDR senses light.
    - "A diode" (wrong idea diode: ): Not quite: a thermistor, because it senses temperature. A diode only lets current flow one way; it does not sense anything.
@@ -259,13 +259,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 49. [3.10] Tutor: In one line: what does an LDR do, and how is it different from a thermistor?
    She types one line. The AI checks which of these points it makes: "brighter light means a lower resistance", "an LDR senses light, a thermistor senses temperature".
-   - All of them: Yes: your line makes every point. You have this: brighter light means a lower resistance. You have this: an LDR senses light, a thermistor senses temperature.
-   - Some (for example the first only): Partly there. You have this: brighter light means a lower resistance. Still needed: an LDR senses light, a thermistor senses temperature.
-   - None: Here is what a good line says. Brighter light means a lower resistance. An LDR senses light, a thermistor senses temperature.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: an LDR senses light, a thermistor senses temperature.
+   - None: Your line doesn't make the points yet. A good line says: brighter light means a lower resistance. An LDR senses light, a thermistor senses temperature.
    - Don't know: A good line would be: brighter light means a lower resistance; an LDR senses light, and a thermistor senses temperature. (with the turn-taking opener)
 
 50. [3.11] Tutor asks: In a circuit diagram, which symbol is a resistor in a circle with two arrows pointing in?
-   Buttons: "An LED" / "An LDR" / "A thermistor" (she can also type)
+   Buttons: "An LDR" / "An LED" / "A thermistor" (she can also type)
    - Right ("An LDR"): Yes: an LDR. The arrows point in, to show light falling on it.
    - "An LED" (wrong idea led: ): Not quite: an LDR. Its arrows point in, for light falling on it; an LED's arrows point out.
    - "A thermistor" (wrong idea therm: ): Not quite: an LDR. A thermistor has a line through it that ends in a tail, and no arrows.
@@ -288,7 +288,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The voltmeter goes in parallel across the component, to measure the potential difference across it.
 
 53. [4.3] Tutor asks: And why does the ammeter go in series with the thermistor?
-   Buttons: "To keep the thermistor cool" / "So the same current flows through both" / "To measure the potential difference" (she can also type)
+   Buttons: "To measure the potential difference" / "To keep the thermistor cool" / "So the same current flows through both" (she can also type)
    - Right ("So the same current flows through both"): Yes: in series, the same current flows through the ammeter and the thermistor, so the ammeter reads the thermistor's current.
    - "To measure the potential difference" (wrong idea pd: ): Not quite: the voltmeter measures the potential difference. The ammeter is in series so the same current flows through it and the thermistor.
    - "To keep the thermistor cool" (wrong idea cool: ): Not quite: the ammeter does not change the temperature. It is in series so the same current flows through it and the thermistor.
@@ -304,7 +304,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 56. [4.5] Tutor asks: A student draws the ammeter in this circuit as a circle with V in it. What is wrong?
-   Buttons: "Nothing is wrong" / "It should be a circle with A in it" / "It should be a rectangle" (she can also type)
+   Buttons: "Nothing is wrong" / "It should be a rectangle" / "It should be a circle with A in it" (she can also type)
    - Right ("It should be a circle with A in it"): Yes: a circle with V in it is a voltmeter. The ammeter is a circle with A in it.
    - "It should be a rectangle" (wrong idea rect: ): Not quite: a rectangle is a resistor. The ammeter is a circle with A in it; a circle with V in it is a voltmeter.
    - "Nothing is wrong" (wrong idea none: ): Not quite: a circle with V in it is a voltmeter, so the diagram shows the wrong meter. The ammeter is a circle with A in it.
@@ -316,7 +316,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 58. [4.7] Tutor asks: How would you test an LDR instead?
-   Buttons: "Change the temperature of the water" / "Change the cell for a bigger one" / "Change the light on it, for example by moving a lamp closer" (she can also type)
+   Buttons: "Change the cell for a bigger one" / "Change the temperature of the water" / "Change the light on it, for example by moving a lamp closer" (she can also type)
    - Right ("Change the light on it, for example by moving a lamp closer"): Yes: change the light intensity, for example by moving a lamp closer, and record the readings each time.
    - "Change the temperature of the water" (wrong idea water: ): Not quite: an LDR reacts to light, not temperature, so change the light on it, for example by moving a lamp closer.
    - "Change the cell for a bigger one" (wrong idea cell: ): Not quite: an LDR reacts to light, so change the light on it, for example by moving a lamp closer. A bigger cell would change the potential difference instead.
@@ -336,18 +336,19 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": You want R, so divide both sides by I: R = V ÷ I.
    She taps "Next step": Put the numbers in: R = 6 ÷ 0.002 = 3000.
    She taps "Next step": The resistance is 3000 Ω.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3000 Ω." or "Not quite: it's 3000 Ω. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3000 Ω." or "The answer is 3000 Ω. The steps on the card show how.")
 
 62. [4.10] Tutor: And here is the same thermistor after the water is heated. Tap "Show the first step" under it.
    The card: "Worked example: The water is heated. With the same 6 V, the current rises to 0.03 A. What is the resistance now?"
    She taps "Show the first step": Use R = V ÷ I again.
    She taps "Next step": Put the numbers in: R = 6 ÷ 0.03 = 200.
    She taps "Next step": The resistance is 200 Ω: lower, because the thermistor is hotter.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 Ω." or "Not quite: it's 200 Ω. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 200 Ω." or "The answer is 200 Ω. The steps on the card show how.")
 
 63. [4.11] Tutor asks: Your turn. In the practical, the voltmeter reads 6 V and the ammeter reads 0.05 A. What is the thermistor's resistance, in ohms?
    She types a number.
    - Right (120 Ω): Yes: 120 Ω. R = V ÷ I = 6 ÷ 0.05 = 120.
+   - Her first wrong number: Check your working and have one more go: Your turn. In the practical, the voltmeter reads 6 V and the ammeter reads 0.05 A. What is the thermistor's resistance, in ohms? (then the replies below, for her second wrong number)
    - She types 0.3 (wrong idea multiplied): Not quite: it's 120 Ω. You multiplied; resistance needs dividing: R = V ÷ I = 6 ÷ 0.05 = 120.
    - She types 0.00833 (wrong idea upside-down): Not quite: it's 120 Ω. You divided the current by the potential difference; it is the other way up: R = V ÷ I = 6 ÷ 0.05 = 120.
    - Any other wrong answer: Not quite: it's 120 Ω. R = V ÷ I = 6 ÷ 0.05 = 120.
@@ -360,9 +361,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 65. [4.13] Tutor: In one line: how do you find how a thermistor's resistance changes with temperature?
    She types one line. The AI checks which of these points it makes: "ammeter in series, voltmeter in parallel across it", "change the temperature and work out V ÷ I each time".
-   - All of them: Yes: your line makes every point. You have this: ammeter in series, voltmeter in parallel across it. You have this: change the temperature and work out V ÷ I each time.
-   - Some (for example the first only): Partly there. You have this: ammeter in series, voltmeter in parallel across it. Still needed: change the temperature and work out V ÷ I each time.
-   - None: Here is what a good line says. Ammeter in series, voltmeter in parallel across it. Change the temperature and work out V ÷ I each time.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: change the temperature and work out V ÷ I each time.
+   - None: Your line doesn't make the points yet. A good line says: ammeter in series, voltmeter in parallel across it. Change the temperature and work out V ÷ I each time.
    - Don't know: A good line would be: ammeter in series and voltmeter in parallel across it; change the temperature and work out V ÷ I each time. (with the turn-taking opener)
 
 66. [4.14] Tutor asks: Why do you put the thermistor in water for this test?
@@ -378,7 +379,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 68. [5.1] Tutor asks: Quiz, question 1 of 7: How is a battery drawn in a circuit diagram?
-   Buttons: "As a circle with a cross in it" / "As a rectangle" / "As two or more cells side by side" (she can also type)
+   Buttons: "As a circle with a cross in it" / "As two or more cells side by side" / "As a rectangle" (she can also type)
    - Right ("As two or more cells side by side"): Yes. A battery is two or more cells side by side.
    - "As a circle with a cross in it" (wrong idea w1: ): Not quite. A battery is two or more cells side by side. A circle with a cross in it is a lamp.
    - "As a rectangle" (wrong idea w2: ): Not quite. A battery is two or more cells side by side. A rectangle is a resistor.
@@ -386,7 +387,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A battery is two or more cells side by side.
 
 69. [5.2] Tutor asks: Quiz, question 2 of 7: Which symbol is a fuse?
-   Buttons: "A circle with a cross in it" / "A rectangle with a line through it" / "A rectangle with an arrow through it" (she can also type)
+   Buttons: "A rectangle with an arrow through it" / "A circle with a cross in it" / "A rectangle with a line through it" (she can also type)
    - Right ("A rectangle with a line through it"): Yes. A fuse is a rectangle with a line through it.
    - "A rectangle with an arrow through it" (wrong idea w1: ): Not quite. A fuse is a rectangle with a line through it. A rectangle with an arrow through it is a variable resistor.
    - "A circle with a cross in it" (wrong idea w2: ): Not quite. A fuse is a rectangle with a line through it. A circle with a cross in it is a lamp.
@@ -394,7 +395,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A fuse is a rectangle with a line through it.
 
 70. [5.3] Tutor asks: Quiz, question 3 of 7: Components on separate branches of a circuit are…
-   Buttons: "in series" / "switched off" / "in parallel" (she can also type)
+   Buttons: "switched off" / "in series" / "in parallel" (she can also type)
    - Right ("in parallel"): Yes. Separate branches are in parallel.
    - "in series" (wrong idea w1: ): Not quite. Separate branches are in parallel. In series means one after another in a single loop.
    - "switched off" (wrong idea w2: ): Not quite. Separate branches are in parallel. Being on a branch does not switch a component off.
@@ -402,7 +403,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Separate branches are in parallel.
 
 71. [5.4] Tutor asks: Quiz, question 4 of 7: What happens to the resistance of a thermistor as it cools down?
-   Buttons: "It decreases" / "It stays the same" / "It increases" (she can also type)
+   Buttons: "It increases" / "It stays the same" / "It decreases" (she can also type)
    - Right ("It increases"): Yes. As a thermistor cools, its resistance increases.
    - "It decreases" (wrong idea w1: ): Not quite. As a thermistor cools, its resistance increases. It decreases when the thermistor gets hotter; cooling does the opposite.
    - "It stays the same" (wrong idea w2: ): Not quite. As a thermistor cools, its resistance increases. A thermistor's resistance changes with its temperature.
@@ -410,7 +411,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: As a thermistor cools, its resistance increases.
 
 72. [5.5] Tutor asks: Quiz, question 5 of 7: What happens to the resistance of an LDR as the light gets brighter?
-   Buttons: "It increases" / "It decreases" / "It stays the same" (she can also type)
+   Buttons: "It stays the same" / "It decreases" / "It increases" (she can also type)
    - Right ("It decreases"): Yes. As the light gets brighter, an LDR's resistance decreases.
    - "It increases" (wrong idea w1: ): Not quite. As the light gets brighter, an LDR's resistance decreases. It increases in the dark, not in bright light.
    - "It stays the same" (wrong idea w2: ): Not quite. As the light gets brighter, an LDR's resistance decreases. An LDR's resistance changes with the light on it.

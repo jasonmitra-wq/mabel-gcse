@@ -45,6 +45,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 9. [1.7] Tutor asks: A car's thinking distance is 12 m and its braking distance is 24 m. What is its stopping distance, in m?
    She types a number.
    - Right (36 m): Yes: 12 + 24 = 36 m.
+   - Her first wrong number: Check your working and have one more go: A car's thinking distance is 12 m and its braking distance is 24 m. What is its stopping distance, in m? (then the replies below, for her second wrong number)
    - She types 12 (wrong idea subtract): Not quite: 36 m. The stopping distance is both parts added together: 12 + 24 = 36 m.
    - She types 2 (wrong idea divide): Not quite: 36 m. Add the two parts: 12 + 24 = 36 m.
    - She types 288 (wrong idea times): Not quite: 36 m. Add the two parts, do not multiply them: 12 + 24 = 36 m.
@@ -61,11 +62,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Thinking distance = speed × time to react.
    She taps "Next step": Put in the numbers: 10 × 0.7.
    She taps "Next step": Thinking distance = 7 m.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 7 m." or "Not quite: it's 7 m. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 7 m." or "The answer is 7 m. The steps on the card show how.")
 
 12. [1.9] Tutor asks: Your turn. A car travels at 20 m/s. The driver takes 0.6 s to react. What is the thinking distance, in m?
    She types a number.
    - Right (12 m): Yes: 20 × 0.6 = 12 m.
+   - Her first wrong number: Check your working and have one more go: Your turn. A car travels at 20 m/s. The driver takes 0.6 s to react. What is the thinking distance, in m? (then the replies below, for her second wrong number)
    - She types 33.3 (wrong idea divide): Not quite: 12 m. Multiply the speed by the time: 20 × 0.6 = 12 m.
    - She types 20.6 (wrong idea add): Not quite: 12 m. Multiply the speed by the time, do not add them: 20 × 0.6 = 12 m.
    - Any other wrong answer: Not quite: 12 m. Distance = speed × time = 20 × 0.6 = 12 m.
@@ -86,10 +88,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A curve that gets steeper means each extra bit of speed adds more stopping distance than the last.
 
 15. [1.12] Tutor: In one line: what two parts make up a stopping distance?
-   She types one line. The AI checks which of these points it makes: "The thinking distance, while the driver reacts.", "The braking distance, while the brakes slow the car.".
-   - All of them: Yes: your line makes every point. You have this: The thinking distance, while the driver reacts. You have this: The braking distance, while the brakes slow the car.
-   - Some (for example the first only): Partly there. You have this: The thinking distance, while the driver reacts. Still needed: The braking distance, while the brakes slow the car.
-   - None: Here is what a good line says. The thinking distance, while the driver reacts. The braking distance, while the brakes slow the car.
+   She types one line. The AI checks which of these points it makes: "The thinking distance, while the driver reacts", "The braking distance, while the brakes slow the car".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The braking distance, while the brakes slow the car.
+   - None: Your line doesn't make the points yet. A good line says: The thinking distance, while the driver reacts. The braking distance, while the brakes slow the car.
    - Don't know: A good line would be: a stopping distance is the thinking distance, while the driver reacts, plus the braking distance, while the brakes slow the car. (with the turn-taking opener)
 
 ## Key point 2: Factors affecting reaction time and thinking distance
@@ -103,6 +105,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 18. [2.3] Tutor asks: A driver at 15 m/s has a reaction time of 0.5 s. When tired, it is 0.9 s. How much longer is the thinking distance when tired, in m?
    She types a number.
    - Right (6 m): Yes: alert, 15 × 0.5 = 7.5 m; tired, 15 × 0.9 = 13.5 m. A longer reaction time gives a thinking distance 6 m longer.
+   - Her first wrong number: Check your working and have one more go: A driver at 15 m/s has a reaction time of 0.5 s. When tired, it is 0.9 s. How much longer is the thinking distance when tired, in m? (then the replies below, for her second wrong number)
    - She types 13.5 (wrong idea tired): Not quite: 13.5 m is the tired thinking distance. The alert one is 15 × 0.5 = 7.5 m, so it is 13.5 − 7.5 = 6 m longer.
    - She types 7.5 (wrong idea alert): Not quite: 7.5 m is the alert thinking distance. The tired one is 15 × 0.9 = 13.5 m, so it is 6 m longer.
    - Any other wrong answer: Not quite: 6 m. Alert: 15 × 0.5 = 7.5 m. Tired: 15 × 0.9 = 13.5 m. The difference is 6 m.
@@ -125,6 +128,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 23. [2.7] Tutor asks: Three catches give reaction times of 0.25 s, 0.21 s and 0.23 s. What is the mean reaction time, in s?
    She types a number.
    - Right (0.23 s): Yes: 0.25 + 0.21 + 0.23 = 0.69, and 0.69 ÷ 3 = 0.23 s.
+   - Her first wrong number: Check your working and have one more go: Three catches give reaction times of 0.25 s, 0.21 s and 0.23 s. What is the mean reaction time, in s? (then the replies below, for her second wrong number)
    - She types 0.69 (wrong idea sum): Not quite: 0.69 s is the total. Divide by the number of catches, 3: 0.69 ÷ 3 = 0.23 s.
    - She types 0.04 (wrong idea range): Not quite: 0.04 s is the gap between the biggest and smallest. The mean is the total ÷ 3: 0.69 ÷ 3 = 0.23 s.
    - Any other wrong answer: Not quite: 0.23 s. Add the three times, 0.69 s, and divide by 3: 0.23 s.
@@ -133,10 +137,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The mean is (0.25 + 0.21 + 0.23) ÷ 3 = 0.69 ÷ 3 = 0.23 s.
 
 24. [2.8] Tutor: In one line: what makes a driver's thinking distance longer?
-   She types one line. The AI checks which of these points it makes: "A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer.", "A higher speed makes it longer.".
-   - All of them: Yes: your line makes every point. You have this: A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. You have this: A higher speed makes it longer.
-   - Some (for example the first only): Partly there. You have this: A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. Still needed: A higher speed makes it longer.
-   - None: Here is what a good line says. A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. A higher speed makes it longer.
+   She types one line. The AI checks which of these points it makes: "A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer", "A higher speed makes it longer".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A higher speed makes it longer.
+   - None: Your line doesn't make the points yet. A good line says: A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. A higher speed makes it longer.
    - Don't know: A good line would be: a driver's thinking distance is longer with a longer reaction time, from tiredness, alcohol, drugs or distractions, or at a higher speed. (with the turn-taking opener)
 
 ## Key point 3: Factors affecting braking distance
@@ -153,6 +157,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 28. [3.4] Tutor asks: A car's braking distance at 15 m/s is 18 m. On the same road, with the same braking force, what is its braking distance at 30 m/s, in m?
    She types a number.
    - Right (72 m): Yes: double the speed gives four times the braking distance: 4 × 18 = 72 m.
+   - Her first wrong number: Check your working and have one more go: A car's braking distance at 15 m/s is 18 m. On the same road, with the same braking force, what is its braking distance at 30 m/s, in m? (then the replies below, for her second wrong number)
    - She types 36 (wrong idea double): Not quite: 72 m. Braking distance does not just double. Double the speed gives four times the distance: 4 × 18 = 72 m.
    - She types 18 (wrong idea same): Not quite: 72 m. A faster car needs further to stop. Double the speed gives four times the distance: 4 × 18 = 72 m.
    - Any other wrong answer: Not quite: 72 m. Double the speed means four times the braking distance: 4 × 18 = 72 m.
@@ -182,10 +187,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 34. [3.8] Tutor: In one line: name two things that make a braking distance longer.
-   She types one line. The AI checks which of these points it makes: "A higher speed makes the braking distance longer.", "Wet or icy roads, worn tyres or worn brakes make it longer.".
-   - All of them: Yes: your line makes every point. You have this: A higher speed makes the braking distance longer. You have this: Wet or icy roads, worn tyres or worn brakes make it longer.
-   - Some (for example the first only): Partly there. You have this: A higher speed makes the braking distance longer. Still needed: Wet or icy roads, worn tyres or worn brakes make it longer.
-   - None: Here is what a good line says. A higher speed makes the braking distance longer. Wet or icy roads, worn tyres or worn brakes make it longer.
+   She types one line. The AI checks which of these points it makes: "A higher speed makes the braking distance longer", "Wet or icy roads, worn tyres or worn brakes make it longer".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Wet or icy roads, worn tyres or worn brakes make it longer.
+   - None: Your line doesn't make the points yet. A good line says: A higher speed makes the braking distance longer. Wet or icy roads, worn tyres or worn brakes make it longer.
    - Don't know: A good line would be: a braking distance is longer at a higher speed, and on wet or icy roads or with worn tyres or brakes. (with the turn-taking opener)
 
 ## Key point 4: Energy and braking
@@ -211,6 +216,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 39. [4.4b] Tutor asks: A 1000 kg car moves at 10 m/s. What is its kinetic energy, in J?
    She types a number.
    - Right (50000 J): Yes: ½ × 1000 × 10² = 0.5 × 1000 × 100 = 50 000 J.
+   - Her first wrong number: Check your working and have one more go: A 1000 kg car moves at 10 m/s. What is its kinetic energy, in J? (then the replies below, for her second wrong number)
    - She types 5000 (wrong idea nosquare): Not quite: 50 000 J. Square the speed first: 10² = 100. Then 0.5 × 1000 × 100 = 50 000 J.
    - She types 100000 (wrong idea nohalf): Not quite: 50 000 J. Remember the ½: 0.5 × 1000 × 100 = 50 000 J.
    - Any other wrong answer: Not quite: 50 000 J. Ek = ½ × 1000 × 10² = 0.5 × 1000 × 100 = 50 000 J.
@@ -236,11 +242,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Use F = m a: force (N) = mass (kg) × acceleration (m/s²).
    She taps "Next step": Put in the numbers: F = 1000 × 5.
    She taps "Next step": F = 5000 N.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 5000 N." or "Not quite: it's 5000 N. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 5000 N." or "The answer is 5000 N. The steps on the card show how.")
 
 45. [4.8] Tutor asks: Your turn. A 1500 kg car slows from 30 m/s to a stop in 5 s. What braking force acts on it, in N?
    She types a number.
    - Right (9000 N): Yes: a = 30 ÷ 5 = 6 m/s², and F = 1500 × 6 = 9000 N.
+   - Her first wrong number: Check your working and have one more go: Your turn. A 1500 kg car slows from 30 m/s to a stop in 5 s. What braking force acts on it, in N? (then the replies below, for her second wrong number)
    - She types 45000 (wrong idea velocity): Not quite: 9000 N. Find the deceleration first: 30 ÷ 5 = 6 m/s². Then F = 1500 × 6 = 9000 N.
    - She types 6 (wrong idea accel): Not quite: 6 m/s² is the deceleration. Multiply by the mass: F = 1500 × 6 = 9000 N.
    - She types 300 (wrong idea mass): Not quite: 9000 N. Find the deceleration first, 30 ÷ 5 = 6 m/s², then F = m a = 1500 × 6 = 9000 N.
@@ -250,10 +257,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: a = 30 ÷ 5 = 6 m/s², so F = m a = 1500 × 6 = 9000 N.
 
 46. [4.9] Tutor: In one line: what happens to a car's energy when it brakes?
-   She types one line. The AI checks which of these points it makes: "The friction in the brakes does work.", "The car's kinetic energy goes to the thermal store of the brakes.".
-   - All of them: Yes: your line makes every point. You have this: The friction in the brakes does work. You have this: The car's kinetic energy goes to the thermal store of the brakes.
-   - Some (for example the first only): Partly there. You have this: The friction in the brakes does work. Still needed: The car's kinetic energy goes to the thermal store of the brakes.
-   - None: Here is what a good line says. The friction in the brakes does work. The car's kinetic energy goes to the thermal store of the brakes.
+   She types one line. The AI checks which of these points it makes: "The friction in the brakes does work", "The car's kinetic energy goes to the thermal store of the brakes".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The car's kinetic energy goes to the thermal store of the brakes.
+   - None: Your line doesn't make the points yet. A good line says: The friction in the brakes does work. The car's kinetic energy goes to the thermal store of the brakes.
    - Don't know: A good line would be: when a car brakes, the friction in the brakes does work, transferring the car's kinetic energy to the thermal store of the brakes. (with the turn-taking opener)
 
 47. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

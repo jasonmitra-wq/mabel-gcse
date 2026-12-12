@@ -82,10 +82,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The speed is steady, but going round a circle the direction keeps changing, so the velocity keeps changing.
 
 16. [1.12] Tutor: In one line: what is the difference between a scalar and a vector?
-   She types one line. The AI checks which of these points it makes: "A scalar has a size only.", "A vector has a size and a direction.".
-   - All of them: Yes: your line makes every point. You have this: A scalar has a size only. You have this: A vector has a size and a direction.
-   - Some (for example the first only): Partly there. You have this: A scalar has a size only. Still needed: A vector has a size and a direction.
-   - None: Here is what a good line says. A scalar has a size only. A vector has a size and a direction.
+   She types one line. The AI checks which of these points it makes: "A scalar has a size only", "A vector has a size and a direction".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A vector has a size and a direction.
+   - None: Your line doesn't make the points yet. A good line says: A scalar has a size only. A vector has a size and a direction.
    - Don't know: A good line would be: a scalar has only a size, but a vector has a size and a direction. (with the turn-taking opener)
 
 ## Key point 2: Speed, velocity and distance-time graphs
@@ -104,11 +104,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: v = s ÷ t.
    She taps "Next step": Put in the numbers: v = 450 ÷ 30.
    She taps "Next step": v = 15 m/s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 15 m/s." or "Not quite: it's 15 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 15 m/s." or "The answer is 15 m/s. The steps on the card show how.")
 
 21. [2.5] Tutor asks: Your turn. A bus travels 1000 m in 125 s. What is its average speed, in m/s?
    She types a number.
    - Right (8 m/s): Yes: v = s ÷ t = 1000 ÷ 125 = 8 m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A bus travels 1000 m in 125 s. What is its average speed, in m/s? (then the replies below, for her second wrong number)
    - She types 125000 (wrong idea times): Not quite: 8 m/s. You multiplied. Speed is distance divided by time: 1000 ÷ 125 = 8 m/s.
    - She types 0.125 (wrong idea flip): Not quite: 8 m/s. Divide the distance by the time, not the time by the distance: 1000 ÷ 125 = 8 m/s.
    - Any other wrong answer: Not quite: 8 m/s. v = s ÷ t = 1000 ÷ 125 = 8 m/s.
@@ -119,6 +120,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 22. [2.6] Tutor asks: A train travels 3 km at 30 m/s. How long does it take, in s? (1 km = 1000 m.)
    She types a number.
    - Right (100 s): Yes: 3 km = 3000 m, and t = s ÷ v = 3000 ÷ 30 = 100 s.
+   - Her first wrong number: Check your working and have one more go: A train travels 3 km at 30 m/s. How long does it take, in s? (1 km = 1000 m.) (then the replies below, for her second wrong number)
    - She types 0.1 (wrong idea km): Not quite: 100 s. Change the kilometres to metres first: 3 km = 3000 m. Then 3000 ÷ 30 = 100 s.
    - She types 90000 (wrong idea times): Not quite: 100 s. Time = distance ÷ speed: 3000 ÷ 30 = 100 s.
    - Any other wrong answer: Not quite: 100 s. 3 km = 3000 m, and t = s ÷ v = 3000 ÷ 30 = 100 s.
@@ -132,6 +134,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 24. [2.8] Tutor asks: A person walks at about 1.5 m/s. About how far do they walk in 10 s, in metres?
    She types a number.
    - Right (15 m): Yes: s = v t = 1.5 × 10 = 15 m.
+   - Her first wrong number: Check your working and have one more go: A person walks at about 1.5 m/s. About how far do they walk in 10 s, in metres? (then the replies below, for her second wrong number)
    - She types 6.67 (wrong idea divide): Not quite: 15 m. To find a distance, multiply the speed by the time: 1.5 × 10 = 15 m.
    - She types 11.5 (wrong idea add): Not quite: 15 m. Multiply the speed by the time, do not add them: 1.5 × 10 = 15 m.
    - Any other wrong answer: Not quite: 15 m. s = v t = 1.5 × 10 = 15 m.
@@ -160,6 +163,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 29. [2.13] Tutor asks: A graph of distance against time rises 60 m in 12 s. What speed does it show, in m/s?
    She types a number.
    - Right (5 m/s): Yes: gradient = 60 ÷ 12 = 5 m/s.
+   - Her first wrong number: Check your working and have one more go: A graph of distance against time rises 60 m in 12 s. What speed does it show, in m/s? (then the replies below, for her second wrong number)
    - She types 720 (wrong idea times): Not quite: 5 m/s. The gradient is the rise divided by the run: 60 ÷ 12 = 5 m/s.
    - She types 0.2 (wrong idea flip): Not quite: 5 m/s. Divide the distance (the rise) by the time (the run): 60 ÷ 12 = 5 m/s.
    - Any other wrong answer: Not quite: 5 m/s. Gradient = rise ÷ run = 60 ÷ 12 = 5 m/s.
@@ -174,9 +178,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 32. [2.16] Tutor: In one line: what does the gradient of a distance-time graph tell you?
-   She types one line. The AI checks which of these points it makes: "The gradient of a distance-time graph is the speed.".
-   - All of them: Yes: your line makes the point. You have this: The gradient of a distance-time graph is the speed.
-   - None: Here is what a good line says. The gradient of a distance-time graph is the speed.
+   She types one line. The AI checks which of these points it makes: "The gradient of a distance-time graph is the speed".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: The gradient of a distance-time graph is the speed.
    - Don't know: A good line would be: the gradient of a distance-time graph is the speed, so a steeper line means a faster speed. (with the turn-taking opener)
 
 ## Key point 3: Acceleration and velocity-time graphs
@@ -199,11 +203,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Write the equation: a = Δv ÷ t.
    She taps "Next step": Put in the numbers: a = 30 ÷ 10.
    She taps "Next step": a = 3 m/s².
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 m/s²." or "Not quite: it's 3 m/s². The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 m/s²." or "The answer is 3 m/s². The steps on the card show how.")
 
 38. [3.5] Tutor asks: Your turn. A motorbike speeds up from 5 m/s to 25 m/s in 4 s. What is its acceleration, in m/s²?
    She types a number.
    - Right (5 m/s²): Yes: Δv = 25 − 5 = 20 m/s, and a = 20 ÷ 4 = 5 m/s².
+   - Her first wrong number: Check your working and have one more go: Your turn. A motorbike speeds up from 5 m/s to 25 m/s in 4 s. What is its acceleration, in m/s²? (then the replies below, for her second wrong number)
    - She types 6.25 (wrong idea final): Not quite: 5 m/s². You used only the final velocity. Use the change: 25 − 5 = 20 m/s, then 20 ÷ 4 = 5 m/s².
    - She types 1.25 (wrong idea start): Not quite: 5 m/s². You used only the starting velocity. Use the change: 25 − 5 = 20 m/s, then 20 ÷ 4 = 5 m/s².
    - She types 80 (wrong idea times): Not quite: 5 m/s². Divide the change in velocity by the time: 20 ÷ 4 = 5 m/s².
@@ -218,6 +223,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 40. [3.7] Tutor asks: A cyclist slows from 8 m/s to 2 m/s in 3 s. What is the acceleration, in m/s²?
    She types a number.
    - Right (-2 m/s²): Yes: Δv = 2 − 8 = −6 m/s, and −6 ÷ 3 = −2 m/s². The minus sign means a deceleration of 2 m/s².
+   - Her first wrong number: Check your working and have one more go: A cyclist slows from 8 m/s to 2 m/s in 3 s. What is the acceleration, in m/s²? (then the replies below, for her second wrong number)
    - She types 2 (wrong idea sign): Nearly: the size is right, but the velocity falls, so Δv = 2 − 8 = −6 m/s and a = −2 m/s². The minus sign shows it is a deceleration.
    - She types -2.67 (wrong idea start): Not quite: −2 m/s². Use the change in velocity, not the starting velocity: 2 − 8 = −6 m/s, and −6 ÷ 3 = −2 m/s².
    - She types 0.67 (wrong idea final): Not quite: −2 m/s². Use the change in velocity, not the final velocity: 2 − 8 = −6 m/s, and −6 ÷ 3 = −2 m/s².
@@ -248,9 +254,24 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 45. [3.10b] Tutor: A straight line rising from zero marks out a triangle instead: its area is ½ × base × height.
    Button: Next
 
-46. [3.11] Tutor asks: A car speeds up steadily from 0 to 20 m/s in 10 s. Using the area under its velocity-time graph, how far does it travel, in metres?
+46. [3.10c] Tutor: If the line is curved, count the squares under it instead. Multiply the number of squares by the distance one square stands for.
+   Button: Next
+
+47. [3.10d] Tutor asks: Under a curved velocity-time graph there are 40 squares, and each square stands for 5 m. How far does the object travel, in metres?
+   She types a number.
+   - Right (200 m): Yes: 40 × 5 = 200 m.
+   - Her first wrong number: Check your working and have one more go: Under a curved velocity-time graph there are 40 squares, and each square stands for 5 m. How far does the object travel, in metres? (then the replies below, for her second wrong number)
+   - She types 8 (wrong idea divide): Not quite: 200 m. Multiply the number of squares by the distance each stands for: 40 × 5 = 200 m.
+   - She types 45 (wrong idea add): Not quite: 200 m. Multiply, do not add: 40 × 5 = 200 m.
+   - Any other wrong answer: Not quite: 200 m. 40 squares × 5 m each = 200 m.
+   - Don't know (first time): Multiply the number of squares by the distance one square stands for.
+   - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Each of the 40 squares stands for 5 m, so the distance is 40 × 5 = 200 m.
+   - She asks to move on or skip: Each of the 40 squares stands for 5 m, so the distance is 40 × 5 = 200 m.
+
+48. [3.11] Tutor asks: A car speeds up steadily from 0 to 20 m/s in 10 s. Using the area under its velocity-time graph, how far does it travel, in metres?
    She types a number.
    - Right (100 m): Yes: the triangle's area is ½ × 10 × 20 = 100 m.
+   - Her first wrong number: Check your working and have one more go: A car speeds up steadily from 0 to 20 m/s in 10 s. Using the area under its velocity-time graph, how far does it travel, in metres? (then the replies below, for her second wrong number)
    - She types 200 (wrong idea nohalf): Not quite: 100 m. The shape is a triangle, so take half: ½ × 10 × 20 = 100 m.
    - She types 2 (wrong idea gradient): Not quite: 100 m. 2 m/s² is the gradient, the acceleration. The distance is the area: ½ × 10 × 20 = 100 m.
    - Any other wrong answer: Not quite: 100 m. Area = ½ × base × height = ½ × 10 × 20 = 100 m.
@@ -258,34 +279,35 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") The area under the graph is a triangle: ½ × 10 × 20 = 100 m.
    - She asks to move on or skip: The area under the graph is a triangle: ½ × 10 × 20 = 100 m.
 
-47. [3.12] Tutor: In one line: what is acceleration?
-   She types one line. The AI checks which of these points it makes: "Acceleration is how quickly the velocity changes.".
-   - All of them: Yes: your line makes the point. You have this: Acceleration is how quickly the velocity changes.
-   - None: Here is what a good line says. Acceleration is how quickly the velocity changes.
+49. [3.12] Tutor: In one line: what is acceleration?
+   She types one line. The AI checks which of these points it makes: "Acceleration is how quickly the velocity changes".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Acceleration is how quickly the velocity changes.
    - Don't know: A good line would be: acceleration is how quickly the velocity changes: the change in velocity divided by the time taken. (with the turn-taking opener)
 
 ## Key point 4: Equations of motion
 
-48. [4.1] Tutor: Sometimes you know the velocities and the distance, but not the time. When the acceleration is steady, one equation links them.
+50. [4.1] Tutor: Sometimes you know the velocities and the distance, but not the time. When the acceleration is steady, one equation links them.
    Button: Next
 
-49. [4.2] Tutor: The equation is v² − u² = 2 a s. v is the final velocity and u the starting velocity, both in m/s; a is the acceleration in m/s² and s is the distance in metres (m).
+51. [4.2] Tutor: The equation is v² − u² = 2 a s. v is the final velocity and u the starting velocity, both in m/s; a is the acceleration in m/s² and s is the distance in metres (m).
    Button: Next
 
-50. [4.2b] Tutor: Starting "from rest" means starting still, at 0 m/s, so then u = 0.
+52. [4.2b] Tutor: Starting "from rest" means starting still, at 0 m/s, so then u = 0.
    Button: Next
 
-51. [4.3] Tutor: Here is a worked example. Tap "Show the first step" under it to see each step in turn.
+53. [4.3] Tutor: Here is a worked example. Tap "Show the first step" under it to see each step in turn.
    The card: "Worked example: A ball starts from rest and speeds up at 2 m/s² over 25 m. How fast is it going at the end?"
    She taps "Show the first step": Write the equation: v² − u² = 2 a s.
    She taps "Next step": From rest, u = 0, so v² = 2 × 2 × 25.
    She taps "Next step": v² = 100.
    She taps "Next step": v = √100 = 10 m/s.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 m/s." or "Not quite: it's 10 m/s. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 10 m/s." or "The answer is 10 m/s. The steps on the card show how.")
 
-52. [4.4] Tutor asks: Your turn. A car starts from rest and speeds up at 4 m/s² over 50 m. What is its final velocity, in m/s?
+54. [4.4] Tutor asks: Your turn. A car starts from rest and speeds up at 4 m/s² over 50 m. What is its final velocity, in m/s?
    She types a number.
    - Right (20 m/s): Yes: v² = 2 × 4 × 50 = 400, so v = √400 = 20 m/s.
+   - Her first wrong number: Check your working and have one more go: Your turn. A car starts from rest and speeds up at 4 m/s² over 50 m. What is its final velocity, in m/s? (then the replies below, for her second wrong number)
    - She types 400 (wrong idea noroot): Not quite: 20 m/s. 400 is v². Take the square root: √400 = 20 m/s.
    - She types 200 (wrong idea notwo): Not quite: 20 m/s. Remember the 2: v² = 2 × 4 × 50 = 400, so v = 20 m/s.
    - She types 14.14 (wrong idea roothalf): Not quite: 20 m/s. Remember the 2: v² = 2 × 4 × 50 = 400, and √400 = 20 m/s.
@@ -294,17 +316,18 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") v² − u² = 2 a s with u = 0 gives v² = 2 × 4 × 50 = 400, so v = √400 = 20 m/s.
    - She asks to move on or skip: v² − u² = 2 a s with u = 0 gives v² = 2 × 4 × 50 = 400, so v = √400 = 20 m/s.
 
-53. [4.5] Tutor: Here is a second worked example, this time finding the acceleration of a braking car. Tap "Show the first step" under it.
+55. [4.5] Tutor: Here is a second worked example, this time finding the acceleration of a braking car. Tap "Show the first step" under it.
    The card: "Worked example: A car brakes from 20 m/s to a stop in 40 m. What is its acceleration?"
    She taps "Show the first step": Write the equation: v² − u² = 2 a s.
    She taps "Next step": The car stops, so v = 0: 0 − 20² = 2 × a × 40.
    She taps "Next step": −400 = 80 a.
    She taps "Next step": a = −400 ÷ 80 = −5 m/s². The minus sign means a deceleration of 5 m/s².
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: -5 m/s²." or "Not quite: it's -5 m/s². The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: -5 m/s²." or "The answer is -5 m/s². The steps on the card show how.")
 
-54. [4.6] Tutor asks: A cyclist speeds up from 4 m/s to 6 m/s over 10 m. What is the acceleration, in m/s²?
+56. [4.6] Tutor asks: A cyclist speeds up from 4 m/s to 6 m/s over 10 m. What is the acceleration, in m/s²?
    She types a number.
    - Right (1 m/s²): Yes: 6² − 4² = 36 − 16 = 20, and 20 = 2 × a × 10, so a = 1 m/s².
+   - Her first wrong number: Check your working and have one more go: A cyclist speeds up from 4 m/s to 6 m/s over 10 m. What is the acceleration, in m/s²? (then the replies below, for her second wrong number)
    - She types 2 (wrong idea notwo): Not quite: 1 m/s². Remember the 2: 20 = 2 × a × 10 = 20a, so a = 1 m/s².
    - She types 0.2 (wrong idea nosquare): Not quite: 1 m/s². Square each velocity first, 6² − 4² = 36 − 16 = 20, and remember the 2: 20 = 2 × a × 10, so a = 1 m/s².
    - Any other wrong answer: Not quite: 1 m/s². 6² − 4² = 20, and 20 = 2 × a × 10, so a = 20 ÷ 20 = 1 m/s².
@@ -312,30 +335,30 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") v² − u² = 36 − 16 = 20 = 2 × a × 10, so a = 20 ÷ 20 = 1 m/s².
    - She asks to move on or skip: v² − u² = 36 − 16 = 20 = 2 × a × 10, so a = 20 ÷ 20 = 1 m/s².
 
-55. [4.7] Tutor: In one line: when would you use v² − u² = 2 a s rather than another equation?
-   She types one line. The AI checks which of these points it makes: "You use it when the time is not known.".
-   - All of them: Yes: your line makes the point. You have this: You use it when the time is not known.
-   - None: Here is what a good line says. You use it when the time is not known.
+57. [4.7] Tutor: In one line: when would you use v² − u² = 2 a s rather than another equation?
+   She types one line. The AI checks which of these points it makes: "You use it when the time is not known".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: You use it when the time is not known.
    - Don't know: A good line would be: you use v² − u² = 2 a s when you know velocities, acceleration or distance, but not the time. (with the turn-taking opener)
 
 ## Key point 5: Terminal velocity and non-uniform acceleration
 
-56. [5.1] Tutor: Acceleration that stays the same is called uniform: the velocity changes by the same amount every second. On a velocity-time graph, uniform acceleration is a straight sloping line.
+58. [5.1] Tutor: Acceleration that stays the same is called uniform: the velocity changes by the same amount every second. On a velocity-time graph, uniform acceleration is a straight sloping line.
    Button: Next
 
-57. [5.2] Tutor: When the acceleration changes, the velocity-time graph is a curve. To find the acceleration at one moment, draw a tangent to the curve there and find its gradient.
+59. [5.2] Tutor: When the acceleration changes, the velocity-time graph is a curve. To find the acceleration at one moment, draw a tangent to the curve there and find its gradient.
    Button: Next
 
-58. [5.3] Tutor: The pull of gravity on an object is its weight.
+60. [5.3] Tutor: The pull of gravity on an object is its weight.
    Button: Next
 
-59. [5.3b] Tutor: Air pushes back on anything moving through it: that push is air resistance. If it is small enough to ignore, an object falls with only its weight acting. Falling under gravity alone is called free fall.
+61. [5.3b] Tutor: Air pushes back on anything moving through it: that push is air resistance. If it is small enough to ignore, an object falls with only its weight acting. Falling under gravity alone is called free fall.
    Button: Next
 
-60. [5.4] Tutor: Near the Earth's surface, anything in free fall accelerates at about 9.8 m/s².
+62. [5.4] Tutor: Near the Earth's surface, anything in free fall accelerates at about 9.8 m/s².
    Button: Next
 
-61. [5.5] Tutor asks: With no air, a hammer and a feather are dropped together from the same height. Which lands first?
+63. [5.5] Tutor asks: With no air, a hammer and a feather are dropped together from the same height. Which lands first?
    Buttons: "They land at the same time" / "The feather, as it is lighter" / "The hammer, as it is heavier" (she can also type)
    - Right ("They land at the same time"): Yes: with no air resistance, everything falls with the same acceleration, whatever its mass.
    - "The hammer, as it is heavier" (wrong idea heavy: ): Not quite: with no air, mass makes no difference. Both accelerate at about 9.8 m/s², so they land together.
@@ -344,10 +367,10 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") In free fall everything accelerates at about 9.8 m/s² whatever its mass, so they land at the same time.
    - She asks to move on or skip: In free fall everything accelerates at about 9.8 m/s² whatever its mass, so they land at the same time.
 
-62. [5.6] Tutor: In air it is different. Air resistance pushes up while the weight pulls down. As a falling object gets faster, the air resistance gets bigger, so the overall force down, and the acceleration, get smaller.
+64. [5.6] Tutor: In air it is different. Air resistance pushes up while the weight pulls down. As a falling object gets faster, the air resistance gets bigger, so the overall force down, and the acceleration, get smaller.
    Button: Next
 
-63. [5.7] Tutor asks: A skydiver keeps speeding up, and the air resistance keeps growing. When does the skydiver stop speeding up?
+65. [5.7] Tutor asks: A skydiver keeps speeding up, and the air resistance keeps growing. When does the skydiver stop speeding up?
    Buttons: "When the weight drops to zero" / "When air resistance is bigger than the weight" / "When air resistance equals the weight" (she can also type)
    - Right ("When air resistance equals the weight"): Yes: once air resistance is as big as the weight, the up and down forces are equal and cancel.
    - "When the weight drops to zero" (wrong idea zero: ): Not quite: the weight stays the same all the way down. The air resistance grows until it equals the weight.
@@ -356,42 +379,42 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Air resistance grows with speed until it equals the weight. Then the forces cancel and the skydiver stops speeding up.
    - She asks to move on or skip: Air resistance grows with speed until it equals the weight. Then the forces cancel and the skydiver stops speeding up.
 
-64. [5.7b] Tutor: With the forces cancelling, a moving object keeps the same speed: it does not stop. That steady falling speed is called the terminal velocity.
+66. [5.7b] Tutor: With the forces cancelling, a moving object keeps the same speed: it does not stop. That steady falling speed is called the terminal velocity.
    Button: Next
 
-65. [5.9] Tutor: When a skydiver opens a parachute, the air resistance jumps up, becomes bigger than the weight, and the skydiver slows down. As the speed falls, so does the air resistance, until it equals the weight again: a new, lower terminal velocity.
+67. [5.9] Tutor: When a skydiver opens a parachute, the air resistance jumps up, becomes bigger than the weight, and the skydiver slows down. As the speed falls, so does the air resistance, until it equals the weight again: a new, lower terminal velocity.
    Button: Next
 
-66. [5.11] Tutor: In one line: why does a falling skydiver reach a steady speed?
-   She types one line. The AI checks which of these points it makes: "Air resistance grows as the speed increases until it equals the weight.".
-   - All of them: Yes: your line makes the point. You have this: Air resistance grows as the speed increases until it equals the weight.
-   - None: Here is what a good line says. Air resistance grows as the speed increases until it equals the weight.
+68. [5.11] Tutor: In one line: why does a falling skydiver reach a steady speed?
+   She types one line. The AI checks which of these points it makes: "Air resistance grows as the speed increases until it equals the weight".
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: Air resistance grows as the speed increases until it equals the weight.
    - Don't know: A good line would be: a falling skydiver's air resistance grows as the speed increases until it equals the weight, so the forces cancel and the speed stays steady. (with the turn-taking opener)
 
 ## Key point 6: Contact and non-contact forces
 
-67. [6.1] Tutor: A force is a push or a pull on an object, measured in newtons (N). It always comes from the object interacting with another object.
+69. [6.1] Tutor: A force is a push or a pull on an object, measured in newtons (N). It always comes from the object interacting with another object.
    Button: Next
 
-68. [6.2] Tutor: Some forces need the objects to touch. A force between objects that are touching is called a contact force.
+70. [6.2] Tutor: Some forces need the objects to touch. A force between objects that are touching is called a contact force.
    Button: Next
 
-69. [6.2b] Tutor: Friction is one: the force that resists one surface sliding over another. Air resistance is another.
+71. [6.2b] Tutor: Friction is one: the force that resists one surface sliding over another. Air resistance is another.
    Button: Next
 
-70. [6.2c] Tutor: Tension is a contact force too: the pull in a stretched rope or string.
+72. [6.2c] Tutor: Tension is a contact force too: the pull in a stretched rope or string.
    Button: Next
 
-71. [6.3] Tutor: The push up from a surface on whatever rests on it, such as a floor on your feet, is the normal contact force.
+73. [6.3] Tutor: The push up from a surface on whatever rests on it, such as a floor on your feet, is the normal contact force.
    Button: Next
 
-72. [6.4] Tutor: Other forces act across a gap. A force between objects that are apart is called a non-contact force. Gravity is one.
+74. [6.4] Tutor: Other forces act across a gap. A force between objects that are apart is called a non-contact force. Gravity is one.
    Button: Next
 
-73. [6.4b] Tutor: Magnetic force, from a magnet, and electrostatic force, between objects with an electric charge, are non-contact forces too.
+75. [6.4b] Tutor: Magnetic force, from a magnet, and electrostatic force, between objects with an electric charge, are non-contact forces too.
    Button: Next
 
-74. [6.5] Tutor asks: Which of these is a contact force?
+76. [6.5] Tutor asks: Which of these is a contact force?
    Buttons: "A foot kicking a ball" / "The Earth pulling on the Moon" / "A magnet pulling a pin" (she can also type)
    - Right ("A foot kicking a ball"): Yes: the foot must touch the ball to push it, so that is a contact force.
    - "The Earth pulling on the Moon" (wrong idea gravity: ): Not quite: the Earth pulls the Moon across empty space, so gravity is a non-contact force. A kick needs the foot to touch the ball.
@@ -400,13 +423,13 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") A kick only works when the foot touches the ball, so it is a contact force. Gravity and magnetic force act across a gap.
    - She asks to move on or skip: A kick only works when the foot touches the ball, so it is a contact force. Gravity and magnetic force act across a gap.
 
-75. [6.6] Tutor: Forces come in pairs. A book on a table pushes down on the table, and the table pushes up on the book. Each object in the pair has a force on it.
+77. [6.6] Tutor: Forces come in pairs. A book on a table pushes down on the table, and the table pushes up on the book. Each object in the pair has a force on it.
    Button: Next
 
-76. [6.7] Tutor: Force is a vector, so it has a size and a direction. Draw a force as an arrow: its length shows the size, and it points the way the force acts.
+78. [6.7] Tutor: Force is a vector, so it has a size and a direction. Draw a force as an arrow: its length shows the size, and it points the way the force acts.
    Button: Next
 
-77. [6.8] Tutor asks: On a diagram, a 10 N force is drawn as an arrow 2 cm long. How long should the arrow for a 20 N force be?
+79. [6.8] Tutor asks: On a diagram, a 10 N force is drawn as an arrow 2 cm long. How long should the arrow for a 20 N force be?
    Buttons: "4 cm" / "1 cm" / "2 cm" (she can also type)
    - Right ("4 cm"): Yes: twice the force, so twice the length: 4 cm.
    - "2 cm" (wrong idea same: ): Not quite: the length shows the size of the force. 20 N is twice 10 N, so the arrow is twice as long: 4 cm.
@@ -415,17 +438,17 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") The arrow length shows the size of the force, so twice the force needs twice the length: 4 cm.
    - She asks to move on or skip: The arrow length shows the size of the force, so twice the force needs twice the length: 4 cm.
 
-78. [6.9] Tutor: In one line: what is the difference between a contact force and a non-contact force?
-   She types one line. The AI checks which of these points it makes: "A contact force needs the objects to touch.", "A non-contact force acts between objects that are apart.".
-   - All of them: Yes: your line makes every point. You have this: A contact force needs the objects to touch. You have this: A non-contact force acts between objects that are apart.
-   - Some (for example the first only): Partly there. You have this: A contact force needs the objects to touch. Still needed: A non-contact force acts between objects that are apart.
-   - None: Here is what a good line says. A contact force needs the objects to touch. A non-contact force acts between objects that are apart.
+80. [6.9] Tutor: In one line: what is the difference between a contact force and a non-contact force?
+   She types one line. The AI checks which of these points it makes: "A contact force needs the objects to touch", "A non-contact force acts between objects that are apart".
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A non-contact force acts between objects that are apart.
+   - None: Your line doesn't make the points yet. A good line says: A contact force needs the objects to touch. A non-contact force acts between objects that are apart.
    - Don't know: A good line would be: a contact force acts between objects that touch, but a non-contact force acts between objects that are apart. (with the turn-taking opener)
 
-79. [6.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
+81. [6.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
-80. [6.11] Tutor asks: Quiz, question 1 of 6: which of these is a vector?
+82. [6.11] Tutor asks: Quiz, question 1 of 6: which of these is a vector?
    Buttons: "Velocity" / "Speed" / "Distance" (she can also type)
    - Right ("Velocity"): Yes: velocity has a size and a direction.
    - "Speed" (wrong idea speed: ): Not quite: speed has no direction, so it is a scalar. Velocity is the vector.
@@ -434,7 +457,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Velocity is speed in a given direction, so it is a vector.
    - She asks to move on or skip: Velocity is speed in a given direction, so it is a vector.
 
-81. [6.12] Tutor asks: Quiz, question 2 of 6: a ball starts from rest and speeds up at 2 m/s² over 9 m. What is its final velocity?
+83. [6.12] Tutor asks: Quiz, question 2 of 6: a ball starts from rest and speeds up at 2 m/s² over 9 m. What is its final velocity?
    Buttons: "6 m/s" / "36 m/s" / "18 m/s" (she can also type)
    - Right ("6 m/s"): Yes: v² = 2 × 2 × 9 = 36, so v = 6 m/s.
    - "36 m/s" (wrong idea noroot: ): Not quite: 36 is v². Take the square root: v = 6 m/s.
@@ -443,7 +466,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") v² − u² = 2 a s with u = 0 gives v² = 2 × 2 × 9 = 36, so v = 6 m/s.
    - She asks to move on or skip: v² − u² = 2 a s with u = 0 gives v² = 2 × 2 × 9 = 36, so v = 6 m/s.
 
-82. [6.13] Tutor asks: Quiz, question 3 of 6: on a distance-time graph, what does a flat line show?
+84. [6.13] Tutor asks: Quiz, question 3 of 6: on a distance-time graph, what does a flat line show?
    Buttons: "It is speeding up" / "It moves at a steady speed" / "The object is standing still" (she can also type)
    - Right ("The object is standing still"): Yes: the distance is not changing, so the object is still.
    - "It moves at a steady speed" (wrong idea steady: ): Not quite: a steady speed is a straight line sloping up. A flat line means the distance is not changing.
@@ -452,7 +475,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") A flat line on a distance-time graph means the distance is not changing, so the object is standing still.
    - She asks to move on or skip: A flat line on a distance-time graph means the distance is not changing, so the object is standing still.
 
-83. [6.14] Tutor asks: Quiz, question 4 of 6: a car goes from 10 m/s to 30 m/s in 5 s. What is its acceleration?
+85. [6.14] Tutor asks: Quiz, question 4 of 6: a car goes from 10 m/s to 30 m/s in 5 s. What is its acceleration?
    Buttons: "6 m/s²" / "2 m/s²" / "4 m/s²" (she can also type)
    - Right ("4 m/s²"): Yes: (30 − 10) ÷ 5 = 4 m/s².
    - "6 m/s²" (wrong idea final: ): Not quite: use the change in velocity, 30 − 10 = 20 m/s. Then 20 ÷ 5 = 4 m/s².
@@ -461,7 +484,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") a = Δv ÷ t = (30 − 10) ÷ 5 = 4 m/s².
    - She asks to move on or skip: a = Δv ÷ t = (30 − 10) ÷ 5 = 4 m/s².
 
-84. [6.15] Tutor asks: Quiz, question 5 of 6: with no air resistance, which falling objects accelerate fastest?
+86. [6.15] Tutor asks: Quiz, question 5 of 6: with no air resistance, which falling objects accelerate fastest?
    Buttons: "The lightest ones" / "The heaviest ones" / "They all accelerate at the same rate" (she can also type)
    - Right ("They all accelerate at the same rate"): Yes: in free fall everything accelerates at about 9.8 m/s².
    - "The heaviest ones" (wrong idea heavy: ): Not quite: in free fall mass makes no difference. All accelerate at about 9.8 m/s².
@@ -470,7 +493,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") In free fall every object accelerates at about 9.8 m/s², whatever its mass.
    - She asks to move on or skip: In free fall every object accelerates at about 9.8 m/s², whatever its mass.
 
-85. [6.16] Tutor asks: Quiz, question 6 of 6: which is a non-contact force?
+87. [6.16] Tutor asks: Quiz, question 6 of 6: which is a non-contact force?
    Buttons: "Air resistance" / "Magnetic force" / "Friction" (she can also type)
    - Right ("Magnetic force"): Yes: a magnet can pull without touching.
    - "Friction" (wrong idea friction: ): Not quite: friction needs surfaces that touch. Magnetic force acts across a gap.
@@ -479,17 +502,17 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Magnetic force acts between objects that are apart, so it is a non-contact force.
    - She asks to move on or skip: Magnetic force acts between objects that are apart, so it is a non-contact force.
 
-86. [6.17] Tutor: That's the end of the quiz: you got <her number right> out of <the number asked>.
+88. [6.17] Tutor: That's the end of the quiz: you got <her number right> out of <the number asked>.
    Button: Next
 
 ## The end
 
-87. Tutor: Summary, point 1 of 6: A scalar has only a size, but a vector has a size and a direction.
-88. Tutor: Summary, point 2 of 6: The gradient of a distance-time graph is the speed, so a steeper line means a faster speed.
-89. Tutor: Summary, point 3 of 6: Acceleration is how quickly the velocity changes: the change in velocity divided by the time taken.
-90. Tutor: Summary, point 4 of 6: You use v² − u² = 2 a s when you know velocities, acceleration or distance, but not the time.
-91. Tutor: Summary, point 5 of 6: A falling skydiver's air resistance grows as the speed increases until it equals the weight, so the forces cancel and the speed stays steady.
-92. Tutor: Summary, point 6 of 6: A contact force acts between objects that touch, but a non-contact force acts between objects that are apart.
+89. Tutor: Summary, point 1 of 6: A scalar has only a size, but a vector has a size and a direction.
+90. Tutor: Summary, point 2 of 6: The gradient of a distance-time graph is the speed, so a steeper line means a faster speed.
+91. Tutor: Summary, point 3 of 6: Acceleration is how quickly the velocity changes: the change in velocity divided by the time taken.
+92. Tutor: Summary, point 4 of 6: You use v² − u² = 2 a s when you know velocities, acceleration or distance, but not the time.
+93. Tutor: Summary, point 5 of 6: A falling skydiver's air resistance grows as the speed increases until it equals the weight, so the forces cancel and the speed stays steady.
+94. Tutor: Summary, point 6 of 6: A contact force acts between objects that touch, but a non-contact force acts between objects that are apart.
 
-93. Tutor: The lesson is finished. Tap a button to go on.
+95. Tutor: The lesson is finished. Tap a button to go on.
    Buttons: "Go to the slides" / "Home"

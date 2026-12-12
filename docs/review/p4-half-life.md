@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick questions from the last lesson. What is the activity of a radioactive source?
-   Buttons: "The number of nuclei that decay each second" / "How many nuclei it has" / "How far its radiation travels" (she can also type)
+   Buttons: "How many nuclei it has" / "The number of nuclei that decay each second" / "How far its radiation travels" (she can also type)
    - Right ("The number of nuclei that decay each second"): Yes: activity is the number of decays each second, in becquerels (Bq).
    - "How far its radiation travels" (wrong idea range: ): Not quite: how far radiation travels is its range, a different idea. Activity is the number of nuclei that decay each second.
    - "How many nuclei it has" (wrong idea number: ): Not quite: activity is a rate: the number of nuclei that decay each second.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Activity is the number of nuclei that decay each second, measured in becquerels.
 
 3. [1.1b] Tutor asks: Second: can you predict which nucleus in a source will decay next?
-   Buttons: "Yes: the one that has been there longest" / "No" / "Yes: the one nearest the edge" (she can also type)
+   Buttons: "Yes: the one that has been there longest" / "Yes: the one nearest the edge" / "No" (she can also type)
    - Right ("No"): Right: decay is random, so no one can predict which nucleus goes next.
    - "Yes: the one that has been there longest" (wrong idea oldest: ): Not quite: a nucleus does not wear out with age. Decay is random, so no one can predict which goes next.
    - "Yes: the one nearest the edge" (wrong idea edge: ): Not quite: position makes no difference. Decay is random, so no one can predict which goes next.
@@ -65,11 +65,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Count the half-lives: 15 ÷ 5 = 3 half-lives.
    She taps "Next step": Halve 3 times: 640 → 320 → 160 → 80.
    She taps "Next step": Or use A₀ × (½)ⁿ: 640 × (½)³ = 640 ÷ 8 = 80 Bq.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 80 Bq." or "Not quite: it's 80 Bq. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 80 Bq." or "The answer is 80 Bq. The steps on the card show how.")
 
 14. [1.7] Tutor asks: Your turn. A source starts at 960 Bq. Its half-life is 4 hours. What is its activity after 12 hours, in Bq?
    She types a number.
    - Right (120 Bq): Yes: 12 hours is 3 half-lives: 960 → 480 → 240 → 120 Bq.
+   - Her first wrong number: Check your working and have one more go: Your turn. A source starts at 960 Bq. Its half-life is 4 hours. What is its activity after 12 hours, in Bq? (then the replies below, for her second wrong number)
    - She types 320 (wrong idea third): Not quite: 120 Bq. Do not divide by 3. 12 hours is 3 half-lives, so halve 3 times: 960 → 480 → 240 → 120 Bq.
    - She types 240 (wrong idea two): Not quite: 120 Bq. 12 ÷ 4 = 3 half-lives, so halve 3 times: 960 → 480 → 240 → 120 Bq.
    - Any other wrong answer: Not quite: 120 Bq. 12 ÷ 4 = 3 half-lives: 960 → 480 → 240 → 120 Bq.
@@ -81,7 +82,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 16. [1.9] Tutor asks: An isotope has a half-life of 6 hours. How long until its activity is 1/8 of the start?
-   Buttons: "18 hours" / "12 hours" / "48 hours" (she can also type)
+   Buttons: "12 hours" / "18 hours" / "48 hours" (she can also type)
    - Right ("18 hours"): Yes: 1/2, 1/4, 1/8 is 3 half-lives, and 3 × 6 = 18 hours.
    - "48 hours" (wrong idea times8: ): Not quite: 1/8 means halving 3 times, not 8. 3 half-lives × 6 hours = 18 hours.
    - "12 hours" (wrong idea two: ): Not quite: 12 hours leaves 1/4. Halving 3 times leaves 1/8: 3 × 6 = 18 hours.
@@ -93,7 +94,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 18. [1.10b] Tutor asks: After 3 half-lives, what is the net decline in activity?
-   Buttons: "3/8 of the start" / "7/8 of the start" / "1/8 of the start" (she can also type)
+   Buttons: "1/8 of the start" / "3/8 of the start" / "7/8 of the start" (she can also type)
    - Right ("7/8 of the start"): Yes: 1/8 is left, so 7/8 has gone.
    - "1/8 of the start" (wrong idea left: ): Not quite: 1/8 is what is left. The net decline is the part that has gone: 1 − 1/8 = 7/8.
    - "3/8 of the start" (wrong idea three: ): Not quite: after 3 half-lives, 1/8 is left, so the part that has gone is 1 − 1/8 = 7/8.
@@ -103,8 +104,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 19. [1.11] Tutor: In one line: what is half-life?
    She types one line. The AI checks which of these points it makes: "the time for the number of unstable nuclei (or the activity) to halve".
-   - All of them: Yes: your line makes the point. You have this: the time for the number of unstable nuclei (or the activity) to halve.
-   - None: Here is what a good line says. The time for the number of unstable nuclei (or the activity) to halve.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: the time for the number of unstable nuclei (or the activity) to halve.
    - Don't know: A good line would be: half-life is the time it takes for the number of unstable nuclei in a sample, or its activity, to halve. (with the turn-taking opener)
 
 ## Key point 2: Reading and drawing decay graphs
@@ -123,7 +124,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 24. [2.5] Tutor asks: Readings from another decay graph: the activity is 900 Bq at 0 hours and 450 Bq at 5 hours. At what time will it be 225 Bq?
-   Buttons: "7.5 hours" / "15 hours" / "10 hours" (she can also type)
+   Buttons: "10 hours" / "15 hours" / "7.5 hours" (she can also type)
    - Right ("10 hours"): Yes: the half-life is 5 hours, and 225 Bq is two halvings from 900, so 10 hours.
    - "7.5 hours" (wrong idea half: ): Not quite: each halving takes the same time, 5 hours. 900 to 450 took 5 hours, so 450 to 225 takes another 5: 10 hours.
    - "15 hours" (wrong idea triple: ): Not quite: 225 is two halvings from 900, not three. 2 × 5 hours = 10 hours.
@@ -137,6 +138,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 26. [2.7] Tutor asks: You draw a decay graph starting at 600 Bq, with a half-life of 3 hours. What activity do you plot at 6 hours, in Bq?
    She types a number.
    - Right (150 Bq): Yes: 6 hours is 2 half-lives: 600 → 300 → 150 Bq.
+   - Her first wrong number: Check your working and have one more go: You draw a decay graph starting at 600 Bq, with a half-life of 3 hours. What activity do you plot at 6 hours, in Bq? (then the replies below, for her second wrong number)
    - She types 300 (wrong idea once): Not quite: 150 Bq. 6 hours is 2 half-lives, so halve twice: 600 → 300 → 150 Bq.
    - She types 0 (wrong idea zero): Not quite: 150 Bq. The activity halves, it does not run out: 600 → 300 → 150 Bq.
    - Any other wrong answer: Not quite: 150 Bq. 600 → 300 → 150 Bq.
@@ -146,9 +148,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 27. [2.8] Tutor: In one line: how do you find a half-life from a decay graph?
    She types one line. The AI checks which of these points it makes: "read the time at one activity and the time when it has fallen to half of it", "the half-life is the time between these two readings".
-   - All of them: Yes: your line makes every point. You have this: read the time at one activity and the time when it has fallen to half of it. You have this: the half-life is the time between these two readings.
-   - Some (for example the first only): Partly there. You have this: read the time at one activity and the time when it has fallen to half of it. Still needed: the half-life is the time between these two readings.
-   - None: Here is what a good line says. Read the time at one activity and the time when it has fallen to half of it. The half-life is the time between these two readings.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the half-life is the time between these two readings.
+   - None: Your line doesn't make the points yet. A good line says: read the time at one activity and the time when it has fallen to half of it. The half-life is the time between these two readings.
    - Don't know: A good line would be: pick an activity on the decay graph, find the time when it has fallen to half, and the time between the two is the half-life. (with the turn-taking opener)
 
 ## Key point 3: Uses of nuclear radiation
@@ -172,7 +174,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 32. [3.5] Tutor asks: A tracer is only needed for a few hours. Why choose one with a short half-life?
-   Buttons: "It stays in the body longer" / "Its activity soon falls" / "It gives out stronger radiation" (she can also type)
+   Buttons: "Its activity soon falls" / "It stays in the body longer" / "It gives out stronger radiation" (she can also type)
    - Right ("Its activity soon falls"): Yes: its activity falls quickly after the scan, so the patient's total dose stays low.
    - "It gives out stronger radiation" (wrong idea stronger: ): Not quite: half-life is not about how strong the radiation is. A short half-life means the activity soon falls, so the patient's dose stays low.
    - "It stays in the body longer" (wrong idea longer: ): Not quite: half-life is not how long it stays in the body. A short half-life means its activity soon falls, so the dose stays low.
@@ -193,7 +195,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 37. [3.8b] Tutor asks: Why do doctors use radiotherapy, even though radiation can harm healthy cells?
-   Buttons: "Radiotherapy radiation is harmless" / "It never reaches healthy cells" / "Curing a cancer is worth more than the risk" (she can also type)
+   Buttons: "It never reaches healthy cells" / "Curing a cancer is worth more than the risk" / "Radiotherapy radiation is harmless" (she can also type)
    - Right ("Curing a cancer is worth more than the risk"): Yes: the benefit is bigger than the risk. A scan can find an illness early, and radiotherapy can cure a cancer.
    - "Radiotherapy radiation is harmless" (wrong idea harmless: ): No: it can harm healthy cells. Doctors use it because curing a cancer is worth more than that risk.
    - "It never reaches healthy cells" (wrong idea never: ): Not quite: some healthy cells are always hit. Doctors use it because curing a cancer is worth more than that risk.
@@ -209,9 +211,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 40. [3.10] Tutor: In one line: why does a medical tracer give out gamma, and have a short half-life?
    She types one line. The AI checks which of these points it makes: "gamma passes out of the body to the camera", "a short half-life keeps the patient's dose low".
-   - All of them: Yes: your line makes every point. You have this: gamma passes out of the body to the camera. You have this: a short half-life keeps the patient's dose low.
-   - Some (for example the first only): Partly there. You have this: gamma passes out of the body to the camera. Still needed: a short half-life keeps the patient's dose low.
-   - None: Here is what a good line says. Gamma passes out of the body to the camera. A short half-life keeps the patient's dose low.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a short half-life keeps the patient's dose low.
+   - None: Your line doesn't make the points yet. A good line says: gamma passes out of the body to the camera. A short half-life keeps the patient's dose low.
    - Don't know: A good line would be: a medical tracer gives out gamma so it passes out of the body to the camera, and has a short half-life to keep the dose low. (with the turn-taking opener)
 
 ## Key point 4: Contamination, irradiation and radiation dangers
@@ -226,7 +228,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 44. [4.5] Tutor asks: Fruit is irradiated with gamma rays to kill germs. Is the fruit radioactive afterwards?
-   Buttons: "No" / "Yes" / "Only until it is washed" (she can also type)
+   Buttons: "Only until it is washed" / "No" / "Yes" (she can also type)
    - Right ("No"): Right: the fruit was exposed to radiation, but no radioactive atoms were left on it, so it is not radioactive.
    - "Yes" (wrong idea yes: ): Not quite: absorbing radiation does not make something radioactive. The fruit was irradiated, not contaminated: no radioactive atoms were left on it.
    - "Only until it is washed" (wrong idea washed: ): Not quite: there is nothing to wash off: no radioactive atoms were put on it. Irradiation does not make it radioactive.
@@ -256,7 +258,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 52. [4.11] Tutor asks: Sample A has a half-life of 1 minute. Sample B has a half-life of 1000 years. They have the same number of nuclei. Which has the higher activity now?
-   Buttons: "They are the same" / "Sample A" / "Sample B" (she can also type)
+   Buttons: "Sample A" / "They are the same" / "Sample B" (she can also type)
    - Right ("Sample A"): Yes: a short half-life means many decays each second.
    - "Sample B" (wrong idea b: ): Not quite: with a half-life of 1000 years, very few of B's nuclei decay each second. A's short half-life means many decay each second.
    - "They are the same" (wrong idea same: ): Not quite: the same number of nuclei can decay at very different rates. A, with the short half-life, has many more decays each second.
@@ -271,7 +273,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 55. [4.12b] Tutor asks: You must move a radioactive source across a lab. Which way is safest?
-   Buttons: "Hold it close to read its label" / "Pick it up in gloves" / "Use long tongs and work quickly" (she can also type)
+   Buttons: "Pick it up in gloves" / "Use long tongs and work quickly" / "Hold it close to read its label" (she can also type)
    - Right ("Use long tongs and work quickly"): Yes: tongs give distance, and working quickly keeps the time short.
    - "Pick it up in gloves" (wrong idea gloves: ): Not quite: gloves alone keep your hands close to it. Long tongs add distance and working quickly cuts the time.
    - "Hold it close to read its label" (wrong idea close: ): Not quite: that cuts your distance. Long tongs keep it away from you, and working quickly cuts the time.
@@ -284,9 +286,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 57. [4.14] Tutor: In one line: what is the difference between irradiation and contamination?
    She types one line. The AI checks which of these points it makes: "irradiation is being exposed to radiation, which does not make you radioactive", "contamination is radioactive atoms getting on or in you".
-   - All of them: Yes: your line makes every point. You have this: irradiation is being exposed to radiation, which does not make you radioactive. You have this: contamination is radioactive atoms getting on or in you.
-   - Some (for example the first only): Partly there. You have this: irradiation is being exposed to radiation, which does not make you radioactive. Still needed: contamination is radioactive atoms getting on or in you.
-   - None: Here is what a good line says. Irradiation is being exposed to radiation, which does not make you radioactive. Contamination is radioactive atoms getting on or in you.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: contamination is radioactive atoms getting on or in you.
+   - None: Your line doesn't make the points yet. A good line says: irradiation is being exposed to radiation, which does not make you radioactive. Contamination is radioactive atoms getting on or in you.
    - Don't know: A good line would be: irradiation is being exposed to radiation, which does not make you radioactive; contamination is radioactive atoms getting on or in you. (with the turn-taking opener)
 
 58. [4.15] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
@@ -310,7 +312,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Half-life is the time for the number of unstable nuclei, or the activity, to halve.
 
 61. [4.18] Tutor asks: Quiz, question 3 of 6: which radiation should a medical tracer give out?
-   Buttons: "Beta" / "Gamma" / "Alpha" (she can also type)
+   Buttons: "Gamma" / "Alpha" / "Beta" (she can also type)
    - Right ("Gamma"): Yes: gamma passes out of the body.
    - "Alpha" (wrong idea w1: ): Not quite: alpha would be stopped inside the body. Gamma passes out to the camera.
    - "Beta" (wrong idea w2: ): Not quite: beta is mostly stopped inside the body. Gamma passes out to the camera.
@@ -318,7 +320,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A tracer gives out gamma, which passes out of the body to the camera.
 
 62. [4.19] Tutor asks: Quiz, question 4 of 6: a lab coat has radioactive dust on it. What is this?
-   Buttons: "Irradiation" / "Ionisation" / "Contamination" (she can also type)
+   Buttons: "Ionisation" / "Irradiation" / "Contamination" (she can also type)
    - Right ("Contamination"): Yes: radioactive atoms on the coat are contamination.
    - "Irradiation" (wrong idea w1: ): Not quite: irradiation is only exposure. Radioactive dust on the coat is contamination.
    - "Ionisation" (wrong idea w2: ): Not quite: ionisation is radiation knocking electrons off atoms. Radioactive dust on the coat is contamination.
@@ -326,7 +328,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Radioactive material on or in something is contamination.
 
 63. [4.20] Tutor asks: Quiz, question 5 of 6: on a decay graph, what happens to the curve as time goes on?
-   Buttons: "It gets closer to zero but never reaches it" / "It reaches zero after two half-lives" / "It levels off halfway down" (she can also type)
+   Buttons: "It levels off halfway down" / "It reaches zero after two half-lives" / "It gets closer to zero but never reaches it" (she can also type)
    - Right ("It gets closer to zero but never reaches it"): Yes: halving never reaches zero.
    - "It reaches zero after two half-lives" (wrong idea w1: ): Not quite: after two half-lives a quarter is left. The curve never reaches zero.
    - "It levels off halfway down" (wrong idea w2: ): Not quite: it keeps halving towards zero, but never reaches it.

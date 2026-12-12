@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Gas particles are far apart and move fast in random directions.
 
 3. [1.1b] Tutor asks: Second: which energy store is filled by movement?
-   Buttons: "Thermal" / "Kinetic" / "Chemical" (she can also type)
+   Buttons: "Chemical" / "Kinetic" / "Thermal" (she can also type)
    - Right ("Kinetic"): Yes: kinetic, the store for moving things.
    - "Thermal" (wrong idea thermal: ): Not quite: the thermal store is the energy of a hot object. The store filled by movement is the kinetic store.
    - "Chemical" (wrong idea chem: ): Not quite: the chemical store is in fuels and food. Movement fills the kinetic store.
@@ -53,11 +53,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: pressure = force ÷ area.
    She taps "Next step": Put in the numbers: pressure = 100 ÷ 4.
    She taps "Next step": Pressure = 25 Pa.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 25 Pa." or "Not quite: it's 25 Pa. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 25 Pa." or "The answer is 25 Pa. The steps on the card show how.")
 
 12. [1.5c] Tutor asks: A force of 600 N pushes evenly on an area of 2 m². What is the pressure, in Pa?
    She types a number.
    - Right (300 Pa): Yes: 300 Pa. Pressure = force ÷ area = 600 ÷ 2 = 300 Pa.
+   - Her first wrong number: Check your working and have one more go: A force of 600 N pushes evenly on an area of 2 m². What is the pressure, in Pa? (then the replies below, for her second wrong number)
    - She types 1200 (wrong idea times): Not quite: you multiplied. Pressure = force ÷ area = 600 ÷ 2 = 300 Pa.
    - She types 0.00333 (wrong idea upside): Not quite: you divided the area by the force. Pressure = force ÷ area = 600 ÷ 2 = 300 Pa.
    - Any other wrong answer: Not quite: 300 Pa. Pressure = force ÷ area = 600 ÷ 2 = 300 Pa.
@@ -69,7 +70,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 14. [1.7] Tutor asks: More air is pumped into a box through a valve, then the valve is closed. The temperature stays the same. Which is true of the pressure in the box?
-   Buttons: "It falls" / "It stays the same" / "It rises" (she can also type)
+   Buttons: "It rises" / "It falls" / "It stays the same" (she can also type)
    - Right ("It rises"): Yes: more particles in the same space means more collisions with the walls each second, so the pressure rises.
    - "It falls" (wrong idea falls: ): Not quite: there are now more particles to hit the walls, so there are more collisions each second: the pressure rises.
    - "It stays the same" (wrong idea same: ): Not quite: more particles in the same box hit the walls more often each second, so the pressure rises.
@@ -81,7 +82,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 16. [1.9] Tutor asks: A balloon is blown up and tied. Why does it stay round?
-   Buttons: "The rubber pulls itself into a ball" / "Air fills the gaps in the rubber" / "Collisions from inside push out on all the rubber" (she can also type)
+   Buttons: "Collisions from inside push out on all the rubber" / "Air fills the gaps in the rubber" / "The rubber pulls itself into a ball" (she can also type)
    - Right ("Collisions from inside push out on all the rubber"): Yes: collisions push outwards on every part of the rubber, at right angles to it, so it stays round.
    - "The rubber pulls itself into a ball" (wrong idea rubber: ): Not quite: the stretched rubber pulls inwards. It stays round because air particles inside collide with every part of it, pushing outwards.
    - "Air fills the gaps in the rubber" (wrong idea gaps: ): Not quite: the air is inside the balloon. Its particles collide with the rubber, pushing outwards everywhere.
@@ -91,8 +92,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 17. [1.10] Tutor: In one line: what causes gas pressure?
    She types one line. The AI checks which of these points it makes: "particles colliding with the walls of the container".
-   - All of them: Yes: your line makes the point. You have this: particles colliding with the walls of the container.
-   - None: Here is what a good line says. Particles colliding with the walls of the container.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: particles colliding with the walls of the container.
    - Don't know: A good line would be: gas pressure is caused by the particles colliding with the walls of their container. (with the turn-taking opener)
 
 ## Key point 2: Temperature and pressure at constant volume
@@ -119,7 +120,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 23. [2.6] Tutor asks: A sealed can of gas is put in a freezer. Why does the pressure inside fall?
-   Buttons: "The particles shrink in the cold" / "Slower particles hit the walls less often and less hard" / "The particles stick to the cold walls" (she can also type)
+   Buttons: "Slower particles hit the walls less often and less hard" / "The particles stick to the cold walls" / "The particles shrink in the cold" (she can also type)
    - Right ("Slower particles hit the walls less often and less hard"): Yes: cooling slows the particles, so they hit the walls less often each second and less hard.
    - "The particles stick to the cold walls" (wrong idea stick: ): Not quite: the particles keep moving and bouncing. They are slower, so they hit the walls less often and less hard.
    - "The particles shrink in the cold" (wrong idea shrink: ): Not quite: particles never change size. They move more slowly, so they hit the walls less often and less hard.
@@ -129,9 +130,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 24. [2.8] Tutor: In one line: why does heating a gas in a sealed, rigid container raise its pressure?
    She types one line. The AI checks which of these points it makes: "the particles move faster", "they hit the walls more often each second", "they hit harder (with more force)".
-   - All of them: Yes: your line makes every point. You have this: the particles move faster. You have this: they hit the walls more often each second. You have this: they hit harder (with more force).
-   - Some (for example the first only): Partly there. You have this: the particles move faster. Still needed: they hit the walls more often each second. Still needed: they hit harder (with more force).
-   - None: Here is what a good line says. The particles move faster. They hit the walls more often each second. They hit harder (with more force).
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: they hit the walls more often each second. They hit harder (with more force).
+   - None: Your line doesn't make the points yet. A good line says: the particles move faster. They hit the walls more often each second. They hit harder (with more force).
    - Don't know: A good line would be: the particles move faster, so they hit the walls more often each second and harder, so the pressure rises. (with the turn-taking opener)
 
 ## Key point 3: Pressure and volume at constant temperature
@@ -165,7 +166,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Find p × V at the start: 200 × 3 = 600.
    She taps "Next step": p × V stays the same, so afterwards p × 1.5 = 600.
    She taps "Next step": Divide both sides by 1.5: p = 600 ÷ 1.5 = 400 kPa.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 400 kPa." or "Not quite: it's 400 kPa. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 400 kPa." or "The answer is 400 kPa. The steps on the card show how.")
 
 32. [3.7] Tutor: You can also use kPa for the pressures and cm³ for the volumes, as long as the before and after values use the same units.
    Button: Next
@@ -173,6 +174,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 33. [3.8] Tutor asks: Your turn. A gas at 100 kPa has a volume of 6 m³. It is compressed to 2 m³ at the same temperature. What is its new pressure, in kPa?
    She types a number.
    - Right (300 kPa): Yes: 300 kPa. 100 × 6 = 600, so p × 2 = 600 and p = 300 kPa.
+   - Her first wrong number: Check your working and have one more go: Your turn. A gas at 100 kPa has a volume of 6 m³. It is compressed to 2 m³ at the same temperature. What is its new pressure, in kPa? (then the replies below, for her second wrong number)
    - She types 33.3 (wrong idea divide): Not quite: 300 kPa. It is pressure × volume that stays the same, not pressure ÷ volume: 100 × 6 = 600, so p = 600 ÷ 2 = 300 kPa.
    - She types 1200 (wrong idea times): Not quite: 300 kPa. 100 × 6 = 600; then divide by the new volume: p = 600 ÷ 2 = 300 kPa.
    - Any other wrong answer: Not quite: 300 kPa. 100 × 6 = 600, so p × 2 = 600 and p = 300 kPa.
@@ -185,11 +187,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Find p × V at the start: 100 × 12 = 1200.
    She taps "Next step": p × V stays the same, so afterwards 300 × V = 1200.
    She taps "Next step": Divide both sides by 300: V = 1200 ÷ 300 = 4 cm³.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 4 cm³." or "Not quite: it's 4 cm³. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 4 cm³." or "The answer is 4 cm³. The steps on the card show how.")
 
 35. [3.9] Tutor asks: Air in a syringe is at 100 kPa with a volume of 30 cm³. At the same temperature it is pushed in until its pressure is 150 kPa. What is its new volume, in cm³?
    She types a number.
    - Right (20 cm³): Yes: 20 cm³. 100 × 30 = 3000, so V = 3000 ÷ 150 = 20 cm³.
+   - Her first wrong number: Check your working and have one more go: Air in a syringe is at 100 kPa with a volume of 30 cm³. At the same temperature it is pushed in until its pressure is 150 kPa. What is its new volume, in cm³? (then the replies below, for her second wrong number)
    - She types 45 (wrong idea wrongway): Not quite: 20 cm³. Higher pressure means a smaller volume: 100 × 30 = 3000, so V = 3000 ÷ 150 = 20 cm³.
    - Any other wrong answer: Not quite: 20 cm³. 100 × 30 = 3000, so V = 3000 ÷ 150 = 20 cm³.
    - Don't know (first time): Find p × V at the start: 100 × 30. Then divide by the new pressure, 150.
@@ -197,7 +200,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 100 × 30 = 3000, so V = 3000 ÷ 150 = 20 cm³.
 
 36. [3.10] Tutor asks: A gas expands into a bigger volume at constant temperature. Which is true?
-   Buttons: "Its particles get bigger" / "Its particles hit the walls less often" / "Its particles move more slowly" (she can also type)
+   Buttons: "Its particles move more slowly" / "Its particles get bigger" / "Its particles hit the walls less often" (she can also type)
    - Right ("Its particles hit the walls less often"): Yes: with more space, the particles hit the walls less often, and the pressure falls. Their speed stays the same.
    - "Its particles move more slowly" (wrong idea slower: ): Not quite: the temperature is fixed, so their speed stays the same. With more space, they hit the walls less often.
    - "Its particles get bigger" (wrong idea bigger: ): Not quite: particles never change size. They spread further apart, so they hit the walls less often.
@@ -207,9 +210,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 37. [3.11] Tutor: In one line: why does compressing a gas at constant temperature raise its pressure?
    She types one line. The AI checks which of these points it makes: "the particles have less space (closer together)", "they hit the walls more often each second".
-   - All of them: Yes: your line makes every point. You have this: the particles have less space (closer together). You have this: they hit the walls more often each second.
-   - Some (for example the first only): Partly there. You have this: the particles have less space (closer together). Still needed: they hit the walls more often each second.
-   - None: Here is what a good line says. The particles have less space (closer together). They hit the walls more often each second.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: they hit the walls more often each second.
+   - None: Your line doesn't make the points yet. A good line says: the particles have less space (closer together). They hit the walls more often each second.
    - Don't know: A good line would be: in a smaller volume the particles hit the walls more often each second, so the pressure rises. (with the turn-taking opener)
 
 ## Key point 4: Doing work on a gas
@@ -227,7 +230,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 42. [4.5] Tutor asks: A diesel engine squashes air very quickly with a piston. Predict: which is true of the air's temperature?
-   Buttons: "It falls" / "It stays the same, as nothing heats it" / "It rises" (she can also type)
+   Buttons: "It stays the same, as nothing heats it" / "It falls" / "It rises" (she can also type)
    - Right ("It rises"): Yes: the piston does work on the air, raising its internal energy, so the air gets hot: hot enough to light the fuel.
    - "It falls" (wrong idea falls: ): Not quite: the piston does work on the air, raising its internal energy, so its temperature rises.
    - "It stays the same, as nothing heats it" (wrong idea same: ): Not quite: no flame is needed. The piston does work on the air, raising its internal energy, so its temperature rises.
@@ -237,16 +240,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 43. [4.6] Tutor: In one line: why does a bicycle pump get warm?
    She types one line. The AI checks which of these points it makes: "work is done on the air (the gas)", "its internal energy rises, so its temperature rises".
-   - All of them: Yes: your line makes every point. You have this: work is done on the air (the gas). You have this: its internal energy rises, so its temperature rises.
-   - Some (for example the first only): Partly there. You have this: work is done on the air (the gas). Still needed: its internal energy rises, so its temperature rises.
-   - None: Here is what a good line says. Work is done on the air (the gas). Its internal energy rises, so its temperature rises.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: its internal energy rises, so its temperature rises.
+   - None: Your line doesn't make the points yet. A good line says: work is done on the air (the gas). Its internal energy rises, so its temperature rises.
    - Don't know: A good line would be: pushing the handle does work on the air, raising its internal energy, so its temperature rises. (with the turn-taking opener)
 
 44. [4.7] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 45. [4.8] Tutor asks: Quiz, question 1 of 6: what causes gas pressure?
-   Buttons: "Particles getting bigger" / "Particles colliding with the walls" / "Particles colliding with each other" (she can also type)
+   Buttons: "Particles colliding with each other" / "Particles colliding with the walls" / "Particles getting bigger" (she can also type)
    - Right ("Particles colliding with the walls"): Yes: particles colliding with the walls.
    - "Particles colliding with each other" (wrong idea w1: ): Not quite: only collisions with the walls push on the container. Gas pressure comes from particles colliding with the walls.
    - "Particles getting bigger" (wrong idea w2: ): Not quite: particles never change size. Gas pressure comes from particles colliding with the walls.
@@ -254,7 +257,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Gas pressure is caused by particles colliding with the walls of the container.
 
 46. [4.9] Tutor asks: Quiz, question 2 of 6: a sealed jar of gas is cooled. Which is true of its pressure?
-   Buttons: "It stays the same" / "It falls" / "It rises" (she can also type)
+   Buttons: "It falls" / "It rises" / "It stays the same" (she can also type)
    - Right ("It falls"): Yes: slower particles hit the walls less often and less hard.
    - "It rises" (wrong idea w1: ): Not quite: it falls. Slower particles hit the walls less often and less hard.
    - "It stays the same" (wrong idea w2: ): Not quite: it falls. Slower particles hit the walls less often and less hard.
@@ -276,7 +279,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: 80 × 20 = 1600, so p = 1600 ÷ 5 = 320 kPa.
 
 49. [4.12] Tutor asks: Quiz, question 5 of 6: a gas is compressed at constant temperature. Which is true of its particles' average speed?
-   Buttons: "It rises" / "It stays the same" / "It falls" (she can also type)
+   Buttons: "It rises" / "It falls" / "It stays the same" (she can also type)
    - Right ("It stays the same"): Yes: the temperature is fixed, so the speed is too.
    - "It rises" (wrong idea w1: ): Not quite: it stays the same, because the temperature is fixed.
    - "It falls" (wrong idea w2: ): Not quite: it stays the same, because the temperature is fixed.
@@ -284,7 +287,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: At constant temperature the average speed of the particles stays the same.
 
 50. [4.13] Tutor asks: Quiz, question 6 of 6: why does pumping a tyre quickly warm the air in the pump?
-   Buttons: "The air particles get bigger" / "Work is done on the air" / "The air particles slow down" (she can also type)
+   Buttons: "The air particles slow down" / "The air particles get bigger" / "Work is done on the air" (she can also type)
    - Right ("Work is done on the air"): Yes: work done on the air raises its internal energy and its temperature.
    - "The air particles get bigger" (wrong idea w1: ): Not quite: particles never change size. Work done on the air raises its internal energy, so its temperature rises.
    - "The air particles slow down" (wrong idea w2: ): Not quite: warmer air has faster particles, not slower. Work done on the air raises its internal energy.

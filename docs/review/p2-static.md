@@ -40,7 +40,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The balloon has gained electrons, which are negative, so it is negatively charged.
 
 8. [1.6] Tutor asks: And the wool has lost some electrons. What charge is the wool left with?
-   Buttons: "Negative" / "No charge" / "Positive" (she can also type)
+   Buttons: "Negative" / "Positive" / "No charge" (she can also type)
    - Right ("Positive"): Yes: positive. The wool lost some electrons, so its protons now outnumber its electrons.
    - "Negative" (wrong idea neg: ): Not quite: positive. The wool lost some negative electrons, so its positive protons now outnumber them.
    - "No charge" (wrong idea none: ): Not quite: positive. The wool lost some electrons, so its charges no longer cancel: the protons outnumber the electrons.
@@ -71,8 +71,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 14. [1.11] Tutor: In one line: how does rubbing make a balloon negatively charged?
    She types one line. The AI checks which of these points it makes: "electrons are rubbed onto the balloon from the other material".
-   - All of them: Yes: your line makes the point. You have this: electrons are rubbed onto the balloon from the other material.
-   - None: Here is what a good line says. Electrons are rubbed onto the balloon from the other material.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: electrons are rubbed onto the balloon from the other material.
    - Don't know: A good line would be: electrons are rubbed onto the balloon from the other material; only electrons move, not protons. (with the turn-taking opener)
 
 ## Key point 2: Same and different types of charge
@@ -81,7 +81,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 16. [2.2] Tutor asks: Predict: polythene gains electrons from a cloth, so two polythene rods rubbed with a cloth are both negative. Hung near each other, which way do they swing?
-   Buttons: "Together" / "Apart" / "They do not move" (she can also type)
+   Buttons: "Apart" / "They do not move" / "Together" (she can also type)
    - Right ("Apart"): Yes: apart. Two objects with the same type of charge push each other away.
    - "Together" (wrong idea together: ): Not quite: they swing apart. Both rods have the same type of charge, negative, and the same type of charge pushes apart.
    - "They do not move" (wrong idea none: ): Not quite: they swing apart. Charged objects push or pull each other, and two with the same type of charge push apart.
@@ -105,7 +105,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 20. [2.5] Tutor asks: After you pull off a jumper, your hair can stand on end, each hair pushing away from the others. What does that tell you about the charges on the hairs?
-   Buttons: "The hairs have become magnetic" / "They all have the same type of charge" / "Some are positive and some negative" (she can also type)
+   Buttons: "They all have the same type of charge" / "The hairs have become magnetic" / "Some are positive and some negative" (she can also type)
    - Right ("They all have the same type of charge"): Yes: the hairs push apart, and only the same type of charge does that. Every hair has gained or lost electrons in the same way, so they all have the same charge.
    - "Some are positive and some negative" (wrong idea opposite: ): Not quite: positive and negative hairs would pull together. The hairs push apart, so they all have the same type of charge.
    - "The hairs have become magnetic" (wrong idea magnet: ): Not quite: this is not magnetism. The hairs are charged, and because they push apart, they all have the same type of charge.
@@ -130,9 +130,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 24. [2.8] Tutor: In one line: when do two charged objects attract, and when do they repel?
    She types one line. The AI checks which of these points it makes: "the same type of charge repels", "different types of charge attract".
-   - All of them: Yes: your line makes every point. You have this: the same type of charge repels. You have this: different types of charge attract.
-   - Some (for example the first only): Partly there. You have this: the same type of charge repels. Still needed: different types of charge attract.
-   - None: Here is what a good line says. The same type of charge repels. Different types of charge attract.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: different types of charge attract.
+   - None: Your line doesn't make the points yet. A good line says: the same type of charge repels. Different types of charge attract.
    - Don't know: A good line would be: two objects with the same type of charge repel, and two with different types attract. (with the turn-taking opener)
 
 ## Key point 3: Electric fields
@@ -151,7 +151,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 29. [3.6] Tutor asks: A small positive charge is put near the negative sphere in the picture. Which way does the force on it act?
-   Buttons: "Away from the sphere" / "Round the sphere in a circle" / "Towards the sphere, along a field line" (she can also type)
+   Buttons: "Away from the sphere" / "Towards the sphere, along a field line" / "Round the sphere in a circle" (she can also type)
    - Right ("Towards the sphere, along a field line"): Yes: towards the sphere. The arrows point inwards, and a negative sphere pulls a positive charge in.
    - "Away from the sphere" (wrong idea away: ): Not quite: the arrows show the push on a small positive charge, and around the negative sphere they point inwards. So the force is towards the sphere.
    - "Round the sphere in a circle" (wrong idea circle: ): Not quite: the force acts along a field line. Around the negative sphere the lines point inwards, so the force is towards the sphere.
@@ -164,9 +164,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 31. [3.8] Tutor: In one line: what is an electric field, and how does it change as you move away from the charged object?
    She types one line. The AI checks which of these points it makes: "the region where another charged object feels a force", "it gets weaker further away".
-   - All of them: Yes: your line makes every point. You have this: the region where another charged object feels a force. You have this: it gets weaker further away.
-   - Some (for example the first only): Partly there. You have this: the region where another charged object feels a force. Still needed: it gets weaker further away.
-   - None: Here is what a good line says. The region where another charged object feels a force. It gets weaker further away.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it gets weaker further away.
+   - None: Your line doesn't make the points yet. A good line says: the region where another charged object feels a force. It gets weaker further away.
    - Don't know: A good line would be: the region around a charged object where another charged object feels a force, and it gets weaker further away. (with the turn-taking opener)
 
 ## Key point 4: Sparking
@@ -181,7 +181,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 35. [4.5] Tutor asks: A highly charged object is moved closer to a metal pole. Which is true?
-   Buttons: "It makes no difference" / "A spark is more likely" / "A spark is less likely" (she can also type)
+   Buttons: "A spark is less likely" / "It makes no difference" / "A spark is more likely" (she can also type)
    - Right ("A spark is more likely"): Yes: closer means a stronger field, so a spark is more likely.
    - "A spark is less likely" (wrong idea less: ): Not quite: the field is stronger closer to a charged object, so a spark is more likely.
    - "It makes no difference" (wrong idea same: ): Not quite: the field is stronger closer to a charged object, so a spark is more likely when it is closer.
@@ -194,16 +194,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 37. [4.7] Tutor: In one line: what causes a spark?
    She types one line. The AI checks which of these points it makes: "a very strong electric field near a charged object", "electrons jump through the air".
-   - All of them: Yes: your line makes every point. You have this: a very strong electric field near a charged object. You have this: electrons jump through the air.
-   - Some (for example the first only): Partly there. You have this: a very strong electric field near a charged object. Still needed: electrons jump through the air.
-   - None: Here is what a good line says. A very strong electric field near a charged object. Electrons jump through the air.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: electrons jump through the air.
+   - None: Your line doesn't make the points yet. A good line says: a very strong electric field near a charged object. Electrons jump through the air.
    - Don't know: A good line would be: near a highly charged object the electric field is very strong, so electrons jump through the air. (with the turn-taking opener)
 
 38. [4.8] Tutor: Now for a short quiz on the whole lesson: seven questions. Take your time.
    Button: Next
 
 39. [4.9] Tutor asks: Quiz, question 1 of 7: Which particles move when two insulators are rubbed together?
-   Buttons: "Protons" / "Whole atoms" / "Electrons" (she can also type)
+   Buttons: "Whole atoms" / "Protons" / "Electrons" (she can also type)
    - Right ("Electrons"): Yes. Only electrons move.
    - "Protons" (wrong idea w1: ): Not quite. Protons stay inside the atoms. Only electrons move.
    - "Whole atoms" (wrong idea w2: ): Not quite. The atoms stay where they are. Only electrons move.
@@ -211,7 +211,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Only electrons move.
 
 40. [4.10] Tutor asks: Quiz, question 2 of 7: A cloth loses electrons to a rod. What charge is the cloth left with?
-   Buttons: "Negative" / "Positive" / "No charge" (she can also type)
+   Buttons: "Positive" / "No charge" / "Negative" (she can also type)
    - Right ("Positive"): Yes. Losing electrons leaves it positive.
    - "Negative" (wrong idea w1: ): Not quite. Losing negative electrons leaves the cloth positive.
    - "No charge" (wrong idea w2: ): Not quite. The cloth lost electrons, so it is positive.
@@ -219,7 +219,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Losing electrons leaves the cloth positive.
 
 41. [4.11] Tutor asks: Quiz, question 3 of 7: Two positively charged balloons are held close together. Which is true?
-   Buttons: "They attract" / "Nothing happens" / "They repel" (she can also type)
+   Buttons: "They attract" / "They repel" / "Nothing happens" (she can also type)
    - Right ("They repel"): Yes. The same type of charge repels.
    - "They attract" (wrong idea w1: ): Not quite. The same type of charge repels.
    - "Nothing happens" (wrong idea w2: ): Not quite. Charged objects exert forces on each other: the same type repels.
@@ -227,7 +227,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The same type of charge repels.
 
 42. [4.12] Tutor asks: Quiz, question 4 of 7: Which way do the field lines around a positively charged sphere point?
-   Buttons: "Inwards" / "Round in circles" / "Outwards" (she can also type)
+   Buttons: "Round in circles" / "Outwards" / "Inwards" (she can also type)
    - Right ("Outwards"): Yes. Outwards, the way a small positive charge would be pushed.
    - "Inwards" (wrong idea w1: ): Not quite. Inwards is for a negative sphere. Around a positive one they point outwards.
    - "Round in circles" (wrong idea w2: ): Not quite. The field lines are straight, pointing outwards from a positive sphere.
@@ -235,7 +235,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Around a positive sphere, the field lines point outwards.
 
 43. [4.13] Tutor asks: Quiz, question 5 of 7: Further away from a charged object, which is true about its electric field?
-   Buttons: "It is stronger" / "It is the same everywhere" / "It is weaker" (she can also type)
+   Buttons: "It is weaker" / "It is the same everywhere" / "It is stronger" (she can also type)
    - Right ("It is weaker"): Yes. The field gets weaker further away.
    - "It is stronger" (wrong idea w1: ): Not quite. The field is strongest close to the object and weaker further away.
    - "It is the same everywhere" (wrong idea w2: ): Not quite. The field gets weaker further away.

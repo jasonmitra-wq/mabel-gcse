@@ -83,9 +83,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 18. [1.12] Tutor: In one line: what is the law of reflection, and where are the angles measured from?
    She types one line. The AI checks which of these points it makes: "The angle of incidence equals the angle of reflection", "Both angles are measured from the normal".
-   - All of them: Yes: your line makes every point. You have this: The angle of incidence equals the angle of reflection. You have this: Both angles are measured from the normal.
-   - Some (for example the first only): Partly there. You have this: The angle of incidence equals the angle of reflection. Still needed: Both angles are measured from the normal.
-   - None: Here is what a good line says. The angle of incidence equals the angle of reflection. Both angles are measured from the normal.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Both angles are measured from the normal.
+   - None: Your line doesn't make the points yet. A good line says: The angle of incidence equals the angle of reflection. Both angles are measured from the normal.
    - Don't know: A good line would be: the angle of incidence equals the angle of reflection, both measured from the normal. (with the turn-taking opener)
 
 ## Key point 2: Refraction: light bending at a boundary
@@ -176,9 +176,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 39. [2.16] Tutor: In one line: which way does light bend going from air into glass, and why?
    She types one line. The AI checks which of these points it makes: "It bends toward the normal", "It slows down in the glass".
-   - All of them: Yes: your line makes every point. You have this: It bends toward the normal. You have this: It slows down in the glass.
-   - Some (for example the first only): Partly there. You have this: It bends toward the normal. Still needed: It slows down in the glass.
-   - None: Here is what a good line says. It bends toward the normal. It slows down in the glass.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It slows down in the glass.
+   - None: Your line doesn't make the points yet. A good line says: It bends toward the normal. It slows down in the glass.
    - Don't know: A good line would be: light going from air into glass at an angle bends toward the normal, because it slows down in the glass. (with the turn-taking opener)
 
 ## Key point 3: Colour
@@ -236,9 +236,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 51. [3.12] Tutor: In one line: why does a green leaf look green in white light?
    She types one line. The AI checks which of these points it makes: "It reflects green light", "It absorbs the other colours".
-   - All of them: Yes: your line makes every point. You have this: It reflects green light. You have this: It absorbs the other colours.
-   - Some (for example the first only): Partly there. You have this: It reflects green light. Still needed: It absorbs the other colours.
-   - None: Here is what a good line says. It reflects green light. It absorbs the other colours.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It absorbs the other colours.
+   - None: Your line doesn't make the points yet. A good line says: It reflects green light. It absorbs the other colours.
    - Don't know: A good line would be: a green leaf reflects green light and absorbs the other colours: an opaque object looks the colour of the light it reflects. (with the turn-taking opener)
 
 ## Key point 4: Lenses, ray diagrams and magnification
@@ -332,7 +332,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Show the first step": Write the equation: magnification = image height ÷ object height.
    She taps "Next step": Both heights are in cm, so no conversion is needed.
    She taps "Next step": Magnification = 6 ÷ 2 = 3. It has no units.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 (no units)." or "Not quite: it's 3 (no units). The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 3 (no units)." or "The answer is 3 (no units). The steps on the card show how.")
 
 77. [4.15] Tutor asks: Your turn. An object 2 mm tall has an image 10 mm tall. What is the magnification?
    Buttons: "8" / "0.2" / "5" (she can also type)
@@ -363,9 +363,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 82. [4.18] Tutor: In one line: what is the difference between a real image and a virtual image?
    She types one line. The AI checks which of these points it makes: "In a real image the rays really meet, so it can be projected onto a screen", "In a virtual image the rays only seem to meet, so it cannot be projected".
-   - All of them: Yes: your line makes every point. You have this: In a real image the rays really meet, so it can be projected onto a screen. You have this: In a virtual image the rays only seem to meet, so it cannot be projected.
-   - Some (for example the first only): Partly there. You have this: In a real image the rays really meet, so it can be projected onto a screen. Still needed: In a virtual image the rays only seem to meet, so it cannot be projected.
-   - None: Here is what a good line says. In a real image the rays really meet, so it can be projected onto a screen. In a virtual image the rays only seem to meet, so it cannot be projected.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: In a virtual image the rays only seem to meet, so it cannot be projected.
+   - None: Your line doesn't make the points yet. A good line says: In a real image the rays really meet, so it can be projected onto a screen. In a virtual image the rays only seem to meet, so it cannot be projected.
    - Don't know: A good line would be: a real image can be projected onto a screen, but a virtual image cannot. (with the turn-taking opener)
 
 ## Key point 5: Required practical: reflection and refraction
@@ -423,9 +423,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 96. [5.11] Tutor: In one line: in the refraction practical, how do you find the ray's path through the glass block?
    She types one line. The AI checks which of these points it makes: "Mark where the ray goes in and comes out", "Remove the block and join the points".
-   - All of them: Yes: your line makes every point. You have this: Mark where the ray goes in and comes out. You have this: Remove the block and join the points.
-   - Some (for example the first only): Partly there. You have this: Mark where the ray goes in and comes out. Still needed: Remove the block and join the points.
-   - None: Here is what a good line says. Mark where the ray goes in and comes out. Remove the block and join the points.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Remove the block and join the points.
+   - None: Your line doesn't make the points yet. A good line says: Mark where the ray goes in and comes out. Remove the block and join the points.
    - Don't know: A good line would be: to find the ray's path through the block, mark where it goes in and comes out, then remove the block and join the points. (with the turn-taking opener)
 
 97. [5.12] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
@@ -451,12 +451,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 100. [5.15] Tutor asks: Quiz, question 3 of 6: light passes from air into water at an angle. Which way does it bend?
    Buttons: "Away from the normal" / "It does not bend" / "Toward the normal" (she can also type)
-   - Right ("Toward the normal"): Yes: going from air into water, light bends toward the normal.
+   - Right ("Toward the normal"): Yes: water, like glass, slows the light down, so it bends toward the normal.
    - "Away from the normal" (wrong idea away: ): Not quite: light bends away from the normal coming out into air. Going into water, it bends toward it.
    - "It does not bend" (wrong idea none: ): Not quite: at an angle, light changes direction. Into water, it bends toward the normal.
    - Don't know (first time): Water behaves like glass here. (same buttons)
-   - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") From air into water, light bends toward the normal.
-   - She asks to move on or skip: From air into water, light bends toward the normal.
+   - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Water slows light down, as glass does, so the ray bends toward the normal.
+   - She asks to move on or skip: Water slows light down, as glass does, so the ray bends toward the normal.
 
 101. [5.16] Tutor asks: Quiz, question 4 of 6: white light shines on a yellow banana. Why does it look yellow?
    Buttons: "It reflects yellow and absorbs the rest" / "It turns white light into yellow" / "It absorbs yellow and reflects the rest" (she can also type)

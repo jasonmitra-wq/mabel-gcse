@@ -10,7 +10,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 2. [1.1a] Tutor asks: First, two quick maths questions you will need. Four friends have £2, £4, £6 and £8. What is the mean amount?
-   Buttons: "£20" / "£6" / "£5" (she can also type)
+   Buttons: "£5" / "£20" / "£6" (she can also type)
    - Right ("£5"): Yes: add them up (£20) and share by 4: £5 each.
    - "£20" (wrong idea total: ): Nearly: £20 is the total. The mean shares it out: £20 ÷ 4 = £5.
    - "£6" (wrong idea mid: ): Not quite: the mean is the total shared out equally: £20 ÷ 4 = £5.
@@ -19,7 +19,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The mean is the total shared out equally: £20 ÷ 4 = £5.
 
 3. [1.1b] Tutor asks: Second: a country earns £100 million in a year and has 10 million people. How much is that per person?
-   Buttons: "£1,000 million" / "£10" / "£90 million" (she can also type)
+   Buttons: "£90 million" / "£10" / "£1,000 million" (she can also type)
    - Right ("£10"): Yes: £100 million ÷ 10 million = £10 per person.
    - "£1,000 million" (wrong idea times: ): Not quite: per person means share it out, so divide: £100 million ÷ 10 million = £10.
    - "£90 million" (wrong idea minus: ): Not quite: per person means share it out, so divide: £100 million ÷ 10 million = £10.
@@ -34,7 +34,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 6. [1.4] Tutor asks: In 2025, GNI per head was about $54,550 in the UK and $1,360 in Nigeria. Roughly how many times more, per person, did the UK earn?
-   Buttons: "About 4 times" / "About 40 times" / "About 400 times" (she can also type)
+   Buttons: "About 400 times" / "About 40 times" / "About 4 times" (she can also type)
    - Right ("About 40 times"): Yes: 54,550 ÷ 1,360 is about 40. That gap is what this lesson is about.
    - "About 4 times" (wrong idea four: ): Not quite: 4 × 1,360 is only about 5,440. 54,550 ÷ 1,360 is about 40.
    - "About 400 times" (wrong idea four100: ): Not quite: 400 × 1,360 would be over half a million. 54,550 ÷ 1,360 is about 40.
@@ -67,7 +67,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 13. [1.11] Tutor asks: GNI per head is a mean. In a country where a few people are very rich and most are poor, why can it mislead?
-   Buttons: "It counts the people twice" / "The rich few push the mean up, so most people earn far less" / "It leaves out farmers' income" (she can also type)
+   Buttons: "The rich few push the mean up, so most people earn far less" / "It leaves out farmers' income" / "It counts the people twice" (she can also type)
    - Right ("The rich few push the mean up, so most people earn far less"): Yes: a mean hides how unequally money is shared. That is a limitation.
    - "It counts the people twice" (wrong idea twice: ): Not quite: people are counted once. The problem is that the rich few push the mean up, hiding how poor most people are.
    - "It leaves out farmers' income" (wrong idea farmers: ): Partly: food that farmers grow to eat is often missed, which is a real limitation. But the bigger problem here is that the rich few push the mean up, hiding how poor most people are.
@@ -80,9 +80,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 15. [1.13] Tutor: In one line: what does the HDI combine?
    She types one line. The AI checks which of these points it makes: "income", "life expectancy", "education".
-   - All of them: Yes: your line makes every point. You have this: income. You have this: life expectancy. You have this: education.
-   - Some (for example the first only): Partly there. You have this: income. Still needed: life expectancy. Still needed: education.
-   - None: Here is what a good line says. Income. Life expectancy. Education.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: life expectancy. Education.
+   - None: Your line doesn't make the points yet. A good line says: income. Life expectancy. Education.
    - Don't know: A good line would be: the HDI combines income, life expectancy and education into one score. (with the turn-taking opener)
 
 ## Key point 2: Ways of classifying countries
@@ -103,7 +103,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 21. [2.6] Tutor asks: Most people in one country work on small farms, and it earns about $650 per person a year, half of Nigeria's figure: which group is it in?
-   Buttons: "NEE" / "LIC" / "HIC" (she can also type)
+   Buttons: "HIC" / "NEE" / "LIC" (she can also type)
    - Right ("LIC"): Yes: with such a low income per person, it is an LIC.
    - "HIC" (wrong idea hic: ): Not quite: $650 a year is very low. It is an LIC.
    - "NEE" (wrong idea nee: ): Not quite: nothing says its economy is growing fast through industry. With $650 a year it is an LIC.
@@ -117,8 +117,8 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 23. [2.8] Tutor: In one line: what is an NEE?
    She types one line. The AI checks which of these points it makes: "a country whose economy is growing fast as it builds up industry".
-   - All of them: Yes: your line makes the point. You have this: a country whose economy is growing fast as it builds up industry.
-   - None: Here is what a good line says. A country whose economy is growing fast as it builds up industry.
+   - All of them: Yes: your line makes the point.
+   - None: Your line doesn't make the point yet. A good line says: a country whose economy is growing fast as it builds up industry.
    - Don't know: A good line would be: an NEE is a newly emerging economy, growing fast as it builds up industry. (with the turn-taking opener)
 
 ## Key point 3: Population and development: the Demographic Transition Model
@@ -139,7 +139,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 29. [3.5] Tutor asks: Predict: in stage 2, what happens to the size of the population?
-   Buttons: "It stays the same" / "It grows fast" / "It shrinks" (she can also type)
+   Buttons: "It grows fast" / "It shrinks" / "It stays the same" (she can also type)
    - Right ("It grows fast"): Yes: far more people are born than die, so it grows fast.
    - "It shrinks" (wrong idea shrink: ): Not quite: births are still high while deaths are falling, so far more people are born than die. It grows fast.
    - "It stays the same" (wrong idea same: ): Not quite: births are now much higher than deaths, so the population grows fast.
@@ -160,7 +160,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 34. [3.8] Tutor asks: Why can moving into stage 3 help a country's economy?
-   Buttons: "Families need more children to help on farms" / "With fewer children to look after, more women can go out to work" / "Fewer people need jobs" (she can also type)
+   Buttons: "With fewer children to look after, more women can go out to work" / "Families need more children to help on farms" / "Fewer people need jobs" (she can also type)
    - Right ("With fewer children to look after, more women can go out to work"): Yes: more people working means more money earned and more tax collected.
    - "Families need more children to help on farms" (wrong idea farm: ): Not quite: in stage 3 families have fewer children. With fewer to look after, more women can work.
    - "Fewer people need jobs" (wrong idea fewer: ): Not quite: people still need jobs. With fewer children to look after, more women can go out to work.
@@ -170,9 +170,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 35. [3.9] Tutor: In one line: which DTM stage are many LICs in, and why does their population grow fast?
    She types one line. The AI checks which of these points it makes: "stage 2", "the death rate has fallen but the birth rate is still high".
-   - All of them: Yes: your line makes every point. You have this: stage 2. You have this: the death rate has fallen but the birth rate is still high.
-   - Some (for example the first only): Partly there. You have this: stage 2. Still needed: the death rate has fallen but the birth rate is still high.
-   - None: Here is what a good line says. Stage 2. The death rate has fallen but the birth rate is still high.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the death rate has fallen but the birth rate is still high.
+   - None: Your line doesn't make the points yet. A good line says: stage 2. The death rate has fallen but the birth rate is still high.
    - Don't know: A good line would be: many LICs are in stage 2, where the death rate has fallen but the birth rate is still high. (with the turn-taking opener)
 
 ## Key point 4: Uneven development: causes and consequences
@@ -227,9 +227,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 48. [4.9] Tutor: In one line: name the three groups of causes of uneven development.
    She types one line. The AI checks which of these points it makes: "physical", "economic", "historical".
-   - All of them: Yes: your line makes every point. You have this: physical. You have this: economic. You have this: historical.
-   - Some (for example the first only): Partly there. You have this: physical. Still needed: economic. Still needed: historical.
-   - None: Here is what a good line says. Physical. Economic. Historical.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: economic. Historical.
+   - None: Your line doesn't make the points yet. A good line says: physical. Economic. Historical.
    - Don't know: A good line would be: the causes of uneven development are physical, economic and historical. (with the turn-taking opener)
 
 ## Key point 5: Strategies to reduce the development gap
@@ -250,7 +250,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 54. [5.4] Tutor asks: A country's debts to other governments are cancelled. Which strategy is this?
-   Buttons: "A new loan" / "Debt relief" / "Aid" (she can also type)
+   Buttons: "Debt relief" / "Aid" / "A new loan" (she can also type)
    - Right ("Debt relief"): Yes: cancelling debt is debt relief. It is not a loan: it takes debt away.
    - "A new loan" (wrong idea loan: ): Not quite: a loan adds debt. Cancelling debt is debt relief.
    - "Aid" (wrong idea micro: ): Not quite: aid is help given or lent. Cancelling money a country already owes is debt relief.
@@ -268,7 +268,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 58. [5.6c] Tutor asks: A village gets a pump its own people can build and repair. Which strategy is this?
-   Buttons: "Fairtrade" / "Intermediate technology" / "Microfinance" (she can also type)
+   Buttons: "Fairtrade" / "Microfinance" / "Intermediate technology" (she can also type)
    - Right ("Intermediate technology"): Yes: simple kit the village can mend itself is intermediate technology.
    - "Fairtrade" (wrong idea fair: ): Not quite: Fairtrade is about prices for farmers' crops. A pump the village can mend is intermediate technology.
    - "Microfinance" (wrong idea micro: ): Not quite: microfinance is a small loan. A pump the village can mend is intermediate technology.
@@ -283,7 +283,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 61. [5.9] Tutor asks: Which is a weakness of tourism as a way to close the gap?
-   Buttons: "It gives jobs to local people" / "It earns money from abroad" / "Some of the money goes to foreign hotel companies" (she can also type)
+   Buttons: "It earns money from abroad" / "It gives jobs to local people" / "Some of the money goes to foreign hotel companies" (she can also type)
    - Right ("Some of the money goes to foreign hotel companies"): Yes: money that goes abroad does not help Kenya. Visitor numbers also fall after terrorism or a pandemic.
    - "It gives jobs to local people" (wrong idea jobs: ): Not quite: jobs are a strength. A weakness is that some money goes to foreign hotel companies.
    - "It earns money from abroad" (wrong idea earns: ): Not quite: that is a strength. A weakness is that some money goes to foreign hotel companies.
@@ -293,9 +293,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 62. [5.10] Tutor: In one line: what is the difference between debt relief and microfinance?
    She types one line. The AI checks which of these points it makes: "debt relief cancels money a country owes", "microfinance is a small loan to a person".
-   - All of them: Yes: your line makes every point. You have this: debt relief cancels money a country owes. You have this: microfinance is a small loan to a person.
-   - Some (for example the first only): Partly there. You have this: debt relief cancels money a country owes. Still needed: microfinance is a small loan to a person.
-   - None: Here is what a good line says. Debt relief cancels money a country owes. Microfinance is a small loan to a person.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: microfinance is a small loan to a person.
+   - None: Your line doesn't make the points yet. A good line says: debt relief cancels money a country owes. Microfinance is a small loan to a person.
    - Don't know: A good line would be: debt relief cancels money a country owes, while microfinance is a small loan to a person. (with the turn-taking opener)
 
 ## Key point 6: Is the development gap closing?
@@ -323,16 +323,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 68. [6.5] Tutor: In one line: is the development gap closing? Give one point each way.
    She types one line. The AI checks which of these points it makes: "it is closing for fast-growing countries", "many of the poorest countries are falling behind".
-   - All of them: Yes: your line makes every point. You have this: it is closing for fast-growing countries. You have this: many of the poorest countries are falling behind.
-   - Some (for example the first only): Partly there. You have this: it is closing for fast-growing countries. Still needed: many of the poorest countries are falling behind.
-   - None: Here is what a good line says. It is closing for fast-growing countries. Many of the poorest countries are falling behind.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: many of the poorest countries are falling behind.
+   - None: Your line doesn't make the points yet. A good line says: it is closing for fast-growing countries. Many of the poorest countries are falling behind.
    - Don't know: A good line would be: the development gap is closing for fast-growing countries such as China, but many of the poorest African countries are falling behind. (with the turn-taking opener)
 
 69. [6.6] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
 70. [6.7] Tutor asks: Quiz, question 1 of 6: what does the HDI combine?
-   Buttons: "Income only" / "Population and area" / "Income, life expectancy and education" (she can also type)
+   Buttons: "Income only" / "Income, life expectancy and education" / "Population and area" (she can also type)
    - Right ("Income, life expectancy and education"): Yes: income, life expectancy and education.
    - "Income only" (wrong idea w1: ): Not quite: income alone is GNI per head. The HDI adds life expectancy and education.
    - "Population and area" (wrong idea w2: ): Not quite: the HDI combines income, life expectancy and education.
@@ -340,7 +340,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The HDI combines income, life expectancy and education.
 
 71. [6.8] Tutor asks: Quiz, question 2 of 6: the birth rate is the number of babies born…?
-   Buttons: "In a whole country" / "For every 1,000 people each year" / "To each woman" (she can also type)
+   Buttons: "To each woman" / "For every 1,000 people each year" / "In a whole country" (she can also type)
    - Right ("For every 1,000 people each year"): Yes: per 1,000 people each year.
    - "In a whole country" (wrong idea w1: ): Not quite: a rate is not a total. It is per 1,000 people each year.
    - "To each woman" (wrong idea w2: ): Not quite: the birth rate is per 1,000 people each year.
@@ -356,7 +356,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Most HICs are in stage 4: low birth and death rates.
 
 73. [6.10] Tutor asks: Quiz, question 4 of 6: which is a historical cause of uneven development?
-   Buttons: "Selling cheap raw materials" / "Colonialism" / "Drought" (she can also type)
+   Buttons: "Drought" / "Selling cheap raw materials" / "Colonialism" (she can also type)
    - Right ("Colonialism"): Yes: colonialism comes from the past.
    - "Drought" (wrong idea w1: ): Not quite: drought is physical. Colonialism is historical.
    - "Selling cheap raw materials" (wrong idea w2: ): Not quite: that is economic. Colonialism is historical.
@@ -364,7 +364,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Colonialism is a historical cause.
 
 74. [6.11] Tutor asks: Quiz, question 5 of 6: which strategy gives very small loans to start a business?
-   Buttons: "Fairtrade" / "Microfinance" / "Debt relief" (she can also type)
+   Buttons: "Fairtrade" / "Debt relief" / "Microfinance" (she can also type)
    - Right ("Microfinance"): Yes: microfinance.
    - "Debt relief" (wrong idea w1: ): Not quite: debt relief cancels money owed. Microfinance gives small loans.
    - "Fairtrade" (wrong idea w2: ): Not quite: Fairtrade pays farmers a fair price. Microfinance gives small loans.
@@ -372,7 +372,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Microfinance gives very small loans to start a business.
 
 75. [6.12] Tutor asks: Quiz, question 6 of 6: why can GNI per head mislead?
-   Buttons: "It ignores money" / "It is a mean, which hides inequality" / "It counts too few countries" (she can also type)
+   Buttons: "It is a mean, which hides inequality" / "It counts too few countries" / "It ignores money" (she can also type)
    - Right ("It is a mean, which hides inequality"): Yes: a mean hides how unequally money is shared.
    - "It counts too few countries" (wrong idea w1: ): Not quite: it is measured for nearly every country. It misleads because it is a mean that hides inequality.
    - "It ignores money" (wrong idea w2: ): Not quite: it is all about money. It misleads because it is a mean that hides inequality.

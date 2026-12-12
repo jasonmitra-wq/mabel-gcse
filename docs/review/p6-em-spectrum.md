@@ -72,11 +72,12 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She taps "Next step": Put in the numbers: λ = (3 × 10⁸) ÷ (1 × 10⁹).
    She taps "Next step": Divide the numbers: 3 ÷ 1 = 3. Divide the powers of ten: 10⁸ ÷ 10⁹ = 1 ÷ 10, which is 0.1.
    She taps "Next step": λ = 3 × 0.1 = 0.3 m.
-   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.3 m." or "Not quite: it's 0.3 m. The steps on the card show how.")
+   After the last step: Next. (If she types an answer instead: "Yes, that's right: 0.3 m." or "The answer is 0.3 m. The steps on the card show how.")
 
 16. [1.11] Tutor asks: Your turn. A radio wave has a frequency of 1 × 10⁸ Hz. What is its wavelength, in m?
    She types a number.
    - Right (3 m): Yes: λ = v ÷ f = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.
+   - Her first wrong number: Check your working and have one more go: Your turn. A radio wave has a frequency of 1 × 10⁸ Hz. What is its wavelength, in m? (then the replies below, for her second wrong number)
    - She types 0.33 (wrong idea flip): Not quite: divide the speed by the frequency, not the other way round: (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.
    - Any other wrong answer: Not quite: 3 m. λ = v ÷ f = (3 × 10⁸) ÷ (1 × 10⁸) = 3 m.
    - Don't know (first time): λ = v ÷ f, with v = 3 × 10⁸ m/s. The powers of ten are the same, so they cancel.
@@ -106,9 +107,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 22. [1.15] Tutor: In one line: what type of wave are all EM waves, and how do their speeds in a vacuum compare?
    She types one line. The AI checks which of these points it makes: "They are transverse waves", "They all travel at the same velocity in a vacuum".
-   - All of them: Yes: your line makes every point. You have this: They are transverse waves. You have this: They all travel at the same velocity in a vacuum.
-   - Some (for example the first only): Partly there. You have this: They are transverse waves. Still needed: They all travel at the same velocity in a vacuum.
-   - None: Here is what a good line says. They are transverse waves. They all travel at the same velocity in a vacuum.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: They all travel at the same velocity in a vacuum.
+   - None: Your line doesn't make the points yet. A good line says: They are transverse waves. They all travel at the same velocity in a vacuum.
    - Don't know: A good line would be: all EM waves are transverse, and they all travel at the same velocity, about 3 × 10⁸ m/s, through a vacuum or air. (with the turn-taking opener)
 
 ## Key point 2: Order of the EM spectrum
@@ -190,9 +191,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 38. [2.9] Tutor: In one line: which end of the EM spectrum has the highest frequency, and which has the longest wavelength?
    She types one line. The AI checks which of these points it makes: "Gamma rays have the highest frequency", "Radio waves have the longest wavelength".
-   - All of them: Yes: your line makes every point. You have this: Gamma rays have the highest frequency. You have this: Radio waves have the longest wavelength.
-   - Some (for example the first only): Partly there. You have this: Gamma rays have the highest frequency. Still needed: Radio waves have the longest wavelength.
-   - None: Here is what a good line says. Gamma rays have the highest frequency. Radio waves have the longest wavelength.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Radio waves have the longest wavelength.
+   - None: Your line doesn't make the points yet. A good line says: Gamma rays have the highest frequency. Radio waves have the longest wavelength.
    - Don't know: A good line would be: gamma rays have the highest frequency, and radio waves have the lowest frequency and the longest wavelength. (with the turn-taking opener)
 
 ## Key point 3: Uses of each part of the EM spectrum
@@ -283,9 +284,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 59. [3.16] Tutor: In one line: give one use of microwaves and one use of X-rays.
    She types one line. The AI checks which of these points it makes: "Microwaves are used for communication or cooking", "X-rays are used in medicine or airport security".
-   - All of them: Yes: your line makes every point. You have this: Microwaves are used for communication or cooking. You have this: X-rays are used in medicine or airport security.
-   - Some (for example the first only): Partly there. You have this: Microwaves are used for communication or cooking. Still needed: X-rays are used in medicine or airport security.
-   - None: Here is what a good line says. Microwaves are used for communication or cooking. X-rays are used in medicine or airport security.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: X-rays are used in medicine or airport security.
+   - None: Your line doesn't make the points yet. A good line says: Microwaves are used for communication or cooking. X-rays are used in medicine or airport security.
    - Don't know: A good line would be: each type of EM wave has uses: radio waves for broadcasting, microwaves for satellites and cooking, infrared for heating, visible light for fibre optics, ultraviolet for lamps, and X-rays and gamma rays in medicine. (with the turn-taking opener)
 
 ## Key point 4: Hazards of EM radiation
@@ -332,6 +333,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 71. [4.10] Tutor asks: A dose is 2000 mSv. What is it in sieverts?
    She types a number.
    - Right (2 Sv): Yes: 2000 ÷ 1000 = 2 Sv.
+   - Her first wrong number: Check your working and have one more go: A dose is 2000 mSv. What is it in sieverts? (then the replies below, for her second wrong number)
    - She types 2000000 (wrong idea multiply): Not quite: a sievert is bigger than a millisievert, so divide: 2000 ÷ 1000 = 2 Sv.
    - Any other wrong answer: Not quite: 2 Sv. Divide by 1000: 2000 ÷ 1000 = 2 Sv.
    - Don't know (first time): There are 1000 mSv in 1 Sv. How many thousands are in 2000?
@@ -370,9 +372,9 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 78. [4.15] Tutor: In one line: why are X-rays and gamma rays more dangerous than radio waves?
    She types one line. The AI checks which of these points it makes: "X-rays and gamma rays are ionising", "They can cause mutation of genes and cancer".
-   - All of them: Yes: your line makes every point. You have this: X-rays and gamma rays are ionising. You have this: They can cause mutation of genes and cancer.
-   - Some (for example the first only): Partly there. You have this: X-rays and gamma rays are ionising. Still needed: They can cause mutation of genes and cancer.
-   - None: Here is what a good line says. X-rays and gamma rays are ionising. They can cause mutation of genes and cancer.
+   - All of them: Yes: your line makes every point.
+   - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: They can cause mutation of genes and cancer.
+   - None: Your line doesn't make the points yet. A good line says: X-rays and gamma rays are ionising. They can cause mutation of genes and cancer.
    - Don't know: A good line would be: X-rays and gamma rays are ionising, so they can cause mutation of genes and cancer, but radio waves are not ionising. (with the turn-taking opener)
 
 79. [4.16] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

@@ -445,7 +445,8 @@
       return advance(st, [entry(st, (s.wrong || {})[branch] || s.wrong.other, FB)], ticks);
     }
 
-    return { start, reply, calls, show, shown, points: kps.length };
+    // _marking: the three marking calls, for tools/check-script-marking.js (live calls on a fixed labelled set); not used by the site.
+    return { start, reply, calls, show, shown, points: kps.length, _marking: { mark, matchOption, ownPoints } };
   }
 
   return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 15 };

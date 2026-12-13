@@ -91,7 +91,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a direct potential difference never changes direction", "an alternating potential difference keeps reversing direction".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: an alternating potential difference keeps reversing direction.
-   - None: Your line doesn't make the points yet. A good line says: a direct potential difference never changes direction. An alternating potential difference keeps reversing direction.
+   - None (or the check fails): Here is what a good line says: a direct potential difference never changes direction. An alternating potential difference keeps reversing direction.
    - Don't know: A good line would be: a direct potential difference never changes direction, but an alternating one keeps reversing direction. (with the turn-taking opener)
 
 ## Key point 2: Three-core cable
@@ -137,7 +137,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the live wire carries the alternating potential difference from the supply", "the neutral wire completes the circuit", "the earth wire is a safety wire".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the neutral wire completes the circuit. The earth wire is a safety wire.
-   - None: Your line doesn't make the points yet. A good line says: the live wire carries the alternating potential difference from the supply. The neutral wire completes the circuit. The earth wire is a safety wire.
+   - None (or the check fails): Here is what a good line says: the live wire carries the alternating potential difference from the supply. The neutral wire completes the circuit. The earth wire is a safety wire.
    - Don't know: A good line would be: the live wire carries the alternating potential difference from the supply, the neutral wire completes the circuit, and the earth wire is a safety wire. (with the turn-taking opener)
 
 ## Key point 3: Earthing
@@ -182,7 +182,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the live wire is still at about 230 V", "you are at 0 V, so there is a big potential difference across you", "a current flows through you".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: you are at 0 V, so there is a big potential difference across you. A current flows through you.
-   - None: Your line doesn't make the points yet. A good line says: the live wire is still at about 230 V. You are at 0 V, so there is a big potential difference across you. A current flows through you.
+   - None (or the check fails): Here is what a good line says: the live wire is still at about 230 V. You are at 0 V, so there is a big potential difference across you. A current flows through you.
    - Don't know: A good line would be: the live wire is still at about 230 V and you are at 0 V, so the big potential difference drives a current through you. (with the turn-taking opener)
 
 36. [3.8] Tutor: Now for a short quiz on the whole lesson: six questions. Take your time.

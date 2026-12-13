@@ -91,7 +91,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "The thinking distance, while the driver reacts", "The braking distance, while the brakes slow the car".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The braking distance, while the brakes slow the car.
-   - None: Your line doesn't make the points yet. A good line says: The thinking distance, while the driver reacts. The braking distance, while the brakes slow the car.
+   - None (or the check fails): Here is what a good line says: The thinking distance, while the driver reacts. The braking distance, while the brakes slow the car.
    - Don't know: A good line would be: a stopping distance is the thinking distance, while the driver reacts, plus the braking distance, while the brakes slow the car. (with the turn-taking opener)
 
 ## Key point 2: Factors affecting reaction time and thinking distance
@@ -140,7 +140,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer", "A higher speed makes it longer".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A higher speed makes it longer.
-   - None: Your line doesn't make the points yet. A good line says: A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. A higher speed makes it longer.
+   - None (or the check fails): Here is what a good line says: A longer reaction time, from tiredness, alcohol, drugs or distractions, makes it longer. A higher speed makes it longer.
    - Don't know: A good line would be: a driver's thinking distance is longer with a longer reaction time, from tiredness, alcohol, drugs or distractions, or at a higher speed. (with the turn-taking opener)
 
 ## Key point 3: Factors affecting braking distance
@@ -190,7 +190,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A higher speed makes the braking distance longer", "Wet or icy roads, worn tyres or worn brakes make it longer".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Wet or icy roads, worn tyres or worn brakes make it longer.
-   - None: Your line doesn't make the points yet. A good line says: A higher speed makes the braking distance longer. Wet or icy roads, worn tyres or worn brakes make it longer.
+   - None (or the check fails): Here is what a good line says: A higher speed makes the braking distance longer. Wet or icy roads, worn tyres or worn brakes make it longer.
    - Don't know: A good line would be: a braking distance is longer at a higher speed, and on wet or icy roads or with worn tyres or brakes. (with the turn-taking opener)
 
 ## Key point 4: Energy and braking
@@ -260,7 +260,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "The friction in the brakes does work", "The car's kinetic energy goes to the thermal store of the brakes".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The car's kinetic energy goes to the thermal store of the brakes.
-   - None: Your line doesn't make the points yet. A good line says: The friction in the brakes does work. The car's kinetic energy goes to the thermal store of the brakes.
+   - None (or the check fails): Here is what a good line says: The friction in the brakes does work. The car's kinetic energy goes to the thermal store of the brakes.
    - Don't know: A good line would be: when a car brakes, the friction in the brakes does work, transferring the car's kinetic energy to the thermal store of the brakes. (with the turn-taking opener)
 
 47. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

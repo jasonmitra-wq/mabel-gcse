@@ -95,7 +95,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "close together in a regular pattern", "vibrate about fixed positions".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: vibrate about fixed positions.
-   - None: Your line doesn't make the points yet. A good line says: close together in a regular pattern. Vibrate about fixed positions.
+   - None (or the check fails): Here is what a good line says: close together in a regular pattern. Vibrate about fixed positions.
    - Don't know: A good line would be: in a solid the particles are close together in a regular pattern, and they vibrate about fixed positions. (with the turn-taking opener)
 
 ## Key point 2: Internal energy and the particle model
@@ -151,7 +151,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 30. [2.10] Tutor: In one line: what is internal energy?
    She types one line. The AI checks which of these points it makes: "the total kinetic and potential energy of all the particles".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the total kinetic and potential energy of all the particles.
+   - None (or the check fails): Here is what a good line says: the total kinetic and potential energy of all the particles.
    - Don't know: A good line would be: internal energy is the total kinetic and potential energy of all the particles in a substance. (with the turn-taking opener)
 
 ## Key point 3: Changes of state
@@ -239,7 +239,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "evaporation happens only at the surface, at any temperature", "boiling happens all through the liquid, at the boiling point".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: boiling happens all through the liquid, at the boiling point.
-   - None: Your line doesn't make the points yet. A good line says: evaporation happens only at the surface, at any temperature. Boiling happens all through the liquid, at the boiling point.
+   - None (or the check fails): Here is what a good line says: evaporation happens only at the surface, at any temperature. Boiling happens all through the liquid, at the boiling point.
    - Don't know: A good line would be: evaporation happens only at the surface, at any temperature; boiling happens all through the liquid, at the boiling point. (with the turn-taking opener)
 
 ## Key point 4: Limitations of the particle model
@@ -272,7 +272,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape)", "real particles are not identical solid balls, or the pictures are not to scale".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: real particles are not identical solid balls, or the pictures are not to scale.
-   - None: Your line doesn't make the points yet. A good line says: something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). Real particles are not identical solid balls, or the pictures are not to scale.
+   - None (or the check fails): Here is what a good line says: something it explains (squashing a gas, gas pressure, diffusion, a solid keeping its shape). Real particles are not identical solid balls, or the pictures are not to scale.
    - Don't know: A good line would be: the particle model explains why a gas can be squashed, but real particles are not identical solid balls. (with the turn-taking opener)
 
 57. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

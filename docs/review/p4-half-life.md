@@ -105,7 +105,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 19. [1.11] Tutor: In one line: what is half-life?
    She types one line. The AI checks which of these points it makes: "the time for the number of unstable nuclei (or the activity) to halve".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the time for the number of unstable nuclei (or the activity) to halve.
+   - None (or the check fails): Here is what a good line says: the time for the number of unstable nuclei (or the activity) to halve.
    - Don't know: A good line would be: half-life is the time it takes for the number of unstable nuclei in a sample, or its activity, to halve. (with the turn-taking opener)
 
 ## Key point 2: Reading and drawing decay graphs
@@ -150,7 +150,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "read the time at one activity and the time when it has fallen to half of it", "the half-life is the time between these two readings".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the half-life is the time between these two readings.
-   - None: Your line doesn't make the points yet. A good line says: read the time at one activity and the time when it has fallen to half of it. The half-life is the time between these two readings.
+   - None (or the check fails): Here is what a good line says: read the time at one activity and the time when it has fallen to half of it. The half-life is the time between these two readings.
    - Don't know: A good line would be: pick an activity on the decay graph, find the time when it has fallen to half, and the time between the two is the half-life. (with the turn-taking opener)
 
 ## Key point 3: Uses of nuclear radiation
@@ -213,7 +213,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "gamma passes out of the body to the camera", "a short half-life keeps the patient's dose low".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a short half-life keeps the patient's dose low.
-   - None: Your line doesn't make the points yet. A good line says: gamma passes out of the body to the camera. A short half-life keeps the patient's dose low.
+   - None (or the check fails): Here is what a good line says: gamma passes out of the body to the camera. A short half-life keeps the patient's dose low.
    - Don't know: A good line would be: a medical tracer gives out gamma so it passes out of the body to the camera, and has a short half-life to keep the dose low. (with the turn-taking opener)
 
 ## Key point 4: Contamination, irradiation and radiation dangers
@@ -288,7 +288,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "irradiation is being exposed to radiation, which does not make you radioactive", "contamination is radioactive atoms getting on or in you".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: contamination is radioactive atoms getting on or in you.
-   - None: Your line doesn't make the points yet. A good line says: irradiation is being exposed to radiation, which does not make you radioactive. Contamination is radioactive atoms getting on or in you.
+   - None (or the check fails): Here is what a good line says: irradiation is being exposed to radiation, which does not make you radioactive. Contamination is radioactive atoms getting on or in you.
    - Don't know: A good line would be: irradiation is being exposed to radiation, which does not make you radioactive; contamination is radioactive atoms getting on or in you. (with the turn-taking opener)
 
 58. [4.15] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

@@ -77,7 +77,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Ek = ½ m v²", "the speed is squared".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the speed is squared.
-   - None: Your line doesn't make the points yet. A good line says: Ek = ½ m v². The speed is squared.
+   - None (or the check fails): Here is what a good line says: Ek = ½ m v². The speed is squared.
    - Don't know: A good line would be: Ek = ½ m v², and the speed is squared. (with the turn-taking opener)
 
 ## Key point 2: Gravitational potential energy — the energy of height
@@ -161,7 +161,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Ep = m g h", "height in metres".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: height in metres.
-   - None: Your line doesn't make the points yet. A good line says: Ep = m g h. Height in metres.
+   - None (or the check fails): Here is what a good line says: Ep = m g h. Height in metres.
    - Don't know: A good line would be: Ep = m g h, with the height in metres. (with the turn-taking opener)
 
 ## Key point 3: Conservation of energy — GPE becomes KE
@@ -225,7 +225,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 39. [3.7] Tutor: In one line: for something falling with no air resistance, how are its gravitational potential store and its kinetic store linked?
    She types one line. The AI checks which of these points it makes: "the energy lost from the gravitational potential store equals the energy gained by the kinetic store".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the energy lost from the gravitational potential store equals the energy gained by the kinetic store.
+   - None (or the check fails): Here is what a good line says: the energy lost from the gravitational potential store equals the energy gained by the kinetic store.
    - Don't know: A good line would be: the energy lost from the gravitational potential store equals the energy gained by the kinetic store. (with the turn-taking opener)
 
 ## Key point 4: Elastic potential energy — energy stored in a stretched spring
@@ -290,7 +290,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the extension: stretched length minus original length", "in metres".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in metres.
-   - None: Your line doesn't make the points yet. A good line says: the extension: stretched length minus original length. In metres.
+   - None (or the check fails): Here is what a good line says: the extension: stretched length minus original length. In metres.
    - Don't know: A good line would be: e is the extension, the stretched length minus the original length, in metres. (with the turn-taking opener)
 
 51. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

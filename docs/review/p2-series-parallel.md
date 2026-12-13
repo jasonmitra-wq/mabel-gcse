@@ -122,7 +122,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the current is the same everywhere", "the supply potential difference is shared between the components", "the total resistance is the sum of the resistances".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the supply potential difference is shared between the components. The total resistance is the sum of the resistances.
-   - None: Your line doesn't make the points yet. A good line says: the current is the same everywhere. The supply potential difference is shared between the components. The total resistance is the sum of the resistances.
+   - None (or the check fails): Here is what a good line says: the current is the same everywhere. The supply potential difference is shared between the components. The total resistance is the sum of the resistances.
    - Don't know: A good line would be: the current is the same everywhere, the supply potential difference is shared, and the total resistance is the sum of the resistances. (with the turn-taking opener)
 
 ## Key point 2: Parallel circuits — branches give choice
@@ -200,7 +200,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "it gives the charge another path", "so the total current is bigger for the same potential difference".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so the total current is bigger for the same potential difference.
-   - None: Your line doesn't make the points yet. A good line says: it gives the charge another path. So the total current is bigger for the same potential difference.
+   - None (or the check fails): Here is what a good line says: it gives the charge another path. So the total current is bigger for the same potential difference.
    - Don't know: A good line would be: the new branch gives the charge another path, so more current flows for the same potential difference, and the total resistance is smaller. (with the turn-taking opener)
 
 ## Key point 3: Real-world circuits — why the wiring matters
@@ -239,7 +239,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "each appliance gets the full supply potential difference", "each can be switched on and off on its own", "a fault in one does not stop the others".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: each can be switched on and off on its own. A fault in one does not stop the others.
-   - None: Your line doesn't make the points yet. A good line says: each appliance gets the full supply potential difference. Each can be switched on and off on its own. A fault in one does not stop the others.
+   - None (or the check fails): Here is what a good line says: each appliance gets the full supply potential difference. Each can be switched on and off on its own. A fault in one does not stop the others.
    - Don't know: A good line would be: each appliance gets the full supply potential difference, each can be switched on and off on its own, and a fault in one does not stop the others. (with the turn-taking opener)
 
 ## Key point 4: Calculating values in series circuits
@@ -304,7 +304,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "add the resistances to get the equivalent resistance", "divide the supply potential difference by it".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: divide the supply potential difference by it.
-   - None: Your line doesn't make the points yet. A good line says: add the resistances to get the equivalent resistance. Divide the supply potential difference by it.
+   - None (or the check fails): Here is what a good line says: add the resistances to get the equivalent resistance. Divide the supply potential difference by it.
    - Don't know: A good line would be: add the resistances to get the equivalent resistance, then divide the supply potential difference by it. (with the turn-taking opener)
 
 ## Key point 5: Measuring circuits — ammeters and voltmeters

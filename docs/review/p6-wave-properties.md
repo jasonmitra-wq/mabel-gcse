@@ -91,7 +91,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "In a transverse wave the oscillation is at right angles to the direction of travel", "In a longitudinal wave the oscillation is parallel to the direction of travel".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: In a longitudinal wave the oscillation is parallel to the direction of travel.
-   - None: Your line doesn't make the points yet. A good line says: In a transverse wave the oscillation is at right angles to the direction of travel. In a longitudinal wave the oscillation is parallel to the direction of travel.
+   - None (or the check fails): Here is what a good line says: In a transverse wave the oscillation is at right angles to the direction of travel. In a longitudinal wave the oscillation is parallel to the direction of travel.
    - Don't know: A good line would be: in a transverse wave the oscillation is at right angles to the direction of travel, but in a longitudinal wave it is parallel to it. (with the turn-taking opener)
 
 ## Key point 2: Amplitude, wavelength, frequency and period
@@ -181,14 +181,14 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Amplitude is how far a point moves from its undisturbed position at most", "Wavelength is the distance from one crest to the next".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Wavelength is the distance from one crest to the next.
-   - None: Your line doesn't make the points yet. A good line says: Amplitude is how far a point moves from its undisturbed position at most. Wavelength is the distance from one crest to the next.
+   - None (or the check fails): Here is what a good line says: Amplitude is how far a point moves from its undisturbed position at most. Wavelength is the distance from one crest to the next.
    - Don't know: A good line would be: the amplitude is the maximum displacement from the undisturbed position, and the wavelength is the distance from a point on one wave to the same point on the next. (with the turn-taking opener)
 
 39. [2.16] Tutor: And in one line: what are the frequency and the period of a wave?
    She types one line. The AI checks which of these points it makes: "Frequency is the number of waves passing a point each second", "Period is the time for one complete wave to pass".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Period is the time for one complete wave to pass.
-   - None: Your line doesn't make the points yet. A good line says: Frequency is the number of waves passing a point each second. Period is the time for one complete wave to pass.
+   - None (or the check fails): Here is what a good line says: Frequency is the number of waves passing a point each second. Period is the time for one complete wave to pass.
    - Don't know: A good line would be: the frequency is the number of waves passing a point each second, and the period is the time for one complete wave to pass. (with the turn-taking opener)
 
 ## Key point 3: The wave equation
@@ -274,7 +274,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 54. [3.14] Tutor: In one line: what does the wave equation say?
    She types one line. The AI checks which of these points it makes: "Wave speed equals frequency multiplied by wavelength".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Wave speed equals frequency multiplied by wavelength.
+   - None (or the check fails): Here is what a good line says: Wave speed equals frequency multiplied by wavelength.
    - Don't know: A good line would be: the wave equation says wave speed equals frequency multiplied by wavelength, v = f λ. (with the turn-taking opener)
 
 ## Key point 4: At a boundary: reflection, absorption and transmission
@@ -340,7 +340,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "It can be reflected", "It can be absorbed", "It can be transmitted".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: It can be absorbed. It can be transmitted.
-   - None: Your line doesn't make the points yet. A good line says: It can be reflected. It can be absorbed. It can be transmitted.
+   - None (or the check fails): Here is what a good line says: It can be reflected. It can be absorbed. It can be transmitted.
    - Don't know: A good line would be: at a boundary a wave can be reflected, absorbed or transmitted, and often more than one happens at once. (with the turn-taking opener)
 
 ## Key point 5: Required practical: measuring waves
@@ -431,7 +431,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Measure the wavelength across several waves and the frequency by counting waves in a set time", "Then use v = f λ".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Then use v = f λ.
-   - None: Your line doesn't make the points yet. A good line says: Measure the wavelength across several waves and the frequency by counting waves in a set time. Then use v = f λ.
+   - None (or the check fails): Here is what a good line says: Measure the wavelength across several waves and the frequency by counting waves in a set time. Then use v = f λ.
    - Don't know: A good line would be: measure the wavelength across several waves, find the frequency by counting waves in a set time, then use v = f λ. (with the turn-taking opener)
 
 88. [5.14] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

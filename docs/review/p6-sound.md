@@ -73,7 +73,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A compression is where particles are pushed close together", "A rarefaction is where particles are spread apart".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A rarefaction is where particles are spread apart.
-   - None: Your line doesn't make the points yet. A good line says: A compression is where particles are pushed close together. A rarefaction is where particles are spread apart.
+   - None (or the check fails): Here is what a good line says: A compression is where particles are pushed close together. A rarefaction is where particles are spread apart.
    - Don't know: A good line would be: a compression is where the particles are pushed close together, and a rarefaction is where they are spread apart. (with the turn-taking opener)
 
 ## Key point 2: Speed of sound in different media
@@ -115,7 +115,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Sound travels fastest in solids", "Sound travels slowest in gases".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Sound travels slowest in gases.
-   - None: Your line doesn't make the points yet. A good line says: Sound travels fastest in solids. Sound travels slowest in gases.
+   - None (or the check fails): Here is what a good line says: Sound travels fastest in solids. Sound travels slowest in gases.
    - Don't know: A good line would be: sound travels fastest in solids and slowest in gases. (with the turn-taking opener)
 
 ## Key point 3: Frequency, amplitude, pitch and loudness
@@ -172,7 +172,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "The high sound has a higher frequency", "The loud sound has a bigger amplitude".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The loud sound has a bigger amplitude.
-   - None: Your line doesn't make the points yet. A good line says: The high sound has a higher frequency. The loud sound has a bigger amplitude.
+   - None (or the check fails): Here is what a good line says: The high sound has a higher frequency. The loud sound has a bigger amplitude.
    - Don't know: A good line would be: the high sound has a higher frequency, because frequency sets the pitch, and the loud sound has a bigger amplitude, because amplitude sets the loudness. (with the turn-taking opener)
 
 ## Key point 4: Echoes and ultrasound
@@ -241,7 +241,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "It is partially reflected at each boundary", "The rest carries on to deeper boundaries".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The rest carries on to deeper boundaries.
-   - None: Your line doesn't make the points yet. A good line says: It is partially reflected at each boundary. The rest carries on to deeper boundaries.
+   - None (or the check fails): Here is what a good line says: It is partially reflected at each boundary. The rest carries on to deeper boundaries.
    - Don't know: A good line would be: ultrasound is partially reflected at each boundary, and the rest carries on to deeper boundaries. (with the turn-taking opener)
 
 ## Key point 5: Seismic waves and the Earth's core
@@ -295,7 +295,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "S-waves cannot travel through a liquid", "S-waves are not detected on the far side of the Earth", "So the outer core must be liquid".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
-   - None: Your line doesn't make the points yet. A good line says: S-waves cannot travel through a liquid. S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
+   - None (or the check fails): Here is what a good line says: S-waves cannot travel through a liquid. S-waves are not detected on the far side of the Earth. So the outer core must be liquid.
    - Don't know: A good line would be: S-waves cannot travel through a liquid, and they are not detected on the far side of the Earth, so the outer core must be liquid. (with the turn-taking opener)
 
 61. [5.12] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

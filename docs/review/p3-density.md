@@ -78,7 +78,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 16. [1.11] Tutor: In one line: what does density mean?
    She types one line. The AI checks which of these points it makes: "the mass in each unit of volume (mass ÷ volume)".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the mass in each unit of volume (mass ÷ volume).
+   - None (or the check fails): Here is what a good line says: the mass in each unit of volume (mass ÷ volume).
    - Don't know: A good line would be: density is how much mass there is in each cubic metre (or cm³): mass ÷ volume. (with the turn-taking opener)
 
 ## Key point 2: Calculating density — worked examples
@@ -174,7 +174,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 29. [2.11] Tutor: In one line: how do you find a volume from a density and a mass?
    She types one line. The AI checks which of these points it makes: "divide the mass by the density (V = m ÷ ρ), or put the numbers into ρ = m ÷ V and rearrange".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: divide the mass by the density (V = m ÷ ρ), or put the numbers into ρ = m ÷ V and rearrange.
+   - None (or the check fails): Here is what a good line says: divide the mass by the density (V = m ÷ ρ), or put the numbers into ρ = m ÷ V and rearrange.
    - Don't know: A good line would be: put the numbers into ρ = m ÷ V, then rearrange to V = m ÷ ρ: mass divided by density. (with the turn-taking opener)
 
 ## Key point 3: Measuring density in the lab (required practical)
@@ -268,7 +268,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "put it into water in a measuring cylinder (or a eureka can)", "the rise in the level (or the water pushed out) is its volume".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the rise in the level (or the water pushed out) is its volume.
-   - None: Your line doesn't make the points yet. A good line says: put it into water in a measuring cylinder (or a eureka can). The rise in the level (or the water pushed out) is its volume.
+   - None (or the check fails): Here is what a good line says: put it into water in a measuring cylinder (or a eureka can). The rise in the level (or the water pushed out) is its volume.
    - Don't know: A good line would be: lower the stone into water in a measuring cylinder; the rise in the water level is its volume. (with the turn-taking opener)
 
 ## Key point 4: Density and states of matter
@@ -294,7 +294,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 52. [4.6] Tutor: In one line: why are a solid and its liquid similar in density?
    She types one line. The AI checks which of these points it makes: "in both the particles are close together (touching)".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: in both the particles are close together (touching).
+   - None (or the check fails): Here is what a good line says: in both the particles are close together (touching).
    - Don't know: A good line would be: in a solid and in its liquid the particles are close together, so the same space holds about the same mass. (with the turn-taking opener)
 
 53. [4.7] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

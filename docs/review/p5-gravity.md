@@ -77,7 +77,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Mass is the amount of matter and is the same everywhere", "Weight is the force of gravity on it, which changes with g".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Weight is the force of gravity on it, which changes with g.
-   - None: Your line doesn't make the points yet. A good line says: Mass is the amount of matter and is the same everywhere. Weight is the force of gravity on it, which changes with g.
+   - None (or the check fails): Here is what a good line says: Mass is the amount of matter and is the same everywhere. Weight is the force of gravity on it, which changes with g.
    - Don't know: A good line would be: mass is the amount of matter and is the same everywhere, but weight is the force of gravity on it, W = m g, which changes with g. (with the turn-taking opener)
 
 ## Key point 2: Gravitational fields
@@ -106,7 +106,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 19. [2.6] Tutor: In one line: what is a gravitational field?
    She types one line. The AI checks which of these points it makes: "A gravitational field is the region where a mass feels a force of gravity".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: A gravitational field is the region where a mass feels a force of gravity.
+   - None (or the check fails): Here is what a good line says: A gravitational field is the region where a mass feels a force of gravity.
    - Don't know: A good line would be: a gravitational field is the region around an object where another mass feels a force of gravity. (with the turn-taking opener)
 
 ## Key point 3: Orbits
@@ -163,7 +163,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Gravity pulls the satellite towards the Earth all the time", "The satellite moves sideways fast enough to keep missing the Earth".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The satellite moves sideways fast enough to keep missing the Earth.
-   - None: Your line doesn't make the points yet. A good line says: Gravity pulls the satellite towards the Earth all the time. The satellite moves sideways fast enough to keep missing the Earth.
+   - None (or the check fails): Here is what a good line says: Gravity pulls the satellite towards the Earth all the time. The satellite moves sideways fast enough to keep missing the Earth.
    - Don't know: A good line would be: a satellite stays in orbit because gravity pulls it towards the Earth while it moves sideways fast enough to keep missing it. (with the turn-taking opener)
 
 33. [3.13] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

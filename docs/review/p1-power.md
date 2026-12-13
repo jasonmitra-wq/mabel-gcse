@@ -67,7 +67,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the energy transferred each second (the rate of energy transfer)", "watts".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: watts.
-   - None: Your line doesn't make the points yet. A good line says: the energy transferred each second (the rate of energy transfer). Watts.
+   - None (or the check fails): Here is what a good line says: the energy transferred each second (the rate of energy transfer). Watts.
    - Don't know: A good line would be: power is the energy transferred each second, measured in watts. (with the turn-taking opener)
 
 ## Key point 2: Calculating power
@@ -154,7 +154,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "power in watts", "energy in joules", "time in seconds".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: energy in joules. Time in seconds.
-   - None: Your line doesn't make the points yet. A good line says: power in watts. Energy in joules. Time in seconds.
+   - None (or the check fails): Here is what a good line says: power in watts. Energy in joules. Time in seconds.
    - Don't know: A good line would be: power in watts, energy in joules and time in seconds. (with the turn-taking opener)
 
 ## Key point 3: Power in everyday contexts
@@ -177,7 +177,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 28. [3.4] Tutor: In one line: what does it mean that a kettle has a higher power than a phone charger?
    She types one line. The AI checks which of these points it makes: "the kettle transfers more energy each second".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the kettle transfers more energy each second.
+   - None (or the check fails): Here is what a good line says: the kettle transfers more energy each second.
    - Don't know: A good line would be: the kettle transfers more energy each second than the charger. (with the turn-taking opener)
 
 ## Key point 4: Work done
@@ -243,7 +243,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 40. [4.9] Tutor: In one line: what is work done?
    She types one line. The AI checks which of these points it makes: "the energy transferred when a force moves something".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the energy transferred when a force moves something.
+   - None (or the check fails): Here is what a good line says: the energy transferred when a force moves something.
    - Don't know: A good line would be: work done is the energy transferred when a force moves something. (with the turn-taking opener)
 
 41. [4.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

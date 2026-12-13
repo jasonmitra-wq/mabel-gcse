@@ -89,7 +89,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the current is smaller", "less energy is wasted heating the cables".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: less energy is wasted heating the cables.
-   - None: Your line doesn't make the points yet. A good line says: the current is smaller. Less energy is wasted heating the cables.
+   - None (or the check fails): Here is what a good line says: the current is smaller. Less energy is wasted heating the cables.
    - Don't know: A good line would be: a high potential difference means a smaller current, so less energy is wasted heating the cables. (with the turn-taking opener)
 
 ## Key point 2: Step-up and step-down transformers
@@ -120,7 +120,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "step-up between the power station and the cables", "step-down between the cables and homes".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: step-down between the cables and homes.
-   - None: Your line doesn't make the points yet. A good line says: step-up between the power station and the cables. Step-down between the cables and homes.
+   - None (or the check fails): Here is what a good line says: step-up between the power station and the cables. Step-down between the cables and homes.
    - Don't know: A good line would be: a step-up transformer between the power station and the cables, and a step-down transformer between the cables and homes. (with the turn-taking opener)
 
 ## Key point 3: Energy resources and the environment
@@ -234,7 +234,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "an advantage: no carbon dioxide, or renewable", "a disadvantage: intermittent, not always available".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a disadvantage: intermittent, not always available.
-   - None: Your line doesn't make the points yet. A good line says: an advantage: no carbon dioxide, or renewable. A disadvantage: intermittent, not always available.
+   - None (or the check fails): Here is what a good line says: an advantage: no carbon dioxide, or renewable. A disadvantage: intermittent, not always available.
    - Don't know: A good line would be: wind power gives out no carbon dioxide, but it is intermittent: it stops when the wind drops. (with the turn-taking opener)
 
 52. [3.15] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

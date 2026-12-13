@@ -58,7 +58,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "deindustrialisation", "globalisation", "government policies".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: globalisation. Government policies.
-   - None: Your line doesn't make the points yet. A good line says: deindustrialisation. Globalisation. Government policies.
+   - None (or the check fails): Here is what a good line says: deindustrialisation. Globalisation. Government policies.
    - Don't know: A good line would be: the UK's economy changed because of deindustrialisation, globalisation and government policies. (with the turn-taking opener)
 
 ## Key point 2: Towards a post-industrial economy
@@ -112,7 +112,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "services", "knowledge and research work (the quaternary sector)".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: knowledge and research work (the quaternary sector).
-   - None: Your line doesn't make the points yet. A good line says: services. Knowledge and research work (the quaternary sector).
+   - None (or the check fails): Here is what a good line says: services. Knowledge and research work (the quaternary sector).
    - Don't know: A good line would be: the UK's post-industrial economy is mostly services, with growing knowledge and research work in places such as science parks. (with the turn-taking opener)
 
 ## Key point 3: Industry and the environment
@@ -151,7 +151,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a way, such as renewable energy, less waste or a wildlife reserve", "how it helps, such as less carbon dioxide or more wildlife".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how it helps, such as less carbon dioxide or more wildlife.
-   - None: Your line doesn't make the points yet. A good line says: a way, such as renewable energy, less waste or a wildlife reserve. How it helps, such as less carbon dioxide or more wildlife.
+   - None (or the check fails): Here is what a good line says: a way, such as renewable energy, less waste or a wildlife reserve. How it helps, such as less carbon dioxide or more wildlife.
    - Don't know: A good line would be: a factory such as Toyota at Burnaston can use solar and wind power, which means less carbon dioxide from burning fuel. (with the turn-taking opener)
 
 ## Key point 4: Change in the countryside
@@ -187,7 +187,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "where it is growing, such as rising house prices or new estates", "where it is falling, such as schools, shops or buses closing".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: where it is falling, such as schools, shops or buses closing.
-   - None: Your line doesn't make the points yet. A good line says: where it is growing, such as rising house prices or new estates. Where it is falling, such as schools, shops or buses closing.
+   - None (or the check fails): Here is what a good line says: where it is growing, such as rising house prices or new estates. Where it is falling, such as schools, shops or buses closing.
    - Don't know: A good line would be: in growing South Cambridgeshire house prices rise, while in the shrinking Outer Hebrides schools close as young people leave. (with the turn-taking opener)
 
 ## Key point 5: Transport and the north–south divide
@@ -244,7 +244,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "one strategy, such as devolution, enterprise zones or better transport", "a second, different strategy".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a second, different strategy.
-   - None: Your line doesn't make the points yet. A good line says: one strategy, such as devolution, enterprise zones or better transport. A second, different strategy.
+   - None (or the check fails): Here is what a good line says: one strategy, such as devolution, enterprise zones or better transport. A second, different strategy.
    - Don't know: A good line would be: two strategies to reduce the north–south divide are devolution to city mayors and enterprise zones with lower taxes. (with the turn-taking opener)
 
 ## Key point 6: The UK's place in the wider world
@@ -282,7 +282,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 62. [6.7] Tutor: In one line: how has leaving the EU changed the UK's trade with the EU?
    She types one line. The AI checks which of these points it makes: "trade with the EU now has more checks and paperwork".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: trade with the EU now has more checks and paperwork.
+   - None (or the check fails): Here is what a good line says: trade with the EU now has more checks and paperwork.
    - Don't know: A good line would be: since leaving the EU, UK trade with the EU has more checks and paperwork, though the EU is still a major partner. (with the turn-taking opener)
 
 63. [6.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

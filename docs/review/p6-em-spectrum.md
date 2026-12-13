@@ -109,7 +109,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "They are transverse waves", "They all travel at the same velocity in a vacuum".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: They all travel at the same velocity in a vacuum.
-   - None: Your line doesn't make the points yet. A good line says: They are transverse waves. They all travel at the same velocity in a vacuum.
+   - None (or the check fails): Here is what a good line says: They are transverse waves. They all travel at the same velocity in a vacuum.
    - Don't know: A good line would be: all EM waves are transverse, and they all travel at the same velocity, about 3 × 10⁸ m/s, through a vacuum or air. (with the turn-taking opener)
 
 ## Key point 2: Order of the EM spectrum
@@ -193,7 +193,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Gamma rays have the highest frequency", "Radio waves have the longest wavelength".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Radio waves have the longest wavelength.
-   - None: Your line doesn't make the points yet. A good line says: Gamma rays have the highest frequency. Radio waves have the longest wavelength.
+   - None (or the check fails): Here is what a good line says: Gamma rays have the highest frequency. Radio waves have the longest wavelength.
    - Don't know: A good line would be: gamma rays have the highest frequency, and radio waves have the lowest frequency and the longest wavelength. (with the turn-taking opener)
 
 ## Key point 3: Uses of each part of the EM spectrum
@@ -286,7 +286,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Microwaves are used for communication or cooking", "X-rays are used in medicine or airport security".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: X-rays are used in medicine or airport security.
-   - None: Your line doesn't make the points yet. A good line says: Microwaves are used for communication or cooking. X-rays are used in medicine or airport security.
+   - None (or the check fails): Here is what a good line says: Microwaves are used for communication or cooking. X-rays are used in medicine or airport security.
    - Don't know: A good line would be: each type of EM wave has uses: radio waves for broadcasting, microwaves for satellites and cooking, infrared for heating, visible light for fibre optics, ultraviolet for lamps, and X-rays and gamma rays in medicine. (with the turn-taking opener)
 
 ## Key point 4: Hazards of EM radiation
@@ -374,7 +374,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "X-rays and gamma rays are ionising", "They can cause mutation of genes and cancer".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: They can cause mutation of genes and cancer.
-   - None: Your line doesn't make the points yet. A good line says: X-rays and gamma rays are ionising. They can cause mutation of genes and cancer.
+   - None (or the check fails): Here is what a good line says: X-rays and gamma rays are ionising. They can cause mutation of genes and cancer.
    - Don't know: A good line would be: X-rays and gamma rays are ionising, so they can cause mutation of genes and cancer, but radio waves are not ionising. (with the turn-taking opener)
 
 79. [4.16] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

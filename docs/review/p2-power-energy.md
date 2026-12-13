@@ -148,7 +148,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the energy an appliance transfers each second", "P = V I", "P = I² R".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: P = V I. P = I² R.
-   - None: Your line doesn't make the points yet. A good line says: the energy an appliance transfers each second. P = V I. P = I² R.
+   - None (or the check fails): Here is what a good line says: the energy an appliance transfers each second. P = V I. P = I² R.
    - Don't know: A good line would be: power is the energy an appliance transfers each second; P = V I and P = I² R. (with the turn-taking opener)
 
 ## Key point 2: Electrical energy
@@ -211,7 +211,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "its power", "how long it is switched on".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how long it is switched on.
-   - None: Your line doesn't make the points yet. A good line says: its power. How long it is switched on.
+   - None (or the check fails): Here is what a good line says: its power. How long it is switched on.
    - Don't know: A good line would be: the energy transferred depends on the appliance's power and how long it is switched on. (with the turn-taking opener)
 
 ## Key point 3: Linking all the electrical equations
@@ -267,7 +267,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 42. [3.8] Tutor: In one line: how would you find the energy a heater transfers, if you know its current, its potential difference and the time?
    She types one line. The AI checks which of these points it makes: "multiply the potential difference, the current and the time".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: multiply the potential difference, the current and the time.
+   - None (or the check fails): Here is what a good line says: multiply the potential difference, the current and the time.
    - Don't know: A good line would be: multiply the potential difference, the current and the time in seconds, E = V I t (or find P = V I first, then E = P t). (with the turn-taking opener)
 
 43. [3.9] Tutor: Now for a short quiz: six questions on the calculations. Take your time.

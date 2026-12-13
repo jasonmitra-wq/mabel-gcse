@@ -85,7 +85,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "The angle of incidence equals the angle of reflection", "Both angles are measured from the normal".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Both angles are measured from the normal.
-   - None: Your line doesn't make the points yet. A good line says: The angle of incidence equals the angle of reflection. Both angles are measured from the normal.
+   - None (or the check fails): Here is what a good line says: The angle of incidence equals the angle of reflection. Both angles are measured from the normal.
    - Don't know: A good line would be: the angle of incidence equals the angle of reflection, both measured from the normal. (with the turn-taking opener)
 
 ## Key point 2: Refraction: light bending at a boundary
@@ -178,7 +178,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "It bends toward the normal", "It slows down in the glass".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It slows down in the glass.
-   - None: Your line doesn't make the points yet. A good line says: It bends toward the normal. It slows down in the glass.
+   - None (or the check fails): Here is what a good line says: It bends toward the normal. It slows down in the glass.
    - Don't know: A good line would be: light going from air into glass at an angle bends toward the normal, because it slows down in the glass. (with the turn-taking opener)
 
 ## Key point 3: Colour
@@ -238,7 +238,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "It reflects green light", "It absorbs the other colours".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It absorbs the other colours.
-   - None: Your line doesn't make the points yet. A good line says: It reflects green light. It absorbs the other colours.
+   - None (or the check fails): Here is what a good line says: It reflects green light. It absorbs the other colours.
    - Don't know: A good line would be: a green leaf reflects green light and absorbs the other colours: an opaque object looks the colour of the light it reflects. (with the turn-taking opener)
 
 ## Key point 4: Lenses, ray diagrams and magnification
@@ -365,7 +365,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "In a real image the rays really meet, so it can be projected onto a screen", "In a virtual image the rays only seem to meet, so it cannot be projected".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: In a virtual image the rays only seem to meet, so it cannot be projected.
-   - None: Your line doesn't make the points yet. A good line says: In a real image the rays really meet, so it can be projected onto a screen. In a virtual image the rays only seem to meet, so it cannot be projected.
+   - None (or the check fails): Here is what a good line says: In a real image the rays really meet, so it can be projected onto a screen. In a virtual image the rays only seem to meet, so it cannot be projected.
    - Don't know: A good line would be: a real image can be projected onto a screen, but a virtual image cannot. (with the turn-taking opener)
 
 ## Key point 5: Required practical: reflection and refraction
@@ -425,7 +425,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Mark where the ray goes in and comes out", "Remove the block and join the points".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Remove the block and join the points.
-   - None: Your line doesn't make the points yet. A good line says: Mark where the ray goes in and comes out. Remove the block and join the points.
+   - None (or the check fails): Here is what a good line says: Mark where the ray goes in and comes out. Remove the block and join the points.
    - Don't know: A good line would be: to find the ray's path through the block, mark where it goes in and comes out, then remove the block and join the points. (with the turn-taking opener)
 
 97. [5.12] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

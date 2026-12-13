@@ -61,7 +61,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "After elastic deformation, an object goes back to its first shape", "After inelastic deformation, it stays changed".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: After inelastic deformation, it stays changed.
-   - None: Your line doesn't make the points yet. A good line says: After elastic deformation, an object goes back to its first shape. After inelastic deformation, it stays changed.
+   - None (or the check fails): Here is what a good line says: After elastic deformation, an object goes back to its first shape. After inelastic deformation, it stays changed.
    - Don't know: A good line would be: after elastic deformation an object goes back to its first shape, but after inelastic deformation it stays changed. (with the turn-taking opener)
 
 ## Key point 2: Force and extension: F = ke
@@ -129,7 +129,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 21. [2.10] Tutor: In one line: what does F = k e tell you about a spring?
    She types one line. The AI checks which of these points it makes: "The extension is proportional to the force".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: The extension is proportional to the force.
+   - None (or the check fails): Here is what a good line says: The extension is proportional to the force.
    - Don't know: A good line would be: for a spring, force = spring constant × extension, so the extension is proportional to the force up to the limit of proportionality. (with the turn-taking opener)
 
 ## Key point 3: Investigating force and extension
@@ -196,7 +196,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 33. [3.9] Tutor: In one line: what does a straight line through the origin on a force-extension graph show?
    She types one line. The AI checks which of these points it makes: "It shows that force and extension are directly proportional".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: It shows that force and extension are directly proportional.
+   - None (or the check fails): Here is what a good line says: It shows that force and extension are directly proportional.
    - Don't know: A good line would be: a straight line through the origin on a force-extension graph shows that force and extension are directly proportional; its gradient is the spring constant. (with the turn-taking opener)
 
 ## Key point 4: Work done and elastic potential energy
@@ -248,7 +248,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "It is energy stored in a stretched or squashed object", "It is worked out with Ee = ½ k e²".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: It is worked out with Ee = ½ k e².
-   - None: Your line doesn't make the points yet. A good line says: It is energy stored in a stretched or squashed object. It is worked out with Ee = ½ k e².
+   - None (or the check fails): Here is what a good line says: It is energy stored in a stretched or squashed object. It is worked out with Ee = ½ k e².
    - Don't know: A good line would be: elastic potential energy is the energy stored in a stretched or squashed object: Ee = ½ k e². (with the turn-taking opener)
 
 42. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

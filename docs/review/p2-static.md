@@ -72,7 +72,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 14. [1.11] Tutor: In one line: how does rubbing make a balloon negatively charged?
    She types one line. The AI checks which of these points it makes: "electrons are rubbed onto the balloon from the other material".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: electrons are rubbed onto the balloon from the other material.
+   - None (or the check fails): Here is what a good line says: electrons are rubbed onto the balloon from the other material.
    - Don't know: A good line would be: electrons are rubbed onto the balloon from the other material; only electrons move, not protons. (with the turn-taking opener)
 
 ## Key point 2: Same and different types of charge
@@ -132,7 +132,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the same type of charge repels", "different types of charge attract".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: different types of charge attract.
-   - None: Your line doesn't make the points yet. A good line says: the same type of charge repels. Different types of charge attract.
+   - None (or the check fails): Here is what a good line says: the same type of charge repels. Different types of charge attract.
    - Don't know: A good line would be: two objects with the same type of charge repel, and two with different types attract. (with the turn-taking opener)
 
 ## Key point 3: Electric fields
@@ -166,7 +166,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the region where another charged object feels a force", "it gets weaker further away".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it gets weaker further away.
-   - None: Your line doesn't make the points yet. A good line says: the region where another charged object feels a force. It gets weaker further away.
+   - None (or the check fails): Here is what a good line says: the region where another charged object feels a force. It gets weaker further away.
    - Don't know: A good line would be: the region around a charged object where another charged object feels a force, and it gets weaker further away. (with the turn-taking opener)
 
 ## Key point 4: Sparking
@@ -196,7 +196,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a very strong electric field near a charged object", "electrons jump through the air".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: electrons jump through the air.
-   - None: Your line doesn't make the points yet. A good line says: a very strong electric field near a charged object. Electrons jump through the air.
+   - None (or the check fails): Here is what a good line says: a very strong electric field near a charged object. Electrons jump through the air.
    - Don't know: A good line would be: near a highly charged object the electric field is very strong, so electrons jump through the air. (with the turn-taking opener)
 
 38. [4.8] Tutor: Now for a short quiz on the whole lesson: seven questions. Take your time.

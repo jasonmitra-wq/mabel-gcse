@@ -213,3 +213,6 @@ One line per run: date | id | mode | result | broken | looks wrong | would quit 
 - 2026-12-12 | p6-light | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-12/p6-light | $0.1078
 - 2026-12-12 | p6-sound | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-12/p6-sound | $0.0508
 - 2026-12-12 | p6-black-body | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-12/p6-black-body | $0.0497
+- 2026-12-13 | p1-conservation | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p1-conservation | $0.0358
+- 2026-12-13 | p1-heating | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p1-heating | $0.0408
+- 2026-12-13 | g5-uk-economy | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/g5-uk-economy | $0.0529

@@ -73,7 +73,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 12. [1.10] Tutor: In one line: what is pressure?
    She types one line. The AI checks which of these points it makes: "Pressure is the force on each square metre of a surface: force ÷ area".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Pressure is the force on each square metre of a surface: force ÷ area.
+   - None (or the check fails): Here is what a good line says: Pressure is the force on each square metre of a surface: force ÷ area.
    - Don't know: A good line would be: pressure is the force normal to a surface divided by the area of that surface. (with the turn-taking opener)
 
 ## Key point 2: Pressure in a liquid increases with depth
@@ -134,7 +134,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 22. [2.8] Tutor: In one line: why is the pressure bigger deeper in a liquid?
    She types one line. The AI checks which of these points it makes: "Deeper down there is a taller column of liquid above, so more weight pushes down".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Deeper down there is a taller column of liquid above, so more weight pushes down.
+   - None (or the check fails): Here is what a good line says: Deeper down there is a taller column of liquid above, so more weight pushes down.
    - Don't know: A good line would be: pressure is bigger deeper in a liquid because there is a taller column of liquid above, so more weight pushes down on each square metre. (with the turn-taking opener)
 
 ## Key point 3: Upthrust, floating and sinking
@@ -175,7 +175,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 30. [3.7] Tutor: In one line: when does an object float?
    She types one line. The AI checks which of these points it makes: "An object floats when the upthrust equals its weight".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: An object floats when the upthrust equals its weight.
+   - None (or the check fails): Here is what a good line says: An object floats when the upthrust equals its weight.
    - Don't know: A good line would be: an object floats when the upthrust equals its weight, which happens when it is less dense than the liquid. (with the turn-taking opener)
 
 ## Key point 4: Atmospheric pressure
@@ -204,7 +204,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 36. [4.5] Tutor: In one line: why does air pressure fall as you go higher?
    She types one line. The AI checks which of these points it makes: "Higher up there is less air above, so less weight of air pushes down".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Higher up there is less air above, so less weight of air pushes down.
+   - None (or the check fails): Here is what a good line says: Higher up there is less air above, so less weight of air pushes down.
    - Don't know: A good line would be: air pressure falls as you go higher because there is less air above, so a smaller weight of air pushes down. (with the turn-taking opener)
 
 37. [4.6] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

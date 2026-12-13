@@ -101,7 +101,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Momentum is mass × velocity", "Momentum has a direction".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Momentum has a direction.
-   - None: Your line doesn't make the points yet. A good line says: Momentum is mass × velocity. Momentum has a direction.
+   - None (or the check fails): Here is what a good line says: Momentum is mass × velocity. Momentum has a direction.
    - Don't know: A good line would be: momentum is mass × velocity, p = m v, measured in kg m/s, and like velocity it has a direction. (with the turn-taking opener)
 
 ## Key point 2: Conservation of momentum
@@ -171,7 +171,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 27. [2.10] Tutor: In one line: what does conservation of momentum say?
    She types one line. The AI checks which of these points it makes: "In a closed system, the total momentum before an event equals the total momentum after it".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: In a closed system, the total momentum before an event equals the total momentum after it.
+   - None (or the check fails): Here is what a good line says: In a closed system, the total momentum before an event equals the total momentum after it.
    - Don't know: A good line would be: in a closed system, the total momentum before an event equals the total momentum after it. (with the turn-taking opener)
 
 ## Key point 3: Force and change in momentum
@@ -228,7 +228,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 38. [3.8] Tutor: In one line: what does force equal, in terms of momentum?
    She types one line. The AI checks which of these points it makes: "Force equals the change in momentum divided by the time taken".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Force equals the change in momentum divided by the time taken.
+   - None (or the check fails): Here is what a good line says: Force equals the change in momentum divided by the time taken.
    - Don't know: A good line would be: force equals the change in momentum divided by the time taken, so a longer collision means a smaller force. (with the turn-taking opener)
 
 39. [3.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

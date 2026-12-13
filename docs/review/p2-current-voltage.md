@@ -120,7 +120,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a flow of charge", "how much charge passes a point each second".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: how much charge passes a point each second.
-   - None: Your line doesn't make the points yet. A good line says: a flow of charge. How much charge passes a point each second.
+   - None (or the check fails): Here is what a good line says: a flow of charge. How much charge passes a point each second.
    - Don't know: A good line would be: a current is a flow of charge, and its size is how much charge passes a point each second. (with the turn-taking opener)
 
 23. [1.20] Tutor asks: A torch is switched on. Where in its single loop is the current biggest?
@@ -275,7 +275,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a bigger potential difference (push) gives a bigger current", "a bigger resistance gives a smaller current".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a bigger resistance gives a smaller current.
-   - None: Your line doesn't make the points yet. A good line says: a bigger potential difference (push) gives a bigger current. A bigger resistance gives a smaller current.
+   - None (or the check fails): Here is what a good line says: a bigger potential difference (push) gives a bigger current. A bigger resistance gives a smaller current.
    - Don't know: A good line would be: a bigger potential difference pushes a bigger current, and a bigger resistance makes the current smaller. (with the turn-taking opener)
 
 49. [2.19] Tutor asks: Where do you put an ammeter to measure the current in a single loop?
@@ -366,7 +366,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 63. [3.15] Tutor: In one line: how does the length of a wire change its resistance?
    She types one line. The AI checks which of these points it makes: "a longer wire has a bigger resistance".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: a longer wire has a bigger resistance.
+   - None (or the check fails): Here is what a good line says: a longer wire has a bigger resistance.
    - Don't know: A good line would be: a longer wire has a bigger resistance. (with the turn-taking opener)
 
 64. [3.16] Tutor asks: In the resistance-of-a-wire practical, why does one cell give no risk of an electric shock?
@@ -425,7 +425,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the current is directly proportional to the potential difference", "the resistance stays the same".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the resistance stays the same.
-   - None: Your line doesn't make the points yet. A good line says: the current is directly proportional to the potential difference. The resistance stays the same.
+   - None (or the check fails): Here is what a good line says: the current is directly proportional to the potential difference. The resistance stays the same.
    - Don't know: A good line would be: the current is directly proportional to the potential difference, so the resistance stays the same. (with the turn-taking opener)
 
 74. [4.10] Tutor asks: What is the unit of resistance?
@@ -499,7 +499,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 89. [5.12] Tutor: In one line: how are a filament lamp and a diode different from a resistor?
    She types one line. The AI checks which of these points it makes: "their I-V graphs are not straight lines".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: their I-V graphs are not straight lines.
+   - None (or the check fails): Here is what a good line says: their I-V graphs are not straight lines.
    - Don't know: A good line would be: their I-V graphs are not straight lines. (with the turn-taking opener)
 
 90. [5.13] Tutor asks: Which component lets current flow in one direction only?
@@ -580,7 +580,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "ammeter in series, voltmeter in parallel", "change the current with a variable resistor", "turn the component round for the negative readings".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: change the current with a variable resistor. Turn the component round for the negative readings.
-   - None: Your line doesn't make the points yet. A good line says: ammeter in series, voltmeter in parallel. Change the current with a variable resistor. Turn the component round for the negative readings.
+   - None (or the check fails): Here is what a good line says: ammeter in series, voltmeter in parallel. Change the current with a variable resistor. Turn the component round for the negative readings.
    - Don't know: A good line would be: ammeter in series and voltmeter in parallel; change the current with a variable resistor; turn the component round for the negative readings. (with the turn-taking opener)
 
 105. [6.14] Tutor asks: Why do you keep the current small in the resistance-of-a-wire practical?
@@ -669,7 +669,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "1 joule of energy is transferred", "for each coulomb of charge that passes".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: for each coulomb of charge that passes.
-   - None: Your line doesn't make the points yet. A good line says: 1 joule of energy is transferred. For each coulomb of charge that passes.
+   - None (or the check fails): Here is what a good line says: 1 joule of energy is transferred. For each coulomb of charge that passes.
    - Don't know: A good line would be: 1 volt means 1 joule of energy is transferred for each coulomb of charge that passes. (with the turn-taking opener)
 
 120. [7.14] Tutor asks: When charge flows through a lamp, what happens to the charge and to its energy?

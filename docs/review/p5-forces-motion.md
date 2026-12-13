@@ -85,7 +85,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A scalar has a size only", "A vector has a size and a direction".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A vector has a size and a direction.
-   - None: Your line doesn't make the points yet. A good line says: A scalar has a size only. A vector has a size and a direction.
+   - None (or the check fails): Here is what a good line says: A scalar has a size only. A vector has a size and a direction.
    - Don't know: A good line would be: a scalar has only a size, but a vector has a size and a direction. (with the turn-taking opener)
 
 ## Key point 2: Speed, velocity and distance-time graphs
@@ -180,7 +180,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 32. [2.16] Tutor: In one line: what does the gradient of a distance-time graph tell you?
    She types one line. The AI checks which of these points it makes: "The gradient of a distance-time graph is the speed".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: The gradient of a distance-time graph is the speed.
+   - None (or the check fails): Here is what a good line says: The gradient of a distance-time graph is the speed.
    - Don't know: A good line would be: the gradient of a distance-time graph is the speed, so a steeper line means a faster speed. (with the turn-taking opener)
 
 ## Key point 3: Acceleration and velocity-time graphs
@@ -282,7 +282,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 49. [3.12] Tutor: In one line: what is acceleration?
    She types one line. The AI checks which of these points it makes: "Acceleration is how quickly the velocity changes".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Acceleration is how quickly the velocity changes.
+   - None (or the check fails): Here is what a good line says: Acceleration is how quickly the velocity changes.
    - Don't know: A good line would be: acceleration is how quickly the velocity changes: the change in velocity divided by the time taken. (with the turn-taking opener)
 
 ## Key point 4: Equations of motion
@@ -338,7 +338,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 57. [4.7] Tutor: In one line: when would you use v² − u² = 2 a s rather than another equation?
    She types one line. The AI checks which of these points it makes: "You use it when the time is not known".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: You use it when the time is not known.
+   - None (or the check fails): Here is what a good line says: You use it when the time is not known.
    - Don't know: A good line would be: you use v² − u² = 2 a s when you know velocities, acceleration or distance, but not the time. (with the turn-taking opener)
 
 ## Key point 5: Terminal velocity and non-uniform acceleration
@@ -388,7 +388,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 68. [5.11] Tutor: In one line: why does a falling skydiver reach a steady speed?
    She types one line. The AI checks which of these points it makes: "Air resistance grows as the speed increases until it equals the weight".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Air resistance grows as the speed increases until it equals the weight.
+   - None (or the check fails): Here is what a good line says: Air resistance grows as the speed increases until it equals the weight.
    - Don't know: A good line would be: a falling skydiver's air resistance grows as the speed increases until it equals the weight, so the forces cancel and the speed stays steady. (with the turn-taking opener)
 
 ## Key point 6: Contact and non-contact forces
@@ -442,7 +442,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A contact force needs the objects to touch", "A non-contact force acts between objects that are apart".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A non-contact force acts between objects that are apart.
-   - None: Your line doesn't make the points yet. A good line says: A contact force needs the objects to touch. A non-contact force acts between objects that are apart.
+   - None (or the check fails): Here is what a good line says: A contact force needs the objects to touch. A non-contact force acts between objects that are apart.
    - Don't know: A good line would be: a contact force acts between objects that touch, but a non-contact force acts between objects that are apart. (with the turn-taking opener)
 
 81. [6.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

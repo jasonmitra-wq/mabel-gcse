@@ -118,7 +118,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "kinetic when it moves faster", "gravitational potential when it is lifted higher", "elastic potential when it is stretched".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: gravitational potential when it is lifted higher. Elastic potential when it is stretched.
-   - None: Your line doesn't make the points yet. A good line says: kinetic when it moves faster. Gravitational potential when it is lifted higher. Elastic potential when it is stretched.
+   - None (or the check fails): Here is what a good line says: kinetic when it moves faster. Gravitational potential when it is lifted higher. Elastic potential when it is stretched.
    - Don't know: A good line would be: moving faster fills the kinetic store, lifting higher fills the gravitational potential store, and stretching fills the elastic potential store. (with the turn-taking opener)
 
 ## Key point 2: The four ways energy is transferred
@@ -187,7 +187,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "mechanically (by a force)", "electrically (by a current)", "by heating", "by radiation".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 4 points. Still needed: electrically (by a current). By heating. By radiation.
-   - None: Your line doesn't make the points yet. A good line says: mechanically (by a force). Electrically (by a current). By heating. By radiation.
+   - None (or the check fails): Here is what a good line says: mechanically (by a force). Electrically (by a current). By heating. By radiation.
    - Don't know: A good line would be: energy is transferred mechanically by a force, electrically by a current, by heating, or by radiation. (with the turn-taking opener)
 
 ## Key point 3: Conservation of energy — the rule that never breaks
@@ -241,7 +241,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "energy cannot be created or destroyed", "it can only be transferred from store to store".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it can only be transferred from store to store.
-   - None: Your line doesn't make the points yet. A good line says: energy cannot be created or destroyed. It can only be transferred from store to store.
+   - None (or the check fails): Here is what a good line says: energy cannot be created or destroyed. It can only be transferred from store to store.
    - Don't know: A good line would be: energy cannot be created or destroyed; it can only be transferred from one store to another. (with the turn-taking opener)
 
 ## Key point 4: Dissipation — where useful energy goes to die
@@ -284,7 +284,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "it spreads out into the surroundings", "so it is no longer useful".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so it is no longer useful.
-   - None: Your line doesn't make the points yet. A good line says: it spreads out into the surroundings. So it is no longer useful.
+   - None (or the check fails): Here is what a good line says: it spreads out into the surroundings. So it is no longer useful.
    - Don't know: A good line would be: dissipated energy has spread out into the surroundings, so it is no longer useful. (with the turn-taking opener)
 
 ## Key point 5: Sankey diagrams and efficiency
@@ -355,7 +355,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 67. [5.9] Tutor: In one line: how do you work out efficiency?
    She types one line. The AI checks which of these points it makes: "useful output energy divided by total input energy".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: useful output energy divided by total input energy.
+   - None (or the check fails): Here is what a good line says: useful output energy divided by total input energy.
    - Don't know: A good line would be: efficiency = useful output energy ÷ total input energy, times 100 for a percentage. (with the turn-taking opener)
 
 68. [5.10] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

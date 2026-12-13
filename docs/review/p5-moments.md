@@ -79,7 +79,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 14. [1.10] Tutor: In one line: what is the moment of a force?
    She types one line. The AI checks which of these points it makes: "The moment is the turning effect of a force".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: The moment is the turning effect of a force.
+   - None (or the check fails): Here is what a good line says: The moment is the turning effect of a force.
    - Don't know: A good line would be: the moment of a force is its turning effect: force × perpendicular distance from the pivot. (with the turn-taking opener)
 
 ## Key point 2: Balanced moments
@@ -141,7 +141,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 24. [2.7] Tutor: In one line: when is an object balanced?
    She types one line. The AI checks which of these points it makes: "When the total clockwise moment equals the total anticlockwise moment".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: When the total clockwise moment equals the total anticlockwise moment.
+   - None (or the check fails): Here is what a good line says: When the total clockwise moment equals the total anticlockwise moment.
    - Don't know: A good line would be: an object is balanced when the total clockwise moment about a pivot equals the total anticlockwise moment about it. (with the turn-taking opener)
 
 ## Key point 3: Levers and gears
@@ -194,7 +194,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 34. [3.8] Tutor: In one line: what do levers and gears do?
    She types one line. The AI checks which of these points it makes: "Levers and gears pass on the turning effect of a force".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: Levers and gears pass on the turning effect of a force.
+   - None (or the check fails): Here is what a good line says: Levers and gears pass on the turning effect of a force.
    - Don't know: A good line would be: levers and gears pass on the turning effect of a force: a lever makes a small force into a big one, and a bigger gear turns more slowly with a bigger moment. (with the turn-taking opener)
 
 35. [3.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

@@ -93,7 +93,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 17. [1.10] Tutor: In one line: what causes gas pressure?
    She types one line. The AI checks which of these points it makes: "particles colliding with the walls of the container".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: particles colliding with the walls of the container.
+   - None (or the check fails): Here is what a good line says: particles colliding with the walls of the container.
    - Don't know: A good line would be: gas pressure is caused by the particles colliding with the walls of their container. (with the turn-taking opener)
 
 ## Key point 2: Temperature and pressure at constant volume
@@ -132,7 +132,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the particles move faster", "they hit the walls more often each second", "they hit harder (with more force)".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: they hit the walls more often each second. They hit harder (with more force).
-   - None: Your line doesn't make the points yet. A good line says: the particles move faster. They hit the walls more often each second. They hit harder (with more force).
+   - None (or the check fails): Here is what a good line says: the particles move faster. They hit the walls more often each second. They hit harder (with more force).
    - Don't know: A good line would be: the particles move faster, so they hit the walls more often each second and harder, so the pressure rises. (with the turn-taking opener)
 
 ## Key point 3: Pressure and volume at constant temperature
@@ -212,7 +212,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the particles have less space (closer together)", "they hit the walls more often each second".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: they hit the walls more often each second.
-   - None: Your line doesn't make the points yet. A good line says: the particles have less space (closer together). They hit the walls more often each second.
+   - None (or the check fails): Here is what a good line says: the particles have less space (closer together). They hit the walls more often each second.
    - Don't know: A good line would be: in a smaller volume the particles hit the walls more often each second, so the pressure rises. (with the turn-taking opener)
 
 ## Key point 4: Doing work on a gas
@@ -242,7 +242,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "work is done on the air (the gas)", "its internal energy rises, so its temperature rises".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: its internal energy rises, so its temperature rises.
-   - None: Your line doesn't make the points yet. A good line says: work is done on the air (the gas). Its internal energy rises, so its temperature rises.
+   - None (or the check fails): Here is what a good line says: work is done on the air (the gas). Its internal energy rises, so its temperature rises.
    - Don't know: A good line would be: pushing the handle does work on the air, raising its internal energy, so its temperature rises. (with the turn-taking opener)
 
 44. [4.7] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

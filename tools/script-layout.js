@@ -107,7 +107,7 @@ function layout(id) {
         if (TS.SCRIPT_POLISH) {
           out.push(`   - All of them: ${TS.ownFeedback(s.points, s.points.map((p, k) => k))}`);
           if (s.points.length > 1) out.push(`   - Some (for example the first only): ${TS.ownFeedback(s.points, [0])}`);
-          out.push(`   - None: ${TS.ownFeedback(s.points, [])}`);
+          out.push(`   - None${TS.SHARED_FB_FIX ? " (or the check fails)" : ""}: ${TS.ownFeedback(s.points, [])}`);
         } else {
           out.push(`   - All of them: Yes, your line has it: ${s.points.join('; and ')}.`);
           out.push(`   - Some: Your line gets this right: <the points it makes>. A full line also says: <the points it misses>.`);

@@ -135,7 +135,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "in series they are one after another in a single loop", "in parallel they are on separate branches".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in parallel they are on separate branches.
-   - None: Your line doesn't make the points yet. A good line says: in series they are one after another in a single loop. In parallel they are on separate branches.
+   - None (or the check fails): Here is what a good line says: in series they are one after another in a single loop. In parallel they are on separate branches.
    - Don't know: A good line would be: in series they are one after another in a single loop; in parallel they are on separate branches. (with the turn-taking opener)
 
 27. [1.14] Tutor asks: What does a diode do?
@@ -202,7 +202,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "as it gets hotter, its resistance decreases", "it senses temperature, for example in a thermostat".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it senses temperature, for example in a thermostat.
-   - None: Your line doesn't make the points yet. A good line says: as it gets hotter, its resistance decreases. It senses temperature, for example in a thermostat.
+   - None (or the check fails): Here is what a good line says: as it gets hotter, its resistance decreases. It senses temperature, for example in a thermostat.
    - Don't know: A good line would be: as a thermistor gets hotter, its resistance decreases, so it can sense temperature, for example in a thermostat. (with the turn-taking opener)
 
 39. [2.12] Tutor asks: Which symbol is a diode with two arrows coming out of it?
@@ -261,7 +261,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "brighter light means a lower resistance", "an LDR senses light, a thermistor senses temperature".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: an LDR senses light, a thermistor senses temperature.
-   - None: Your line doesn't make the points yet. A good line says: brighter light means a lower resistance. An LDR senses light, a thermistor senses temperature.
+   - None (or the check fails): Here is what a good line says: brighter light means a lower resistance. An LDR senses light, a thermistor senses temperature.
    - Don't know: A good line would be: brighter light means a lower resistance; an LDR senses light, and a thermistor senses temperature. (with the turn-taking opener)
 
 50. [3.11] Tutor asks: In a circuit diagram, which symbol is a resistor in a circle with two arrows pointing in?
@@ -363,7 +363,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "ammeter in series, voltmeter in parallel across it", "change the temperature and work out V ÷ I each time".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: change the temperature and work out V ÷ I each time.
-   - None: Your line doesn't make the points yet. A good line says: ammeter in series, voltmeter in parallel across it. Change the temperature and work out V ÷ I each time.
+   - None (or the check fails): Here is what a good line says: ammeter in series, voltmeter in parallel across it. Change the temperature and work out V ÷ I each time.
    - Don't know: A good line would be: ammeter in series and voltmeter in parallel across it; change the temperature and work out V ÷ I each time. (with the turn-taking opener)
 
 66. [4.14] Tutor asks: Why do you put the thermistor in water for this test?

@@ -45,13 +45,14 @@
   const join = (...xs) => xs.filter(Boolean).join(' ');
   const cap = s => String(s || '').replace(/^\s*([a-z])/, (m, c) => c.toUpperCase());
   // (b) Own-words feedback, one point per sentence: what her line has, and what it still needs.
+  // With SHARED_FB_FIX, got is null when the check failed; then, as when no point is found, no verdict: the model line only.
   function ownFeedback(points, got) {
+    if (SHARED_FB_FIX && (!got || !got.length)) return points.map((p, k) => (k ? dot(cap(p)) : `Here is what a good line says: ${dot(p)}`)).join(' ');
     const has = points.filter((p, k) => got.includes(k));
     if (SHARED_FB_FIX) {
       const miss = points.filter((p, k) => !got.includes(k));
       if (!miss.length) return points.length > 1 ? 'Yes: your line makes every point.' : 'Yes: your line makes the point.';
-      if (has.length) return [`Partly there: your line makes ${has.length} of the ${points.length} points.`, ...miss.map((p, k) => (k ? dot(cap(p)) : `Still needed: ${dot(p)}`))].join(' ');
-      return [`Your line doesn't make the ${points.length > 1 ? 'points' : 'point'} yet.`, ...points.map((p, k) => (k ? dot(cap(p)) : `A good line says: ${dot(p)}`))].join(' ');
+      return [`Partly there: your line makes ${has.length} of the ${points.length} points.`, ...miss.map((p, k) => (k ? dot(cap(p)) : `Still needed: ${dot(p)}`))].join(' ');
     }
     const head = !has.length ? 'Here is what a good line says.' : has.length === points.length ? (points.length > 1 ? 'Yes: your line makes every point.' : 'Yes: your line makes the point.') : 'Partly there.';
     return [head, ...points.map((p, k) => (!has.length ? dot(cap(p)) : got.includes(k) ? `You have this: ${dot(p)}` : `Still needed: ${dot(p)}`))].join(' ');
@@ -282,13 +283,16 @@
       } catch { return null; }
     }
     // (a) her own-words line: which of the points it makes (numbers); the reply is built from the script's points.
+    // With SHARED_FB_FIX, a failed check (the call throws, or its reply has no number at all) gives null, not [].
+    const OWN_SYS = `You check a student's one-line answer against points. Reply with the numbers of the points her line makes, separated by commas, or 0.`;
+    const ownUser = (s, text) => `The question: "${s.prompt}"\nThe points:\n${s.points.map((p, k) => `${k + 1}. ${p}`).join('\n')}\n\nHer line: "${text}"\n\nWhich points does her line make, in any words? A point she gets wrong is not made.`;
     async function ownPoints(s, text) {
       calls.own++;
       try {
-        const sys = `You check a student's one-line answer against points. Reply with the numbers of the points her line makes, separated by commas, or 0.`;
-        const user = `The question: "${s.prompt}"\nThe points:\n${s.points.map((p, k) => `${k + 1}. ${p}`).join('\n')}\n\nHer line: "${text}"\n\nWhich points does her line make, in any words? A point she gets wrong is not made.`;
-        return [...new Set((String(await env.call(sys, user, 20) || '').match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= s.points.length))].map(n => n - 1);
-      } catch { return []; }
+        const raw = String(await env.call(OWN_SYS, ownUser(s, text), 20) || '');
+        if (SHARED_FB_FIX && !/\d/.test(raw)) return null;
+        return [...new Set((raw.match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= s.points.length))].map(n => n - 1);
+      } catch { return SHARED_FB_FIX ? null : []; }
     }
 
     // ── Start and reply ──
@@ -384,8 +388,8 @@
         }
         case 'own': {
           if (kind === 'idk' || kind === 'moveon' || words(text) < 2) return advance(st, [entry(st, SCRIPT_POLISH ? join(idkOpener(st.idkN = (st.idkN || 0) + 1), String(s.idk).replace(/^\s*No problem\.\s*/i, '')) : s.idk, FB)], ticks);
-          const got = await ownPoints(s, text);
-          const has = s.points.filter((p, k) => got.includes(k)), miss = s.points.filter((p, k) => !got.includes(k));
+          const got = await ownPoints(s, text);   // null (flag on only) when the check failed: ownFeedback gives the model line
+          const has = s.points.filter((p, k) => (got || []).includes(k)), miss = s.points.filter((p, k) => !(got || []).includes(k));
           const list = xs => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')}, and ${xs[xs.length - 1]}`);
           const say = SCRIPT_POLISH ? ownFeedback(s.points, got) : !has.length ? `A good line would say: ${list(s.points)}.`
             : !miss.length ? `Yes, your line has it: ${list(has)}.`
@@ -444,5 +448,5 @@
     return { start, reply, calls, show, shown, points: kps.length };
   }
 
-  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 14 };
+  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 15 };
 });

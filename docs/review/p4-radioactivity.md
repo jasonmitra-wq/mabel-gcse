@@ -137,7 +137,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "an alpha particle is 2 protons and 2 neutrons", "a sheet of paper stops it".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a sheet of paper stops it.
-   - None: Your line doesn't make the points yet. A good line says: an alpha particle is 2 protons and 2 neutrons. A sheet of paper stops it.
+   - None (or the check fails): Here is what a good line says: an alpha particle is 2 protons and 2 neutrons. A sheet of paper stops it.
    - Don't know: A good line would be: an alpha particle is 2 protons and 2 neutrons, like a helium nucleus, and a sheet of paper stops it. (with the turn-taking opener)
 
 ## Key point 2: Beta radiation (β)
@@ -179,7 +179,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a neutron turns into a proton", "the atomic number goes up by 1", "the mass number stays the same".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: the atomic number goes up by 1. The mass number stays the same.
-   - None: Your line doesn't make the points yet. A good line says: a neutron turns into a proton. The atomic number goes up by 1. The mass number stays the same.
+   - None (or the check fails): Here is what a good line says: a neutron turns into a proton. The atomic number goes up by 1. The mass number stays the same.
    - Don't know: A good line would be: in beta decay a neutron turns into a proton, so the atomic number goes up by 1 and the mass number stays the same. (with the turn-taking opener)
 
 ## Key point 3: Gamma radiation (γ)
@@ -252,7 +252,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "gamma is electromagnetic radiation (waves from the nucleus)", "thick lead reduces it but does not stop it completely".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: thick lead reduces it but does not stop it completely.
-   - None: Your line doesn't make the points yet. A good line says: gamma is electromagnetic radiation (waves from the nucleus). Thick lead reduces it but does not stop it completely.
+   - None (or the check fails): Here is what a good line says: gamma is electromagnetic radiation (waves from the nucleus). Thick lead reduces it but does not stop it completely.
    - Don't know: A good line would be: gamma is electromagnetic radiation from the nucleus, and thick lead reduces it but never stops it completely. (with the turn-taking opener)
 
 ## Key point 4: Background radiation and nuclear equations
@@ -355,7 +355,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the top numbers (mass numbers) add up the same on each side", "the bottom numbers (atomic numbers) add up the same on each side".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the bottom numbers (atomic numbers) add up the same on each side.
-   - None: Your line doesn't make the points yet. A good line says: the top numbers (mass numbers) add up the same on each side. The bottom numbers (atomic numbers) add up the same on each side.
+   - None (or the check fails): Here is what a good line says: the top numbers (mass numbers) add up the same on each side. The bottom numbers (atomic numbers) add up the same on each side.
    - Don't know: A good line would be: in a nuclear equation, the mass numbers on each side add up to the same total, and so do the atomic numbers. (with the turn-taking opener)
 
 72. [4.13] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

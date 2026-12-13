@@ -64,7 +64,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the atom is a ball of positive charge, spread out evenly", "negative electrons are dotted through it".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: negative electrons are dotted through it.
-   - None: Your line doesn't make the points yet. A good line says: the atom is a ball of positive charge, spread out evenly. Negative electrons are dotted through it.
+   - None (or the check fails): Here is what a good line says: the atom is a ball of positive charge, spread out evenly. Negative electrons are dotted through it.
    - Don't know: A good line would be: the plum pudding model said an atom is a ball of spread-out positive charge, with negative electrons dotted through it. (with the turn-taking opener)
 
 ## Key point 2: Rutherford's alpha particle scattering experiment
@@ -137,7 +137,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "there is a tiny nucleus at the centre of the atom", "the nucleus holds the positive charge".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the nucleus holds the positive charge.
-   - None: Your line doesn't make the points yet. A good line says: there is a tiny nucleus at the centre of the atom. The nucleus holds the positive charge.
+   - None (or the check fails): Here is what a good line says: there is a tiny nucleus at the centre of the atom. The nucleus holds the positive charge.
    - Don't know: A good line would be: the alpha particles that bounced back showed there is a tiny, dense nucleus at the centre of the atom, holding its positive charge. (with the turn-taking opener)
 
 ## Key point 3: Structure of the atom — protons, neutrons and electrons
@@ -256,7 +256,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "isotopes have the same number of protons", "isotopes have different numbers of neutrons".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: isotopes have different numbers of neutrons.
-   - None: Your line doesn't make the points yet. A good line says: isotopes have the same number of protons. Isotopes have different numbers of neutrons.
+   - None (or the check fails): Here is what a good line says: isotopes have the same number of protons. Isotopes have different numbers of neutrons.
    - Don't know: A good line would be: isotopes are atoms of the same element, with the same number of protons but different numbers of neutrons. (with the turn-taking opener)
 
 ## Key point 4: Energy levels and later changes to the model
@@ -307,7 +307,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 61. [4.10] Tutor: In one line: why has the model of the atom changed over time?
    She types one line. The AI checks which of these points it makes: "experiments found new evidence the old model could not explain".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: experiments found new evidence the old model could not explain.
+   - None (or the check fails): Here is what a good line says: experiments found new evidence the old model could not explain.
    - Don't know: A good line would be: the model of the atom changed each time experiments found new evidence the old model could not explain. (with the turn-taking opener)
 
 62. [4.11] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

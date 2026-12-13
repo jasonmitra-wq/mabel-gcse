@@ -80,7 +80,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a large unstable nucleus absorbs a neutron", "it splits into two smaller nuclei".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it splits into two smaller nuclei.
-   - None: Your line doesn't make the points yet. A good line says: a large unstable nucleus absorbs a neutron. It splits into two smaller nuclei.
+   - None (or the check fails): Here is what a good line says: a large unstable nucleus absorbs a neutron. It splits into two smaller nuclei.
    - Don't know: A good line would be: in nuclear fission, a large unstable nucleus absorbs a neutron and splits into two smaller nuclei. (with the turn-taking opener)
 
 ## Key point 2: Chain reactions and controlling fission
@@ -130,7 +130,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "in a reactor the chain reaction is controlled", "in a weapon the chain reaction is uncontrolled".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in a weapon the chain reaction is uncontrolled.
-   - None: Your line doesn't make the points yet. A good line says: in a reactor the chain reaction is controlled. In a weapon the chain reaction is uncontrolled.
+   - None (or the check fails): Here is what a good line says: in a reactor the chain reaction is controlled. In a weapon the chain reaction is uncontrolled.
    - Don't know: A good line would be: in a reactor the chain reaction is controlled, so energy comes out steadily; in a nuclear weapon it is uncontrolled. (with the turn-taking opener)
 
 ## Key point 3: Nuclear fusion
@@ -175,7 +175,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 34. [3.8] Tutor: In one line: where does the energy released in fusion come from?
    She types one line. The AI checks which of these points it makes: "some of the mass of the nuclei is turned into energy".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: some of the mass of the nuclei is turned into energy.
+   - None (or the check fails): Here is what a good line says: some of the mass of the nuclei is turned into energy.
    - Don't know: A good line would be: in nuclear fusion, some of the mass of the light nuclei is turned into energy, given out as radiation. (with the turn-taking opener)
 
 ## Key point 4: Comparing fission and fusion
@@ -187,7 +187,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "fission splits a large nucleus", "fusion joins two light nuclei".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: fusion joins two light nuclei.
-   - None: Your line doesn't make the points yet. A good line says: fission splits a large nucleus. Fusion joins two light nuclei.
+   - None (or the check fails): Here is what a good line says: fission splits a large nucleus. Fusion joins two light nuclei.
    - Don't know: A good line would be: fission splits one large nucleus into two smaller ones, while fusion joins two light nuclei into a heavier one. (with the turn-taking opener)
 
 37. [4.4] Tutor asks: Which is true of both fission and fusion?

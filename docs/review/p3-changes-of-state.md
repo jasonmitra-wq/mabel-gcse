@@ -85,7 +85,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the substance is changing state", "the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
-   - None: Your line doesn't make the points yet. A good line says: the substance is changing state. The energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
+   - None (or the check fails): Here is what a good line says: the substance is changing state. The energy raises the particles' potential energy, not their kinetic energy, so the temperature stays the same.
    - Don't know: A good line would be: on a flat part the substance is changing state; the energy raises the particles' potential energy, so the temperature stays the same. (with the turn-taking opener)
 
 ## Key point 2: Specific latent heat — the equation E = mL
@@ -130,7 +130,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the energy needed to melt 1 kg of a substance", "with no change in temperature".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: with no change in temperature.
-   - None: Your line doesn't make the points yet. A good line says: the energy needed to melt 1 kg of a substance. With no change in temperature.
+   - None (or the check fails): Here is what a good line says: the energy needed to melt 1 kg of a substance. With no change in temperature.
    - Don't know: A good line would be: the energy needed to melt 1 kg of a substance, with no change in its temperature. (with the turn-taking opener)
 
 ## Key point 3: Calculations using E = mL
@@ -218,7 +218,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the mass that changes state", "in kilograms".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: in kilograms.
-   - None: Your line doesn't make the points yet. A good line says: the mass that changes state. In kilograms.
+   - None (or the check fails): Here is what a good line says: the mass that changes state. In kilograms.
    - Don't know: A good line would be: m is the mass that changes state, in kilograms. (with the turn-taking opener)
 
 ## Key point 4: Applications of latent heat
@@ -251,7 +251,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "the sweat evaporates", "it takes energy (latent heat) from your body".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it takes energy (latent heat) from your body.
-   - None: Your line doesn't make the points yet. A good line says: the sweat evaporates. It takes energy (latent heat) from your body.
+   - None (or the check fails): Here is what a good line says: the sweat evaporates. It takes energy (latent heat) from your body.
    - Don't know: A good line would be: sweat evaporates, taking latent heat from your skin, so your body cools. (with the turn-taking opener)
 
 46. [4.7] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

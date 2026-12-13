@@ -67,7 +67,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "on each bounce some energy is dissipated to the surroundings (heating, sound)", "no energy is destroyed".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: no energy is destroyed.
-   - None: Your line doesn't make the points yet. A good line says: on each bounce some energy is dissipated to the surroundings (heating, sound). No energy is destroyed.
+   - None (or the check fails): Here is what a good line says: on each bounce some energy is dissipated to the surroundings (heating, sound). No energy is destroyed.
    - Don't know: A good line would be: on each bounce some energy is dissipated to the surroundings by heating and sound, but none is destroyed. (with the turn-taking opener)
 
 ## Key point 2: Useful and wasted energy
@@ -106,7 +106,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "useful energy does the job you want", "wasted energy goes somewhere you did not want".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: wasted energy goes somewhere you did not want.
-   - None: Your line doesn't make the points yet. A good line says: useful energy does the job you want. Wasted energy goes somewhere you did not want.
+   - None (or the check fails): Here is what a good line says: useful energy does the job you want. Wasted energy goes somewhere you did not want.
    - Don't know: A good line would be: useful energy does the job you want, and wasted energy goes somewhere you did not want, usually warming the surroundings. (with the turn-taking opener)
 
 ## Key point 3: Energy dissipation
@@ -139,7 +139,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "friction, a current in a wire, or sound being absorbed", "it ends up in a thermal store: of the surroundings, or of the wall".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it ends up in a thermal store: of the surroundings, or of the wall.
-   - None: Your line doesn't make the points yet. A good line says: friction, a current in a wire, or sound being absorbed. It ends up in a thermal store: of the surroundings, or of the wall.
+   - None (or the check fails): Here is what a good line says: friction, a current in a wire, or sound being absorbed. It ends up in a thermal store: of the surroundings, or of the wall.
    - Don't know: A good line would be: friction dissipates energy, and it ends up in the thermal store of the surroundings. (with the turn-taking opener)
 
 ## Key point 4: Reducing unwanted energy transfers
@@ -238,7 +238,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "lubrication, to reduce friction", "thermal insulation", "streamlining".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 3 points. Still needed: thermal insulation. Streamlining.
-   - None: Your line doesn't make the points yet. A good line says: lubrication, to reduce friction. Thermal insulation. Streamlining.
+   - None (or the check fails): Here is what a good line says: lubrication, to reduce friction. Thermal insulation. Streamlining.
    - Don't know: A good line would be: lubrication to reduce friction, thermal insulation to slow energy escaping, and streamlining to reduce air resistance. (with the turn-taking opener)
 
 48. [4.16] Tutor: Now for a short quiz: six questions across the lesson. Take your time.

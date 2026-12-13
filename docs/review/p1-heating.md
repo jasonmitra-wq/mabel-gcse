@@ -69,7 +69,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 13. [1.10] Tutor: In one line: what is specific heat capacity?
    She types one line. The AI checks which of these points it makes: "the energy needed to raise the temperature of 1 kg of a material by 1 °C".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the energy needed to raise the temperature of 1 kg of a material by 1 °C.
+   - None (or the check fails): Here is what a good line says: the energy needed to raise the temperature of 1 kg of a material by 1 °C.
    - Don't know: A good line would be: specific heat capacity is the energy needed to raise the temperature of 1 kg of a material by 1 °C. (with the turn-taking opener)
 
 ## Key point 2: Using ΔE = mcΔθ
@@ -149,7 +149,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 25. [2.9] Tutor: In one line: how would you find c if you know ΔE, m and Δθ?
    She types one line. The AI checks which of these points it makes: "divide the energy by the mass times the temperature change".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: divide the energy by the mass times the temperature change.
+   - None (or the check fails): Here is what a good line says: divide the energy by the mass times the temperature change.
    - Don't know: A good line would be: divide the energy by the mass times the temperature change, c = ΔE ÷ (m × Δθ). (with the turn-taking opener)
 
 ## Key point 3: Required practical — measuring specific heat capacity
@@ -220,7 +220,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "energy escapes to the surroundings", "insulate the block (or use a lid)".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: insulate the block (or use a lid).
-   - None: Your line doesn't make the points yet. A good line says: energy escapes to the surroundings. Insulate the block (or use a lid).
+   - None (or the check fails): Here is what a good line says: energy escapes to the surroundings. Insulate the block (or use a lid).
    - Don't know: A good line would be: some energy escapes to the surroundings, so the temperature rises less; insulating the block reduces that. (with the turn-taking opener)
 
 ## Key point 4: Thermal stores and temperature
@@ -265,7 +265,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "temperature is linked to the average kinetic energy of the particles", "internal energy is the total energy of all the particles".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: internal energy is the total energy of all the particles.
-   - None: Your line doesn't make the points yet. A good line says: temperature is linked to the average kinetic energy of the particles. Internal energy is the total energy of all the particles.
+   - None (or the check fails): Here is what a good line says: temperature is linked to the average kinetic energy of the particles. Internal energy is the total energy of all the particles.
    - Don't know: A good line would be: temperature is linked to the average kinetic energy of the particles, but internal energy is the total energy of all of them. (with the turn-taking opener)
 
 48. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

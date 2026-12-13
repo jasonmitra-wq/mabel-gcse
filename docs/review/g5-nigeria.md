@@ -76,7 +76,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "it has the biggest economy in West Africa", "it exports oil around the world".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: it exports oil around the world.
-   - None: Your line doesn't make the points yet. A good line says: it has the biggest economy in West Africa. It exports oil around the world.
+   - None (or the check fails): Here is what a good line says: it has the biggest economy in West Africa. It exports oil around the world.
    - Don't know: A good line would be: Nigeria is regionally important with West Africa's biggest economy, and globally important as a big oil exporter. (with the turn-taking opener)
 
 ## Key point 2: Nigeria's changing economy
@@ -136,7 +136,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "it gives jobs and wages", "the wages and taxes create more jobs and services".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: the wages and taxes create more jobs and services.
-   - None: Your line doesn't make the points yet. A good line says: it gives jobs and wages. The wages and taxes create more jobs and services.
+   - None (or the check fails): Here is what a good line says: it gives jobs and wages. The wages and taxes create more jobs and services.
    - Don't know: A good line would be: Nigeria's new factories give jobs, and the wages and taxes they bring create more jobs and services: the multiplier effect. (with the turn-taking opener)
 
 ## Key point 3: TNCs in Nigeria: Shell and Unilever
@@ -191,7 +191,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "an advantage, such as jobs or taxes", "a disadvantage, such as profits leaving the country or pollution".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a disadvantage, such as profits leaving the country or pollution.
-   - None: Your line doesn't make the points yet. A good line says: an advantage, such as jobs or taxes. A disadvantage, such as profits leaving the country or pollution.
+   - None (or the check fails): Here is what a good line says: an advantage, such as jobs or taxes. A disadvantage, such as profits leaving the country or pollution.
    - Don't know: A good line would be: TNCs in Nigeria give jobs and pay taxes, but much of the profit leaves the country and oil spills pollute the Niger Delta. (with the turn-taking opener)
 
 ## Key point 4: Trade and aid
@@ -236,7 +236,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a good impact, such as schools, clinics or mosquito nets", "a problem, such as corruption or not reaching the poorest".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a problem, such as corruption or not reaching the poorest.
-   - None: Your line doesn't make the points yet. A good line says: a good impact, such as schools, clinics or mosquito nets. A problem, such as corruption or not reaching the poorest.
+   - None (or the check fails): Here is what a good line says: a good impact, such as schools, clinics or mosquito nets. A problem, such as corruption or not reaching the poorest.
    - Don't know: A good line would be: aid in Nigeria pays for schools and mosquito nets, but some is lost to corruption. (with the turn-taking opener)
 
 ## Key point 5: Environmental impacts and quality of life
@@ -276,7 +276,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "a gain, such as longer lives", "a cost, such as pollution or uneven gains between north and south".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: a cost, such as pollution or uneven gains between north and south.
-   - None: Your line doesn't make the points yet. A good line says: a gain, such as longer lives. A cost, such as pollution or uneven gains between north and south.
+   - None (or the check fails): Here is what a good line says: a gain, such as longer lives. A cost, such as pollution or uneven gains between north and south.
    - Don't know: A good line would be: development has helped Nigerians live longer, but the gains are uneven. The north is poorer than the south. (with the turn-taking opener)
 
 62. [5.9] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

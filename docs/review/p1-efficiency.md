@@ -72,7 +72,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 14. [1.9] Tutor: In one line: what is efficiency?
    She types one line. The AI checks which of these points it makes: "the fraction of the energy supplied that is transferred usefully (useful output ÷ total input)".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: the fraction of the energy supplied that is transferred usefully (useful output ÷ total input).
+   - None (or the check fails): Here is what a good line says: the fraction of the energy supplied that is transferred usefully (useful output ÷ total input).
    - Don't know: A good line would be: efficiency is the useful output energy divided by the total input energy. (with the turn-taking opener)
 
 ## Key point 2: Calculating efficiency
@@ -161,7 +161,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 27. [2.9] Tutor: In one line: how do you find the useful output energy if you know the efficiency and the total input energy?
    She types one line. The AI checks which of these points it makes: "multiply the efficiency (as a decimal) by the total input energy".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: multiply the efficiency (as a decimal) by the total input energy.
+   - None (or the check fails): Here is what a good line says: multiply the efficiency (as a decimal) by the total input energy.
    - Don't know: A good line would be: multiply the efficiency, as a decimal, by the total input energy. (with the turn-taking opener)
 
 ## Key point 3: Comparing efficiencies of different devices
@@ -196,7 +196,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 33. [3.6] Tutor: In one line: how do you decide which of two devices is more efficient?
    She types one line. The AI checks which of these points it makes: "work out each efficiency and pick the higher one".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: work out each efficiency and pick the higher one.
+   - None (or the check fails): Here is what a good line says: work out each efficiency and pick the higher one.
    - Don't know: A good line would be: work out the efficiency of each device, and the higher one is more efficient. (with the turn-taking opener)
 
 ## Key point 4: Improving efficiency
@@ -226,7 +226,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "lubrication, insulation or better parts", "so less energy is wasted".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: so less energy is wasted.
-   - None: Your line doesn't make the points yet. A good line says: lubrication, insulation or better parts. So less energy is wasted.
+   - None (or the check fails): Here is what a good line says: lubrication, insulation or better parts. So less energy is wasted.
    - Don't know: A good line would be: lubricate the moving parts, which reduces friction, so less energy is wasted by heating. (with the turn-taking opener)
 
 40. [4.6] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

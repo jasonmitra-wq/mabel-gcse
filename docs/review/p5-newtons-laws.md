@@ -98,7 +98,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 18. [1.13] Tutor: In one line: what does the first law of motion say?
    She types one line. The AI checks which of these points it makes: "With zero resultant force, an object keeps the same velocity, or stays still".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: With zero resultant force, an object keeps the same velocity, or stays still.
+   - None (or the check fails): Here is what a good line says: With zero resultant force, an object keeps the same velocity, or stays still.
    - Don't know: A good line would be: if the resultant force on an object is zero, a still object stays still and a moving object keeps the same speed and direction. (with the turn-taking opener)
 
 ## Key point 2: The second law: F = ma
@@ -161,7 +161,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "A bigger resultant force gives a bigger acceleration", "A bigger mass gives a smaller acceleration".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A bigger mass gives a smaller acceleration.
-   - None: Your line doesn't make the points yet. A good line says: A bigger resultant force gives a bigger acceleration. A bigger mass gives a smaller acceleration.
+   - None (or the check fails): Here is what a good line says: A bigger resultant force gives a bigger acceleration. A bigger mass gives a smaller acceleration.
    - Don't know: A good line would be: F = m a tells you a bigger resultant force gives a bigger acceleration, and a bigger mass a smaller one. (with the turn-taking opener)
 
 ## Key point 3: The third law: interaction pairs
@@ -199,7 +199,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 35. [3.7] Tutor: In one line: what does the third law of motion say?
    She types one line. The AI checks which of these points it makes: "When two objects interact, they push or pull on each other with equal and opposite forces".
    - All of them: Yes: your line makes the point.
-   - None: Your line doesn't make the point yet. A good line says: When two objects interact, they push or pull on each other with equal and opposite forces.
+   - None (or the check fails): Here is what a good line says: When two objects interact, they push or pull on each other with equal and opposite forces.
    - Don't know: A good line would be: when two objects interact, each pushes or pulls on the other with a force of the same size in the opposite direction. (with the turn-taking opener)
 
 ## Key point 4: Weight, mass and free body diagrams
@@ -290,7 +290,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "Weight is the force of gravity on an object", "Weight = mass × gravitational field strength".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: Weight = mass × gravitational field strength.
-   - None: Your line doesn't make the points yet. A good line says: Weight is the force of gravity on an object. Weight = mass × gravitational field strength.
+   - None (or the check fails): Here is what a good line says: Weight is the force of gravity on an object. Weight = mass × gravitational field strength.
    - Don't know: A good line would be: weight is the force of gravity on an object: weight = mass × gravitational field strength. (with the turn-taking opener)
 
 ## Key point 5: Required practical: force, mass and acceleration
@@ -347,7 +347,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    She types one line. The AI checks which of these points it makes: "With the mass kept the same, the acceleration is directly proportional to the force", "With the force kept the same, more mass gives less acceleration".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: With the force kept the same, more mass gives less acceleration.
-   - None: Your line doesn't make the points yet. A good line says: With the mass kept the same, the acceleration is directly proportional to the force. With the force kept the same, more mass gives less acceleration.
+   - None (or the check fails): Here is what a good line says: With the mass kept the same, the acceleration is directly proportional to the force. With the force kept the same, more mass gives less acceleration.
    - Don't know: A good line would be: the trolley practical shows that acceleration is directly proportional to force when the mass stays the same, and that more mass gives less acceleration for the same force. (with the turn-taking opener)
 
 65. [4.14] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.

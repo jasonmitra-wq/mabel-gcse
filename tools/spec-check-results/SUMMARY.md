@@ -285,3 +285,7 @@ One line per real call: date | lesson | status | findings | tokens in/out | cost
 - 2026-12-01 | p6-sound | OK | missing_spec_content 2, above_gcse 3, factual_errors 1, wrong_terms 0, checkpoint_mismatch 2, not_checked 2 | 9474/5817 | $0.1542
 - 2026-12-01 | p6-black-body | FAILED | fetch failed | – | –
 - 2026-12-01 | p6-black-body | OK | missing_spec_content 5, above_gcse 0, factual_errors 0, wrong_terms 1, checkpoint_mismatch 0, not_checked 2 | 6379/2717 | $0.0799
+- 2026-12-13 | p7-magnets | OK | missing_spec_content 7, above_gcse 4, factual_errors 6, wrong_terms 3, checkpoint_mismatch 0, not_checked 2 | 8777/6359 | $0.1623
+- 2026-12-13 | p7-motor-effect | OK | missing_spec_content 3, above_gcse 4, factual_errors 3, wrong_terms 2, checkpoint_mismatch 0, not_checked 0 | 6658/3612 | $0.0989
+- 2026-12-13 | p7-induction | OK | missing_spec_content 3, above_gcse 2, factual_errors 2, wrong_terms 5, checkpoint_mismatch 0, not_checked 0 | 6800/4068 | $0.1086
+- 2026-12-13 | p7-transformers | FAILED | HTTP 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."}," | – | –

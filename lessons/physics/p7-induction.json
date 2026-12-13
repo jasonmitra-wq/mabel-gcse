@@ -10,7 +10,7 @@
     "An AC generator gives a sinusoidal (wave-shaped) output. The voltage reverses every half turn.",
     "Fleming's right-hand rule is for generators. The left-hand rule is for motors. They are different."
   ],
-  "intro": "When you switch on a light, its electricity was almost certainly made by electromagnetic induction. That happens in a power station, where a turbine spins inside magnetic coils. In 1831, Michael Faraday discovered that moving a magnet through a coil of wire makes an electric current. That discovery changed everything. Induction is at work in power station generators. It is in the microphone you speak into on a phone call. It powers a bicycle dynamo and regenerative braking on an electric car. It is the engine behind modern electrical life. Understanding it means understanding how the world gets its power.",
+  "intro": "When you switch on a light, its electricity was almost certainly made by electromagnetic induction. That happens in a power station, where a turbine turns a generator, and a magnet spins inside coils of wire. In 1831, Michael Faraday discovered that moving a magnet through a coil of wire makes an electric current. That discovery changed everything. Induction is at work in power station generators. It is in the microphone you speak into on a phone call. It powers a bicycle dynamo and regenerative braking on an electric car. It is the engine behind modern electrical life. Understanding it means understanding how the world gets its power.",
   "keyPoints": [
     {
       "heading": "What is electromagnetic induction?",
@@ -80,7 +80,7 @@
         },
         {
           "term": "slip rings",
-          "def": "Continuous rings in an AC generator that allow the coil to rotate freely while maintaining electrical contact, producing AC output"
+          "def": "Continuous rings in an AC generator that let the coil rotate freely while keeping electrical contact, passing the AC made in the coil to the circuit"
         },
         {
           "term": "alternating current (AC)",
@@ -122,38 +122,50 @@
     "0": {
       "question": "A bar magnet is held still next to a coil of wire. The coil is connected to a galvanometer (current meter). What does the galvanometer read?",
       "options": [
-        "Zero. No EMF is induced, because there is no relative movement",
-        "A steady DC current, proportional to the field strength",
-        "An alternating current, because the magnet is magnetic",
-        "A current only if the coil has many turns"
+        "Zero, because nothing is moving or changing",
+        "A steady current, because the magnet is strong",
+        "An alternating current, because the magnet is near",
+        "A current, but only if the coil has many turns"
       ],
       "correct": 0,
       "correctFeedback": "Correct! Electromagnetic induction needs relative movement or a changing field. A stationary magnet by a stationary coil produces no change. So no EMF is induced.",
       "wrongFeedback": "A stationary magnet next to a stationary coil induces no EMF. There is no relative motion, and no change in the magnetic field through the coil. You need movement or a changing field to induce an EMF."
     },
     "1": {
-      "question": "Which of these changes would increase the EMF induced in a generator?",
+      "question": "A magnet is pushed into a coil of wire. Which change would induce a larger EMF?",
       "options": [
-        "Spinning the coil faster",
+        "Pushing the magnet in faster",
         "Using a longer connecting wire",
-        "Reducing the number of turns on the coil",
+        "Using fewer turns on the coil",
         "Using a weaker magnet"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Faster spinning → field lines are cut more quickly → a larger induced EMF. The other options would all reduce the EMF or have no effect.",
-      "wrongFeedback": "To increase the induced EMF: spin faster, use a stronger magnet or add more coil turns. Fewer turns or a weaker magnet would decrease the EMF."
+      "correctFeedback": "Correct! Moving the magnet faster makes the field through the coil change more quickly. So a larger EMF is induced.",
+      "wrongFeedback": "To increase the induced EMF: move faster, use a stronger magnet or add more coil turns. Fewer turns or a weaker magnet would decrease the EMF."
     },
-    "3": {
-      "question": "An AC generator has slip rings. A DC motor has a split-ring commutator. What is the key difference?",
+    "2": {
+      "question": "An AC generator uses slip rings, not a split-ring commutator. What do the slip rings do?",
       "options": [
-        "Slip rings allow free non-stop rotation, giving AC. The commutator reverses the current every half turn to keep DC rotation going",
-        "Slip rings increase voltage. The commutator increases current",
-        "Slip rings are used in motors. The commutator is used in generators",
-        "There is no difference. They are two names for the same part"
+        "Keep contact as the coil turns, so the output stays AC",
+        "Reverse the current every half turn, so the output is DC",
+        "Raise the output voltage as the coil turns faster",
+        "Stop the coil from turning in the wrong direction"
       ],
       "correct": 0,
-      "correctFeedback": "Exactly right! Slip rings let the coil rotate freely and give an AC output. The commutator reverses the current every half turn. This keeps a DC motor spinning in one direction.",
-      "wrongFeedback": "Slip rings (generator) allow free non-stop rotation → AC output. The split-ring commutator (DC motor) reverses the current every half turn to keep it rotating. They differ completely in design and purpose."
+      "correctFeedback": "Correct. Slip rings let the coil turn freely while keeping electrical contact. So the output is the AC made in the coil.",
+      "wrongFeedback": "Slip rings let the coil keep turning while it stays connected to the outside circuit. So the output is the AC made in the coil."
+    },
+    "3": {
+      "question": "How does a moving-coil microphone turn sound into an electrical signal?",
+      "options": [
+        "Sound moves a coil in a magnetic field, inducing an EMF",
+        "A current in the coil makes the diaphragm vibrate",
+        "Sound heats the coil, which changes its resistance",
+        "Sound charges the diaphragm, which then gives a current"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct. Sound makes the diaphragm vibrate, which moves the coil in a magnetic field. This induces an alternating EMF that copies the sound wave.",
+      "wrongFeedback": "In a microphone, sound waves make a diaphragm vibrate. This moves a coil within a magnetic field. So an alternating EMF is induced, which copies the sound."
     }
   },
   "commonMistakes": [
@@ -176,7 +188,7 @@
     "Larger EMF: faster movement, a stronger field, more coil turns",
     "Lenz's law — the induced current opposes the change that produces it (energy conservation)",
     "AC generator — a coil rotating in a field, with slip rings. Sinusoidal AC output",
-    "Slip rings — allow free rotation and give an AC output",
+    "Slip rings — allow free rotation and pass on the AC made in the coil",
     "Split-ring commutator (motor) — reverses the current to give non-stop rotation",
     "Maximum EMF when the coil is parallel to the field. Zero EMF when it is perpendicular",
     "Fleming's right-hand rule — for induction and generators: index=field, thumb=motion, middle=current",

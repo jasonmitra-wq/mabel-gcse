@@ -249,3 +249,29 @@ No IOPSpark misconception page was opened on black body radiation, the order of
 the EM spectrum or seismic waves; the evidence there is the examiner reports
 (E150, E151, E163, E164: same speed in a vacuum, infrared above visible, black
 body confused with radioactivity, liquid and solid layers confused).
+
+## Phase C, P7 Magnetism (magnets, motor effect, induction, transformers)
+
+Brief docs/briefs/2026-12-13-p7-continue.md, step B1. Sources opened on
+2026-12-13 in the browser pane (IOPSpark misconceptions listing, Electricity and
+Magnetism nodes: Magnet, Magnetic Field, Magnetic Field from a Wire, Magnetic
+Force, Electromagnetism); the wording is ours. Outside the pilot, as for M15–M70.
+Examiner errors E166 to E183 are in data/exam/p7-outcomes.md (local).
+
+| Id | Misconception (our words) | Lesson | Source (opened) |
+|---|---|---|---|
+| M71 | Every metal is attracted to a magnet, and a bigger magnet is always a stronger one. | p7-magnets | IOPSpark, "Many students expect all metals to be attracted by magnets and think that the size of the magnet dictates its strength": https://spark.iop.org/many-students-expect-all-metals-be-attracted-magnets-and-think-size-magnet-dictates-its-strength |
+| M72 | Magnetic effects are not explained by poles: like poles repel and unlike poles attract is adopted only slowly. | p7-magnets | IOPSpark, "Many students are slow to adopt the idea of magnetic poles…": https://spark.iop.org/many-students-are-slow-adopt-idea-magnetic-poles-and-only-gradually-come-see-magnetic-effects-terms |
+| M73 | A magnetic field is known as a region, but field lines cannot be drawn for a bar magnet, a wire or a coil. | p7-magnets | IOPSpark, "Many students are unable to accurately represent a magnetic field using field lines": https://spark.iop.org/many-students-are-unable-accurately-represent-magnetic-field-using-field-lines |
+| M74 | Only electromagnets are magnetic; a single straight wire carrying a current has no magnetic field. | p7-magnets | IOPSpark, "Many students know of electromagnets, but fewer recognise that there is a magnetic effect around any current-carrying wire": https://spark.iop.org/many-students-know-electromagnets-fewer-recognise-there-magnetic-effect-around-any-current-carrying |
+| M75 | A magnet "sticks" to certain objects; the attraction is not seen as a force acting at a distance or through other materials. | p7-magnets | IOPSpark, "Many students think magnets stick to specific objects instead of understanding the attractive force that acts at a distance…": https://spark.iop.org/many-students-think-magnets-stick-specific-objects-instead-understanding-attractive-force-acts |
+| M76 | The direction of the force on a wire or coil in a magnetic field cannot be predicted (it is guessed as along the field or along the current). | p7-motor-effect | IOPSpark, "Many students have difficulty predicting the direction of the force in electromagnetism": https://spark.iop.org/many-students-have-difficulty-predicting-direction-force-electromagnetism |
+| M77 | Whether a pd is induced in a wire moving in a field cannot be predicted (any wire near a magnet is expected to have one). | p7-induction, p7-transformers | IOPSpark, "Many students struggle to predict if a potential difference will be induced in a wire moving in a magnetic field": https://spark.iop.org/many-students-struggle-predict-if-potential-difference-will-be-induced-wire-moving-magnetic-field |
+
+## Not found (P7)
+
+No IOPSpark misconception page was found on transformers, the National Grid,
+motors, loudspeakers or microphones; the evidence there is the examiner reports
+(E175, E176, E180, E181, E183: commutator role, loudspeaker and microphone
+swapped, iron "conducts", the field placed round the primary, pd and current
+swapped in the grid).

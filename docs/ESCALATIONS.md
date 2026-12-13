@@ -781,3 +781,14 @@ Lesson-auditor 5992170-1 LOW findings not fixed (one round fixed the 5 MEDIUM, p
 ## Repeated lead-in on recall questions after her own question (logged 2026-12-13, brief docs/briefs/2026-12-13-p7-continue.md)
 
 - OPEN, low priority: batch with the next shared-code change. "repeated lead-in on recall questions after her own question" (g5-development, g5-uk-economy, p5-gravity, p5-momentum, p6-em-spectrum, p6-wave-properties). Not investigated or changed in the P7 session.
+
+## P7 C0 and spec-check (2026-12-13, brief docs/briefs/2026-12-13-p7-continue.md)
+
+- STOP: the p7-transformers spec-check call was refused, "credit balance is too low" (HTTP 400, no charge). Add credits or raise the limit, then type Continue. The other three calls ran ($0.3697).
+- lesson-auditor 434ade9-1 findings not changed, with reasons:
+  - L2 (calculation checkpoints use numbers not in the key point): kept. The rule bans figures (real-world data) not in the key point. Made-up practice numbers for an equation the key point teaches are the normal shape of a calculation checkpoint (P1–P6 do the same).
+  - L5 (magnets checkpoint 3 option lengths, hint-only feedback) and L10 ("DC gives no EMF" simplification): unchanged existing items, low severity; left for the triage and scripting.
+  - L7 (motor-effect checkpoints moved to new keys): the keys stay 0..3 and each now tests its own key point. "Keep the key" in amendment 1 is about not renumbering a checkpoint that already fits; P6 C0 did the same move.
+  - L8, L9: recorded only.
+  - L11 (older lesson wording: "good magnetic conductor" vs "easily magnetised", eddy currents (spec: not required), the dynamo making dc not taught, "navigation for thousands of years", two different definitions of magnetic field): content items for the triage gate, not checkpoint work. Also for the triage: unsourced dates in lesson text (Ørsted 1820 in p7-magnets, Faraday 1831 in p7-induction; house rule 4).
+- The spec-check's missing_spec_content and above_gcse items for the three lessons are untriaged and unlisted until p7-transformers has run; all four go into P7-TRIAGE-INPUT.md together.

@@ -130,10 +130,10 @@
     "0": {
       "question": "A student connects a transformer to a DC battery instead of an AC supply. What happens?",
       "options": [
-        "No EMF is induced in the secondary coil. DC makes a constant field, with no change to induce an EMF",
-        "The secondary coil produces a higher DC voltage",
-        "The transformer works normally, but less efficiently",
-        "The iron core magnetises permanently and becomes a strong magnet"
+        "No EMF is induced, as the field in the core does not change",
+        "The secondary coil gives out a higher, steady DC voltage",
+        "It works as normal, but wastes more energy as heat",
+        "The core becomes a permanent magnet and pulls on the coils"
       ],
       "correct": 0,
       "correctFeedback": "Correct! Transformers only work with AC. DC makes a constant (unchanging) magnetic field in the core. No change means no electromagnetic induction, so no EMF in the secondary.",
@@ -151,13 +151,25 @@
       "correctFeedback": "Correct! Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. This is a step-up transformer, with more secondary turns.",
       "wrongFeedback": "Use Vp/Vs = Np/Ns → Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. More secondary turns = step-up = a higher voltage."
     },
+    "2": {
+      "question": "An ideal transformer steps the voltage up from 230 V to 2300 V. The primary current is 10 A. What is the secondary current?",
+      "options": [
+        "1 A",
+        "100 A",
+        "10 A",
+        "0.1 A"
+      ],
+      "correct": 0,
+      "correctFeedback": "Correct. Vp × Ip = Vs × Is, so Is = (230 × 10) ÷ 2300 = 1 A. The voltage went up 10 times, so the current went down 10 times.",
+      "wrongFeedback": "Power in equals power out: Vp × Ip = Vs × Is. Power in = 230 V × 10 A = 2300 W. So Is = 2300 W ÷ 2300 V = 1 A."
+    },
     "3": {
       "question": "Electricity is transmitted through the national grid at very high voltage. Why does this reduce energy waste?",
       "options": [
-        "Higher voltage means lower current. The power wasted in the cables is proportional to current squared (P = I²R)",
-        "Higher voltage makes the electricity travel faster, so there is less time to lose energy",
-        "High voltage reduces the resistance of the cables",
-        "Less electricity is used when the voltage is high"
+        "A higher voltage means a lower current, so less heating in the cables",
+        "A higher voltage pushes the energy along faster, so less is lost",
+        "A higher voltage lowers the resistance of the cables, so less is lost",
+        "A higher voltage means homes use less electricity, so less is lost"
       ],
       "correct": 0,
       "correctFeedback": "Correct! P = I²R: the power wasted as heat is proportional to current squared. High voltage means low current. So I² is very small, and cable losses are kept low.",

@@ -34,3 +34,10 @@ too low (runbook STOP). checkpoint_mismatch 0 on the three. Each factual_error f
 - p7-induction | fact0 intro | old: «where a turbine spins inside magnetic coils» | new: «where a turbine turns a generator, and a magnet spins inside coils of wire»
 - p7-induction | fact1 keyPoints[2].keyTerms[1].def | old: «Continuous rings in an AC generator that allow the coil to rotate freely while maintaining electrical contact, producing AC output» | new: «Continuous rings in an AC generator that let the coil rotate freely while keeping electrical contact, passing the AC made in the coil to the circuit»
 - p7-induction | fact1 revisionCardBullets | old: «Slip rings — allow free rotation and give an AC output» | new: «Slip rings — allow free rotation and pass on the AC made in the coil»
+
+p7-transformers spec-check run 2026-12-13 after credits were added ($0.1050): factual_errors 4 fixed once; checkpoint_mismatch 0.
+- p7-transformers | fact0 keyPoints[3].content | old: «So even a small cut in current hugely reduces the power lost as heat.» | new: «So cutting the current a lot cuts the power lost as heat by far more.»
+- p7-transformers | fact1 keyPoints[3].content | old: «Stepping up to 400 kV makes the current tiny.» | new: «Stepping up to 400 kV makes the current much smaller than it would be at a low voltage.»
+- p7-transformers | fact2 keyPoints[0].content | old: «Direct current (DC) makes a constant magnetic field that does not change. So no EMF is induced in the secondary.» | new: «Direct current (DC) makes a constant magnetic field that does not change. So once the DC is steady, no EMF is induced in the secondary.»
+- p7-transformers | fact3 keyPoints[0].content | old: «it induces an alternating EMF in the secondary coil, and so an AC.» | new: «it induces an alternating EMF in the secondary coil. If the secondary is part of a complete circuit, an AC flows.»
+- p7-transformers | fact1 keyPoints[3].memTip | old: «A tiny current = tiny losses.» | new: «A smaller current = much smaller losses.»

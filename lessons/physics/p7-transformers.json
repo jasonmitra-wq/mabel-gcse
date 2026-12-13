@@ -14,7 +14,7 @@
   "keyPoints": [
     {
       "heading": "How a transformer works",
-      "content": "A transformer has two coils of wire, the <strong>primary coil</strong> and the <strong>secondary coil</strong>. Both are wound around a shared <strong>iron core</strong>.\n\nAlternating current (AC) in the primary coil creates a <strong>continuously changing magnetic field</strong> in the iron core. This changing field passes through the secondary coil. By <strong>electromagnetic induction</strong>, it induces an alternating EMF in the secondary coil, and so an AC.\n\nThe core is made of iron because iron is a good magnetic conductor. It carries the magnetic field efficiently from the primary to the secondary.\n\n<strong>Transformers only work with AC</strong>. Direct current (DC) makes a constant magnetic field that does not change. So no EMF is induced in the secondary.\n\nIf the secondary has more turns than the primary, the output voltage is higher (step-up). If it has fewer turns, the voltage is lower (step-down).",
+      "content": "A transformer has two coils of wire, the <strong>primary coil</strong> and the <strong>secondary coil</strong>. Both are wound around a shared <strong>iron core</strong>.\n\nAlternating current (AC) in the primary coil creates a <strong>continuously changing magnetic field</strong> in the iron core. This changing field passes through the secondary coil. By <strong>electromagnetic induction</strong>, it induces an alternating EMF in the secondary coil. If the secondary is part of a complete circuit, an AC flows.\n\nThe core is made of iron because iron is a good magnetic conductor. It carries the magnetic field efficiently from the primary to the secondary.\n\n<strong>Transformers only work with AC</strong>. Direct current (DC) makes a constant magnetic field that does not change. So once the DC is steady, no EMF is induced in the secondary.\n\nIf the secondary has more turns than the primary, the output voltage is higher (step-up). If it has fewer turns, the voltage is lower (step-down).",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
@@ -100,7 +100,7 @@
     },
     {
       "heading": "The national grid — why high voltage?",
-      "content": "The <strong>national grid</strong> is the network of cables, pylons and substations. It carries electrical power from power stations to homes and businesses across the UK.\n\nPower is sent at very <strong>high voltage</strong> (around 400,000 V), and so at very <strong>low current</strong>. The reason is that power loss in cables is given by <strong>P = I²R</strong>. The current is squared. So even a small cut in current hugely reduces the power lost as heat. For a cable with resistance R, halving the current cuts the power loss by a factor of 4.\n\nStepping up to 400 kV makes the current tiny. So the power lost in the cables drops hugely. This makes transmission far more efficient.\n- <strong>Step-up transformers</strong> raise the voltage from the power station (~25 kV) to the grid (~400 kV).\n- <strong>Step-down transformers</strong> at local substations lower the voltage for homes (230 V) and factories (for example, 33 kV or 11 kV).",
+      "content": "The <strong>national grid</strong> is the network of cables, pylons and substations. It carries electrical power from power stations to homes and businesses across the UK.\n\nPower is sent at very <strong>high voltage</strong> (around 400,000 V), and so at very <strong>low current</strong>. The reason is that power loss in cables is given by <strong>P = I²R</strong>. The current is squared. So cutting the current a lot cuts the power lost as heat by far more. For a cable with resistance R, halving the current cuts the power loss by a factor of 4.\n\nStepping up to 400 kV makes the current much smaller than it would be at a low voltage. So the power lost in the cables drops hugely. This makes transmission far more efficient.\n- <strong>Step-up transformers</strong> raise the voltage from the power station (~25 kV) to the grid (~400 kV).\n- <strong>Step-down transformers</strong> at local substations lower the voltage for homes (230 V) and factories (for example, 33 kV or 11 kV).",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
@@ -121,7 +121,7 @@
           "def": "Power lost as heat in a conductor = current squared × resistance; explains why high voltage (low current) transmission wastes less energy"
         }
       ],
-      "memTip": "High voltage = low current = less power wasted (P = I²R). The grid uses high voltage because current is squared in the power loss equation. A tiny current = tiny losses.",
+      "memTip": "High voltage = low current = less power wasted (P = I²R). The grid uses high voltage because current is squared in the power loss equation. A smaller current = much smaller losses.",
       "tutor_note": "This is a very common 4–6 mark question. Give the full chain: step-up transformer → high voltage → lower current → P=I²R → less power wasted as heat in cables. Link each step clearly."
     }
   ],

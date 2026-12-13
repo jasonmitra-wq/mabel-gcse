@@ -44,6 +44,15 @@ on. Never ask Jason anything except the STOP cases in section 2.
   with a verdict, an added "The answer:" line starts with a bare pronoun,
   a widget is shown twice, or a key point is not ticked. (Added
   2026-10-28, brief docs/briefs/2026-10-28-small-fixes.md.)
+- Required after any change to js/teach-script.js, js/teach-core.js or a
+  model name: `node tools/check-script-marking.js` (live calls, about
+  $0.15): the scripted lesson's marking calls (ownPoints, matchOption,
+  mark) on the fixed labelled set data/marking-set.json, each item 3
+  times. It fails if any verdict is read from prose, a labelled item
+  disagrees in 2 of 3 runs, a call errors, or parse failures pass 10% of
+  a call's runs. Record its cost in STATE. (Added 2026-12-13, brief
+  docs/briefs/2026-12-13-mark-route-own.md. Not the older
+  tools/check-marking.js, the live tutor's marking check.)
 
 - Read docs/RETROSPECTIVE-ai-tutor.md before any work on the AI lesson.
 - A scripted AI lesson (lessons/<subject>/<id>.script.json, js/teach-script.js) is

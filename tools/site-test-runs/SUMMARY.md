@@ -216,3 +216,13 @@ One line per run: date | id | mode | result | broken | looks wrong | would quit 
 - 2026-12-13 | p1-conservation | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p1-conservation | $0.0358
 - 2026-12-13 | p1-heating | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p1-heating | $0.0408
 - 2026-12-13 | g5-uk-economy | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/g5-uk-economy | $0.0529
+- 2026-12-13 | p2-current-voltage | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p2-current-voltage | $0.1054
+- 2026-12-13 | g5-development | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/g5-development | $0.0543
+- 2026-12-13 | g5-uk-economy | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/g5-uk-economy-2 | $0.0515
+- 2026-12-13 | p5-forces-motion | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p5-forces-motion | $0.0672
+- 2026-12-13 | p6-wave-properties | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p6-wave-properties | $0.0787
+- 2026-12-13 | p1-energy-stores | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p1-energy-stores | $0.0626
+- 2026-12-13 | g5-nigeria | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/g5-nigeria | $0.0450
+- 2026-12-13 | p5-newtons-laws | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p5-newtons-laws | $0.0798
+- 2026-12-13 | p6-light | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p6-light | $0.1064
+- 2026-12-13 | p6-sound | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p6-sound | $0.0493

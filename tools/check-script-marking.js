@@ -14,10 +14,14 @@
  *   parse failures  a reply with no usable answer: neither a final "ANSWER: …" line nor a first line that is only the
  *                   answer (numbers for matchOption and ownPoints, one label for mark). A number read out of prose is a
  *                   parse failure here, even where the engine found one.
+ *                   Since b0b418c a parse failure is safe for ownPoints (null: the model line, no verdict).
+ *   from prose      a verdict given (the function returned an answer, not its failure value) from a reply that does
+ *                   not start with the answer: a number or label read out of prose. Must be 0.
  *   cut-off         the reply stopped at max_tokens.
  *   agreement       labelled items only: what the engine returned (the option's text; the points made) against the
  *                   label. An item disagrees when 2 or more of its runs differ from the label.
- * Exit 1 if any labelled item disagrees in 2 of 3 runs, or if any call fails to parse (or errors).
+ * Exit 1 if any verdict is read from prose, any labelled item disagrees in 2 of 3 runs, any call errors, or parse
+ * failures pass 10% of a call's runs (brief docs/briefs/2026-12-13-mark-route-own.md: at most 15 of 150 for ownPoints).
  * Key: SPEC_CHECK_API_KEY (tools/lib-key.js). Cost reported from the usage the API returns.
  */
 const fs = require('fs');
@@ -100,7 +104,8 @@ function usable(fn, raw) {
       } catch (e) { err = String(e.message || e); }
       const call = log.current[log.current.length - 1] || {};
       out.runs.push({ got, err: err || call.error || null, raw: call.text, stop: call.stop, model: call.model,
-        parse: !call.error && !err && call.text !== undefined ? usable(j.fn === 'mark' ? 'mark' : 'num', call.text) : false });
+        parse: !call.error && !err && call.text !== undefined ? usable(j.fn === 'mark' ? 'mark' : 'num', call.text) : false,
+        prose: got !== null && got !== undefined && !err && !(j.fn === 'mark' ? /^\s*[A-Z][A-Z0-9]*\b/ : /^\s*\d/).test(String(call.text || '').trim()) });
     }
     if (stopped) return;
     const lab = j.it.label;
@@ -121,14 +126,14 @@ function usable(fn, raw) {
   const rows = fns.map(fn => {
     const rs = res.filter(r => r.fn === fn), all = rs.flatMap(r => r.runs), lab = rs.filter(r => r.agree !== undefined);
     return { fn, items: rs.length, calls: all.length, models: [...new Set(all.map(r => r.model).filter(Boolean))].join(', ') || '-',
-      parseFail: all.filter(r => !r.parse).length, cutOff: all.filter(r => r.stop === 'max_tokens').length, errors: all.filter(r => r.err).length,
+      parseFail: all.filter(r => !r.parse).length, prose: all.filter(r => r.prose).length, cutOff: all.filter(r => r.stop === 'max_tokens').length, errors: all.filter(r => r.err).length,
       labelled: lab.length, agreeItems: lab.filter(r => !r.disagree).length, agreeRuns: lab.reduce((t, r) => t + r.agree, 0), labelledRuns: lab.reduce((t, r) => t + r.runs.length, 0) };
   });
   const md = [`# check-script-marking ${new Date().toISOString().slice(0, 10)}`, '',
     `Engine: ${process.env.CHECK_ENGINE || 'js/teach-script.js'}${process.env.MARK_ROUTE_FIX ? ` (MARK_ROUTE_FIX=${process.env.MARK_ROUTE_FIX})` : ''}; runs per item ${RUNS}; cost $${usd.toFixed(4)}${stopped ? ' (STOPPED at --max-usd)' : ''}.`, '',
-    '| Call | Model | Items | Calls | Parse failures | Cut off | Errors | Labelled items agreeing (2 of 3) | Labelled runs agreeing |', '|---|---|---|---|---|---|---|---|---|',
-    ...rows.map(r => `| ${r.fn} | ${r.models} | ${r.items} | ${r.calls} | ${r.parseFail} | ${r.cutOff} | ${r.errors} | ${r.agreeItems} of ${r.labelled} | ${r.agreeRuns} of ${r.labelledRuns} |`), ''];
-  const show = r => r.runs.map(x => x.err ? `ERROR ${x.err}` : `${JSON.stringify(x.got)} ← ${JSON.stringify(x.raw)}${x.stop === 'max_tokens' ? ' (cut off)' : ''}${x.parse ? '' : ' (no usable answer)'}`).join('; ');
+    '| Call | Model | Items | Calls | Parse failures | Verdicts from prose | Cut off | Errors | Labelled items agreeing (2 of 3) | Labelled runs agreeing |', '|---|---|---|---|---|---|---|---|---|---|',
+    ...rows.map(r => `| ${r.fn} | ${r.models} | ${r.items} | ${r.calls} | ${r.parseFail} | ${r.prose} | ${r.cutOff} | ${r.errors} | ${r.agreeItems} of ${r.labelled} | ${r.agreeRuns} of ${r.labelledRuns} |`), ''];
+  const show = r => r.runs.map(x => x.err ? `ERROR ${x.err}` : `${JSON.stringify(x.got)} ← ${JSON.stringify(x.raw)}${x.stop === 'max_tokens' ? ' (cut off)' : ''}${x.parse ? '' : ' (no usable answer)'}${x.prose ? ' (VERDICT FROM PROSE)' : ''}`).join('; ');
   const bad = res.filter(r => r.disagree);
   md.push(`## Labelled items that disagree (${bad.length})`, '', ...bad.map(r => `- ${r.fn} ${r.it.lesson} ${r.it.step}: her "${r.it.her}", label ${JSON.stringify(r.it.label)}: ${show(r)}`), '');
   const pf = res.filter(r => r.runs.some(x => !x.parse));
@@ -136,9 +141,9 @@ function usable(fn, raw) {
   md.push('## Every item', '', '| Call | Lesson | Step | Her text | Label | Runs (returned ← raw reply) |', '|---|---|---|---|---|---|',
     ...res.map(r => `| ${r.fn} | ${r.it.lesson} | ${r.it.step} | ${r.it.her.replace(/\|/g, '/')} | ${r.it.label === null || r.it.label === undefined ? 'unlabelled' : JSON.stringify(r.it.label).replace(/\|/g, '/')} | ${show(r).replace(/\|/g, '/').replace(/\n/g, '\\n')} |`), '');
   if (OUT) fs.writeFileSync(OUT, md.join('\n'));
-  for (const r of rows) console.log(`${r.fn}: model ${r.models}; items ${r.items}, calls ${r.calls}; parse failures ${r.parseFail}; cut off ${r.cutOff}; errors ${r.errors}; labelled items agreeing ${r.agreeItems} of ${r.labelled} (runs ${r.agreeRuns} of ${r.labelledRuns})`);
+  for (const r of rows) console.log(`${r.fn}: model ${r.models}; items ${r.items}, calls ${r.calls}; parse failures ${r.parseFail}; verdicts from prose ${r.prose}; cut off ${r.cutOff}; errors ${r.errors}; labelled items agreeing ${r.agreeItems} of ${r.labelled} (runs ${r.agreeRuns} of ${r.labelledRuns})`);
   console.log(`cost $${usd.toFixed(4)}${stopped ? ' STOPPED at --max-usd' : ''}${OUT ? `; report ${OUT}` : ''}`);
-  const fail = rows.some(r => r.parseFail || r.errors || r.agreeItems < r.labelled) || stopped;
+  const fail = rows.some(r => r.prose || r.errors || r.agreeItems < r.labelled || r.parseFail > 0.1 * r.calls) || stopped;
   console.log(fail ? 'FAIL  check-script-marking' : 'ok    check-script-marking');
   process.exitCode = fail ? 1 : (process.exitCode || 0);
 })();

@@ -40,6 +40,12 @@
   // one more go ("Check your working and have one more go", or the wrong value's hint), as practice questions already do;
   // (c) the last wrong reply on practice and worked questions leads with the answer, not "Not quite:".
   const SHARED_FB_FIX = !(typeof process !== 'undefined' && process.env && process.env.SHARED_FB_FIX === '0');
+  // Flag MARK_ROUTE_FIX (brief docs/briefs/2026-12-13-mark-route-own.md), on by default; in Node, env MARK_ROUTE_FIX=0
+  // turns it off and every reply is exactly as at 4c26a28. With it on, ownPoints only: the check goes to env.classify (the
+  // sorting model, thinking off; same prompt, 20 tokens), and its reply is read only if, trimmed, it starts with digits and
+  // commas ("1", "1, 2", "0"): that leading run alone. Anything else, a number further into the text included, is a
+  // failed check (null: the model line, no verdict). matchOption and mark are unchanged.
+  const MARK_ROUTE_FIX = !(typeof process !== 'undefined' && process.env && process.env.MARK_ROUTE_FIX === '0');
   const OPENERS = ['No problem.', 'OK.', 'Fair enough.'];
   const idkOpener = n => (n % 2 === 0 ? '' : OPENERS[((n - 1) / 2) % OPENERS.length]);
   const join = (...xs) => xs.filter(Boolean).join(' ');
@@ -289,6 +295,11 @@
     async function ownPoints(s, text) {
       calls.own++;
       try {
+        if (MARK_ROUTE_FIX) {
+          const lead = String(await (env.classify || env.call)(OWN_SYS, ownUser(s, text), 20) || '').trim().match(/^\d+(?:\s*,\s*\d+)*/);
+          if (!lead) return null;
+          return [...new Set(lead[0].match(/\d+/g).map(Number).filter(n => n >= 1 && n <= s.points.length))].map(n => n - 1);
+        }
         const raw = String(await env.call(OWN_SYS, ownUser(s, text), 20) || '');
         if (SHARED_FB_FIX && !/\d/.test(raw)) return null;
         return [...new Set((raw.match(/\d+/g) || []).map(Number).filter(n => n >= 1 && n <= s.points.length))].map(n => n - 1);
@@ -449,5 +460,5 @@
     return { start, reply, calls, show, shown, points: kps.length, _marking: { mark, matchOption, ownPoints } };
   }
 
-  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 15 };
+  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, MARK_ROUTE_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 16 };
 });

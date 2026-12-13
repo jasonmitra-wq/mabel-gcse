@@ -793,3 +793,42 @@ Lesson-auditor 5992170-1 LOW findings not fixed (one round fixed the 5 MEDIUM, p
   - L11 (older lesson wording: "good magnetic conductor" vs "easily magnetised", eddy currents (spec: not required), the dynamo making dc not taught, "navigation for thousands of years", two different definitions of magnetic field): content items for the triage gate, not checkpoint work. Also for the triage: unsourced dates in lesson text (Ørsted 1820 in p7-magnets, Faraday 1831 in p7-induction; house rule 4).
 - The spec-check's missing_spec_content and above_gcse items for the three lessons are untriaged and unlisted until p7-transformers has run; all four go into P7-TRIAGE-INPUT.md together.
 - 2026-12-13, after Continue: credits added; p7-transformers spec-check ran ($0.1050): 4 factual_errors fixed once (P7-FIX-LOG), checkpoint_mismatch 0. Triage gate reached: all items listed in tools/spec-check-results/P7-TRIAGE-INPUT.md for the planning chat (the L11 and date items above are O3 and O4 there).
+
+## P7 triage applied and confirming spec-check (2026-12-13; brief docs/briefs/2026-12-13-p7-triage.md, base bde2ca7)
+
+OPEN, for the planning chat before B3. Every triage row and O1–O3 applied to the four P7 lesson files (P7-FIX-LOG "2026-12-13 triage"); 12 diagrams added to the S4 list, not drawn. Note: the brief names O1–O5, but the triage file holds O1–O3 only; O4 (two field definitions) is covered by magnets M6 and motor-effect A3, O5 (diagrams) by the DIAG rows.
+
+Lesson-auditor tools/audit-runs/bde2ca7-1.md: no high, 1 medium (fixed: the last "voltage", motor-effect checkpoint 3 option), 9 low. Fixed: 6 (induction checkpoint 1 wrongFeedback), 8 (three plain-English slips); reasons logged for 3 and 4. Not changed:
+- 2: four keyTerm definitions over 20 words or joined by ";" (induction "generator effect", "slip rings"; transformers "transformer", "P = I²R"). keyTerms are frozen; for a decision.
+- 5: fixed by the spec-check round (magnets table row).
+- 7: option lengths uneven in induction checkpoint 3 (correct option longest) and magnets checkpoint 3 (one short option).
+- 9: p7-transformers kp3 keeps a "National Grid" key term; O2 gives its home to p1-national-grid. Keep or drop?
+- 10 (outside P7): p1-national-grid still states 25 kV and ~400 kV as grid facts, the figures O3 ruled unsourced here. For P1's own triage.
+
+Confirming spec-check ($0.3946, one lesson at a time):
+
+| Lesson | missing_spec_content | above_gcse | factual_errors | wrong_terms | checkpoint_mismatch | not_checked |
+|---|---|---|---|---|---|---|
+| p7-magnets | 2 | 3 | 1 | 0 | 0 | 1 |
+| p7-motor-effect | 0 | 3 | 2 | 4 | 0 | 3 |
+| p7-induction | 0 | 2 | 0 | 0 | 0 | 1 |
+| p7-transformers | 1 | 0 | 2 | 1 | 0 | 3 |
+| Total | 3 | 8 | 5 | 5 | 0 | 8 |
+
+The 5 factual_errors are fixed (P7-FIX-LOG "Confirming spec-check"). Remaining items, classified:
+- Triage row not applied (by decision): magnets M0, field patterns of a bar magnet, straight wire and solenoid are not drawn (DIAG rows, S4).
+- Sibling-lesson duplicate: induction A1, "changing the current in a nearby coil, as in a transformer" (taught in p7-transformers kp0).
+- New items (not in P7-TRIAGE-INPUT):
+  - magnets M1: interpreting diagrams of electromagnetic devices (4.7.2.1, physics only); needs device diagrams.
+  - magnets A0: magnetically soft and hard (iron and steel), used in introTips, memTip, commonMistakes and checkpoint 0.
+  - magnets A1: field lines inside the magnet go S to N; closed loops.
+  - magnets A2: Earth's geographic north is near its magnetic south.
+  - motor-effect A0: "the conductor must run at least partly across the field".
+  - motor-effect A1: the split-ring commutator is not named in 4.7.2.3 (the mark schemes credit it, data/exam/p7-outcomes.md 4.7.2.3; suggest KEEP).
+  - motor-effect A2: "armature" key term.
+  - motor-effect W0–W3: "Thrust" (thumb), "B-field", "motor force"; the spec says force and magnetic field.
+  - induction A0: "greatest when the coil is parallel to the field" is ambiguous (plane of the coil) and beyond the spec.
+  - transformers M0: why the p.d. ratio follows the turns ratio is stated, not explained.
+  - transformers W0: Np, Ns where the spec writes np, ns (the triage kept Vp and Vs only).
+
+Spend: P7 0.8693 recorded (B2 0.4747, confirming 0.3946), up to the same (no failed calls), of the 12 cap.

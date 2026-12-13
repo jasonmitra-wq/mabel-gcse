@@ -1,11 +1,10 @@
 {
   "lesson": "p7-transformers",
   "source_file": "lessons/physics/p7-transformers.json",
-  "lesson_md5": "00747bcaa7d48c5fc2525739b3617bbc",
+  "lesson_md5": "68c6a972ec1303b1eed4da00a54c64e9",
   "model": "claude-opus-5-5",
-  "date": "2026-12-13T16:30:24.999Z",
+  "date": "2026-12-13T21:31:48.265Z",
   "specRefs_sent": [
-    "4.2.4.3",
     "4.7.3.4"
   ],
   "blocking_only": false,
@@ -13,94 +12,47 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 7490,
-    "output_tokens": 3754
+    "input_tokens": 7233,
+    "output_tokens": 2606
   },
-  "cost_usd": 0.10504,
+  "cost_usd": 0.081052,
   "status": "OK",
   "result": {
     "lesson": "p7-transformers",
     "missing_spec_content": [
       {
         "specRef": "4.7.3.4",
-        "spec_text": "calculate the current drawn from the input supply to provide a particular power output",
-        "why": "Every current calculation in the lesson finds the secondary (output) current from a known primary current: \"Rearrangement: Is = (VpIp) ÷ Vs\" (keyPoints[2].writeBullets) and checkpoint 2. The lesson never shows how to find the current drawn from the input supply, Ip = VsIs ÷ Vp, for a required output power. There is no worked example of that direction."
-      },
-      {
-        "specRef": "4.7.3.4",
-        "spec_text": "Iron is used as it is easily magnetised.",
-        "why": "The lesson gives a different reason for using iron: \"iron is a good magnetic conductor\" (keyPoints[0].content). It never states the reason the specification requires."
+        "spec_text": "explain how the ratio of the potential differences across the two coils depends on the ratio of the number of turns on each",
+        "why": "The lesson states the relationship but never explains why it holds. It only says \"The potential differences are in the same ratio as the numbers of turns\" (introTips[3]) and \"If the secondary coil has more turns than the primary, the output potential difference is higher\" (keyPoints[0].content). It does not explain why, for example that the same changing magnetic field passes through every turn, so the induced potential difference depends on how many turns the secondary has compared with the primary."
       }
     ],
-    "above_gcse": [
-      {
-        "field": "keyPoints[2].content",
-        "text": "Some energy is lost as thermal energy in the coils, and in the iron core because of eddy currents.",
-        "why": "The specification says: \"Knowledge of laminations and eddy currents in the core is not required.\""
-      },
-      {
-        "field": "keyPoints[2].writeBullets[4]",
-        "text": "Real transformers lose some energy as heat (eddy currents in the core). GCSE assumes 100% efficiency",
-        "why": "Eddy currents are explicitly excluded by the specification: \"Knowledge of laminations and eddy currents in the core is not required.\""
-      }
-    ],
+    "above_gcse": [],
     "factual_errors": [
       {
-        "field": "keyPoints[3].content",
-        "text": "So even a small cut in current hugely reduces the power lost as heat.",
-        "correction": "Loss is proportional to I², so a small cut in current gives only a modestly larger fractional cut in loss. For example, a 10% cut in current gives about a 19% cut in loss. Large reductions in loss come from large reductions in current.",
+        "field": "keyPoints[1].writeBullets[4]",
+        "text": "Turns have no unit (they are just a ratio)",
+        "correction": "The number of turns on a coil is a count, not a ratio. It is the ratio Np/Ns (and Vp/Vs) that has no unit.",
         "basis": "own knowledge"
       },
       {
-        "field": "keyPoints[3].content",
-        "text": "Stepping up to 400 kV makes the current tiny.",
-        "correction": "Stepping up makes the current much lower than it would be at a lower p.d. for the same power. Transmission currents are still large, typically hundreds to thousands of amps, not tiny. The memTip \"A tiny current = tiny losses\" repeats the same overstatement.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[0].content",
-        "text": "Direct current (DC) makes a constant magnetic field that does not change. So no EMF is induced in the secondary.",
-        "correction": "With steady DC, no continuing p.d. is induced. A brief p.d. is induced in the secondary at the moment the DC is switched on or off, because the field changes then. It is more accurate to say a transformer cannot provide a continuous output from DC.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[0].content",
-        "text": "it induces an alternating EMF in the secondary coil, and so an AC.",
-        "correction": "An alternating p.d. is always induced. An alternating current only flows if the secondary is connected in a complete circuit.",
+        "field": "examTip",
+        "text": "DC makes no change, so nothing is induced.",
+        "correction": "Steady DC induces nothing in the secondary coil. However, a brief potential difference is induced when the DC is switched on or off, because the field changes at that moment. keyPoints[0].content gets this right with \"once the DC is steady\", but the examTip states it as absolute. This is minor, but the wording is inconsistent with the key point.",
         "basis": "own knowledge"
       }
     ],
     "wrong_terms": [
       {
-        "field": "keyPoints[0].content",
-        "text": "The core is made of iron because iron is a good magnetic conductor.",
-        "spec_term": "easily magnetised"
-      },
-      {
         "field": "keyPoints[1].content",
-        "text": "Vp = primary (input) voltage (V)\n- Vs = secondary (output) voltage (V)",
-        "spec_term": "potential difference"
-      },
-      {
-        "field": "introTips[0]",
-        "text": "A transformer changes the voltage of an alternating current.",
-        "spec_term": "potential difference"
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "Power is sent at very <strong>high voltage</strong> (around 400,000 V)",
-        "spec_term": "potential difference (\"Step-up transformers are used to increase the potential difference\")"
-      },
-      {
-        "field": "keyPoints[0].content",
-        "text": "it induces an alternating EMF in the secondary coil",
-        "spec_term": "induced current / potential difference (\"the effect of an alternating current in one coil in inducing a current in another\")"
+        "text": "Np = number of turns on the primary coil\n- Ns = number of turns on the secondary coil",
+        "spec_term": "np, ns (\"the number of turns on each coil, np and ns\"). This is a minor symbol difference only."
       }
     ],
     "checkpoint_mismatch": [],
     "not_checked": [
-      "P = I²R (keyPoints[3]) belongs to a specification section that was not supplied (the power section of the electricity topic). Its exact wording and the required form of the equation could not be checked against the specification text.",
-      "The specification marks 4.7.3.4 as Higher Tier only (\"Transformers (HT only)\"). The lesson does not flag this. Whether the intended student is on the Higher Tier could not be checked."
+      "All keyPoints have \"diagram\": null, so there are no diagrams to check.",
+      "keyPoints[3].content refers to \"the lesson 'Energy resources and the National Grid'\". That lesson, and the specification section covering the National Grid and P = I²R (not supplied here), could not be checked. P = I²R and the step-up/step-down role in the National Grid are therefore judged only against own knowledge (they are correct). 4.7.3.4 only requires relating transformers to \"the advantages of power transmission at high potential differences\".",
+      "keyPoints[3] has no \"higherOnly\": true flag, although section 4.7.3.4 is marked \"(HT only)\". Whether this is intended depends on how the supplied section relates to the National Grid section, which is not supplied."
     ]
   }
 }

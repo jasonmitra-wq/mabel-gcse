@@ -1,9 +1,9 @@
 {
   "lesson": "p7-induction",
   "source_file": "lessons/physics/p7-induction.json",
-  "lesson_md5": "b1e510518fc8ab466fbf7d96b12fafca",
+  "lesson_md5": "389ef32194c3d721aaba90d5d2d0070c",
   "model": "claude-opus-5-5",
-  "date": "2026-12-13T16:09:45.480Z",
+  "date": "2026-12-13T21:31:24.408Z",
   "specRefs_sent": [
     "4.7.3.1",
     "4.7.3.2",
@@ -14,84 +14,31 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 6800,
-    "output_tokens": 4068
+    "input_tokens": 6829,
+    "output_tokens": 2574
   },
-  "cost_usd": 0.10856,
+  "cost_usd": 0.078796,
   "status": "OK",
   "result": {
     "lesson": "p7-induction",
-    "missing_spec_content": [
-      {
-        "specRef": "4.7.3.2",
-        "spec_text": "explain how the generator effect is used in an alternator to generate ac and in a dynamo to generate dc",
-        "why": "The lesson never explains how a dynamo generates dc. It does not say that a dynamo uses a split-ring commutator to keep the output in one direction. A dynamo appears only as an example in 'intro' ('It powers a bicycle dynamo'). The commutator appears only for motors: keyPoints[2].content says 'A DC motor uses a split-ring commutator instead.' The lesson also links the commutator only to motors ('Split-ring commutator (motor)' in revisionCardBullets, and 'split-ring commutators (DC motors)' in commonMistakes). This could lead the student to think a commutator is never used in a generator."
-      },
-      {
-        "specRef": "4.7.3.2",
-        "spec_text": "draw/interpret graphs of potential difference generated in the coil against time.",
-        "why": "The lesson only says the alternator output is sinusoidal. Examples are keyPoints[2].content 'the output is a sinusoidal alternating current (AC)' and examTips[3] 'Sketch the AC generator output as a sine wave'. It does not show or describe the dynamo's dc graph, where the potential difference stays on one side of zero and rises and falls. It also never explains how to read these graphs. For example, faster rotation gives both a larger peak and more cycles per second. The lesson only says 'spin faster' increases the output voltage."
-      },
-      {
-        "specRef": "4.7.3.3",
-        "spec_text": "Microphones use the generator effect to convert the pressure variations in sound waves into variations in current in electrical circuits.",
-        "why": "keyPoints[3].content says only 'Sound waves make a diaphragm vibrate'. It never says it is the pressure variations of the sound wave that move the diaphragm. It also describes the output as an 'alternating EMF' rather than variations in current in the circuit, which is the conversion the spec describes."
-      }
-    ],
+    "missing_spec_content": [],
     "above_gcse": [
       {
-        "field": "keyPoints[1].content",
-        "text": "<strong>Lenz's law</strong> describes the direction. The induced current always flows in a direction that <strong>opposes the change</strong> that caused it. ... This follows from conservation of energy.",
-        "why": "The spec states the opposing principle ('An induced current generates a magnetic field that opposes the original change') but does not name Lenz's law. It also does not require the conservation-of-energy justification. The name and this justification are repeated in keyTerms, writeBullets, commonMistakes, examTips and revisionCardBullets."
+        "field": "keyPoints[2].content",
+        "text": "The induced potential difference is greatest when the coil is parallel to the field, and zero when it is perpendicular.",
+        "why": "The spec only asks students to 'draw/interpret graphs of potential difference generated in the coil against time'. It does not require linking coil orientation to the output. The wording is also ambiguous. It is correct only if 'coil' means the plane of the coil. A student who takes it to mean the coil's axis, or the wire sides, will get the relationship the wrong way round."
       },
-      {
-        "field": "keyPoints[3].content",
-        "text": "<strong>Fleming's right-hand rule</strong> gives the direction of the induced current in a conductor moving through a magnetic field. Use your <strong>right hand</strong>",
-        "why": "The specification sections do not require Fleming's right-hand rule. They only require recalling the factors that affect the direction of the induced p.d./current. The lesson presents this rule as 'often tested directly', and repeats it in introTips, writeBullets, keyTerms, commonMistakes and revisionCardBullets. This could mislead the student about what will be assessed."
-      }
-    ],
-    "factual_errors": [
-      {
-        "field": "intro",
-        "text": "That happens in a power station, where a turbine spins inside magnetic coils.",
-        "correction": "The turbine does not spin inside coils. The turbine turns the generator (alternator), and in the generator a magnet or electromagnet rotates relative to coils of wire.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyTerms[1] (keyPoints[2].keyTerms, 'slip rings').def",
-        "text": "Continuous rings in an AC generator that allow the coil to rotate freely while maintaining electrical contact, producing AC output",
-        "correction": "Slip rings do not produce the AC. The AC is induced in the rotating coil, and the slip rings simply pass it to the external circuit without changing its direction. The same misleading wording appears in revisionCardBullets: 'Slip rings — allow free rotation and give an AC output'.",
-        "basis": "own knowledge"
-      }
-    ],
-    "wrong_terms": [
       {
         "field": "keyPoints[0].content",
-        "text": "<strong>Electromagnetic induction</strong> is when an <strong>electromotive force (EMF)</strong> is produced",
-        "spec_term": "induced potential difference (generator effect)"
-      },
-      {
-        "field": "keyPoints[1].content",
-        "text": "The size of the induced EMF depends on three things.",
-        "spec_term": "induced potential difference"
-      },
-      {
-        "field": "title",
-        "text": "Electromagnetic induction — generators",
-        "spec_term": "generator effect"
-      },
-      {
-        "field": "keyPoints[2].content",
-        "text": "An <strong>AC generator</strong> (alternator) turns <strong>kinetic energy</strong> into <strong>electrical energy</strong>",
-        "spec_term": "alternator"
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "As the coil moves back and forth, it induces an alternating EMF.",
-        "spec_term": "variations in current (induced potential difference)"
+        "text": "Or changing the current in a nearby coil, as in a transformer.",
+        "why": "Transformers are not in the specification sections supplied (4.7.3.1–4.7.3.3). The lesson gives no further explanation, so this unexplained reference may confuse the student."
       }
     ],
+    "factual_errors": [],
+    "wrong_terms": [],
     "checkpoint_mismatch": [],
-    "not_checked": []
+    "not_checked": [
+      "Every keyPoint has \"diagram\": null, so there were no diagrams to check. The lesson describes the alternator and dynamo output graphs in words only, in keyPoints[2].content, for example \"a wave that goes above and below zero\" and \"a series of humps, all on the same side of zero\". The spec requires students to 'draw/interpret graphs of potential difference generated in the coil against time', and no actual graph was available to check."
+    ]
   }
 }

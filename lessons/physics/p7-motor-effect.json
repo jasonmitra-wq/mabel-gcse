@@ -10,20 +10,22 @@
     "More current, a stronger field or a longer conductor all increase the force.",
     "The electric motor uses the motor effect. The split-ring commutator keeps it spinning without stopping."
   ],
-  "intro": "Every electric motor in the world works because of a discovery from the early 1800s. That includes the tiny one in your phone's vibration alert and the huge ones driving electric trains. A wire carrying a current in a magnetic field feels a force. This is the motor effect. It is the bridge between electricity and motion. Once you understand it, you will see it everywhere: in electric vehicles, loudspeakers and factory machines. The force on a single wire is small. But put hundreds of turns of wire in a strong magnetic field. Then you get a lot of torque. It is enough to accelerate a car from 0 to 60 mph in under three seconds.",
+  "intro": "Every electric motor works because of the motor effect. That includes the tiny one in your phone's vibration alert and the large ones driving electric trains. A wire carrying a current in a magnetic field feels a force. This is the motor effect. It is the bridge between electricity and motion. Once you understand it, you will see it everywhere: in electric vehicles, loudspeakers and factory machines. The force on a single wire is small. But put many turns of wire in a strong magnetic field, and you get a large turning effect.",
   "keyPoints": [
     {
       "heading": "The motor effect — force on a current-carrying conductor",
-      "content": "When an electric current flows through a conductor inside a <strong>magnetic field</strong>, the conductor feels a <strong>force</strong>. This is called the <strong>motor effect</strong>.\n\nThe force acts perpendicular to both the current direction and the magnetic field direction. The force is <strong>zero</strong> if the current flows parallel to the magnetic field. To feel a force, the conductor must run at least partly across the field.\n\nThe direction of the force reverses if:\n(a) the direction of the current is reversed, or\n(b) the direction of the magnetic field is reversed.\n\nReversing both at once keeps the force in the same direction. This effect is how electric motors, loudspeakers and galvanometers work.",
+      "higherOnly": true,
+      "content": "When an electric current flows through a conductor inside a <strong>magnetic field</strong>, the conductor feels a <strong>force</strong>. This is called the <strong>motor effect</strong>. The magnet producing the field and the conductor exert a force on each other.\n\nThe force acts perpendicular to both the current direction and the magnetic field direction. The force is <strong>zero</strong> if the current flows parallel to the magnetic field. To feel a force, the conductor must run at least partly across the field.\n\nThe direction of the force reverses if:\n(a) the direction of the current is reversed, or\n(b) the direction of the magnetic field is reversed.\n\nReversing both at once keeps the force in the same direction. This effect is how electric motors, loudspeakers and headphones work.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Motor effect — a current-carrying conductor in a magnetic field feels a force",
+        "The magnet and the conductor exert a force on each other",
         "Force is perpendicular to both the current direction and the magnetic field",
         "No force if the current is parallel to the field. It must run at least partly across the field",
         "Reversing the current OR the field reverses the force. Reversing both leaves the force unchanged",
-        "The basis of electric motors, loudspeakers and galvanometers"
+        "The basis of electric motors, loudspeakers and headphones"
       ],
       "keyTerms": [
         {
@@ -32,14 +34,15 @@
         },
         {
           "term": "magnetic field",
-          "def": "A region where a force acts on a magnet, a magnetic material or a wire carrying a current"
+          "def": "The region around a magnet where a force acts on another magnet or on a magnetic material"
         }
       ],
       "memTip": "Motor effect = current + magnetic field → force. The force is always at right angles to both the current and the field.",
-      "tutor_note": "People often think the force acts along the current or the field. It is always perpendicular to both. That is why a wire moves sideways out of a magnetic field."
+      "tutor_note": "People often think the force acts along the current or the field. It is always perpendicular to both. That is why the wire is pushed sideways."
     },
     {
       "heading": "Fleming's left-hand rule",
+      "higherOnly": true,
       "content": "<strong>Fleming's left-hand rule</strong> gives the direction of the force (motion) on a current-carrying conductor in a magnetic field. Use your <strong>left hand</strong>:\n- point your <strong>index finger</strong> in the direction of the magnetic <strong>Field</strong> (from the N to the S pole)\n- point your <strong>middle finger</strong> in the direction of conventional <strong>Current</strong> (from + to −, the way positive charges would flow)\n- your <strong>thumb</strong> then points in the direction of the <strong>Thrust</strong> (the force on the conductor)\n\nAll three fingers must be held at right angles to each other.\n\nMemory aid: <strong>FBI</strong>. Force (thumb), B-field (index) and Current (middle; think 'I' for current). Always use conventional current (from + to −), not electron flow.",
       "examFlag": true,
       "cardFlag": true,
@@ -48,7 +51,7 @@
         "Fleming's left-hand rule — the left hand is for the motor effect",
         "Index finger → magnetic Field direction (N to S)",
         "Middle finger → Current direction (conventional, + to −)",
-        "Thumb → Thrust (the direction of force or motion)",
+        "Thumb → Thrust (the direction of the force on the conductor)",
         "All three fingers must be at 90° to each other"
       ],
       "keyTerms": [
@@ -65,21 +68,22 @@
       "tutor_note": "Really hold up your left hand and point your fingers. Picturing the directions is harder than the rule itself. Most mistakes come from using the wrong hand or not holding the fingers at 90°."
     },
     {
-      "heading": "Factors affecting the size of the force: F = BIL",
-      "content": "For a conductor at right angles to the magnetic field, the size of the force is given by: <strong>F = BIL</strong>.\n- <strong>F</strong> = force (N)\n- <strong>B</strong> = magnetic flux density (tesla, T). This is how strong the magnetic field is.\n- <strong>I</strong> = current (A)\n- <strong>L</strong> = length of conductor in the field (m)\n\nThe force increases if you:\n- increase the current (I)\n- use a stronger magnet (higher B)\n- use a longer conductor in the field (L)\n\nWorked example: a wire of length 0.5 m carries a current of 3 A in a field of B = 0.2 T. Force = 0.2 × 3 × 0.5 = <strong>0.3 N</strong>.\n\nRearrangements: <strong>B = F ÷ (IL)</strong>, <strong>I = F ÷ (BL)</strong>, <strong>L = F ÷ (BI)</strong>.",
+      "heading": "Factors affecting the size of the force: F = B I l",
+      "higherOnly": true,
+      "content": "For a conductor at right angles to the magnetic field, the force is: <strong>F = B I l</strong>.\n- <strong>F</strong> = force (N)\n- <strong>B</strong> = magnetic flux density (tesla, T). This is how strong the magnetic field is.\n- <strong>I</strong> = current (A)\n- <strong>l</strong> = length of conductor in the field (m)\n\nThe force increases if you:\n- increase the current (I)\n- use a stronger magnet (higher B)\n- use a longer conductor in the field (l)\n\nWorked example: a wire of length 0.5 m carries a current of 3 A in a field of B = 0.2 T. Force = 0.2 × 3 × 0.5 = <strong>0.3 N</strong>.\n\nRearrangements: <strong>B = F ÷ (I l)</strong>, <strong>I = F ÷ (B l)</strong>, <strong>l = F ÷ (B I)</strong>.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "F = BIL: Force (N) = magnetic flux density (T) × current (A) × length (m)",
+        "F = B I l: Force (N) = magnetic flux density (T) × current (A) × length (m)",
         "Larger B (stronger magnet) → larger force",
         "Larger I (more current) → larger force",
-        "Larger L (a longer conductor in the field) → larger force",
-        "Rearrangements: B = F/(IL); I = F/(BL); L = F/(BI)"
+        "Larger l (a longer conductor in the field) → larger force",
+        "Rearrangements: B = F/(I l); I = F/(B l); l = F/(B I)"
       ],
       "keyTerms": [
         {
-          "term": "F = BIL",
+          "term": "F = B I l",
           "def": "The equation for force on a current-carrying conductor: F = magnetic flux density × current × length in the field"
         },
         {
@@ -87,20 +91,22 @@
           "def": "A measure of the strength of a magnetic field; unit: tesla (T)"
         }
       ],
-      "memTip": "F = BIL: 'Bill the force'. Force equals B times I times L.",
-      "tutor_note": "Be able to rearrange F = BIL for all three variables. It is a required calculation, and rearranging is often tested."
+      "memTip": "F = B I l: 'Bill the force'. Force equals B times I times l.",
+      "tutor_note": "Be able to rearrange F = B I l for all three variables. It is a required calculation, and rearranging is often tested."
     },
     {
-      "heading": "The electric motor and the loudspeaker",
-      "content": "An <strong>electric motor</strong> uses the motor effect to turn electrical energy into rotational kinetic energy. A coil of wire (the armature) sits in a magnetic field. When current flows, the two sides of the coil feel forces in <strong>opposite directions</strong>. This follows from Fleming's left-hand rule on each side. So the coil rotates.\n\nThe problem: if the current direction stays the same, the turning effect reverses after half a turn. The coil rocks, then stops. The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn. So the forces always push the same way round, and the motor keeps spinning.\n\nTo increase motor speed or torque, increase the current or the field strength. Or add more turns of wire, or use an iron core.\n\nA <strong>loudspeaker</strong> also uses the motor effect. Alternating current flows through a coil in a magnetic field. This makes the coil move back and forth. The coil pushes a cone, which makes sound waves.",
+      "heading": "The electric motor, loudspeakers and headphones",
+      "higherOnly": true,
+      "content": "An <strong>electric motor</strong> uses the motor effect to turn electrical energy into rotational kinetic energy. A coil of wire (the armature) sits in a magnetic field. When current flows, the two sides of the coil feel forces in <strong>opposite directions</strong>. This follows from Fleming's left-hand rule on each side. So the coil rotates.\n\nThe problem: if the current direction stays the same, the turning effect reverses after half a turn. The coil rocks, then stops. The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn. So the forces always push the same way round, and the motor keeps spinning.\n\nTo make the turning effect bigger, increase the current or the field strength. Or add more turns of wire, or use an iron core.\n\nA <strong>moving-coil loudspeaker</strong> also uses the motor effect. A coil of wire is fixed to a cone and sits in the field of a permanent magnet. A varying current in the coil gives a varying force on it. The force reverses each time the current reverses. So the coil and cone move back and forth. The cone pushes on the air and makes the pressure variations of a sound wave.\n\n<strong>Headphones</strong> work in the same way, but they are smaller.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Electric motor — a coil in a magnetic field. Its opposite sides feel opposite forces → rotation",
         "Split-ring commutator — reverses the current every half turn. Keeps the motor spinning",
-        "To increase speed or torque: more current, a stronger field, more coil turns, an iron core",
-        "Loudspeaker — AC through a coil in a magnetic field → the coil oscillates → the cone vibrates → sound",
+        "To make the turning effect bigger: more current, a stronger field, more coil turns, an iron core",
+        "Loudspeaker — a varying current in the coil → a varying force → the coil and cone move back and forth → sound",
+        "Headphones work in the same way as a loudspeaker, but smaller",
         "A motor turns electrical energy → rotational kinetic energy"
       ],
       "keyTerms": [
@@ -156,14 +162,14 @@
         "0.06 N"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! F = BIL = 0.3 × 5 × 0.4 = 0.6 N.",
-      "wrongFeedback": "Use F = BIL: force = 0.3 (T) × 5 (A) × 0.4 (m) = 0.6 N. Write the formula first, then substitute, then calculate."
+      "correctFeedback": "Correct! F = B I l = 0.3 × 5 × 0.4 = 0.6 N.",
+      "wrongFeedback": "Use F = B I l: force = 0.3 (T) × 5 (A) × 0.4 (m) = 0.6 N. Write the formula first, then substitute, then calculate."
     },
     "3": {
       "question": "Why does an electric motor have a split-ring commutator?",
       "options": [
         "To reverse the current every half turn, to keep it spinning",
-        "To raise the voltage supplied to the coil on each turn",
+        "To raise the potential difference across the coil each turn",
         "To stop the coil from overheating as it spins round",
         "To keep the coil from touching the magnet's poles"
       ],
@@ -173,30 +179,31 @@
     }
   },
   "commonMistakes": [
-    "Using the right hand instead of the left for the motor effect. Fleming's left-hand rule is for the motor effect. The right hand is for the generator effect (induction).",
     "Using the direction of electron flow instead of conventional current in Fleming's rule. Conventional current flows from + to −. Always use it when applying the rule.",
     "Saying the force acts along the current or the field. The force is always perpendicular to both. It acts in the third perpendicular direction.",
-    "Forgetting units in F = BIL calculations. Force is in newtons, flux density in tesla, current in amps and length in metres.",
+    "Forgetting units in F = B I l calculations. Force is in newtons, flux density in tesla, current in amps and length in metres.",
     "Saying the commutator 'increases speed'. The commutator keeps the rotation going. It does not increase the speed. That needs more current or a stronger field."
   ],
   "examTips": [
     "Always hold up your real left hand when using Fleming's left-hand rule. It is very easy to mix up directions if you don't.",
-    "For F = BIL questions, write the formula first. Then substitute values with units, then calculate. Method marks are available.",
+    "For F = B I l questions, write the formula first. Then substitute values with units, then calculate. Method marks are available.",
     "In motor questions, always explain what the split-ring commutator does. It reverses the current every half turn to keep the rotation going.",
     "If the current or the field reverses, say clearly how this changes the direction of the force.",
-    "For loudspeaker questions, explain the chain: AC current → alternating force → oscillating coil → vibrating cone → sound wave."
+    "For loudspeaker questions, explain the chain. Varying current → varying force → the coil and cone move back and forth → a sound wave."
   ],
   "revisionCardBullets": [
     "Motor effect — a current-carrying conductor in a magnetic field feels a force",
+    "The magnet and the conductor exert a force on each other",
     "The force is perpendicular to both current and field. It is zero if the current is parallel to the field",
     "Fleming's left-hand rule: index = Field, middle = Current, thumb = Force (FBI)",
     "Always use conventional current (+ to −) in Fleming's rule",
-    "F = BIL: Force (N) = flux density (T) × current (A) × length (m)",
+    "F = B I l: Force (N) = magnetic flux density (T) × current (A) × length (m)",
     "More current, stronger field, longer wire → greater force",
     "Reversing the current or the field reverses the force. Reversing both leaves the force unchanged",
     "Electric motor — a coil in a field. Its opposite sides feel opposite forces → rotation",
     "Split-ring commutator — reverses the current each half turn. Keeps the rotation going",
-    "Loudspeaker — AC in a coil → an oscillating force → the cone vibrates → sound",
+    "Loudspeaker — a varying current in a coil → a varying force → the cone moves back and forth → sound",
+    "Headphones work in the same way as a loudspeaker, but smaller",
     "A motor turns electrical energy into rotational kinetic energy"
   ],
   "videos": [
@@ -230,7 +237,7 @@
     },
     {
       "searchQuery": "motor effect BIL equation GCSE physics cognito",
-      "label": "F = BIL Calculations",
+      "label": "F = B I l Calculations",
       "source": "Cognito",
       "icon": "▶",
       "url": "https://www.youtube.com/results?search_query=motor+effect+BIL+AQA+GCSE+physics+cognito"

@@ -1,9 +1,9 @@
 {
   "lesson": "p7-motor-effect",
   "source_file": "lessons/physics/p7-motor-effect.json",
-  "lesson_md5": "55588bded7fa413d95d49d27490ad971",
+  "lesson_md5": "856960bed9a50bb3f5d271f6c5b07ea5",
   "model": "claude-opus-5-5",
-  "date": "2026-12-13T16:09:15.746Z",
+  "date": "2026-12-13T21:30:53.155Z",
   "specRefs_sent": [
     "4.7.2.2",
     "4.7.2.3",
@@ -14,85 +14,72 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 6658,
-    "output_tokens": 3612
+    "input_tokens": 6786,
+    "output_tokens": 3460
   },
-  "cost_usd": 0.098872,
+  "cost_usd": 0.096344,
   "status": "OK",
   "result": {
     "lesson": "p7-motor-effect",
-    "missing_spec_content": [
-      {
-        "specRef": "4.7.2.2",
-        "spec_text": "When a conductor carrying a current is placed in a magnetic field the magnet producing the field and the conductor exert a force on each other.",
-        "why": "The lesson only describes a force on the conductor (keyPoints[0].content: \"the conductor feels a <strong>force</strong>\"). It never says that the magnet and the conductor exert a force on each other, so the magnet also feels a force."
-      },
-      {
-        "specRef": "4.7.2.4",
-        "spec_text": "Loudspeakers and headphones use the motor effect to convert variations in current in electrical circuits to the pressure variations in sound waves.",
-        "why": "Headphones are not mentioned anywhere in the lesson. The loudspeaker explanation (keyPoints[3].content: \"The coil pushes a cone, which makes sound waves.\") does not describe the conversion of variations in current into pressure variations in the air. Within the key point, it also does not say that the force on the coil reverses each time the current reverses."
-      },
-      {
-        "specRef": "4.7.2.4",
-        "spec_text": "Students should be able to explain how a moving-coil loudspeaker and headphones work.",
-        "why": "No explanation of how headphones work is given."
-      }
-    ],
+    "missing_spec_content": [],
     "above_gcse": [
       {
         "field": "keyPoints[0].content",
-        "text": "This effect is how electric motors, loudspeakers and galvanometers work.",
-        "why": "Galvanometers are not in the specification sections. They are introduced without any explanation."
-      },
-      {
-        "field": "commonMistakes[0]",
-        "text": "The right hand is for the generator effect (induction).",
-        "why": "Fleming's right-hand rule and the generator effect are not part of these specification sections. Introducing a second hand rule could confuse the student."
+        "text": "To feel a force, the conductor must run at least partly across the field.",
+        "why": "The spec only deals with a conductor at right angles to the field: \"For a conductor at right angles to a magnetic field and carrying a current\". The idea of a partial or angled component goes beyond it. The lesson also gives no way to calculate that case, so it could confuse the student."
       },
       {
         "field": "keyPoints[3].content",
-        "text": "To increase motor speed or torque, increase the current or the field strength.",
-        "why": "'Torque' is not used in the specification sections, and it is not defined in the lesson. It is also used in intro (\"Then you get a lot of torque.\")."
+        "text": "The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn.",
+        "why": "The commutator is not named in spec 4.7.2.3, which only requires students to \"explain how the force on a conductor in a magnetic field causes the rotation of the coil in an electric motor\". It is commonly taught and unlikely to confuse, but it is beyond the spec text. It is also the subject of a checkpoint and an exam tip."
       },
       {
-        "field": "keyPoints[0].keyTerms[1].def",
-        "text": "A region of space where a magnetic force acts on moving charged particles or current-carrying conductors",
-        "why": "Forces on moving charged particles go beyond these specification sections."
+        "field": "keyPoints[3].keyTerms[2].term",
+        "text": "armature",
+        "why": "This term does not appear in the spec, which uses \"A coil of wire carrying a current\"."
       }
     ],
     "factual_errors": [
       {
-        "field": "keyPoints[0].memTip",
-        "text": "The three quantities (force, current, field) are always at right angles to each other.",
-        "correction": "The force is always perpendicular to both the current and the field. The current and the field do not have to be at right angles: a force acts whenever the conductor runs at least partly across the field. The lesson itself says this in keyPoints[0].content. The equation F = BIl applies to the right-angle case (\"For a conductor at right angles to a magnetic field\").",
+        "field": "keyPoints[1].writeBullets[3]",
+        "text": "Thumb → Thrust (the direction of force or motion)",
+        "correction": "The thumb gives the direction of the force on the conductor. This matches the direction of motion only if the conductor starts at rest and no other forces act. The spec describes the rule as representing \"the relative orientation of the force, the current in the conductor and the magnetic field\".",
         "basis": "own knowledge"
       },
       {
-        "field": "examTip",
-        "text": "All three must be at right angles to each other.",
-        "correction": "This is true only of the fingers when the rule is applied. The current and the field themselves need not be at right angles for a force to act. The force is greatest when they are at right angles, and it is the right-angle case that F = BIl describes.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[0].keyTerms[1].def",
-        "text": "A region of space where a magnetic force acts on moving charged particles or current-carrying conductors",
-        "correction": "The definition is incomplete. A magnetic field is the region around a magnet where a force acts on another magnet or on a magnetic material. The lesson's definition leaves out magnets and magnetic materials.",
+        "field": "keyPoints[0].tutor_note",
+        "text": "That is why a wire moves sideways out of a magnetic field.",
+        "correction": "The force pushes the wire sideways, at right angles to both the current and the field. Whether the wire actually leaves the field depends on how it is set up. It does not necessarily move \"out of\" the field.",
         "basis": "own knowledge"
       }
     ],
     "wrong_terms": [
       {
-        "field": "keyPoints[2].heading",
-        "text": "Factors affecting the size of the force: F = BIL",
-        "spec_term": "F = B I l (length is the lowercase symbol l)"
+        "field": "examTip",
+        "text": "Thumb = thrust (force)",
+        "spec_term": "force"
       },
       {
-        "field": "keyPoints[2].content",
-        "text": "<strong>L</strong> = length of conductor in the field (m)",
-        "spec_term": "length, l, in metres, m"
+        "field": "keyPoints[1].content",
+        "text": "your <strong>thumb</strong> then points in the direction of the <strong>Thrust</strong> (the force on the conductor)",
+        "spec_term": "force"
+      },
+      {
+        "field": "keyPoints[1].content",
+        "text": "Force (thumb), B-field (index) and Current (middle; think 'I' for current)",
+        "spec_term": "magnetic field"
+      },
+      {
+        "field": "checkpoints.3.wrongFeedback",
+        "text": "This keeps the motor force pushing the same way round.",
+        "spec_term": "force (motor effect)"
       }
     ],
     "checkpoint_mismatch": [],
-    "not_checked": []
+    "not_checked": [
+      "All keyPoints have \"diagram\": null, so there were no diagrams to check.",
+      "Spec 4.7.2.4 is marked \"(physics only)\". The lesson has no field showing that the loudspeaker/headphones content is physics-only, so I could not check whether it is correctly restricted.",
+      "The spec states that F = B I l \"is given on the physics equation sheet\". I could not check how the lesson's claim \"It is a required calculation\" (keyPoints[2].tutor_note) will be presented to the student in relation to the equation sheet."
+    ]
   }
 }

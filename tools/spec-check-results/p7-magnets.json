@@ -1,9 +1,9 @@
 {
   "lesson": "p7-magnets",
   "source_file": "lessons/physics/p7-magnets.json",
-  "lesson_md5": "31e00a5a7fc255c5e010b1739f67a15c",
+  "lesson_md5": "69c89f757f3d276dd4c11c6c242b751a",
   "model": "claude-opus-5-5",
-  "date": "2026-12-13T16:08:22.629Z",
+  "date": "2026-12-13T21:30:06.727Z",
   "specRefs_sent": [
     "4.7.1.1",
     "4.7.1.2",
@@ -14,131 +14,54 @@
   "model_returned": "claude-opus-5-5",
   "stop_reason": "end_turn",
   "usage": {
-    "input_tokens": 8777,
-    "output_tokens": 6359
+    "input_tokens": 8888,
+    "output_tokens": 5141
   },
-  "cost_usd": 0.162288,
+  "cost_usd": 0.138372,
   "status": "OK",
   "result": {
     "lesson": "p7-magnets",
     "missing_spec_content": [
       {
-        "specRef": "4.7.1.1",
-        "spec_text": "Induced magnetism always causes a force of attraction.",
-        "why": "The lesson defines induced magnets but never says that induced magnetism always attracts and never repels."
+        "specRef": "4.7.1.2 / 4.7.2.1",
+        "spec_text": "draw the magnetic field pattern of a bar magnet showing how strength and direction change from one point to another; draw the magnetic field pattern for a straight wire carrying a current and for a solenoid (showing the direction of the field)",
+        "why": "The field patterns are only described in words. Every keyPoints[n].diagram is null, so the student is never shown the bar magnet, straight wire or solenoid patterns they must be able to draw."
       },
       {
-        "specRef": "4.7.1.2",
-        "spec_text": "The force between a magnet and a magnetic material is always one of attraction.",
-        "why": "The lesson does not say this anywhere. It only covers attraction and repulsion between poles of permanent magnets."
-      },
-      {
-        "specRef": "4.7.1.2",
-        "spec_text": "explain how the behaviour of a magnetic compass is related to evidence that the core of the Earth must be magnetic.",
-        "why": "The lesson says 'Earth acts like a giant bar magnet' and explains why compasses point north. It never presents compass behaviour as evidence that the Earth's core is magnetic, and it never mentions the core."
-      },
-      {
-        "specRef": "4.7.1.2",
-        "spec_text": "A magnetic compass contains a small bar magnet.",
-        "why": "The lesson refers to a 'compass needle's north pole' but never states that the compass contains a small bar magnet."
-      },
-      {
-        "specRef": "4.7.2.1",
-        "spec_text": "describe how the magnetic effect of a current can be demonstrated",
-        "why": "Ørsted's discovery is mentioned, but the lesson gives no demonstration method, such as plotting compasses or iron filings around a current-carrying wire."
-      },
-      {
-        "specRef": "4.7.2.1",
-        "spec_text": "Shaping a wire to form a solenoid increases the strength of the magnetic field created by a current through the wire. ... explain how a solenoid arrangement can increase the magnetic effect of the current.",
-        "why": "The lesson says the field inside a solenoid is 'uniform and strong'. It never states that coiling the wire increases the field strength, and it never explains why (the fields from each turn add together)."
-      },
-      {
-        "specRef": "4.7.1.2",
-        "spec_text": "The region around a magnet where a force acts on another magnet or on a magnetic material (iron, steel, cobalt and nickel) is called the magnetic field.",
-        "why": "The lesson's definition ('a region of space where a force acts on a magnetic material') leaves out the force on another magnet."
+        "specRef": "4.7.2.1 (Physics only)",
+        "spec_text": "Students should be able to interpret diagrams of electromagnetic devices in order to explain how they work.",
+        "why": "keyPoints[3] describes bells, relays and circuit breakers in text only. No device diagram is given or interpreted, so the skill of reading a device diagram is not taught."
       }
     ],
     "above_gcse": [
       {
-        "field": "keyPoints[1].keyTerms[2]",
-        "text": "Flux density — A measure of the strength of a magnetic field — stronger where field lines are closer",
-        "why": "Magnetic flux density is not part of these sections. It appears later, in the higher-tier motor effect content, and introducing it here as a key term may confuse the student."
+        "field": "keyPoints[0].content",
+        "text": "Iron is magnetically <strong>'soft'</strong>. It is easy to magnetise and easy to demagnetise. ... Steel is magnetically <strong>'hard'</strong>. It is harder to magnetise, but it keeps its magnetism.",
+        "why": "The soft/hard distinction is not in the specification. The spec only requires the permanent vs induced difference. It is heavily emphasised here (introTips, memTip, commonMistakes, checkpoint 0) and it sits uneasily with the spec statement that an induced magnet 'loses most/all of its magnetism quickly', since a steel object in a field is also an induced magnet."
       },
       {
-        "field": "keyPoints[3].content",
-        "text": "MRI scanners: extremely powerful superconducting electromagnets are cooled to near absolute zero. They make fields strong enough to line up hydrogen atoms in the body.",
-        "why": "Superconductivity, absolute zero and the alignment of hydrogen are well beyond these specification sections."
+        "field": "keyPoints[1].content",
+        "text": "Inside the magnet, they go from south to north. Field lines always form unbroken closed loops.",
+        "why": "This goes beyond the spec. The spec only gives the direction from the north (seeking) pole to the south (seeking) pole. It may confuse a student who is also told 'Arrows on field lines always point from N to S'."
       },
       {
-        "field": "keyPoints[3].keyTerms[2]",
-        "text": "Superconducting — Zero electrical resistance at very low temperatures — used for very powerful electromagnets in MRI",
-        "why": "Not required by the specification. It is an extra key term beyond GCSE."
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "Loudspeakers: a permanent magnet and an electromagnet (the voice coil) push on each other. This moves a cone back and forth, making sound waves.",
-        "why": "Loudspeakers rely on the motor effect, which belongs to later specification sections, not to the sections given."
+        "field": "keyPoints[1].content",
+        "text": "Its field lines come out near the geographic South Pole and go in near the geographic North Pole. So Earth's magnetic south pole is near its geographic north pole.",
+        "why": "The spec only requires that the compass points along the Earth's field, as evidence of a magnetic core. The geographic/magnetic pole reversal is extra detail that students commonly find confusing."
       }
     ],
     "factual_errors": [
       {
-        "field": "keyPoints[0].tutor_note",
-        "text": "Only iron, cobalt, nickel and steel are ferromagnetic.",
-        "correction": "Other ferromagnetic materials exist, such as gadolinium, neodymium-iron-boron alloys and ferrites. The specification lists iron, steel, cobalt and nickel as the magnetic materials students need to know. It does not say these are the only ones. The lesson also contradicts itself by naming neodymium alloys as permanent magnet materials.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "revisionCardBullets[3]",
-        "text": "Ferromagnetic materials: iron, steel, cobalt, nickel only",
-        "correction": "'Only' is incorrect. Other ferromagnetic materials and alloys exist, including the neodymium alloys named in keyPoints[0].content.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[0].content",
-        "text": "All other materials, like aluminium, copper, wood and plastic, are non-magnetic. Magnetic fields do not affect them.",
-        "correction": "These materials are not attracted noticeably, but magnetic fields do affect them very weakly (paramagnetism and diamagnetism). A safer wording is that they are not magnetic materials and are not noticeably attracted.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[1].content",
-        "text": "A field line shows the direction a free north pole would move.",
-        "correction": "The direction of the field is the direction of the force that would act on a north pole placed at that point. A free pole would not necessarily move along the line.",
-        "basis": "spec"
-      },
-      {
         "field": "tables[0].rows[2][2]",
-        "text": "Weaker than the inducing magnet",
-        "correction": "This is not generally true. Induced magnetisation in soft iron can concentrate and strengthen the field, which the lesson itself states for iron cores in solenoids.",
-        "basis": "own knowledge"
-      },
-      {
-        "field": "keyPoints[3].content",
-        "text": "They make fields strong enough to line up hydrogen atoms in the body.",
-        "correction": "MRI aligns the magnetic moments (spins) of hydrogen nuclei (protons), not whole atoms.",
-        "basis": "own knowledge"
+        "text": "Only while it is in the field",
+        "correction": "An induced magnet loses most or all of its magnetism quickly when removed from the field, so some magnetism may remain. The lesson's own checkpoint 0 relies on a steel paperclip that 'stays slightly magnetic'. The spec says: 'When removed from the magnetic field an induced magnet loses most/all of its magnetism quickly.'",
+        "basis": "spec"
       }
     ],
-    "wrong_terms": [
-      {
-        "field": "keyPoints[0].content",
-        "text": "<strong>Ferromagnetic materials</strong> can be strongly magnetised: iron, steel, cobalt and nickel.",
-        "spec_term": "magnetic material (iron, steel, cobalt and nickel)"
-      },
-      {
-        "field": "keyPoints[0].keyTerms[2]",
-        "text": "Ferromagnetic — Materials that can be strongly magnetised: iron, steel, cobalt, nickel",
-        "spec_term": "magnetic material"
-      },
-      {
-        "field": "keyPoints[1].content",
-        "text": "We show magnetic fields using <strong>field lines</strong>, also called flux lines.",
-        "spec_term": "magnetic field line"
-      }
-    ],
+    "wrong_terms": [],
     "checkpoint_mismatch": [],
     "not_checked": [
-      "All keyPoints have \"diagram\": null, so there are no diagrams to check. Whether the lesson supports the spec skills 'draw the magnetic field pattern of a bar magnet' and 'draw the magnetic field pattern for a straight wire carrying a current and for a solenoid (showing the direction of the field)' could only be judged from the text descriptions.",
-      "Checkpoints are keyed \"0\" to \"3\". I assumed each one sits with the keyPoint of the same index."
+      "All keyPoints[n].diagram fields are null, so no diagrams or images could be checked for field-line direction, spacing or device layout."
     ]
   }
 }

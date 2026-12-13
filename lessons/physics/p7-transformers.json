@@ -1,34 +1,35 @@
 {
   "id": "p7-transformers",
-  "title": "Transformers and the national grid",
+  "title": "Transformers and the National Grid",
   "topic": "P7",
-  "examTip": "Transformers only work with AC. A changing current in the primary creates a changing magnetic field. This induces an EMF in the secondary. DC makes no change, so there is no induction. Always say this in transformer questions.",
+  "examTip": "Transformers only work with AC. A changing current in the primary coil creates a changing magnetic field. This induces a potential difference across the secondary coil. Steady DC makes no change, so nothing is induced. Always say this in transformer questions.",
   "introTips": [
-    "A transformer changes the voltage of an alternating current. It does not work with DC.",
-    "Step-up transformer: more turns on the secondary → a higher output voltage.",
-    "Step-down transformer: fewer turns on the secondary → a lower output voltage.",
-    "The transformer equation is Vp/Vs = Np/Ns. The voltages are proportional to the numbers of turns.",
-    "The national grid sends electricity at very high voltage to reduce the current. Less current means less power wasted as heat."
+    "A transformer changes the potential difference of an alternating current. It does not work with DC.",
+    "Step-up transformer: more turns on the secondary → a higher output potential difference.",
+    "Step-down transformer: fewer turns on the secondary → a lower output potential difference.",
+    "The transformer equation is Vp/Vs = Np/Ns. The potential differences are in the same ratio as the numbers of turns.",
+    "The National Grid sends electricity at a very high potential difference to reduce the current. Less current means less power wasted as heat."
   ],
-  "intro": "A power station might make electricity at around 25,000 V. By the time it reaches a pylon, it has been stepped up to 400,000 V. By the time it reaches your socket at home, it is back down to 230 V. Transformers manage that whole journey. The voltage changes are all about cutting waste. Sending electricity at high voltage keeps the current low. A low current means less energy is lost as heat in the cables. Without transformers, the national grid would waste so much energy that our electricity would cost far more. It would also be far less sustainable. Transformers are one of the most important practical uses of physics.",
+  "intro": "Power stations make electricity at one potential difference. It is stepped up to a very high value for the cables. Then it is stepped down to 230 V for your socket at home. Transformers manage that whole journey. The changes are all about cutting waste. Sending electricity at a high potential difference keeps the current low. A low current means less energy is lost as heat in the cables. Transformers are one of the most important practical uses of physics.",
   "keyPoints": [
     {
       "heading": "How a transformer works",
-      "content": "A transformer has two coils of wire, the <strong>primary coil</strong> and the <strong>secondary coil</strong>. Both are wound around a shared <strong>iron core</strong>.\n\nAlternating current (AC) in the primary coil creates a <strong>continuously changing magnetic field</strong> in the iron core. This changing field passes through the secondary coil. By <strong>electromagnetic induction</strong>, it induces an alternating EMF in the secondary coil. If the secondary is part of a complete circuit, an AC flows.\n\nThe core is made of iron because iron is a good magnetic conductor. It carries the magnetic field efficiently from the primary to the secondary.\n\n<strong>Transformers only work with AC</strong>. Direct current (DC) makes a constant magnetic field that does not change. So once the DC is steady, no EMF is induced in the secondary.\n\nIf the secondary has more turns than the primary, the output voltage is higher (step-up). If it has fewer turns, the voltage is lower (step-down).",
+      "higherOnly": true,
+      "content": "A basic transformer has two coils of wire, the <strong>primary coil</strong> and the <strong>secondary coil</strong>. Both are wound on an <strong>iron core</strong>.\n\nAn alternating current (AC) in the primary coil creates a <strong>continuously changing magnetic field</strong> in the iron core. This changing field passes through the secondary coil. It induces an alternating potential difference across the secondary coil. If the secondary coil is part of a complete circuit, an alternating current is induced too.\n\nThe core is made of iron because iron is <strong>easily magnetised</strong>.\n\n<strong>Transformers only work with AC</strong>. Direct current (DC) makes a constant magnetic field that does not change. So once the DC is steady, no potential difference is induced across the secondary coil.\n\nIf the secondary coil has more turns than the primary, the output potential difference is higher (step-up). If it has fewer turns, the output potential difference is lower (step-down).",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Primary coil → AC → a changing magnetic field in the iron core",
-        "The changing field induces an AC EMF in the secondary coil (electromagnetic induction)",
-        "Iron core — carries the magnetic field efficiently from the primary to the secondary",
-        "Only works with AC. DC gives no changing field, so no induction",
-        "More turns on the secondary → a higher voltage (step-up). Fewer → a lower voltage (step-down)"
+        "The changing field induces an alternating potential difference across the secondary coil",
+        "Iron core — iron is used because it is easily magnetised",
+        "Only works with AC. DC gives no changing field, so nothing is induced",
+        "More turns on the secondary → a higher potential difference (step-up). Fewer → a lower one (step-down)"
       ],
       "keyTerms": [
         {
           "term": "transformer",
-          "def": "A device that uses electromagnetic induction to change the voltage of an AC supply; consists of primary and secondary coils on an iron core"
+          "def": "A device that changes the potential difference of an AC supply; a primary coil and a secondary coil wound on an iron core"
         },
         {
           "term": "primary coil",
@@ -36,93 +37,95 @@
         },
         {
           "term": "secondary coil",
-          "def": "The output coil of a transformer; carries the induced AC at a different voltage"
+          "def": "The output coil of a transformer; an alternating potential difference is induced across it"
         },
         {
           "term": "iron core",
-          "def": "The shared core of a transformer that channels the changing magnetic field between primary and secondary coils"
+          "def": "The core of a transformer that both coils are wound on; made of iron because iron is easily magnetised"
         }
       ],
-      "memTip": "Transformer = primary coil (AC in) → changing field in the iron core → secondary coil (AC out at a new voltage). It must be AC. No change, no induction.",
-      "tutor_note": "People often say 'the transformer generates electricity'. It does not create electrical energy. It uses induction to pass energy from the primary to the secondary, at a different voltage."
+      "memTip": "Transformer = primary coil (AC in) → changing field in the iron core → secondary coil (AC out at a new potential difference). It must be AC. No change, nothing induced.",
+      "tutor_note": "People often say 'the transformer generates electricity'. It does not create electrical energy. It passes energy from the primary coil to the secondary coil, at a different potential difference."
     },
     {
       "heading": "The transformer equation",
-      "content": "The link between voltages and turns in a transformer is: <strong>Vp/Vs = Np/Ns</strong>.\n- Vp = primary (input) voltage (V)\n- Vs = secondary (output) voltage (V)\n- Np = number of turns on the primary coil\n- Ns = number of turns on the secondary coil\n\nRearrangements: <strong>Vs = Vp × (Ns/Np)</strong> or <strong>Np/Ns = Vp/Vs</strong>.\n\nWorked example 1: primary voltage = 230 V, primary turns = 100, secondary turns = 1000 → Vs = 230 × (1000/100) = <strong>2300 V</strong> (step-up).\n\nWorked example 2: primary voltage = 11,000 V, primary turns = 500, secondary turns = 25 → Vs = 11,000 × (25/500) = <strong>550 V</strong> (step-down).\n\nA transformer with more secondary turns than primary turns is a <strong>step-up</strong> transformer. Fewer secondary turns = <strong>step-down</strong>.",
+      "higherOnly": true,
+      "content": "The link between potential differences and turns in a transformer is: <strong>Vp/Vs = Np/Ns</strong>.\n- Vp = input potential difference, across the primary coil (V)\n- Vs = output potential difference, across the secondary coil (V)\n- Np = number of turns on the primary coil\n- Ns = number of turns on the secondary coil\n\nRearrangements: <strong>Vs = Vp × (Ns/Np)</strong> or <strong>Np/Ns = Vp/Vs</strong>.\n\nWorked example 1: primary potential difference = 230 V, primary turns = 100, secondary turns = 1000 → Vs = 230 × (1000/100) = <strong>2300 V</strong> (step-up).\n\nWorked example 2: primary potential difference = 4000 V, primary turns = 500, secondary turns = 25 → Vs = 4000 × (25/500) = <strong>200 V</strong> (step-down).\n\nA transformer with more secondary turns than primary turns is a <strong>step-up</strong> transformer. Fewer secondary turns = <strong>step-down</strong>.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
         "Transformer equation: Vp/Vs = Np/Ns",
-        "Step-up: Ns > Np → Vs > Vp (the output voltage is higher than the input)",
-        "Step-down: Ns < Np → Vs < Vp (the output voltage is lower than the input)",
+        "Step-up: Ns > Np → Vs > Vp (the output potential difference is higher than the input)",
+        "Step-down: Ns < Np → Vs < Vp (the output potential difference is lower than the input)",
         "Rearrangement: Vs = Vp × (Ns/Np)",
-        "Units: voltages in V. Turns have no unit (they are just a ratio)"
+        "Units: potential differences in V. A number of turns is a count, so it has no unit"
       ],
       "keyTerms": [
         {
           "term": "transformer equation",
-          "def": "Vp/Vs = Np/Ns — the ratio of voltages equals the ratio of turns; used to calculate output voltage or turns ratio"
+          "def": "Vp/Vs = Np/Ns — the ratio of the potential differences equals the ratio of the turns"
         },
         {
           "term": "step-up transformer",
-          "def": "A transformer where secondary turns > primary turns, giving a higher output voltage than input"
+          "def": "A transformer where secondary turns > primary turns, so Vs > Vp"
         },
         {
           "term": "step-down transformer",
-          "def": "A transformer where secondary turns < primary turns, giving a lower output voltage than input"
+          "def": "A transformer where secondary turns < primary turns, so Vs < Vp"
         }
       ],
       "memTip": "Vp/Vs = Np/Ns. Think of it as 'primary over secondary = primary turns over secondary turns'.",
-      "tutor_note": "It is easy to write the ratio upside down. Write it as Vp/Vs = Np/Ns. The same side of the transformer always goes together: primary voltage with primary turns, and secondary with secondary."
+      "tutor_note": "It is easy to write the ratio upside down. Write it as Vp/Vs = Np/Ns. The same side of the transformer always goes together: primary potential difference with primary turns, and secondary with secondary."
     },
     {
       "heading": "Power in a transformer — the power equation",
-      "content": "For an <strong>ideal (100% efficient) transformer</strong>, power in equals power out: <strong>VpIp = VsIs</strong>. Here Ip = primary current (A) and Is = secondary current (A).\n\nSo if a step-up transformer increases the voltage, the current must decrease in proportion. That way the power is conserved. If a step-down transformer decreases the voltage, the current increases.\n\nExample: a transformer steps the voltage up from 230 V to 11,500 V (a 50× increase). The primary current is 20 A. Secondary current = (230 × 20) ÷ 11,500 = 4600 ÷ 11,500 = <strong>0.4 A</strong>. The current fell by a factor of 50 as the voltage rose by 50. Power is conserved.\n\nReal transformers are not perfectly efficient. Some energy is lost as thermal energy in the coils, and in the iron core because of eddy currents. But GCSE calculations assume 100% efficiency unless you are told otherwise.",
+      "higherOnly": true,
+      "content": "For a <strong>100% efficient transformer</strong>, power in equals power out: <strong>Vs × Is = Vp × Ip</strong>. Here Ip = primary current (A) and Is = secondary current (A). Vs × Is is the power output, and Vp × Ip is the power input, in watts (W).\n\nSo if a step-up transformer increases the potential difference, the current must decrease in proportion. If a step-down transformer decreases the potential difference, the current increases.\n\nExample 1: a transformer steps the potential difference up from 230 V to 11,500 V (a 50× increase). The primary current is 20 A. Secondary current = (230 × 20) ÷ 11,500 = 4600 ÷ 11,500 = <strong>0.4 A</strong>. The current fell by a factor of 50 as the potential difference rose by 50.\n\nExample 2: finding the <strong>current drawn from the supply</strong>. A transformer is connected to the 230 V mains. It supplies 23 V to a heater, with a current of 20 A. Power output = Vs × Is = 23 × 20 = 460 W. Power input = power output, so Ip = (Vs × Is) ÷ Vp = 460 ÷ 230 = <strong>2 A</strong>.\n\nReal transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Power equation (ideal transformer): VpIp = VsIs",
-        "Step-up voltage → the current decreases in proportion (power conserved)",
-        "Step-down voltage → the current increases in proportion",
-        "Rearrangement: Is = (VpIp) ÷ Vs",
-        "Real transformers lose some energy as heat (eddy currents in the core). GCSE assumes 100% efficiency"
+        "Power equation (100% efficient transformer): Vs × Is = Vp × Ip",
+        "Step-up potential difference → the current decreases in proportion",
+        "Step-down potential difference → the current increases in proportion",
+        "Current drawn from the supply: Ip = (Vs × Is) ÷ Vp",
+        "Real transformers are not 100% efficient. In calculations we assume they are"
       ],
       "keyTerms": [
         {
-          "term": "VpIp = VsIs",
-          "def": "The power equation for an ideal transformer — input power equals output power; voltage and current change in opposite directions"
+          "term": "Vs × Is = Vp × Ip",
+          "def": "The power equation for a 100% efficient transformer: power output equals power input"
         }
       ],
-      "memTip": "VpIp = VsIs. Both sides equal the same power (in watts). If the voltage goes up 10×, the current must go down 10× to keep the power the same.",
-      "tutor_note": "It is tempting to use VpIp = VsIs and Vp/Vs = Np/Ns both at once. Take each step separately. Find the voltage change first. Then use power conservation to find the current."
+      "memTip": "Vs × Is = Vp × Ip. Both sides equal the same power (in watts). If the potential difference goes up 10×, the current must go down 10×.",
+      "tutor_note": "It is tempting to use Vs × Is = Vp × Ip and Vp/Vs = Np/Ns both at once. Take each step separately. Find the potential difference first. Then use power in = power out to find the current."
     },
     {
-      "heading": "The national grid — why high voltage?",
-      "content": "The <strong>national grid</strong> is the network of cables, pylons and substations. It carries electrical power from power stations to homes and businesses across the UK.\n\nPower is sent at very <strong>high voltage</strong> (around 400,000 V), and so at very <strong>low current</strong>. The reason is that power loss in cables is given by <strong>P = I²R</strong>. The current is squared. So cutting the current a lot cuts the power lost as heat by far more. For a cable with resistance R, halving the current cuts the power loss by a factor of 4.\n\nStepping up to 400 kV makes the current much smaller than it would be at a low voltage. So the power lost in the cables drops hugely. This makes transmission far more efficient.\n- <strong>Step-up transformers</strong> raise the voltage from the power station (~25 kV) to the grid (~400 kV).\n- <strong>Step-down transformers</strong> at local substations lower the voltage for homes (230 V) and factories (for example, 33 kV or 11 kV).",
+      "heading": "Why transmit at a high potential difference?",
+      "content": "You met the <strong>National Grid</strong> in the lesson 'Energy resources and the National Grid'. Here, transformers explain why it works the way it does.\n\nPower is sent through the cables at a very <strong>high potential difference</strong>, and so at a low <strong>current</strong>. For the same power, P = V × I, so a higher potential difference means a smaller current. The power lost as heat in the cables is given by <strong>P = I²R</strong>. The current is squared. So cutting the current a lot cuts the power lost as heat by far more. For a cable with resistance R, halving the current cuts the power loss by a factor of 4.\n\n- <strong>Step-up transformers</strong> raise the potential difference from the power station to a very high value for the cables.\n- <strong>Step-down transformers</strong> lower it to a much lower value for use, such as 230 V for homes.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "The national grid sends power at ~400,000 V (very high voltage, very low current)",
-        "High voltage → low current → less power wasted as heat in the cables (P = I²R)",
+        "Power is sent at a very high potential difference, so at a low current",
+        "For the same power (P = V × I), a higher potential difference means a smaller current",
         "P = I²R: power loss is proportional to current squared. Halve the current, and losses fall by 4",
-        "Step-up transformers at the power station: ~25 kV → ~400 kV",
-        "Step-down transformers at substations: ~400 kV → 230 V for homes"
+        "Step-up transformers at the power station raise the potential difference",
+        "Step-down transformers lower it again, to 230 V for homes"
       ],
       "keyTerms": [
         {
-          "term": "national grid",
-          "def": "The network of cables and transformers that transmits electrical power from power stations to consumers across the country"
+          "term": "National Grid",
+          "def": "The system of cables and transformers that links power stations to consumers"
         },
         {
           "term": "P = I²R",
-          "def": "Power lost as heat in a conductor = current squared × resistance; explains why high voltage (low current) transmission wastes less energy"
+          "def": "Power lost as heat in a conductor = current squared × resistance; explains why a high potential difference (low current) wastes less energy"
         }
       ],
-      "memTip": "High voltage = low current = less power wasted (P = I²R). The grid uses high voltage because current is squared in the power loss equation. A smaller current = much smaller losses.",
-      "tutor_note": "This is a very common 4–6 mark question. Give the full chain: step-up transformer → high voltage → lower current → P=I²R → less power wasted as heat in cables. Link each step clearly."
+      "memTip": "High potential difference = low current = less power wasted (P = I²R). The current is squared in the power loss equation. A smaller current = much smaller losses.",
+      "tutor_note": "This is a common longer question. Give the full chain: step-up transformer → high potential difference → lower current → P = I²R → less heating in the cables. Link each step clearly."
     }
   ],
   "tables": [],
@@ -130,17 +133,17 @@
     "0": {
       "question": "A student connects a transformer to a DC battery instead of an AC supply. What happens?",
       "options": [
-        "No EMF is induced, as the field in the core does not change",
-        "The secondary coil gives out a higher, steady DC voltage",
+        "Nothing is induced, as the field in the core does not change",
+        "The secondary coil gives out a higher, steady DC output",
         "It works as normal, but wastes more energy as heat",
         "The core becomes a permanent magnet and pulls on the coils"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Transformers only work with AC. DC makes a constant (unchanging) magnetic field in the core. No change means no electromagnetic induction, so no EMF in the secondary.",
-      "wrongFeedback": "Transformers need AC. DC gives a constant magnetic field. With no change in the field, there is no induction in the secondary coil. Without a changing field, no EMF is induced."
+      "correctFeedback": "Correct! Transformers only work with AC. DC makes a constant magnetic field in the core. No change means nothing is induced across the secondary coil.",
+      "wrongFeedback": "Transformers need AC. DC gives a constant magnetic field. Without a changing field, no potential difference is induced across the secondary coil."
     },
     "1": {
-      "question": "A transformer has 200 turns on the primary and 1000 turns on the secondary. The primary voltage is 230 V. What is the secondary voltage?",
+      "question": "A transformer has 200 turns on the primary and 1000 turns on the secondary. The primary potential difference is 230 V. What is the secondary potential difference?",
       "options": [
         "1150 V",
         "46 V",
@@ -149,10 +152,10 @@
       ],
       "correct": 0,
       "correctFeedback": "Correct! Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. This is a step-up transformer, with more secondary turns.",
-      "wrongFeedback": "Use Vp/Vs = Np/Ns → Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. More secondary turns = step-up = a higher voltage."
+      "wrongFeedback": "Use Vp/Vs = Np/Ns → Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. More secondary turns = step-up = a higher potential difference."
     },
     "2": {
-      "question": "An ideal transformer steps the voltage up from 230 V to 2300 V. The primary current is 10 A. What is the secondary current?",
+      "question": "A transformer is 100% efficient. It steps the potential difference up from 230 V to 2300 V. The primary current is 10 A. What is the secondary current?",
       "options": [
         "1 A",
         "100 A",
@@ -160,48 +163,49 @@
         "0.1 A"
       ],
       "correct": 0,
-      "correctFeedback": "Correct. Vp × Ip = Vs × Is, so Is = (230 × 10) ÷ 2300 = 1 A. The voltage went up 10 times, so the current went down 10 times.",
-      "wrongFeedback": "Power in equals power out: Vp × Ip = Vs × Is. Power in = 230 V × 10 A = 2300 W. So Is = 2300 W ÷ 2300 V = 1 A."
+      "correctFeedback": "Correct. Vs × Is = Vp × Ip, so Is = (230 × 10) ÷ 2300 = 1 A. The potential difference went up 10 times, so the current went down 10 times.",
+      "wrongFeedback": "Power in equals power out: Vs × Is = Vp × Ip. Power in = 230 V × 10 A = 2300 W. So Is = 2300 W ÷ 2300 V = 1 A."
     },
     "3": {
-      "question": "Electricity is transmitted through the national grid at very high voltage. Why does this reduce energy waste?",
+      "question": "Electricity is transmitted at a very high potential difference. Why does this reduce energy waste?",
       "options": [
-        "A higher voltage means a lower current, so less heating in the cables",
-        "A higher voltage pushes the energy along faster, so less is lost",
-        "A higher voltage lowers the resistance of the cables, so less is lost",
-        "A higher voltage means homes use less electricity, so less is lost"
+        "It means a lower current, so less heating in the cables",
+        "It pushes the energy along faster, so less is lost",
+        "It lowers the resistance of the cables, so less is lost",
+        "It means homes use less electricity, so less is lost"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! P = I²R: the power wasted as heat is proportional to current squared. High voltage means low current. So I² is very small, and cable losses are kept low.",
-      "wrongFeedback": "The key is P = I²R. High voltage → low current, because power is conserved (P = VI). A lower current → much lower power loss, because I is squared. This is why the grid uses high voltage."
+      "correctFeedback": "Correct! P = I²R: the power wasted as heat is proportional to current squared. A high potential difference means a low current. So I² is small, and cable losses are kept low.",
+      "wrongFeedback": "The key is P = I²R. For the same power, a high potential difference means a low current. A lower current gives a much lower power loss, because I is squared."
     }
   },
   "commonMistakes": [
-    "Thinking transformers work with DC. They do not. The changing magnetic field from AC is essential for electromagnetic induction in the secondary coil.",
-    "Writing the transformer ratio upside down. It is Vp/Vs = Np/Ns. The primary voltage always pairs with the primary turns, and secondary with secondary.",
-    "Forgetting that, for the same power, high voltage reduces the current. Power = voltage × current. If the voltage goes up, the current must come down to keep the power constant.",
-    "Saying 'high voltage reduces resistance in cables'. Voltage does not change the cable resistance. The benefit is a lower current, which reduces P = I²R losses.",
-    "Not linking the steps in a national grid explanation. Give the full chain: step-up transformer → high voltage → lower current → P = I²R → less power lost as heat in cables."
+    "Thinking transformers work with DC. They do not. The changing magnetic field from AC is needed to induce a potential difference across the secondary coil.",
+    "Writing the transformer ratio upside down. It is Vp/Vs = Np/Ns. The primary potential difference always pairs with the primary turns, and secondary with secondary.",
+    "Forgetting that, for the same power, a high potential difference reduces the current. Power = potential difference × current. If one goes up, the other must come down.",
+    "Saying 'a high potential difference reduces the resistance of the cables'. It does not change the resistance. The benefit is a lower current, which reduces P = I²R losses.",
+    "Not linking the steps when explaining transmission. Give the full chain: step-up transformer → high potential difference → lower current → P = I²R → less heating in the cables."
   ],
   "examTips": [
     "For transformer equation questions, write Vp/Vs = Np/Ns. Work out what you know and what you need to find. Then rearrange. Don't try to do it in your head.",
-    "Power equation questions: VpIp = VsIs. Find which side has the known current, then solve for the unknown.",
-    "National grid 4–6 mark questions need a clear chain of reasoning. Power station → step-up transformer → high voltage and low current → cables → P=I²R → less heating → step-down transformer → consumers.",
-    "Always say that transformers only work with AC, and explain why. A changing field induces an EMF. A constant DC field does not change.",
-    "In a step-up transformer, the voltage goes up and the current goes down. In a step-down transformer, the voltage goes down and the current goes up. Check your answer makes sense."
+    "Power equation questions: Vs × Is = Vp × Ip. Find which side has the known current, then solve for the unknown.",
+    "Longer transmission questions need a clear chain of reasoning. Power station → step-up transformer → high potential difference and low current → cables → P = I²R → less heating → step-down transformer → consumers.",
+    "Always say that transformers only work with AC, and explain why. A changing field induces a potential difference. A constant DC field does not change.",
+    "In a step-up transformer, the potential difference goes up and the current goes down. In a step-down transformer, the potential difference goes down and the current goes up. Check your answer makes sense."
   ],
   "revisionCardBullets": [
-    "Transformer — primary coil (AC) → a changing field in the iron core → an EMF induced in the secondary coil",
-    "Only works with AC. DC gives a constant field, so no induction",
-    "Step-up: Ns > Np → Vs > Vp (a higher output voltage)",
-    "Step-down: Ns < Np → Vs < Vp (a lower output voltage)",
+    "Transformer — primary coil (AC) → a changing field in the iron core → a potential difference induced across the secondary coil",
+    "Iron core — iron is used because it is easily magnetised",
+    "Only works with AC. DC gives a constant field, so nothing is induced",
+    "Step-up: Ns > Np → Vs > Vp (a higher output potential difference)",
+    "Step-down: Ns < Np → Vs < Vp (a lower output potential difference)",
     "Transformer equation: Vp/Vs = Np/Ns",
-    "Power equation (ideal transformer): VpIp = VsIs",
-    "Step-up voltage → the current decreases (power conserved)",
-    "The national grid sends power at ~400,000 V: very high voltage, very low current",
-    "P = I²R: power wasted in cables ∝ current squared. High voltage keeps the current low",
-    "Step-up at the power station (~25 kV → ~400 kV). Step-down at a substation (→ 230 V for homes)",
-    "Real transformers lose some energy as heat. GCSE calculations assume 100% efficiency"
+    "Power equation (100% efficient transformer): Vs × Is = Vp × Ip",
+    "Current drawn from the supply: Ip = (Vs × Is) ÷ Vp",
+    "Step-up potential difference → the current decreases",
+    "Power is transmitted at a very high potential difference, so a low current",
+    "P = I²R: power wasted in cables ∝ current squared. A high potential difference keeps the current low",
+    "Step-up at the power station. Step-down again (to 230 V for homes)"
   ],
   "videos": [
     {
@@ -220,7 +224,7 @@
   "videoLinks": [
     {
       "searchQuery": "transformers national grid GCSE physics free science lessons",
-      "label": "Transformers & National Grid",
+      "label": "Transformers & the National Grid",
       "source": "Free Science Lessons",
       "icon": "▶",
       "url": "https://www.youtube.com/results?search_query=transformers+national+grid+AQA+GCSE+physics+free+science+lessons"

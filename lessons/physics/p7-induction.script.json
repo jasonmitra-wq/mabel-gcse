@@ -1,0 +1,798 @@
+{
+ "lesson": "p7-induction",
+ "version": 1,
+ "about": "The scripted AI lesson for p7-induction (2026-12-14, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-14-p7-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P7 triage, in the spec's terms: the generator effect and induced potential difference (no EMF), alternator and dynamo, the induced current's field opposing the change (no Lenz's law, no conservation-of-energy argument), no right-hand rule, sensitive ammeter (no galvanometer). All four key points are Higher content, taught as in the lesson. It comes after p7-motor-effect and recalls the motor effect and potential difference (P2).",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "What is the generator effect?",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! In the last lesson, a current in a magnetic field made a wire move. This lesson turns that round: moving a wire in a magnetic field can make a potential difference, and a current."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, two quick questions from earlier lessons. A wire carrying a current lies across a magnetic field. What does the wire feel?",
+     "options": [
+      {
+       "text": "A force",
+       "branch": "right"
+      },
+      {
+       "text": "Nothing at all",
+       "branch": "none"
+      },
+      {
+       "text": "A change in its length",
+       "branch": "len"
+      }
+     ],
+     "right": "Yes: that is the motor effect.",
+     "wrong": {
+      "other": "Not quite: a force.",
+      "none": "Not quite: a wire carrying a current across a magnetic field feels a force. That is the motor effect.",
+      "len": "Not quite: its length does not change. It feels a force: the motor effect."
+     },
+     "idk": [
+      {
+       "hint": "Think of what the last lesson was named after."
+      }
+     ],
+     "answerWhy": "A wire carrying a current across a magnetic field feels a force: the motor effect."
+    },
+    {
+     "id": "1.1b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Second: in a complete circuit, what does a potential difference across a component do?",
+     "options": [
+      {
+       "text": "It makes a current flow through it",
+       "branch": "right"
+      },
+      {
+       "text": "It stores the charge",
+       "branch": "store"
+      },
+      {
+       "text": "It stops the current",
+       "branch": "stop"
+      }
+     ],
+     "right": "Yes: a potential difference drives a current through a component, if the circuit is complete.",
+     "wrong": {
+      "other": "Not quite: it makes a current flow through it.",
+      "store": "Not quite: it does not store charge. It makes a current flow through the component.",
+      "stop": "Not quite: it is what makes the current flow, not what stops it."
+     },
+     "idk": [
+      {
+       "hint": "A cell gives a potential difference. What does a cell make happen in a circuit?"
+      }
+     ],
+     "answerWhy": "A potential difference across a component makes a current flow through it, if the circuit is complete."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Now this lesson. Connect a coil of wire to a sensitive ammeter, which shows even a tiny current. There is no cell in the circuit. Then push a magnet into the coil."
+    },
+    {
+     "id": "1.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What do you think the ammeter shows while the magnet moves into the coil?",
+     "options": [
+      {
+       "text": "A small current",
+       "branch": "right"
+      },
+      {
+       "text": "No current at all",
+       "branch": "none"
+      },
+      {
+       "text": "A current only once it stops",
+       "branch": "after"
+      }
+     ],
+     "right": "Yes: while the magnet moves, a current flows, even with no cell.",
+     "wrong": {
+      "other": "Not quite: a small current.",
+      "none": "Not quite: while the magnet moves, a small current flows, even with no cell.",
+      "after": "Not quite: the current flows while the magnet moves, not after it stops."
+     },
+     "idk": [
+      {
+       "hint": "Something is changing in the coil while the magnet moves."
+      }
+     ],
+     "answerWhy": "A current flows while the magnet moves into the coil."
+    },
+    {
+     "id": "1.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Now the magnet is held still inside the coil. What does the ammeter show?",
+     "options": [
+      {
+       "text": "No current",
+       "branch": "right"
+      },
+      {
+       "text": "A steady current",
+       "branch": "steady"
+      },
+      {
+       "text": "A bigger current",
+       "branch": "bigger"
+      }
+     ],
+     "right": "Yes: when nothing moves, there is no current.",
+     "wrong": {
+      "other": "Not quite: no current.",
+      "steady": "Not quite: once the magnet stops, the current stops too.",
+      "bigger": "Not quite: once the magnet stops, the current stops."
+     },
+     "idk": [
+      {
+       "hint": "Is anything moving or changing now?"
+      }
+     ],
+     "answerWhy": "With the magnet held still, nothing changes, so there is no current."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "When a wire moves relative to a magnetic field, a potential difference is made across its ends, with no cell. This is called an induced potential difference."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "A potential difference is also induced if the magnetic field around a conductor changes, for example as a magnet moves in or out of a coil."
+    },
+    {
+     "id": "1.7",
+     "type": "say",
+     "text": "In a complete circuit, the induced potential difference makes a current flow too. Making a potential difference and a current in this way is called the generator effect. Another name for it is electromagnetic induction."
+    },
+    {
+     "id": "1.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A magnet sits still next to a wire that is also still. Is a potential difference induced?",
+     "options": [
+      {
+       "text": "No, as nothing moves or changes",
+       "branch": "right"
+      },
+      {
+       "text": "Yes, because the magnet is near",
+       "branch": "near"
+      },
+      {
+       "text": "Yes, but only a small one",
+       "branch": "small"
+      }
+     ],
+     "right": "Yes: with no movement and no change in the field, nothing is induced.",
+     "wrong": {
+      "other": "Not quite: no, as nothing moves or changes.",
+      "near": "Not quite: being near is not enough. Something must move or change for a potential difference to be induced.",
+      "small": "Not quite: nothing moves and the field does not change, so nothing is induced at all."
+     },
+     "idk": [
+      {
+       "hint": "What made the ammeter show a current before?"
+      }
+     ],
+     "answerWhy": "With no movement and no change in the field, no potential difference is induced."
+    },
+    {
+     "id": "1.9",
+     "type": "own",
+     "prompt": "In one line: when is a potential difference induced across a conductor?",
+     "points": [
+      "When it moves relative to a magnetic field",
+      "When the magnetic field around it changes"
+     ],
+     "idk": "No problem. A good line would be: a potential difference is induced when a conductor moves relative to a magnetic field, or when the field around it changes."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Factors that affect the induced potential difference",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "ask",
+     "kind": "tap",
+     "question": "You want a bigger induced potential difference from a magnet and a coil. Which change do you think would help?",
+     "options": [
+      {
+       "text": "Moving the magnet faster",
+       "branch": "right"
+      },
+      {
+       "text": "Moving the magnet more slowly",
+       "branch": "slow"
+      },
+      {
+       "text": "A longer connecting wire",
+       "branch": "wire"
+      }
+     ],
+     "right": "Yes: faster movement gives a bigger induced potential difference.",
+     "wrong": {
+      "other": "Not quite: moving the magnet faster.",
+      "slow": "Not quite: slower movement gives a smaller one. Moving it faster helps.",
+      "wire": "Not quite: the connecting wire is not in the field. Moving the magnet faster helps."
+     },
+     "idk": [
+      {
+       "hint": "What happened when the magnet stopped moving altogether?"
+      }
+     ],
+     "answerWhy": "Moving the magnet faster gives a bigger induced potential difference."
+    },
+    {
+     "id": "2.2",
+     "type": "say",
+     "text": "Three things make the induced potential difference bigger: faster movement, a stronger magnetic field, and more turns on the coil."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "The current that flows is called an induced current. With the same resistance, a bigger induced potential difference gives a bigger induced current."
+    },
+    {
+     "id": "2.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "The magnet is now pulled out of the coil, instead of pushed in. What do you think the ammeter shows now?",
+     "options": [
+      {
+       "text": "A current flowing the other way",
+       "branch": "right"
+      },
+      {
+       "text": "A current flowing the same way",
+       "branch": "same"
+      },
+      {
+       "text": "No current at all",
+       "branch": "stop"
+      }
+     ],
+     "right": "Yes: moving the magnet the other way reverses the current.",
+     "wrong": {
+      "other": "Not quite: a current flowing the other way.",
+      "same": "Not quite: the movement is reversed, so the current flows the other way.",
+      "stop": "Not quite: the magnet is still moving, so a current flows, but the other way."
+     },
+     "idk": [
+      {
+       "hint": "The movement has been reversed."
+      }
+     ],
+     "answerWhy": "Pulling the magnet out instead of pushing it in reverses the induced current."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "The direction depends on the direction of movement and the direction of the magnetic field. Reverse either one, by moving the other way or turning the magnet round, and the induced current reverses."
+    },
+    {
+     "id": "2.6",
+     "type": "say",
+     "text": "An induced current makes its own magnetic field. That field opposes the change that made it: the movement of the magnet, or the change in the field."
+    },
+    {
+     "id": "2.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "You push a magnet's north pole into a coil. The induced current makes the coil's near end a north pole too. What does this do?",
+     "options": [
+      {
+       "text": "It pushes back on the magnet",
+       "branch": "right"
+      },
+      {
+       "text": "It pulls the magnet in faster",
+       "branch": "pull"
+      },
+      {
+       "text": "Nothing to the magnet",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: like poles repel, so the coil opposes the magnet's movement. You have to push harder.",
+     "wrong": {
+      "other": "Not quite: it pushes back on the magnet.",
+      "pull": "Not quite: two north poles repel. The coil pushes back on the magnet.",
+      "none": "Not quite: two north poles repel, so the coil pushes back on the magnet."
+     },
+     "idk": [
+      {
+       "hint": "Two north poles: do they attract or repel?"
+      }
+     ],
+     "answerWhy": "Like poles repel, so the coil pushes back on the magnet: the induced current's field opposes the movement."
+    },
+    {
+     "id": "2.8",
+     "type": "own",
+     "prompt": "In one line: what three things make the induced potential difference bigger?",
+     "points": [
+      "Faster movement",
+      "A stronger magnetic field",
+      "More turns on the coil"
+     ],
+     "idk": "No problem. A good line would be: faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "The alternator and the dynamo",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Generators use the generator effect. In an alternator, a coil of wire is turned inside a magnetic field. As it turns, it keeps cutting through the field lines, so a potential difference is induced."
+    },
+    {
+     "id": "3.2",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Each half turn, the two sides of the coil swap places. What do you think happens to the induced potential difference?",
+     "options": [
+      {
+       "text": "It reverses direction",
+       "branch": "right"
+      },
+      {
+       "text": "It stays the same way",
+       "branch": "same"
+      },
+      {
+       "text": "It stops for good",
+       "branch": "stop"
+      }
+     ],
+     "right": "Yes: each side now moves the other way through the field, so it reverses.",
+     "wrong": {
+      "other": "Not quite: it reverses direction.",
+      "same": "Not quite: each side now moves the other way through the field, so it reverses.",
+      "stop": "Not quite: the coil keeps turning, so it keeps being induced, but it reverses."
+     },
+     "idk": [
+      {
+       "hint": "Reversing the direction of movement reverses what is induced."
+      }
+     ],
+     "answerWhy": "Each half turn, the sides move the other way through the field, so the induced potential difference reverses."
+    },
+    {
+     "id": "3.3",
+     "type": "say",
+     "text": "The alternator's output therefore keeps reversing. A current that keeps reversing direction is called alternating current (AC)."
+    },
+    {
+     "id": "3.4",
+     "type": "say",
+     "text": "The coil connects to the circuit through slip rings and brushes. Slip rings let the coil keep turning while it stays connected. They pass on the AC made in the coil."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "On a graph of potential difference against time, an alternator gives a wave that goes above and below zero."
+    },
+    {
+     "id": "3.6",
+     "type": "say",
+     "text": "The potential difference is greatest when the plane of the coil is parallel to the field lines. It is zero when the plane is at right angles to them."
+    },
+    {
+     "id": "3.7",
+     "type": "say",
+     "text": "A dynamo has a split-ring commutator instead of slip rings. The commutator swaps the connections every half turn, so the output stays one way: direct current (DC)."
+    },
+    {
+     "id": "3.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "On a graph of potential difference against time, what do you think a dynamo's output looks like?",
+     "options": [
+      {
+       "text": "Humps, all on one side of zero",
+       "branch": "right"
+      },
+      {
+       "text": "A wave above and below zero",
+       "branch": "wave"
+      },
+      {
+       "text": "A flat line at zero",
+       "branch": "flat"
+      }
+     ],
+     "right": "Yes: the commutator flips every reversed half, so every hump is on the same side of zero.",
+     "wrong": {
+      "other": "Not quite: humps, all on one side of zero.",
+      "wave": "Not quite: that is the alternator. The dynamo's commutator keeps the output one way: humps on one side of zero.",
+      "flat": "Not quite: the dynamo does make a potential difference. Its graph is humps, all on one side of zero."
+     },
+     "idk": [
+      {
+       "hint": "The output stays one way. Can it ever go below zero?"
+      }
+     ],
+     "answerWhy": "A dynamo's output stays one way, so its graph is humps, all on one side of zero."
+    },
+    {
+     "id": "3.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "The coil is spun faster. What do you think happens to the graph?",
+     "options": [
+      {
+       "text": "Higher peaks and more cycles each second",
+       "branch": "right"
+      },
+      {
+       "text": "Lower peaks and fewer cycles each second",
+       "branch": "lower"
+      },
+      {
+       "text": "No change at all",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: faster movement gives a bigger potential difference, and more turns each second.",
+     "wrong": {
+      "other": "Not quite: higher peaks and more cycles each second.",
+      "lower": "Not quite: spinning faster gives higher peaks and more cycles each second.",
+      "same": "Not quite: spinning faster gives higher peaks and more cycles each second."
+     },
+     "idk": [
+      {
+       "hint": "Faster movement gives a bigger induced potential difference. What else changes when it spins faster?"
+      }
+     ],
+     "answerWhy": "Spinning faster gives higher peaks and more cycles each second."
+    },
+    {
+     "id": "3.10",
+     "type": "own",
+     "prompt": "In one line: how is a dynamo different from an alternator?",
+     "points": [
+      "A dynamo has a split-ring commutator, an alternator has slip rings",
+      "A dynamo gives DC, an alternator gives AC"
+     ],
+     "idk": "No problem. A good line would be: a dynamo has a split-ring commutator and gives DC, while an alternator has slip rings and gives AC."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "The microphone",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "A microphone uses the generator effect to turn sound into a varying current. It works the opposite way to a loudspeaker."
+    },
+    {
+     "id": "4.2",
+     "type": "say",
+     "text": "Sound waves are pressure variations in the air. Inside the microphone, a thin sheet called a diaphragm moves back and forth when sound waves reach it."
+    },
+    {
+     "id": "4.3",
+     "type": "say",
+     "text": "A coil of wire is fixed to the diaphragm, and sits in the field of a permanent magnet."
+    },
+    {
+     "id": "4.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Sound makes the diaphragm and coil move back and forth in the magnetic field. What is induced across the coil?",
+     "options": [
+      {
+       "text": "A varying potential difference",
+       "branch": "right"
+      },
+      {
+       "text": "A steady potential difference",
+       "branch": "steady"
+      },
+      {
+       "text": "Nothing, as there is no cell",
+       "branch": "cell"
+      }
+     ],
+     "right": "Yes: the coil moves in a magnetic field, so a varying potential difference is induced.",
+     "wrong": {
+      "other": "Not quite: a varying potential difference.",
+      "steady": "Not quite: the coil keeps changing direction, so what is induced keeps varying.",
+      "cell": "Not quite: no cell is needed. The coil moves in a magnetic field, so a varying potential difference is induced."
+     },
+     "idk": [
+      {
+       "hint": "The coil moves in a magnetic field. What does that always do?"
+      }
+     ],
+     "answerWhy": "The coil moves in a magnetic field, so a varying potential difference is induced across it."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "The varying potential difference drives a varying current round the circuit. The current varies in the same pattern as the sound wave."
+    },
+    {
+     "id": "4.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "How does a loudspeaker work the opposite way to a microphone?",
+     "options": [
+      {
+       "text": "It turns a varying current into sound",
+       "branch": "right"
+      },
+      {
+       "text": "It turns sound into a varying current",
+       "branch": "same"
+      },
+      {
+       "text": "It works without a magnet",
+       "branch": "nomag"
+      }
+     ],
+     "right": "Yes: a loudspeaker turns a varying current into sound; a microphone turns sound into a varying current.",
+     "wrong": {
+      "other": "Not quite: it turns a varying current into sound.",
+      "same": "Not quite: that is what a microphone does. A loudspeaker turns a varying current into sound.",
+      "nomag": "Not quite: both use a magnet and a coil. A loudspeaker turns a varying current into sound."
+     },
+     "idk": [
+      {
+       "hint": "Which one do you speak into, and which one do you listen to?"
+      }
+     ],
+     "answerWhy": "A loudspeaker turns a varying current into sound; a microphone turns sound into a varying current."
+    },
+    {
+     "id": "4.7",
+     "type": "own",
+     "prompt": "In one line: how does a microphone turn sound into a varying current?",
+     "points": [
+      "Sound moves the diaphragm and the coil",
+      "The coil moves in a magnetic field, so a varying potential difference is induced"
+     ],
+     "idk": "No problem. A good line would be: sound moves the diaphragm and coil, and the coil moving in a magnetic field induces a varying potential difference, so a varying current flows."
+    },
+    {
+     "id": "4.8",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "4.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: a magnet is held still inside a coil. What is induced?",
+     "options": [
+      {
+       "text": "Nothing",
+       "branch": "right"
+      },
+      {
+       "text": "A steady current",
+       "branch": "steady"
+      },
+      {
+       "text": "A large potential difference",
+       "branch": "large"
+      }
+     ],
+     "right": "Yes: with no movement and no change, nothing is induced.",
+     "wrong": {
+      "other": "Not quite: nothing.",
+      "steady": "Not quite: nothing moves or changes, so nothing is induced.",
+      "large": "Not quite: nothing moves or changes, so nothing is induced."
+     },
+     "idk": [
+      {
+       "hint": "Is anything moving or changing?"
+      }
+     ],
+     "answerWhy": "With no movement and no change in the field, nothing is induced.",
+     "quiz": true
+    },
+    {
+     "id": "4.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: which change gives a bigger induced potential difference?",
+     "options": [
+      {
+       "text": "More turns on the coil",
+       "branch": "right"
+      },
+      {
+       "text": "Fewer turns on the coil",
+       "branch": "fewer"
+      },
+      {
+       "text": "A weaker magnet",
+       "branch": "weak"
+      }
+     ],
+     "right": "Yes: more turns give a bigger induced potential difference.",
+     "wrong": {
+      "other": "Not quite: more turns on the coil.",
+      "fewer": "Not quite: fewer turns give a smaller one. More turns give a bigger one.",
+      "weak": "Not quite: a weaker magnet gives a smaller one. More turns give a bigger one."
+     },
+     "idk": [
+      {
+       "hint": "Faster, stronger, more turns."
+      }
+     ],
+     "answerWhy": "More turns on the coil give a bigger induced potential difference.",
+     "quiz": true
+    },
+    {
+     "id": "4.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: what does an alternator make?",
+     "options": [
+      {
+       "text": "Alternating current",
+       "branch": "right"
+      },
+      {
+       "text": "Direct current",
+       "branch": "dc"
+      },
+      {
+       "text": "A steady magnetic field",
+       "branch": "field"
+      }
+     ],
+     "right": "Yes: an alternator makes AC.",
+     "wrong": {
+      "other": "Not quite: alternating current.",
+      "dc": "Not quite: a dynamo makes direct current. An alternator makes alternating current.",
+      "field": "Not quite: an alternator makes alternating current."
+     },
+     "idk": [
+      {
+       "hint": "An alternator's name gives a clue."
+      }
+     ],
+     "answerWhy": "An alternator makes alternating current (AC).",
+     "quiz": true
+    },
+    {
+     "id": "4.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: which part does a dynamo have that an alternator does not?",
+     "options": [
+      {
+       "text": "A split-ring commutator",
+       "branch": "right"
+      },
+      {
+       "text": "Slip rings",
+       "branch": "slip"
+      },
+      {
+       "text": "A coil of wire",
+       "branch": "coil"
+      }
+     ],
+     "right": "Yes: the commutator keeps a dynamo's output one way.",
+     "wrong": {
+      "other": "Not quite: a split-ring commutator.",
+      "slip": "Not quite: slip rings are in an alternator. A dynamo has a split-ring commutator.",
+      "coil": "Not quite: both have a coil. A dynamo has a split-ring commutator."
+     },
+     "idk": [
+      {
+       "hint": "Which part swaps the connections every half turn?"
+      }
+     ],
+     "answerWhy": "A dynamo has a split-ring commutator; an alternator has slip rings.",
+     "quiz": true
+    },
+    {
+     "id": "4.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: what does the magnetic field of an induced current do?",
+     "options": [
+      {
+       "text": "Opposes the change that made it",
+       "branch": "right"
+      },
+      {
+       "text": "Helps the change along",
+       "branch": "help"
+      },
+      {
+       "text": "Has no effect",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: it opposes the movement or the change in the field.",
+     "wrong": {
+      "other": "Not quite: opposes the change that made it.",
+      "help": "Not quite: it opposes the change, which is why you have to push the magnet harder.",
+      "none": "Not quite: it opposes the change that made it."
+     },
+     "idk": [
+      {
+       "hint": "Think of pushing a north pole into the coil."
+      }
+     ],
+     "answerWhy": "An induced current's magnetic field opposes the change that made it.",
+     "quiz": true
+    },
+    {
+     "id": "4.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: in a microphone, what moves the coil?",
+     "options": [
+      {
+       "text": "The diaphragm, moved by sound",
+       "branch": "right"
+      },
+      {
+       "text": "A current from a cell",
+       "branch": "cell"
+      },
+      {
+       "text": "The magnet spinning round",
+       "branch": "spin"
+      }
+     ],
+     "right": "Yes: sound moves the diaphragm, and the coil moves with it.",
+     "wrong": {
+      "other": "Not quite: the diaphragm, moved by sound.",
+      "cell": "Not quite: there is no cell. Sound moves the diaphragm, and the coil with it.",
+      "spin": "Not quite: the magnet stays still. Sound moves the diaphragm, and the coil with it."
+     },
+     "idk": [
+      {
+       "hint": "What does sound reach first inside the microphone?"
+      }
+     ],
+     "answerWhy": "Sound moves the diaphragm, and the coil fixed to it moves too.",
+     "quiz": true
+    },
+    {
+     "id": "4.15",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

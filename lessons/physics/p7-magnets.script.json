@@ -1,0 +1,958 @@
+{
+ "lesson": "p7-magnets",
+ "version": 1,
+ "about": "The scripted AI lesson for p7-magnets (2026-12-14, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-14-p7-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file after the P7 triage, in the spec's terms: magnetic material (not ferromagnetic), no flux density, no MRI or superconducting magnets, no loudspeaker (taught in p7-motor-effect), no field lines inside a magnet, no soft and hard. It is the first P7 lesson and recalls non-contact forces (P5) and current (P2).",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "Permanent and induced magnets",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about magnets: what they attract, the pattern of their forces, and how an electric current can make a magnet you can switch on and off."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, two quick questions from earlier lessons. What do we call a force that acts without the objects touching?",
+     "options": [
+      {
+       "text": "A non-contact force",
+       "branch": "right"
+      },
+      {
+       "text": "A contact force",
+       "branch": "contact"
+      },
+      {
+       "text": "A resultant force",
+       "branch": "resultant"
+      }
+     ],
+     "right": "Yes: a non-contact force acts without touching. Gravity is one.",
+     "wrong": {
+      "other": "Not quite: a non-contact force.",
+      "contact": "Not quite: a contact force needs the objects to touch. A force that acts without touching is a non-contact force.",
+      "resultant": "Not quite: a resultant force is the single force that has the same effect as all the forces together. Without touching, it is a non-contact force."
+     },
+     "idk": [
+      {
+       "hint": "Gravity pulls you down without touching you. What kind of force is that?"
+      }
+     ],
+     "answerWhy": "A force that acts without the objects touching is a non-contact force."
+    },
+    {
+     "id": "1.1b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Second: what is an electric current?",
+     "options": [
+      {
+       "text": "A flow of electric charge",
+       "branch": "right"
+      },
+      {
+       "text": "The push that moves the charge",
+       "branch": "push"
+      },
+      {
+       "text": "Energy stored in a battery",
+       "branch": "store"
+      }
+     ],
+     "right": "Yes: a current is a flow of electric charge, measured in amperes (A).",
+     "wrong": {
+      "other": "Not quite: a flow of electric charge.",
+      "push": "Not quite: that push is the potential difference. The current is the flow of charge itself.",
+      "store": "Not quite: a battery stores energy, but a current is a flow of electric charge."
+     },
+     "idk": [
+      {
+       "hint": "Think of what moves round a circuit when it is switched on."
+      }
+     ],
+     "answerWhy": "A current is a flow of electric charge."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Now this lesson. A magnet's forces are strongest at its two ends, called its poles: a north pole and a south pole."
+    },
+    {
+     "id": "1.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Two magnets are brought close together, north pole facing north pole. What do you think happens?",
+     "options": [
+      {
+       "text": "They push each other away",
+       "branch": "right"
+      },
+      {
+       "text": "They pull towards each other",
+       "branch": "pull"
+      },
+      {
+       "text": "Nothing, until they touch",
+       "branch": "touch"
+      }
+     ],
+     "right": "Yes: two north poles push each other away. They repel.",
+     "wrong": {
+      "other": "Not quite: they push each other away.",
+      "pull": "Not quite: two north poles push each other away. A north pole and a south pole would pull together.",
+      "touch": "Not quite: magnets push or pull before they touch. Two north poles push each other away."
+     },
+     "idk": [
+      {
+       "hint": "Have you ever tried to push two magnets together the wrong way round?"
+      }
+     ],
+     "answerWhy": "Two north poles are like poles, and like poles repel."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "The rule is: like poles repel, and unlike poles, a north and a south, attract. These forces act without the magnets touching, so they are non-contact forces."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "A permanent magnet is always magnetic. It makes its own magnetic forces, without another magnet nearby. Steel is used for permanent magnets, because once magnetised it keeps its magnetism."
+    },
+    {
+     "id": "1.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which of these do you think a magnet would attract?",
+     "options": [
+      {
+       "text": "A steel paperclip",
+       "branch": "right"
+      },
+      {
+       "text": "An aluminium can",
+       "branch": "alu"
+      },
+      {
+       "text": "A copper pipe",
+       "branch": "copper"
+      }
+     ],
+     "right": "Yes: steel is attracted by a magnet.",
+     "wrong": {
+      "other": "Not quite: a steel paperclip.",
+      "alu": "Not quite: aluminium is a metal, but a magnet does not noticeably attract it. A steel paperclip is attracted.",
+      "copper": "Not quite: copper is a metal, but a magnet does not noticeably attract it. A steel paperclip is attracted."
+     },
+     "idk": [
+      {
+       "hint": "Not every metal is attracted. Which of these is used to make permanent magnets?"
+      }
+     ],
+     "answerWhy": "A magnet attracts steel. It does not noticeably attract aluminium or copper."
+    },
+    {
+     "id": "1.7",
+     "type": "say",
+     "text": "The magnetic materials are iron, steel, cobalt and nickel. Most other materials, including other metals such as aluminium and copper, and wood and plastic, are non-magnetic."
+    },
+    {
+     "id": "1.8",
+     "type": "say",
+     "text": "Put a piece of a magnetic material, such as an iron nail, near a magnet. The nail becomes a magnet itself while it is there. This is called an induced magnet."
+    },
+    {
+     "id": "1.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "An iron nail near the north pole of a magnet becomes an induced magnet. Is the nail attracted or repelled?",
+     "options": [
+      {
+       "text": "Attracted",
+       "branch": "right"
+      },
+      {
+       "text": "Repelled",
+       "branch": "repel"
+      },
+      {
+       "text": "Neither",
+       "branch": "neither"
+      }
+     ],
+     "right": "Yes: induced magnetism always causes a force of attraction.",
+     "wrong": {
+      "other": "Not quite: attracted.",
+      "repel": "Not quite: an induced magnet is always attracted, whichever pole it is near.",
+      "neither": "Not quite: there is a force. Induced magnetism always causes attraction."
+     },
+     "idk": [
+      {
+       "hint": "Does a magnet ever push an iron nail away?"
+      }
+     ],
+     "answerWhy": "Induced magnetism always causes a force of attraction, never repulsion."
+    },
+    {
+     "id": "1.10",
+     "type": "say",
+     "text": "In fact, the force between a magnet and a magnetic material is always one of attraction. Only two magnets can repel each other."
+    },
+    {
+     "id": "1.11",
+     "type": "say",
+     "text": "Take an induced magnet away from the magnet, and it loses most or all of its magnetism quickly. Iron behaves like this."
+    },
+    {
+     "id": "1.12",
+     "type": "own",
+     "prompt": "In one line: what is the difference between a permanent magnet and an induced magnet?",
+     "points": [
+      "A permanent magnet is always magnetic",
+      "An induced magnet is only magnetic near a magnet, and loses most or all of its magnetism when taken away"
+     ],
+     "idk": "No problem. A good line would be: a permanent magnet is always magnetic, but an induced magnet is only magnetic near a magnet and loses its magnetism quickly when taken away."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Magnetic field lines",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "The magnetic field is the region around a magnet where a force acts on another magnet or on a magnetic material."
+    },
+    {
+     "id": "2.2",
+     "type": "say",
+     "text": "We draw a magnetic field with lines called magnetic field lines. The arrow on a field line shows the direction of the force on a north pole placed at that point."
+    },
+    {
+     "id": "2.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A small north pole is placed near the north pole of a bar magnet. Which way is it pushed?",
+     "options": [
+      {
+       "text": "Away from the north pole",
+       "branch": "right"
+      },
+      {
+       "text": "Towards the north pole",
+       "branch": "towards"
+      },
+      {
+       "text": "It is not pushed at all",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: like poles repel, so it is pushed away.",
+     "wrong": {
+      "other": "Not quite: away from the north pole.",
+      "towards": "Not quite: two north poles are like poles, so they repel. It is pushed away.",
+      "none": "Not quite: it is in the field, so there is a force. Like poles repel, so it is pushed away."
+     },
+     "idk": [
+      {
+       "hint": "Two north poles: like poles or unlike poles?"
+      }
+     ],
+     "answerWhy": "Like poles repel, so a north pole is pushed away from a magnet's north pole."
+    },
+    {
+     "id": "2.4",
+     "type": "say",
+     "text": "The arrows on field lines therefore point away from the north pole and towards the south pole: field lines go from north to south."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "Where the field lines are closer together, the field is stronger. They are closest at the poles, so the field is strongest there. Further from the magnet, the lines spread out and the field gets weaker."
+    },
+    {
+     "id": "2.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A paperclip is held 1 cm from a magnet's pole, then 10 cm away. Where is the force on it bigger?",
+     "options": [
+      {
+       "text": "At 1 cm",
+       "branch": "right"
+      },
+      {
+       "text": "At 10 cm",
+       "branch": "far"
+      },
+      {
+       "text": "The same at both",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: the field is stronger closer to the magnet, so the force is bigger at 1 cm.",
+     "wrong": {
+      "other": "Not quite: at 1 cm.",
+      "far": "Not quite: the field gets weaker further from the magnet, so the force is bigger at 1 cm.",
+      "same": "Not quite: the field gets weaker further from the magnet, so the force is bigger at 1 cm."
+     },
+     "idk": [
+      {
+       "hint": "Is the field stronger close to the pole or far away?"
+      }
+     ],
+     "answerWhy": "The field is strongest at the poles and gets weaker further away, so the force is bigger at 1 cm."
+    },
+    {
+     "id": "2.7",
+     "type": "say",
+     "text": "Field lines never cross. If they did, a north pole at that point would be pushed in two directions at once, which is impossible."
+    },
+    {
+     "id": "2.8",
+     "type": "say",
+     "text": "To plot a field, use a small plotting compass. A compass contains a small bar magnet, its needle, which turns to line up with the field."
+    },
+    {
+     "id": "2.9",
+     "type": "say",
+     "text": "Put the compass by the magnet and mark where the needle points. Move the compass to that mark and mark again. Join the marks to draw one field line."
+    },
+    {
+     "id": "2.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "When you plot a field, what does the compass needle show at each point?",
+     "options": [
+      {
+       "text": "The direction of the field there",
+       "branch": "right"
+      },
+      {
+       "text": "How strong the field is there",
+       "branch": "strength"
+      },
+      {
+       "text": "How far away the magnet is",
+       "branch": "distance"
+      }
+     ],
+     "right": "Yes: the needle lines up with the field, so it shows its direction.",
+     "wrong": {
+      "other": "Not quite: the direction of the field there.",
+      "strength": "Not quite: the needle shows direction, not strength. The spacing of the lines shows strength.",
+      "distance": "Not quite: the needle lines up with the field, so it shows the field's direction."
+     },
+     "idk": [
+      {
+       "hint": "The needle is a tiny magnet that turns to line up with something. What?"
+      }
+     ],
+     "answerWhy": "A compass needle lines up with the field, so it shows the field's direction at that point."
+    },
+    {
+     "id": "2.11",
+     "type": "say",
+     "text": "Far from any magnet, a compass still lines up the same way. It lines up with the Earth's magnetic field."
+    },
+    {
+     "id": "2.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A compass lines up with the Earth's field wherever you use it. What does this tell us?",
+     "options": [
+      {
+       "text": "The Earth has a magnetic field",
+       "branch": "right"
+      },
+      {
+       "text": "The compass is broken",
+       "branch": "broken"
+      },
+      {
+       "text": "The Sun pulls the needle",
+       "branch": "sun"
+      }
+     ],
+     "right": "Yes: so the Earth has a magnetic field. This is evidence that the Earth's core must be magnetic.",
+     "wrong": {
+      "other": "Not quite: the Earth has a magnetic field.",
+      "broken": "Not quite: a working compass does this. It tells us the Earth has a magnetic field.",
+      "sun": "Not quite: the needle lines up with a magnetic field, and that field is the Earth's."
+     },
+     "idk": [
+      {
+       "hint": "A compass needle only turns to line up with a magnetic field."
+      }
+     ],
+     "answerWhy": "A compass lines up with the Earth's field everywhere, so the Earth has a magnetic field: evidence that its core must be magnetic."
+    },
+    {
+     "id": "2.13",
+     "type": "say",
+     "text": "The Earth acts like a giant bar magnet. Its magnetic south pole is near the geographic North Pole. A compass needle's north pole is attracted to it, so compasses point north."
+    },
+    {
+     "id": "2.14",
+     "type": "own",
+     "prompt": "In one line: which way do magnetic field lines go, and where is the field strongest?",
+     "points": [
+      "From the north pole to the south pole",
+      "Strongest at the poles"
+     ],
+     "idk": "No problem. A good line would be: field lines go from the north pole to the south pole, and the field is strongest at the poles."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "Electromagnetism — magnetic fields from currents",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Now for electricity and magnetism. When a current flows through a wire, a magnetic field is produced around the wire."
+    },
+    {
+     "id": "3.2",
+     "type": "say",
+     "text": "You can show this. Place small plotting compasses around a straight wire, then switch the current on."
+    },
+    {
+     "id": "3.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What do you think the compasses do when the current is switched on?",
+     "options": [
+      {
+       "text": "They turn to point in circles round the wire",
+       "branch": "right"
+      },
+      {
+       "text": "They all point towards the wire",
+       "branch": "at"
+      },
+      {
+       "text": "They do not move",
+       "branch": "still"
+      }
+     ],
+     "right": "Yes: the field around a straight wire forms circles around it.",
+     "wrong": {
+      "other": "Not quite: they turn to point in circles round the wire.",
+      "at": "Not quite: they turn to point in circles round the wire, not at it.",
+      "still": "Not quite: the current makes a magnetic field, so the compasses turn, to point in circles round the wire."
+     },
+     "idk": [
+      {
+       "hint": "The current makes a magnetic field. Would the compasses stay still?"
+      }
+     ],
+     "answerWhy": "The compasses turn to point in circles round the wire: its field forms circles around it."
+    },
+    {
+     "id": "3.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "The current is now reversed. What happens to the compasses?",
+     "options": [
+      {
+       "text": "They point the opposite way",
+       "branch": "right"
+      },
+      {
+       "text": "They stay as they were",
+       "branch": "same"
+      },
+      {
+       "text": "They stop lining up",
+       "branch": "stop"
+      }
+     ],
+     "right": "Yes: reversing the current reverses the field.",
+     "wrong": {
+      "other": "Not quite: they point the opposite way.",
+      "same": "Not quite: reversing the current reverses the field, so they point the opposite way.",
+      "stop": "Not quite: there is still a field, but reversed. They point the opposite way."
+     },
+     "idk": [
+      {
+       "hint": "Does the current still flow? In which direction?"
+      }
+     ],
+     "answerWhy": "Reversing the current reverses the field, so the compasses point the opposite way."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "To find the field's direction, use the right-hand grip rule: grip the wire with your right hand, thumb pointing the way the conventional current flows, from + to −. Your fingers curl the way the field goes."
+    },
+    {
+     "id": "3.6",
+     "type": "say",
+     "text": "The field near a wire is stronger when the current is bigger. It is weaker further from the wire."
+    },
+    {
+     "id": "3.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which change makes the field at one point near a wire stronger?",
+     "options": [
+      {
+       "text": "A bigger current",
+       "branch": "right"
+      },
+      {
+       "text": "Moving further from the wire",
+       "branch": "far"
+      },
+      {
+       "text": "Reversing the current",
+       "branch": "rev"
+      }
+     ],
+     "right": "Yes: a bigger current gives a stronger field.",
+     "wrong": {
+      "other": "Not quite: a bigger current.",
+      "far": "Not quite: further away the field is weaker. A bigger current makes it stronger.",
+      "rev": "Not quite: reversing the current reverses the field but does not make it stronger. A bigger current does."
+     },
+     "idk": [
+      {
+       "hint": "Two things affect the field's strength: the current and the distance."
+      }
+     ],
+     "answerWhy": "A bigger current gives a stronger field near the wire."
+    },
+    {
+     "id": "3.8",
+     "type": "say",
+     "text": "A solenoid is a wire wound into a coil. Shaping a wire into a solenoid makes its field stronger, because the fields of all the turns add together."
+    },
+    {
+     "id": "3.9",
+     "type": "say",
+     "text": "Inside a solenoid the field is strong and uniform: the same everywhere. Outside, its field has the same shape as a bar magnet's, with a north pole at one end and a south pole at the other."
+    },
+    {
+     "id": "3.10",
+     "type": "say",
+     "text": "To find the north end, grip the solenoid with your right hand, fingers curling the way the current goes round. Your thumb points to the north pole."
+    },
+    {
+     "id": "3.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which change do you think makes a solenoid's field much stronger?",
+     "options": [
+      {
+       "text": "Putting an iron core inside it",
+       "branch": "right"
+      },
+      {
+       "text": "Putting a copper core inside it",
+       "branch": "copper"
+      },
+      {
+       "text": "Making the current smaller",
+       "branch": "less"
+      }
+     ],
+     "right": "Yes: an iron core makes the field much stronger, because iron concentrates the field lines.",
+     "wrong": {
+      "other": "Not quite: putting an iron core inside it.",
+      "copper": "Not quite: copper is non-magnetic, so it does not help. An iron core makes the field much stronger.",
+      "less": "Not quite: a smaller current makes the field weaker. An iron core makes it much stronger."
+     },
+     "idk": [
+      {
+       "hint": "Which of these is a magnetic material?"
+      }
+     ],
+     "answerWhy": "An iron core makes a solenoid's field much stronger, because iron concentrates the field lines."
+    },
+    {
+     "id": "3.12",
+     "type": "say",
+     "text": "A solenoid with an iron core is called an electromagnet."
+    },
+    {
+     "id": "3.13",
+     "type": "own",
+     "prompt": "In one line: how can you show that a current has a magnetic effect?",
+     "points": [
+      "Put plotting compasses around a wire",
+      "The compasses turn when the current is switched on"
+     ],
+     "idk": "No problem. A good line would be: put plotting compasses around a wire; when the current is switched on, they turn to point in circles round it."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "Electromagnets and their uses",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "The big advantage of an electromagnet is that it can be switched on and off, by switching its current on and off."
+    },
+    {
+     "id": "4.2",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Why does a scrapyard crane use an electromagnet, not a permanent magnet?",
+     "options": [
+      {
+       "text": "It can be switched off to drop the scrap",
+       "branch": "right"
+      },
+      {
+       "text": "It attracts aluminium as well",
+       "branch": "alu"
+      },
+      {
+       "text": "It is lighter to lift",
+       "branch": "light"
+      }
+     ],
+     "right": "Yes: switch off the current, and the crane drops the scrap where it is needed.",
+     "wrong": {
+      "other": "Not quite: it can be switched off to drop the scrap.",
+      "alu": "Not quite: aluminium is non-magnetic. The reason is that it can be switched off to drop the scrap.",
+      "light": "Not quite: the reason is that it can be switched off to drop the scrap."
+     },
+     "idk": [
+      {
+       "hint": "What can you do to an electromagnet that you cannot do to a permanent magnet?"
+      }
+     ],
+     "answerWhy": "An electromagnet can be switched off, so the crane can drop the scrap."
+    },
+    {
+     "id": "4.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which change do you think would make an electromagnet stronger?",
+     "options": [
+      {
+       "text": "More turns on the coil",
+       "branch": "right"
+      },
+      {
+       "text": "A copper core",
+       "branch": "copper"
+      },
+      {
+       "text": "Reversing the current",
+       "branch": "rev"
+      }
+     ],
+     "right": "Yes: more turns make it stronger.",
+     "wrong": {
+      "other": "Not quite: more turns on the coil.",
+      "copper": "Not quite: copper is non-magnetic. More turns on the coil make it stronger.",
+      "rev": "Not quite: that reverses the field without making it stronger. More turns make it stronger."
+     },
+     "idk": [
+      {
+       "hint": "Remember: the fields of all the turns add together."
+      }
+     ],
+     "answerWhy": "More turns on the coil make an electromagnet stronger."
+    },
+    {
+     "id": "4.4",
+     "type": "say",
+     "text": "Three things make an electromagnet stronger: more turns on the coil, a bigger current, and an iron core."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "A relay is a switch worked by an electromagnet. It lets a small current safely switch on a circuit that carries a large current."
+    },
+    {
+     "id": "4.6",
+     "type": "say",
+     "text": "Here is how a relay works. A small current flows through the relay's coil. The coil becomes an electromagnet and attracts a small iron piece on a pivot."
+    },
+    {
+     "id": "4.7",
+     "type": "say",
+     "text": "The iron piece moves and pushes two contacts together. This completes the second circuit, so a large current flows, for example to a car's starter motor."
+    },
+    {
+     "id": "4.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "The small current in the relay's coil stops. What happens to the large current?",
+     "options": [
+      {
+       "text": "It stops too",
+       "branch": "right"
+      },
+      {
+       "text": "It keeps flowing",
+       "branch": "keep"
+      },
+      {
+       "text": "It gets bigger",
+       "branch": "bigger"
+      }
+     ],
+     "right": "Yes: the coil is no longer a magnet, so a spring pulls the iron piece back and the contacts open.",
+     "wrong": {
+      "other": "Not quite: it stops too.",
+      "keep": "Not quite: the coil is no longer a magnet, so a spring pulls the iron piece back. The contacts open and the large current stops.",
+      "bigger": "Not quite: the coil is no longer a magnet, so the contacts open and the large current stops."
+     },
+     "idk": [
+      {
+       "hint": "With no current, is the relay's coil still a magnet?"
+      }
+     ],
+     "answerWhy": "With no current, the coil is not a magnet; a spring pulls the iron piece back, the contacts open and the large current stops."
+    },
+    {
+     "id": "4.9",
+     "type": "say",
+     "text": "Electric bells use an electromagnet too. It pulls an iron striker onto the bell. That breaks the circuit, so a spring pulls the striker back, the circuit closes, and it repeats."
+    },
+    {
+     "id": "4.10",
+     "type": "say",
+     "text": "Circuit breakers use one as well. A fault current makes a large magnetic force, which trips a lever and breaks the circuit. Unlike a fuse, a circuit breaker can be reset."
+    },
+    {
+     "id": "4.11",
+     "type": "own",
+     "prompt": "In one line: what is an electromagnet, and why is it more useful than a permanent magnet?",
+     "points": [
+      "A solenoid with an iron core",
+      "It can be switched on and off"
+     ],
+     "idk": "No problem. A good line would be: an electromagnet is a solenoid with an iron core, and it is useful because it can be switched on and off."
+    },
+    {
+     "id": "4.12",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "4.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: two south poles are brought close together. What happens?",
+     "options": [
+      {
+       "text": "They repel",
+       "branch": "right"
+      },
+      {
+       "text": "They attract",
+       "branch": "attract"
+      },
+      {
+       "text": "Nothing happens",
+       "branch": "nothing"
+      }
+     ],
+     "right": "Yes: like poles repel.",
+     "wrong": {
+      "other": "Not quite: they repel.",
+      "attract": "Not quite: two south poles are like poles, so they repel.",
+      "nothing": "Not quite: like poles repel, even without touching."
+     },
+     "idk": [
+      {
+       "hint": "Two south poles: like or unlike?"
+      }
+     ],
+     "answerWhy": "Like poles repel.",
+     "quiz": true
+    },
+    {
+     "id": "4.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: which of these is a magnetic material?",
+     "options": [
+      {
+       "text": "Nickel",
+       "branch": "right"
+      },
+      {
+       "text": "Aluminium",
+       "branch": "alu"
+      },
+      {
+       "text": "Copper",
+       "branch": "copper"
+      }
+     ],
+     "right": "Yes: the magnetic materials are iron, steel, cobalt and nickel.",
+     "wrong": {
+      "other": "Not quite: nickel.",
+      "alu": "Not quite: aluminium is non-magnetic. Nickel is a magnetic material.",
+      "copper": "Not quite: copper is non-magnetic. Nickel is a magnetic material."
+     },
+     "idk": [
+      {
+       "hint": "The four magnetic materials are iron, steel, cobalt and one more."
+      }
+     ],
+     "answerWhy": "The magnetic materials are iron, steel, cobalt and nickel.",
+     "quiz": true
+    },
+    {
+     "id": "4.15",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: which way do magnetic field lines go?",
+     "options": [
+      {
+       "text": "From the north pole to the south pole",
+       "branch": "right"
+      },
+      {
+       "text": "From the south pole to the north pole",
+       "branch": "sn"
+      },
+      {
+       "text": "Away from both poles",
+       "branch": "both"
+      }
+     ],
+     "right": "Yes: field lines go from north to south.",
+     "wrong": {
+      "other": "Not quite: from the north pole to the south pole.",
+      "sn": "Not quite: they show the force on a north pole, so they go from north to south.",
+      "both": "Not quite: they go from the north pole to the south pole."
+     },
+     "idk": [
+      {
+       "hint": "Which way would a north pole be pushed: away from the north pole or towards it?"
+      }
+     ],
+     "answerWhy": "Field lines go from the north pole to the south pole.",
+     "quiz": true
+    },
+    {
+     "id": "4.16",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: a compass lines up with the Earth's field everywhere. What is this evidence for?",
+     "options": [
+      {
+       "text": "The Earth's core is magnetic",
+       "branch": "right"
+      },
+      {
+       "text": "The Earth has no magnetic field",
+       "branch": "none"
+      },
+      {
+       "text": "Compasses work only near magnets",
+       "branch": "near"
+      }
+     ],
+     "right": "Yes: it is evidence that the Earth's core must be magnetic.",
+     "wrong": {
+      "other": "Not quite: the Earth's core is magnetic.",
+      "none": "Not quite: a compass lines up with a field, so the Earth has one, from a magnetic core.",
+      "near": "Not quite: a compass works anywhere on Earth, because the Earth's core is magnetic."
+     },
+     "idk": [
+      {
+       "hint": "What does a compass needle line up with?"
+      }
+     ],
+     "answerWhy": "A compass lining up with the Earth's field everywhere is evidence that the Earth's core must be magnetic.",
+     "quiz": true
+    },
+    {
+     "id": "4.17",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: what is a solenoid?",
+     "options": [
+      {
+       "text": "A coil of wire",
+       "branch": "right"
+      },
+      {
+       "text": "A bar magnet",
+       "branch": "bar"
+      },
+      {
+       "text": "An iron core",
+       "branch": "core"
+      }
+     ],
+     "right": "Yes: a solenoid is a wire wound into a coil.",
+     "wrong": {
+      "other": "Not quite: a coil of wire.",
+      "bar": "Not quite: its field has a bar magnet's shape, but a solenoid is a coil of wire.",
+      "core": "Not quite: an iron core can go inside it, but a solenoid is a coil of wire."
+     },
+     "idk": [
+      {
+       "hint": "Its field has the same shape as a bar magnet's, but what is it made from?"
+      }
+     ],
+     "answerWhy": "A solenoid is a wire wound into a coil.",
+     "quiz": true
+    },
+    {
+     "id": "4.18",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: which change makes an electromagnet weaker?",
+     "options": [
+      {
+       "text": "Fewer turns on the coil",
+       "branch": "right"
+      },
+      {
+       "text": "A bigger current",
+       "branch": "bigger"
+      },
+      {
+       "text": "Adding an iron core",
+       "branch": "core"
+      }
+     ],
+     "right": "Yes: fewer turns make it weaker.",
+     "wrong": {
+      "other": "Not quite: fewer turns on the coil.",
+      "bigger": "Not quite: a bigger current makes it stronger. Fewer turns make it weaker.",
+      "core": "Not quite: an iron core makes it stronger. Fewer turns make it weaker."
+     },
+     "idk": [
+      {
+       "hint": "More turns make it stronger. What does the opposite do?"
+      }
+     ],
+     "answerWhy": "Fewer turns on the coil make an electromagnet weaker.",
+     "quiz": true
+    },
+    {
+     "id": "4.19",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

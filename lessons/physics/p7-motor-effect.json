@@ -2,7 +2,7 @@
   "id": "p7-motor-effect",
   "title": "The motor effect — force on a current-carrying wire",
   "topic": "P7",
-  "examTip": "Fleming's left-hand rule is for the motor effect: a current-carrying conductor in a magnetic field. Thumb = thrust (force), index finger = field, middle finger = current. Hold all three fingers at right angles to each other.",
+  "examTip": "Fleming's left-hand rule is for the motor effect: a current-carrying conductor in a magnetic field. Thumb = force, index finger = magnetic field, middle finger = current. Hold all three fingers at right angles to each other.",
   "introTips": [
     "A current-carrying conductor in a magnetic field feels a force. This is the motor effect.",
     "Fleming's left-hand rule tells you the direction of the force. Thumb = force, index = field, middle = current.",
@@ -43,7 +43,7 @@
     {
       "heading": "Fleming's left-hand rule",
       "higherOnly": true,
-      "content": "<strong>Fleming's left-hand rule</strong> gives the direction of the force (motion) on a current-carrying conductor in a magnetic field. Use your <strong>left hand</strong>:\n- point your <strong>index finger</strong> in the direction of the magnetic <strong>Field</strong> (from the N to the S pole)\n- point your <strong>middle finger</strong> in the direction of conventional <strong>Current</strong> (from + to −, the way positive charges would flow)\n- your <strong>thumb</strong> then points in the direction of the <strong>Thrust</strong> (the force on the conductor)\n\nAll three fingers must be held at right angles to each other.\n\nMemory aid: <strong>FBI</strong>. Force (thumb), B-field (index) and Current (middle; think 'I' for current). Always use conventional current (from + to −), not electron flow.",
+      "content": "<strong>Fleming's left-hand rule</strong> gives the direction of the force on a current-carrying conductor in a magnetic field. Use your <strong>left hand</strong>:\n- point your <strong>index finger</strong> in the direction of the magnetic <strong>Field</strong> (from the N to the S pole)\n- point your <strong>middle finger</strong> in the direction of conventional <strong>Current</strong> (from + to −, the way positive charges would flow)\n- your <strong>thumb</strong> then points in the direction of the <strong>Force</strong> on the conductor\n\nAll three fingers must be held at right angles to each other.\n\nMemory aid: <strong>FBI</strong>. Force (thumb), B for the magnetic field (index) and I for current (middle). Always use conventional current (from + to −), not electron flow.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
@@ -51,7 +51,7 @@
         "Fleming's left-hand rule — the left hand is for the motor effect",
         "Index finger → magnetic Field direction (N to S)",
         "Middle finger → Current direction (conventional, + to −)",
-        "Thumb → Thrust (the direction of the force on the conductor)",
+        "Thumb → Force (the direction of the force on the conductor)",
         "All three fingers must be at 90° to each other"
       ],
       "keyTerms": [
@@ -64,7 +64,7 @@
           "def": "Current defined as flowing from positive to negative terminal — the direction positive charges would flow; opposite to electron flow"
         }
       ],
-      "memTip": "FBI left hand: Force (thumb), B-field (index finger), I-current (middle finger). Left hand = motor effect.",
+      "memTip": "FBI left hand: Force (thumb), B for magnetic field (index finger), I for current (middle finger). Left hand = motor effect.",
       "tutor_note": "Really hold up your left hand and point your fingers. Picturing the directions is harder than the rule itself. Most mistakes come from using the wrong hand or not holding the fingers at 90°."
     },
     {
@@ -97,7 +97,7 @@
     {
       "heading": "The electric motor, loudspeakers and headphones",
       "higherOnly": true,
-      "content": "An <strong>electric motor</strong> uses the motor effect to turn electrical energy into rotational kinetic energy. A coil of wire (the armature) sits in a magnetic field. When current flows, the two sides of the coil feel forces in <strong>opposite directions</strong>. This follows from Fleming's left-hand rule on each side. So the coil rotates.\n\nThe problem: if the current direction stays the same, the turning effect reverses after half a turn. The coil rocks, then stops. The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn. So the forces always push the same way round, and the motor keeps spinning.\n\nTo make the turning effect bigger, increase the current or the field strength. Or add more turns of wire, or use an iron core.\n\nA <strong>moving-coil loudspeaker</strong> also uses the motor effect. A coil of wire is fixed to a cone and sits in the field of a permanent magnet. A varying current in the coil gives a varying force on it. The force reverses each time the current reverses. So the coil and cone move back and forth. The cone pushes on the air and makes the pressure variations of a sound wave.\n\n<strong>Headphones</strong> work in the same way, but they are smaller.",
+      "content": "An <strong>electric motor</strong> uses the motor effect to turn electrical energy into rotational kinetic energy. A coil of wire sits in a magnetic field. When current flows, the two sides of the coil feel forces in <strong>opposite directions</strong>. This follows from Fleming's left-hand rule on each side. So the coil rotates.\n\nThe problem: if the current direction stays the same, the turning effect reverses after half a turn. The coil rocks, then stops. The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn. So the forces always push the same way round, and the motor keeps spinning.\n\nTo make the turning effect bigger, increase the current or the field strength. Or add more turns of wire, or use an iron core.\n\nA <strong>moving-coil loudspeaker</strong> also uses the motor effect. A coil of wire is fixed to a cone and sits in the field of a permanent magnet. A varying current in the coil gives a varying force on it. The force reverses each time the current reverses. So the coil and cone move back and forth. The cone pushes on the air and makes the pressure variations of a sound wave.\n\n<strong>Headphones</strong> work in the same way, but they are smaller.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
@@ -117,10 +117,6 @@
         {
           "term": "split-ring commutator",
           "def": "A device in a DC electric motor that reverses the current in the coil every half turn, maintaining continuous rotation"
-        },
-        {
-          "term": "armature",
-          "def": "The rotating coil in an electric motor"
         }
       ],
       "memTip": "The commutator 'commutes' (reverses) the current every half turn. So the motor keeps going the same way. Without it, the motor would rock back and forth.",
@@ -150,8 +146,8 @@
         "The ring finger"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Index finger = Field (B). Thumb = Force (thrust). Middle finger = Current (I). Remember: FBI.",
-      "wrongFeedback": "In Fleming's left-hand rule: index finger = Field, middle finger = Current, thumb = Force (thrust). FBI: Force, B-field, I-current."
+      "correctFeedback": "Correct! Index finger = Field (B). Thumb = Force. Middle finger = Current (I). Remember: FBI.",
+      "wrongFeedback": "In Fleming's left-hand rule: index finger = Field, middle finger = Current, thumb = Force. FBI: Force, B (magnetic field), I (current)."
     },
     "2": {
       "question": "A 0.4 m wire is at right angles to a magnetic field of flux density 0.3 T. It carries a current of 5 A. What is the force on the wire?",
@@ -175,7 +171,7 @@
       ],
       "correct": 0,
       "correctFeedback": "Exactly right! Without the commutator, the turning effect would reverse after half a turn. The coil would rock, then stop. The commutator reverses the current to keep it rotating.",
-      "wrongFeedback": "The split-ring commutator reverses the current direction in the coil every half turn. This keeps the motor force pushing the same way round. So the coil keeps spinning."
+      "wrongFeedback": "The split-ring commutator reverses the current direction in the coil every half turn. This keeps the force pushing the same way round. So the coil keeps spinning."
     }
   },
   "commonMistakes": [

@@ -832,3 +832,15 @@ The 5 factual_errors are fixed (P7-FIX-LOG "Confirming spec-check"). Remaining i
   - transformers W0: Np, Ns where the spec writes np, ns (the triage kept Vp and Vs only).
 
 Spend: P7 0.8693 recorded (B2 0.4747, confirming 0.3946), up to the same (no failed calls), of the 12 cap.
+
+## P7 confirming spec-check items decided (2026-12-14; brief docs/briefs/2026-12-14-p7-b3.md)
+
+DECIDED by the planning chat (verified fe75358). Applied (P7-FIX-LOG "2026-12-14 pre-B3 fixes"): induction A0 (plane of the coil), motor-effect A2 (armature cut) and W0–W3 (thrust, B-field, motor force), magnets A0 (soft and hard → spec wording; checkpoint 0 rewritten to test induced attraction), magnets A1 (field lines inside a magnet cut), magnets M1 (one relay described in words in kp3; relay diagram added to S4), transformers M0 (why the turns matter) and W0 (np, ns).
+
+KEEP, with reasons:
+- Split-ring commutator in motors (motor-effect A1): the mark schemes credit it (data/exam/p7-outcomes.md, 4.7.2.3: "each half turn the commutator swaps the connections").
+- "The conductor must run at least partly across the field" (motor-effect A0): accurate.
+- Earth's geographic north is a magnetic south pole (magnets A2): it explains why the compass points north.
+- Induction kp0 "as in a transformer" (sibling-lesson item): p7-transformers teaches it.
+
+OPEN, for the Physics-wide pass after P8: p1-national-grid states 25 kV and 400 kV as grid facts with no source (the figures O3 ruled unsourced in p7-transformers; lesson-auditor bde2ca7-1 finding 10).

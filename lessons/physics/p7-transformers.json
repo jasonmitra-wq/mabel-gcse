@@ -7,7 +7,7 @@
     "A transformer changes the potential difference of an alternating current. It does not work with DC.",
     "Step-up transformer: more turns on the secondary → a higher output potential difference.",
     "Step-down transformer: fewer turns on the secondary → a lower output potential difference.",
-    "The transformer equation is Vp/Vs = Np/Ns. The potential differences are in the same ratio as the numbers of turns.",
+    "The transformer equation is Vp/Vs = np/ns. The potential differences are in the same ratio as the numbers of turns.",
     "The National Grid sends electricity at a very high potential difference to reduce the current. Less current means less power wasted as heat."
   ],
   "intro": "Power stations make electricity at one potential difference. It is stepped up to a very high value for the cables. Then it is stepped down to 230 V for your socket at home. Transformers manage that whole journey. The changes are all about cutting waste. Sending electricity at a high potential difference keeps the current low. A low current means less energy is lost as heat in the cables. Transformers are one of the most important practical uses of physics.",
@@ -50,21 +50,21 @@
     {
       "heading": "The transformer equation",
       "higherOnly": true,
-      "content": "The link between potential differences and turns in a transformer is: <strong>Vp/Vs = Np/Ns</strong>.\n- Vp = input potential difference, across the primary coil (V)\n- Vs = output potential difference, across the secondary coil (V)\n- Np = number of turns on the primary coil\n- Ns = number of turns on the secondary coil\n\nRearrangements: <strong>Vs = Vp × (Ns/Np)</strong> or <strong>Np/Ns = Vp/Vs</strong>.\n\nWorked example 1: primary potential difference = 230 V, primary turns = 100, secondary turns = 1000 → Vs = 230 × (1000/100) = <strong>2300 V</strong> (step-up).\n\nWorked example 2: primary potential difference = 4000 V, primary turns = 500, secondary turns = 25 → Vs = 4000 × (25/500) = <strong>200 V</strong> (step-down).\n\nA transformer with more secondary turns than primary turns is a <strong>step-up</strong> transformer. Fewer secondary turns = <strong>step-down</strong>.",
+      "content": "The link between potential differences and turns in a transformer is: <strong>Vp/Vs = np/ns</strong>.\n- Vp = input potential difference, across the primary coil (V)\n- Vs = output potential difference, across the secondary coil (V)\n- np = number of turns on the primary coil\n- ns = number of turns on the secondary coil\n\nWhy the turns matter: the same changing magnetic field passes through every turn of the secondary coil. So each turn has the same potential difference induced across it, and more turns give a bigger total.\n\nRearrangements: <strong>Vs = Vp × (ns/np)</strong> or <strong>np/ns = Vp/Vs</strong>.\n\nWorked example 1: primary potential difference = 230 V, primary turns = 100, secondary turns = 1000 → Vs = 230 × (1000/100) = <strong>2300 V</strong> (step-up).\n\nWorked example 2: primary potential difference = 4000 V, primary turns = 500, secondary turns = 25 → Vs = 4000 × (25/500) = <strong>200 V</strong> (step-down).\n\nA transformer with more secondary turns than primary turns is a <strong>step-up</strong> transformer. Fewer secondary turns = <strong>step-down</strong>.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Transformer equation: Vp/Vs = Np/Ns",
-        "Step-up: Ns > Np → Vs > Vp (the output potential difference is higher than the input)",
-        "Step-down: Ns < Np → Vs < Vp (the output potential difference is lower than the input)",
-        "Rearrangement: Vs = Vp × (Ns/Np)",
+        "Transformer equation: Vp/Vs = np/ns",
+        "Step-up: ns > np → Vs > Vp (the output potential difference is higher than the input)",
+        "Step-down: ns < np → Vs < Vp (the output potential difference is lower than the input)",
+        "Rearrangement: Vs = Vp × (ns/np)",
         "Units: potential differences in V. A number of turns is a count, so it has no unit"
       ],
       "keyTerms": [
         {
           "term": "transformer equation",
-          "def": "Vp/Vs = Np/Ns — the ratio of the potential differences equals the ratio of the turns"
+          "def": "Vp/Vs = np/ns — the ratio of the potential differences equals the ratio of the turns"
         },
         {
           "term": "step-up transformer",
@@ -75,8 +75,8 @@
           "def": "A transformer where secondary turns < primary turns, so Vs < Vp"
         }
       ],
-      "memTip": "Vp/Vs = Np/Ns. Think of it as 'primary over secondary = primary turns over secondary turns'.",
-      "tutor_note": "It is easy to write the ratio upside down. Write it as Vp/Vs = Np/Ns. The same side of the transformer always goes together: primary potential difference with primary turns, and secondary with secondary."
+      "memTip": "Vp/Vs = np/ns. Think of it as 'primary over secondary = primary turns over secondary turns'.",
+      "tutor_note": "It is easy to write the ratio upside down. Write it as Vp/Vs = np/ns. The same side of the transformer always goes together: primary potential difference with primary turns, and secondary with secondary."
     },
     {
       "heading": "Power in a transformer — the power equation",
@@ -99,7 +99,7 @@
         }
       ],
       "memTip": "Vs × Is = Vp × Ip. Both sides equal the same power (in watts). If the potential difference goes up 10×, the current must go down 10×.",
-      "tutor_note": "It is tempting to use Vs × Is = Vp × Ip and Vp/Vs = Np/Ns both at once. Take each step separately. Find the potential difference first. Then use power in = power out to find the current."
+      "tutor_note": "It is tempting to use Vs × Is = Vp × Ip and Vp/Vs = np/ns both at once. Take each step separately. Find the potential difference first. Then use power in = power out to find the current."
     },
     {
       "heading": "Why transmit at a high potential difference?",
@@ -151,8 +151,8 @@
         "200,000 V"
       ],
       "correct": 0,
-      "correctFeedback": "Correct! Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. This is a step-up transformer, with more secondary turns.",
-      "wrongFeedback": "Use Vp/Vs = Np/Ns → Vs = Vp × (Ns/Np) = 230 × (1000/200) = 230 × 5 = 1150 V. More secondary turns = step-up = a higher potential difference."
+      "correctFeedback": "Correct! Vs = Vp × (ns/np) = 230 × (1000/200) = 230 × 5 = 1150 V. This is a step-up transformer, with more secondary turns.",
+      "wrongFeedback": "Use Vp/Vs = np/ns → Vs = Vp × (ns/np) = 230 × (1000/200) = 230 × 5 = 1150 V. More secondary turns = step-up = a higher potential difference."
     },
     "2": {
       "question": "A transformer is 100% efficient. It steps the potential difference up from 230 V to 2300 V. The primary current is 10 A. What is the secondary current?",
@@ -181,13 +181,13 @@
   },
   "commonMistakes": [
     "Thinking transformers work with DC. They do not. The changing magnetic field from AC is needed to induce a potential difference across the secondary coil.",
-    "Writing the transformer ratio upside down. It is Vp/Vs = Np/Ns. The primary potential difference always pairs with the primary turns, and secondary with secondary.",
+    "Writing the transformer ratio upside down. It is Vp/Vs = np/ns. The primary potential difference always pairs with the primary turns, and secondary with secondary.",
     "Forgetting that, for the same power, a high potential difference reduces the current. Power = potential difference × current. If one goes up, the other must come down.",
     "Saying 'a high potential difference reduces the resistance of the cables'. It does not change the resistance. The benefit is a lower current, which reduces P = I²R losses.",
     "Not linking the steps when explaining transmission. Give the full chain: step-up transformer → high potential difference → lower current → P = I²R → less heating in the cables."
   ],
   "examTips": [
-    "For transformer equation questions, write Vp/Vs = Np/Ns. Work out what you know and what you need to find. Then rearrange. Don't try to do it in your head.",
+    "For transformer equation questions, write Vp/Vs = np/ns. Work out what you know and what you need to find. Then rearrange. Don't try to do it in your head.",
     "Power equation questions: Vs × Is = Vp × Ip. Find which side has the known current, then solve for the unknown.",
     "Longer transmission questions need a clear chain of reasoning. Power station → step-up transformer → high potential difference and low current → cables → P = I²R → less heating → step-down transformer → consumers.",
     "Always say that transformers only work with AC, and explain why. A changing field induces a potential difference. A constant DC field does not change.",
@@ -197,9 +197,9 @@
     "Transformer — primary coil (AC) → a changing field in the iron core → a potential difference induced across the secondary coil",
     "Iron core — iron is used because it is easily magnetised",
     "Only works with AC. DC gives a constant field, so nothing is induced",
-    "Step-up: Ns > Np → Vs > Vp (a higher output potential difference)",
-    "Step-down: Ns < Np → Vs < Vp (a lower output potential difference)",
-    "Transformer equation: Vp/Vs = Np/Ns",
+    "Step-up: ns > np → Vs > Vp (a higher output potential difference)",
+    "Step-down: ns < np → Vs < Vp (a lower output potential difference)",
+    "Transformer equation: Vp/Vs = np/ns",
     "Power equation (100% efficient transformer): Vs × Is = Vp × Ip",
     "Current drawn from the supply: Ip = (Vs × Is) ÷ Vp",
     "Step-up potential difference → the current decreases",

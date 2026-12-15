@@ -358,8 +358,17 @@ docs/briefs/2026-11-28-p6-continue.md; apply to P6, P7 and P8):
    sees (tools/lesson-shape-v3.md); Higher-only content goes in
    higherOnly. No figure without a source quoted in the fix log; an
    unsourced figure is logged "unsourced, not written". Report counts
-   as items, not fields, and spend as both the recorded figure and the
-   "up to" figure.
+   as items, not fields, and spend as the recorded figure (as amended
+   by 5).
+5. Spend rule (installed 2026-12-15, brief
+   docs/briefs/2026-12-15-p8-continue.md): the per-call ceiling (a
+   tool's --max-usd) is for the stop guard only. A call that drops
+   (network error, no cost returned) is recorded as "dropped, cost
+   unknown", never at its ceiling. The cost record is the Anthropic
+   Console's usage total, which Jason reads at month end. STATE keeps
+   "recorded" (the calls that returned a cost) and no longer adds
+   ceilings to an "up to" figure. The $12 topic stop and the $95
+   month stop use the recorded figure.
 
 Phase B — Physics (superseded 2026-11-15 by PHASE B above)
 B1 The lessons live with the AI tutor first: the rest of P2, then P1,

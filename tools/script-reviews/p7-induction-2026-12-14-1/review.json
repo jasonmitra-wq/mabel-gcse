@@ -1,0 +1,327 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 15474,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 9805,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 5606
+    },
+    "iterations": [
+      {
+        "input_tokens": 15474,
+        "output_tokens": 9805,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.515992,
+  "seconds": 95,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"1.1a don't know (first time)\",\"quote\":\"Think of what the last lesson was named after.\",\"what\":\"This lesson has not yet used the name \\\"motor effect\\\", so she must remember a lesson title. Even if she does, the name does not point to \\\"a force\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F7\",\"turn\":\"1.3 don't know (first time)\",\"quote\":\"Something is changing in the coil while the magnet moves.\",\"what\":\"This is not an easier step. She has not been told that a change near a coil does anything, so the hint gives her nothing to choose between the buttons.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.5\",\"quote\":\"When a wire moves relative to a magnetic field, a potential difference is made across its ends, with no cell.\",\"what\":\"She has just watched a magnet move while the coil stayed still, and the rule is now about a wire moving. \\\"Relative to\\\" is never explained (it does not matter which one moves), so the rule does not obviously fit what she saw.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"1.6\",\"quote\":\"A potential difference is also induced if the magnetic field around a conductor changes, for example as a magnet moves in or out of a coil.\",\"what\":\"The magnet-and-coil is offered as a second, different way straight after 1.5, though it is also relative movement, so she cannot tell which rule the demonstration showed. \\\"Wire\\\" also becomes \\\"conductor\\\" with no comment.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F5\",\"turn\":\"1.7\",\"quote\":\"Making a potential difference and a current in this way is called the generator effect. Another name for it is electromagnetic induction.\",\"what\":\"Two new names arrive in one message, straight after \\\"induced\\\" in 1.5, and the message also carries the complete-circuit idea.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F12\",\"turn\":\"1.8\",\"quote\":\"No, as nothing moves or changes\",\"what\":\"The right button carries the reason, so she can pick it without thinking. The reply to 1.4 (\\\"when nothing moves, there is no current\\\") had also just given the answer.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"1.9 none\",\"quote\":\"Here is what a good line says: When it moves relative to a magnetic field. When the magnetic field around it changes.\",\"what\":\"The model line is two fragments, and \\\"it\\\" has no referent in the message. It does not read as a sentence she could copy.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9 some\",\"quote\":\"Partly there: your line makes 1 of the 2 points. Still needed: When the magnetic field around it changes.\",\"what\":\"The feedback counts points and adds a fragment; a teacher would say what she got right and add the missing idea in a sentence. The same pattern recurs at 2.8, 3.10 and 4.7.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9 all\",\"quote\":\"Yes: your line makes every point.\",\"what\":\"The identical stock reply follows every own-words answer (1.9, 2.8, 3.10, 4.7). It tells her nothing about what she wrote.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"2.2\",\"quote\":\"Three things make the induced potential difference bigger: faster movement, a stronger magnetic field, and more turns on the coil.\",\"what\":\"Three ideas come in one message. Only speed was explored; a stronger field and more turns are simply told, with no question and no reason (the key point's reason, that more conductor cuts field lines, is left out).\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"2.2\",\"quote\":\"more turns on the coil\",\"what\":\"\\\"Turns\\\" is never explained as the loops of wire in the coil. She could take it as turning the coil round, and 3.1 and 3.9 then use \\\"turn\\\" in exactly that sense.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"2.4\",\"quote\":\"What do you think the ammeter shows now?\",\"what\":\"She has not been told that this ammeter can show direction (the needle moves the other way), so \\\"a current flowing the other way\\\" is not something she knows a meter can show.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"2.4 don't know (first time)\",\"quote\":\"The movement has been reversed.\",\"what\":\"The hint is a statement that all but gives the answer, not an easier question for her to think about.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"2.5\",\"quote\":\"The direction depends on the direction of movement and the direction of the magnetic field.\",\"what\":\"\\\"The direction\\\" of what? The message does not say it means the induced current or potential difference until its last words.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"L3\",\"turn\":\"2.6\",\"quote\":\"An induced current makes its own magnetic field. That field opposes the change that made it: the movement of the magnet, or the change in the field.\",\"what\":\"This assumes she remembers that a current in a coil makes a magnetic field; the lesson never recalls it. \\\"Opposes the change that made it\\\" is very abstract for a first meeting, with no concrete case until the next question.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"L3\",\"turn\":\"2.7\",\"quote\":\"The induced current makes the coil's near end a north pole too.\",\"what\":\"She has not been told in this lesson that a coil carrying a current has poles like a bar magnet. The sentence will not mean much to her.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"2.7\",\"quote\":\"That field opposes the change that made it: the movement of the magnet\",\"what\":\"The message just before the question already says the field opposes the magnet's movement, so \\\"It pushes back on the magnet\\\" is given.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"3.1\",\"quote\":\"In an alternator, a coil of wire is turned inside a magnetic field. As it turns, it keeps cutting through the field lines\",\"what\":\"\\\"Cutting through the field lines\\\" was never taught in key point 1, though the lesson file has it there. \\\"Alternator\\\" is also used without saying it is a generator that makes AC.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"3.2\",\"quote\":\"Each half turn, the two sides of the coil swap places.\",\"what\":\"With no picture of the coil between the magnets, she cannot see what \\\"sides\\\" or \\\"swap places\\\" mean. I would not expect her to answer this from the words alone.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F8\",\"turn\":\"3.2 don't know (first time)\",\"quote\":\"Reversing the direction of movement reverses what is induced.\",\"what\":\"The hint states the answer rather than asking a smaller question.\",\"severity\":\"minor\"},{\"fault\":\"M1\",\"turn\":\"3.3 to 3.7\",\"quote\":\"The alternator's output therefore keeps reversing.\",\"what\":\"Five tell-only messages follow in a row (AC, slip rings, the graph, the coil's plane, the dynamo) with nothing for her to do. She will tap Next without reading.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F5\",\"turn\":\"3.4\",\"quote\":\"The coil connects to the circuit through slip rings and brushes.\",\"what\":\"Two new parts come in one message. \\\"Brushes\\\" is never explained at all, and slip rings are not described as rings that turn with the coil.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"3.6\",\"quote\":\"The potential difference is greatest when the plane of the coil is parallel to the field lines. It is zero when the plane is at right angles to them.\",\"what\":\"\\\"The plane of the coil\\\" is not explained and no reason or picture is given. It is a bare fact to memorise, and it runs against what she would guess.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F5\",\"turn\":\"3.7\",\"quote\":\"A dynamo has a split-ring commutator instead of slip rings. The commutator swaps the connections every half turn, so the output stays one way: direct current (DC).\",\"what\":\"Three new terms (dynamo, split-ring commutator, direct current) come in one message, and it never says a dynamo is a generator.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"3.9\",\"quote\":\"Higher peaks and more cycles each second\",\"what\":\"\\\"Cycles\\\" and \\\"peaks\\\" have not been explained. \\\"The graph\\\" is also ambiguous: the question does not say whether it is the alternator's or the dynamo's.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P16\",\"turn\":\"3.9 right\",\"quote\":\"Yes: faster movement gives a bigger potential difference, and more turns each second.\",\"what\":\"\\\"More turns each second\\\" clashes with \\\"more turns on the coil\\\" from key point 2. It should say the coil goes round more times each second, so there are more cycles each second.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"3.9 wrong (both)\",\"quote\":\"Not quite: spinning faster gives higher peaks and more cycles each second.\",\"what\":\"Both wrong-answer replies restate the answer with no reason. They should link back to \\\"faster movement gives a bigger potential difference\\\".\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"4.1\",\"quote\":\"It works the opposite way to a loudspeaker.\",\"what\":\"This lesson has not said how a loudspeaker works, so the comparison explains nothing to a first-time learner.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.4 right and don't know\",\"quote\":\"Yes: the coil moves in a magnetic field, so a varying potential difference is induced.\",\"what\":\"The question turns on steady versus varying, but neither the hint (\\\"What does that always do?\\\") nor the right-answer reply says why it varies. Only the \\\"steady\\\" wrong-answer reply explains that the coil keeps changing direction.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"4.6\",\"quote\":\"How does a loudspeaker work the opposite way to a microphone?\",\"what\":\"4.1 already said a microphone turns sound into a varying current and works the opposite way to a loudspeaker. The answer is just that sentence turned round.\",\"severity\":\"minor\"},{\"fault\":\"P8\",\"turn\":\"4.10 don't know (first time)\",\"quote\":\"Faster, stronger, more turns.\",\"what\":\"The hint in a quiz question contains the right button's words, \\\"more turns\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P14\",\"turn\":\"whole script\",\"quote\":\"Connect a coil of wire to a sensitive ammeter, which shows even a tiny current.\",\"what\":\"The script has no circuit, widget or practical for her to try, and no picture is shown or built up anywhere. The magnet-and-coil is only described in words, when this topic is ideal for a try-it-yourself step.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"The end (summary)\",\"quote\":\"Summary, point 2 of 4: Faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger.\",\"what\":\"The four summary points are the own-words model lines repeated word for word. They leave out that no movement means nothing is induced, that reversing the movement reverses the current, and that the induced current opposes the change.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"F2\",\"instances\":2},{\"fault\":\"F3\",\"instances\":4},{\"fault\":\"F5\",\"instances\":3},{\"fault\":\"F7\",\"instances\":1},{\"fault\":\"F8\",\"instances\":4},{\"fault\":\"F12\",\"instances\":1},{\"fault\":\"L3\",\"instances\":3},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"P6\",\"instances\":1},{\"fault\":\"P8\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"P16\",\"instances\":1},{\"fault\":\"new\",\"instances\":10}],\"overall\":\"Not as it is. Key points 1 and 2 are close: the magnet-and-coil predictions work, but \\\"relative to\\\", \\\"turns\\\" and the opposing-field step need plainer wording and a reason. Key point 3 would lose her: \\\"cutting field lines\\\", \\\"plane of the coil\\\", slip rings, brushes and the commutator arrive as told facts with no picture, several new terms to a message, and a question about coil sides she cannot picture. I would want a diagram or hands-on step for the coil and the alternator, and the hints that give the answer or do not help fixed, before she uses it.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "1.1a don't know (first time)",
+      "quote": "Think of what the last lesson was named after.",
+      "what": "This lesson has not yet used the name \"motor effect\", so she must remember a lesson title. Even if she does, the name does not point to \"a force\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F7",
+      "turn": "1.3 don't know (first time)",
+      "quote": "Something is changing in the coil while the magnet moves.",
+      "what": "This is not an easier step. She has not been told that a change near a coil does anything, so the hint gives her nothing to choose between the buttons.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.5",
+      "quote": "When a wire moves relative to a magnetic field, a potential difference is made across its ends, with no cell.",
+      "what": "She has just watched a magnet move while the coil stayed still, and the rule is now about a wire moving. \"Relative to\" is never explained (it does not matter which one moves), so the rule does not obviously fit what she saw.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "1.6",
+      "quote": "A potential difference is also induced if the magnetic field around a conductor changes, for example as a magnet moves in or out of a coil.",
+      "what": "The magnet-and-coil is offered as a second, different way straight after 1.5, though it is also relative movement, so she cannot tell which rule the demonstration showed. \"Wire\" also becomes \"conductor\" with no comment.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.7",
+      "quote": "Making a potential difference and a current in this way is called the generator effect. Another name for it is electromagnetic induction.",
+      "what": "Two new names arrive in one message, straight after \"induced\" in 1.5, and the message also carries the complete-circuit idea.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F12",
+      "turn": "1.8",
+      "quote": "No, as nothing moves or changes",
+      "what": "The right button carries the reason, so she can pick it without thinking. The reply to 1.4 (\"when nothing moves, there is no current\") had also just given the answer.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.9 none",
+      "quote": "Here is what a good line says: When it moves relative to a magnetic field. When the magnetic field around it changes.",
+      "what": "The model line is two fragments, and \"it\" has no referent in the message. It does not read as a sentence she could copy.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 some",
+      "quote": "Partly there: your line makes 1 of the 2 points. Still needed: When the magnetic field around it changes.",
+      "what": "The feedback counts points and adds a fragment; a teacher would say what she got right and add the missing idea in a sentence. The same pattern recurs at 2.8, 3.10 and 4.7.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 all",
+      "quote": "Yes: your line makes every point.",
+      "what": "The identical stock reply follows every own-words answer (1.9, 2.8, 3.10, 4.7). It tells her nothing about what she wrote.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "2.2",
+      "quote": "Three things make the induced potential difference bigger: faster movement, a stronger magnetic field, and more turns on the coil.",
+      "what": "Three ideas come in one message. Only speed was explored; a stronger field and more turns are simply told, with no question and no reason (the key point's reason, that more conductor cuts field lines, is left out).",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.2",
+      "quote": "more turns on the coil",
+      "what": "\"Turns\" is never explained as the loops of wire in the coil. She could take it as turning the coil round, and 3.1 and 3.9 then use \"turn\" in exactly that sense.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "2.4",
+      "quote": "What do you think the ammeter shows now?",
+      "what": "She has not been told that this ammeter can show direction (the needle moves the other way), so \"a current flowing the other way\" is not something she knows a meter can show.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.4 don't know (first time)",
+      "quote": "The movement has been reversed.",
+      "what": "The hint is a statement that all but gives the answer, not an easier question for her to think about.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "2.5",
+      "quote": "The direction depends on the direction of movement and the direction of the magnetic field.",
+      "what": "\"The direction\" of what? The message does not say it means the induced current or potential difference until its last words.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "L3",
+      "turn": "2.6",
+      "quote": "An induced current makes its own magnetic field. That field opposes the change that made it: the movement of the magnet, or the change in the field.",
+      "what": "This assumes she remembers that a current in a coil makes a magnetic field; the lesson never recalls it. \"Opposes the change that made it\" is very abstract for a first meeting, with no concrete case until the next question.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "L3",
+      "turn": "2.7",
+      "quote": "The induced current makes the coil's near end a north pole too.",
+      "what": "She has not been told in this lesson that a coil carrying a current has poles like a bar magnet. The sentence will not mean much to her.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.7",
+      "quote": "That field opposes the change that made it: the movement of the magnet",
+      "what": "The message just before the question already says the field opposes the magnet's movement, so \"It pushes back on the magnet\" is given.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.1",
+      "quote": "In an alternator, a coil of wire is turned inside a magnetic field. As it turns, it keeps cutting through the field lines",
+      "what": "\"Cutting through the field lines\" was never taught in key point 1, though the lesson file has it there. \"Alternator\" is also used without saying it is a generator that makes AC.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "3.2",
+      "quote": "Each half turn, the two sides of the coil swap places.",
+      "what": "With no picture of the coil between the magnets, she cannot see what \"sides\" or \"swap places\" mean. I would not expect her to answer this from the words alone.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.2 don't know (first time)",
+      "quote": "Reversing the direction of movement reverses what is induced.",
+      "what": "The hint states the answer rather than asking a smaller question.",
+      "severity": "minor"
+    },
+    {
+      "fault": "M1",
+      "turn": "3.3 to 3.7",
+      "quote": "The alternator's output therefore keeps reversing.",
+      "what": "Five tell-only messages follow in a row (AC, slip rings, the graph, the coil's plane, the dynamo) with nothing for her to do. She will tap Next without reading.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F5",
+      "turn": "3.4",
+      "quote": "The coil connects to the circuit through slip rings and brushes.",
+      "what": "Two new parts come in one message. \"Brushes\" is never explained at all, and slip rings are not described as rings that turn with the coil.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.6",
+      "quote": "The potential difference is greatest when the plane of the coil is parallel to the field lines. It is zero when the plane is at right angles to them.",
+      "what": "\"The plane of the coil\" is not explained and no reason or picture is given. It is a bare fact to memorise, and it runs against what she would guess.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F5",
+      "turn": "3.7",
+      "quote": "A dynamo has a split-ring commutator instead of slip rings. The commutator swaps the connections every half turn, so the output stays one way: direct current (DC).",
+      "what": "Three new terms (dynamo, split-ring commutator, direct current) come in one message, and it never says a dynamo is a generator.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.9",
+      "quote": "Higher peaks and more cycles each second",
+      "what": "\"Cycles\" and \"peaks\" have not been explained. \"The graph\" is also ambiguous: the question does not say whether it is the alternator's or the dynamo's.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P16",
+      "turn": "3.9 right",
+      "quote": "Yes: faster movement gives a bigger potential difference, and more turns each second.",
+      "what": "\"More turns each second\" clashes with \"more turns on the coil\" from key point 2. It should say the coil goes round more times each second, so there are more cycles each second.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "3.9 wrong (both)",
+      "quote": "Not quite: spinning faster gives higher peaks and more cycles each second.",
+      "what": "Both wrong-answer replies restate the answer with no reason. They should link back to \"faster movement gives a bigger potential difference\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "4.1",
+      "quote": "It works the opposite way to a loudspeaker.",
+      "what": "This lesson has not said how a loudspeaker works, so the comparison explains nothing to a first-time learner.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.4 right and don't know",
+      "quote": "Yes: the coil moves in a magnetic field, so a varying potential difference is induced.",
+      "what": "The question turns on steady versus varying, but neither the hint (\"What does that always do?\") nor the right-answer reply says why it varies. Only the \"steady\" wrong-answer reply explains that the coil keeps changing direction.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.6",
+      "quote": "How does a loudspeaker work the opposite way to a microphone?",
+      "what": "4.1 already said a microphone turns sound into a varying current and works the opposite way to a loudspeaker. The answer is just that sentence turned round.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P8",
+      "turn": "4.10 don't know (first time)",
+      "quote": "Faster, stronger, more turns.",
+      "what": "The hint in a quiz question contains the right button's words, \"more turns\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script",
+      "quote": "Connect a coil of wire to a sensitive ammeter, which shows even a tiny current.",
+      "what": "The script has no circuit, widget or practical for her to try, and no picture is shown or built up anywhere. The magnet-and-coil is only described in words, when this topic is ideal for a try-it-yourself step.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "The end (summary)",
+      "quote": "Summary, point 2 of 4: Faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger.",
+      "what": "The four summary points are the own-words model lines repeated word for word. They leave out that no movement means nothing is induced, that reversing the movement reverses the current, and that the induced current opposes the change.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 10
+    },
+    {
+      "fault": "F3",
+      "instances": 4
+    },
+    {
+      "fault": "F8",
+      "instances": 4
+    },
+    {
+      "fault": "F5",
+      "instances": 3
+    },
+    {
+      "fault": "L3",
+      "instances": 3
+    },
+    {
+      "fault": "F2",
+      "instances": 2
+    },
+    {
+      "fault": "F7",
+      "instances": 1
+    },
+    {
+      "fault": "F12",
+      "instances": 1
+    },
+    {
+      "fault": "P6",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    },
+    {
+      "fault": "P16",
+      "instances": 1
+    },
+    {
+      "fault": "P8",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    }
+  ],
+  "overall": "Not as it is. Key points 1 and 2 are close: the magnet-and-coil predictions work, but \"relative to\", \"turns\" and the opposing-field step need plainer wording and a reason. Key point 3 would lose her: \"cutting field lines\", \"plane of the coil\", slip rings, brushes and the commutator arrive as told facts with no picture, several new terms to a message, and a question about coil sides she cannot picture. I would want a diagram or hands-on step for the coil and the alternator, and the hints that give the answer or do not help fixed, before she uses it."
+}

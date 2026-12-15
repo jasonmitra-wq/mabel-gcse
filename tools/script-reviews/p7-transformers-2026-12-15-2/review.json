@@ -1,0 +1,262 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 16328,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 12212,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 8644
+    },
+    "iterations": [
+      {
+        "input_tokens": 16328,
+        "output_tokens": 12212,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.619104,
+  "seconds": 117,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"3.5\",\"quote\":\"In a circuit, a bigger potential difference pushes a bigger current. A transformer is different: it cannot make extra power, so if it raises the potential difference, the current must go down.\",\"what\":\"Muddled physics. A bigger potential difference across the heater on the secondary side still pushes a bigger current through it, so the transformer is not an exception to that rule. The comparison should be between the secondary and primary currents at the same power; as written she may think the circuit rule stops applying.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"2.7 first step\",\"quote\":\"Flip both sides of Vp/Vs = np/ns, then multiply both sides by Vp: Vs = Vp × (ns/np).\",\"what\":\"Two algebra moves are packed into one step, and \\\"flip both sides\\\" is jargon. Many 15-year-olds will not follow how the equation became Vs = Vp × (ns/np), yet every later calculation depends on it. Show each move on its own line.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"2.2\",\"quote\":\"Each turn of the secondary has the same potential difference induced across it, so more turns give a bigger total.\",\"what\":\"Nothing links this to the input: she is not told that each primary turn has the same share of potential difference as each secondary turn. So she cannot reason from this to \\\"twice the turns gives twice the input\\\", which the next question asks for.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"2.3\",\"quote\":\"so more turns give a bigger total. … Suppose the secondary has twice as many turns as the primary. How do you think the output potential difference compares with the input?\",\"what\":\"The message just before has already said more turns give a bigger total, and only one option is bigger. The prediction is given away.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.3 right answer (also both wrong replies and still doesn't know)\",\"quote\":\"Yes: twice the turns give twice the output potential difference.\",\"what\":\"Imprecise: twice the output of what? It should say the output potential difference is twice the input potential difference.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.3 \\\"It is the same\\\"\",\"quote\":\"Not quite: each turn adds to the total, so twice the turns give twice the output.\",\"what\":\"This is the identical reply given for \\\"It is half as big\\\". It does not address why she thought the output would be the same or smaller.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.8\",\"quote\":\"Next: np = 500, ns = 25 and Vp = 4000 V. What is the secondary potential difference, in V?\",\"what\":\"The first practice question is bare symbols with no transformer described in words. She met these symbols only two messages earlier and has to decode them before she can start.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.8 first wrong number\",\"quote\":\"Check your working and have one more go: Next: np = 500, ns = 25 and Vp = 4000 V.\",\"what\":\"The question is pasted back with its \\\"Next:\\\" still on the front, so it reads as a glitch.\",\"severity\":\"minor\"},{\"fault\":\"P7\",\"turn\":\"2.8 first wrong number\",\"quote\":\"Check your working and have one more go\",\"what\":\"After a wrong answer she gets the same question with no hint. The useful diagnosis (the ratio is upside down) only arrives together with the answer after her second wrong try, when she can no longer use it.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P7\",\"turn\":\"3.6 first wrong number\",\"quote\":\"Check your working and have one more go: A transformer is connected to the 230 V mains.\",\"what\":\"Again a wrong answer earns only a repeat of the question with no easier step. The hint to find the power output first is held back until the answer is given.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6\",\"quote\":\"What current is drawn from the supply, in A?\",\"what\":\"She has not been told that \\\"current drawn from the supply\\\" means the primary current Ip. The worked example only found Is, so this needs a rearrangement she has never been shown.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.7\",\"quote\":\"Real transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise.\",\"what\":\"This comes after question 3.6, which never said the transformer was 100% efficient. The assumption she needed is given one step too late.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.8 none\",\"quote\":\"Here is what a good line says: The current goes down. Power output equals power input.\",\"what\":\"The model line is two disconnected sentences with no \\\"because\\\", so it does not show the reasoning the question asked for (\\\"and why\\\").\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.4\",\"quote\":\"Power stations send out a huge power. The cables need a current as small as possible.\",\"what\":\"Awkward and clipped. \\\"Send out a huge power\\\" is not natural English, and it does not say why the cables need a small current (to waste less as heat) or how a huge power can go with a small current.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"4.5\",\"quote\":\"The cables need a current as small as possible. … Why is electricity sent along the cables at a very high potential difference?\",\"what\":\"The message just before says the current must be small, and only one option mentions current. She can pick it without thinking about potential difference at all.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P4\",\"turn\":\"4.5 right answer\",\"quote\":\"Yes: a smaller current means much less power is lost as heat in the cables.\",\"what\":\"The key step of key point 4 is that, for the same power, a higher potential difference means a smaller current. On the main path this is never said in key point 4; it appears only in the wrong-answer and don't-know branches.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"4.7\",\"quote\":\"Step-up transformers at the power station raise the potential difference to a very high value for the cables. Step-down transformers lower it again, to 230 V for homes.\",\"what\":\"The own-words question straight after asks exactly this, so she only has to copy the previous message.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.5\",\"quote\":\"Iron is used because it is easily magnetised.\",\"what\":\"\\\"Easily magnetised\\\" is not explained, and she is not told what the core is for (to carry the changing field from one coil to the other). That appears only as a hint in the quiz.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"1.2b\",\"quote\":\"A current that flows one way only, like the current from a cell, is called direct current (DC).\",\"what\":\"This breaks the flow between \\\"a transformer is…\\\" and the coils. It repeats what the wrong-answer reply at 1.1b already said, and DC is glossed again at 1.9. It belongs just before 1.9.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9\",\"quote\":\"The transformer is connected to a steady direct current (DC) instead.\",\"what\":\"You connect a transformer to a supply, not to a current. It should say the primary coil is connected to a steady DC supply, such as a battery.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"2.6\",\"quote\":\"Vp/Vs = np/ns. Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary.\",\"what\":\"The idea of a ratio, the equation and four new symbols all arrive in one bubble. It should be split so the equation and its symbols come in two steps.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.10 (same at 2.10, 3.8, 4.7)\",\"quote\":\"Partly there: your line makes 1 of the 2 points. Still needed:\",\"what\":\"The own-words feedback is a mechanical tally, identical at all four own-words steps. \\\"Yes: your line makes every point.\\\" tells her nothing about what she actually wrote.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.1a onwards (every wrong-answer reply)\",\"quote\":\"Not quite:\",\"what\":\"Every wrong-answer reply in the lesson opens with the same two words, and every right one with \\\"Yes:\\\". This is the same stock-opener problem as F14 and she will stop reading them.\",\"severity\":\"minor\"},{\"fault\":\"P14\",\"turn\":\"1.3 to 2.6\",\"quote\":\"Both coils are wound round the same iron core: a ring of iron that links the two coils.\",\"what\":\"The script shows no picture built up of the two coils on the core and nothing hands-on, such as changing the turns and watching the output. She has to imagine a transformer from words alone.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"M1\",\"turn\":\"1.2 to 1.6\",\"quote\":\"Button: Next\",\"what\":\"Six telling messages in a row (1.2, 1.2b, 1.3, 1.4, 1.5, 1.6) with only Next to tap before she is asked anything. She is likely to drift.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary\",\"quote\":\"Summary, point 2 of 4: A step-up transformer has more turns on the secondary coil than on the primary, and a step-down transformer has fewer.\",\"what\":\"The summary leaves out both equations (Vp/Vs = np/ns and Vs × Is = Vp × Ip). Point 4 also never says why the grid uses a high potential difference (smaller current, less heat lost), which is the main idea of key point 4.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"new\",\"instances\":15},{\"fault\":\"F8\",\"instances\":3},{\"fault\":\"P7\",\"instances\":2},{\"fault\":\"P4\",\"instances\":1},{\"fault\":\"F3\",\"instances\":1},{\"fault\":\"F1\",\"instances\":1},{\"fault\":\"P6\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"M1\",\"instances\":1}],\"overall\":\"Not quite as it is. The order is sensible and most of the physics is sound, but I would fix three things before she uses it: the misleading line at 3.5 that a transformer is \\\"different\\\" from a circuit, the compressed \\\"flip both sides\\\" rearrangement at 2.7 that every calculation relies on, and the missing main-path link in key point 4 between high potential difference and small current for the same power. Several questions are answered by the message just before them (2.3, 4.5, 4.7), and a wrong number earns only a repeat of the question with no help. It is also a long run of Next buttons with no picture or hands-on step in the script, so I would expect her attention to drop in key point 1.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "3.5",
+      "quote": "In a circuit, a bigger potential difference pushes a bigger current. A transformer is different: it cannot make extra power, so if it raises the potential difference, the current must go down.",
+      "what": "Muddled physics. A bigger potential difference across the heater on the secondary side still pushes a bigger current through it, so the transformer is not an exception to that rule. The comparison should be between the secondary and primary currents at the same power; as written she may think the circuit rule stops applying.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "2.7 first step",
+      "quote": "Flip both sides of Vp/Vs = np/ns, then multiply both sides by Vp: Vs = Vp × (ns/np).",
+      "what": "Two algebra moves are packed into one step, and \"flip both sides\" is jargon. Many 15-year-olds will not follow how the equation became Vs = Vp × (ns/np), yet every later calculation depends on it. Show each move on its own line.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "2.2",
+      "quote": "Each turn of the secondary has the same potential difference induced across it, so more turns give a bigger total.",
+      "what": "Nothing links this to the input: she is not told that each primary turn has the same share of potential difference as each secondary turn. So she cannot reason from this to \"twice the turns gives twice the input\", which the next question asks for.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.3",
+      "quote": "so more turns give a bigger total. … Suppose the secondary has twice as many turns as the primary. How do you think the output potential difference compares with the input?",
+      "what": "The message just before has already said more turns give a bigger total, and only one option is bigger. The prediction is given away.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3 right answer (also both wrong replies and still doesn't know)",
+      "quote": "Yes: twice the turns give twice the output potential difference.",
+      "what": "Imprecise: twice the output of what? It should say the output potential difference is twice the input potential difference.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3 \"It is the same\"",
+      "quote": "Not quite: each turn adds to the total, so twice the turns give twice the output.",
+      "what": "This is the identical reply given for \"It is half as big\". It does not address why she thought the output would be the same or smaller.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8",
+      "quote": "Next: np = 500, ns = 25 and Vp = 4000 V. What is the secondary potential difference, in V?",
+      "what": "The first practice question is bare symbols with no transformer described in words. She met these symbols only two messages earlier and has to decode them before she can start.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8 first wrong number",
+      "quote": "Check your working and have one more go: Next: np = 500, ns = 25 and Vp = 4000 V.",
+      "what": "The question is pasted back with its \"Next:\" still on the front, so it reads as a glitch.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P7",
+      "turn": "2.8 first wrong number",
+      "quote": "Check your working and have one more go",
+      "what": "After a wrong answer she gets the same question with no hint. The useful diagnosis (the ratio is upside down) only arrives together with the answer after her second wrong try, when she can no longer use it.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P7",
+      "turn": "3.6 first wrong number",
+      "quote": "Check your working and have one more go: A transformer is connected to the 230 V mains.",
+      "what": "Again a wrong answer earns only a repeat of the question with no easier step. The hint to find the power output first is held back until the answer is given.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6",
+      "quote": "What current is drawn from the supply, in A?",
+      "what": "She has not been told that \"current drawn from the supply\" means the primary current Ip. The worked example only found Is, so this needs a rearrangement she has never been shown.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.7",
+      "quote": "Real transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise.",
+      "what": "This comes after question 3.6, which never said the transformer was 100% efficient. The assumption she needed is given one step too late.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.8 none",
+      "quote": "Here is what a good line says: The current goes down. Power output equals power input.",
+      "what": "The model line is two disconnected sentences with no \"because\", so it does not show the reasoning the question asked for (\"and why\").",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.4",
+      "quote": "Power stations send out a huge power. The cables need a current as small as possible.",
+      "what": "Awkward and clipped. \"Send out a huge power\" is not natural English, and it does not say why the cables need a small current (to waste less as heat) or how a huge power can go with a small current.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.5",
+      "quote": "The cables need a current as small as possible. … Why is electricity sent along the cables at a very high potential difference?",
+      "what": "The message just before says the current must be small, and only one option mentions current. She can pick it without thinking about potential difference at all.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P4",
+      "turn": "4.5 right answer",
+      "quote": "Yes: a smaller current means much less power is lost as heat in the cables.",
+      "what": "The key step of key point 4 is that, for the same power, a higher potential difference means a smaller current. On the main path this is never said in key point 4; it appears only in the wrong-answer and don't-know branches.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.7",
+      "quote": "Step-up transformers at the power station raise the potential difference to a very high value for the cables. Step-down transformers lower it again, to 230 V for homes.",
+      "what": "The own-words question straight after asks exactly this, so she only has to copy the previous message.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.5",
+      "quote": "Iron is used because it is easily magnetised.",
+      "what": "\"Easily magnetised\" is not explained, and she is not told what the core is for (to carry the changing field from one coil to the other). That appears only as a hint in the quiz.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.2b",
+      "quote": "A current that flows one way only, like the current from a cell, is called direct current (DC).",
+      "what": "This breaks the flow between \"a transformer is…\" and the coils. It repeats what the wrong-answer reply at 1.1b already said, and DC is glossed again at 1.9. It belongs just before 1.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9",
+      "quote": "The transformer is connected to a steady direct current (DC) instead.",
+      "what": "You connect a transformer to a supply, not to a current. It should say the primary coil is connected to a steady DC supply, such as a battery.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "2.6",
+      "quote": "Vp/Vs = np/ns. Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary.",
+      "what": "The idea of a ratio, the equation and four new symbols all arrive in one bubble. It should be split so the equation and its symbols come in two steps.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.10 (same at 2.10, 3.8, 4.7)",
+      "quote": "Partly there: your line makes 1 of the 2 points. Still needed:",
+      "what": "The own-words feedback is a mechanical tally, identical at all four own-words steps. \"Yes: your line makes every point.\" tells her nothing about what she actually wrote.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1a onwards (every wrong-answer reply)",
+      "quote": "Not quite:",
+      "what": "Every wrong-answer reply in the lesson opens with the same two words, and every right one with \"Yes:\". This is the same stock-opener problem as F14 and she will stop reading them.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P14",
+      "turn": "1.3 to 2.6",
+      "quote": "Both coils are wound round the same iron core: a ring of iron that links the two coils.",
+      "what": "The script shows no picture built up of the two coils on the core and nothing hands-on, such as changing the turns and watching the output. She has to imagine a transformer from words alone.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "M1",
+      "turn": "1.2 to 1.6",
+      "quote": "Button: Next",
+      "what": "Six telling messages in a row (1.2, 1.2b, 1.3, 1.4, 1.5, 1.6) with only Next to tap before she is asked anything. She is likely to drift.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary",
+      "quote": "Summary, point 2 of 4: A step-up transformer has more turns on the secondary coil than on the primary, and a step-down transformer has fewer.",
+      "what": "The summary leaves out both equations (Vp/Vs = np/ns and Vs × Is = Vp × Ip). Point 4 also never says why the grid uses a high potential difference (smaller current, less heat lost), which is the main idea of key point 4.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 15
+    },
+    {
+      "fault": "F8",
+      "instances": 3
+    },
+    {
+      "fault": "P7",
+      "instances": 2
+    },
+    {
+      "fault": "P4",
+      "instances": 1
+    },
+    {
+      "fault": "F3",
+      "instances": 1
+    },
+    {
+      "fault": "F1",
+      "instances": 1
+    },
+    {
+      "fault": "P6",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it is. The order is sensible and most of the physics is sound, but I would fix three things before she uses it: the misleading line at 3.5 that a transformer is \"different\" from a circuit, the compressed \"flip both sides\" rearrangement at 2.7 that every calculation relies on, and the missing main-path link in key point 4 between high potential difference and small current for the same power. Several questions are answered by the message just before them (2.3, 4.5, 4.7), and a wrong number earns only a repeat of the question with no help. It is also a long run of Next buttons with no picture or hands-on step in the script, so I would expect her attention to drop in key point 1."
+}

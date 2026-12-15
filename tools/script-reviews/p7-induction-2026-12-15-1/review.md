@@ -1,0 +1,60 @@
+# Review: p7-induction (2026-12-15)
+
+Reviewer claude-fable-5-2, effort medium, 0 screenshots, 36 findings, cost $0.6727.
+
+## Counts (made in code from the findings)
+
+- new: 15
+- F3: 5
+- F7: 4
+- F8: 3
+- P6: 3
+- P16: 1
+- F2: 1
+- P4: 1
+- F5: 1
+- F1: 1
+- P14: 1
+
+## Findings
+
+- **1.3 don't know (first time)** [F7, would confuse or mislead her] "A current in a wire makes a magnetic field. Could a moving magnet do the reverse, and make a current?" — The easier step is harder than the question. It leans on a fact this lesson has not yet reminded her of (not until 2.6), asks her to reason by symmetry, and is a yes/no question that the three buttons do not answer.
+- **1.3** [F8, minor] "Connect a coil of wire to a sensitive ammeter, which shows even a tiny current." — With 1.1 saying moving a wire in a field 'can make a potential difference, and a current', and 1.2 stressing a 'tiny current', the prediction 'A small current' is all but given.
+- **1.3 wrong answer 'A current only once it stops' (then 1.4)** [F8, a teacher would correct it] "Not quite: the current flows while the magnet moves, not after it stops." — On this branch she is told there is no current after the magnet stops, and the very next question asks what the ammeter shows when the magnet is held still.
+- **1.4 right answer** [P16, would confuse or mislead her] "Yes: when nothing moves, there is no current." — This is too sweeping. Three messages later (1.6) she is told a potential difference is induced 'even when nothing moves' if the field changes, which contradicts the rule she has just been praised for.
+- **1.6** [new, a teacher would correct it] "A potential difference is also induced if the magnetic field around a conductor, such as a wire, changes even when nothing moves." — The sentence is muddled: without a comma, 'changes even when nothing moves' reads as one run-on phrase. It also brings in the new word 'conductor' in the middle of a new idea.
+- **1.6** [F3, would confuse or mislead her] "For example, the current in a nearby coil is switched on or off." — She has not been told in this lesson that a current in a coil makes a magnetic field (that comes at 2.6). She cannot see why switching a current would change the field, so the example explains nothing.
+- **1.2** [P6, a teacher would correct it] "Connect a coil of wire to a sensitive ammeter, which shows even a tiny current. Its needle moves one way or the other, to show which way the current flows. There is no cell. Then push a magnet into the coil." — One message carries four or five ideas: the set-up, the sensitive ammeter, the needle's direction, no cell, and the action. It should be built up in steps, ideally with a picture.
+- **1.2** [F3, minor] "Connect a coil of wire" — 'Coil' is used from here on, but what a coil is (loops or turns of wire) is not said until 2.2b.
+- **1.8 right answer** [new, a teacher would correct it] "Yes: with no movement and no change in the field, nothing is induced." — She has just tapped 'No, nothing is induced' and the reply opens 'Yes:', while both wrong options begin with 'Yes'. Praise for a 'No' answer should not start with 'Yes'.
+- **1.8 don't know (first time)** [new, minor] "What made the ammeter show a current before?" — This is an open question, but she is given the same Yes/No buttons, none of which answers it.
+- **1.9 don't know** [F7, minor] "A good line would be: a potential difference is induced when a conductor moves relative to a magnetic field, or when the field around it changes." — There is no easier step here: 'don't know' goes straight to the model answer, so she never has to produce anything. The same happens at 2.8, 3.10 and 4.7.
+- **2.2 don't know (first time)** [F7, a teacher would correct it] "Which magnet has more field lines for the wire to cut through?" — She has never been told that a stronger magnet has more (closer) field lines, so the hint needs an idea the lesson has not taught.
+- **2.2 wrong answer 'Turning the magnet round'** [F3, minor] "Not quite: that changes the direction, not the size." — The direction of the induced potential difference has not been taught yet (it comes at 2.4 and 2.5), so 'the direction' has no meaning for her here, and it gives away what 2.5 is about to teach.
+- **2.2b** [P6, minor] "More turns on the coil, meaning more loops of wire, help too: more wire cuts through the field lines. So three things matter: faster movement, a stronger field and more turns." — A new factor, its reason, the meaning of 'turns' and a summary of all three are packed into one message. The third factor is simply told, where the other two were predicted.
+- **2.3** [new, minor] "With the same resistance, a bigger induced potential difference gives a bigger induced current." — 'With the same resistance' arrives with no context: the resistance of what? A first-time reader will not see why it is mentioned.
+- **2.7** [F2, minor] "What does this do?" — The question is vague: 'this' could be the current, the pole or the push. Ask 'What does the coil do to the magnet?'
+- **2.7 don't know (first time)** [new, minor] "Two north poles: do they attract or repel?" — A sensible smaller question, but the buttons shown are still the original three, and none of them says 'repel'.
+- **2.7b** [new, a teacher would correct it] "The rule is always the same: the magnetic field of an induced current opposes the change that made it." — The rule is generalised from a single case. She is never shown that pulling the magnet out makes the near end a south pole that pulls the magnet back, so she may conclude the coil always repels the magnet. 'Always the same' as what is also unclear.
+- **2.8** [P4, minor] "In one line: what three things make the induced potential difference bigger?" — The own-words check for key point 2 covers only the three factors. Direction and reversing are never recalled again, either here or in the quiz.
+- **3.1** [F3, minor] "An alternator is a generator with a coil of wire turning round and round in a magnetic field." — 'Generator' as a machine has not been explained; she has only met 'the generator effect'. The key point's line 'This is how generators make electricity' was left out of key point 1.
+- **3.2** [new, a teacher would correct it] "Picture a rectangle of wire turning between two magnets. Each half turn, its left and right sides swap places, so each side now moves through the field the other way." — This is a hard three-dimensional picture to build from words alone, in a 50-word question. Without a diagram many first-time learners will be lost here.
+- **3.3** [new, minor] "The alternator's output therefore keeps reversing. A current that keeps reversing direction is called alternating current (AC)." — The step before was about the potential difference reversing; this one slides to 'output' and then 'current' without saying that the reversing potential difference drives a reversing current.
+- **3.4b** [F3, a teacher would correct it] "Brushes press on the rings, so the coil stays connected while it turns." — 'Brushes' is used without saying what they are (fixed contacts joined to the circuit). Nor is she told why rings are needed at all (fixed wires would twist).
+- **3.5** [F5, a teacher would correct it] "One up-and-down of the wave is one cycle, and its highest points are the peaks." — Two new terms, 'cycle' and 'peaks', arrive in the same message as the new graph.
+- **3.6** [P6, would confuse or mislead her] "The plane of the coil is the flat face it lies in. The potential difference is greatest when that face is parallel to the field lines, as its sides then cut the lines fastest. It is zero when the face is at right angles to them." — Three ideas in one message: 'plane', where the maximum is, and where the zero is. There is no picture, no explanation of why it is zero, and no question to check it. This is the hardest idea in the lesson and it is simply told.
+- **3.9** [new, minor] "Yes: faster movement gives a bigger potential difference, so higher peaks. The coil also goes round more times each second, so there are more cycles." — The key point also says a stronger magnet or more turns gives a higher peak (without more cycles). The script never says so, and that contrast is exactly what would test her understanding.
+- **4.2** [new, minor] "Sound waves are pressure variations in the air." — 'Pressure variations' is textbook wording a 15-year-old will not follow without a gloss (the air being squashed and stretched). 'Diaphragm' is introduced in the same message.
+- **4.4** [F8, minor] "A microphone uses the generator effect to turn sound into a varying current." — 4.1 has already said the output is 'varying', so the right option 'A varying potential difference' can be picked by matching the word.
+- **4.6** [new, minor] "It varies by more" — The right-answer button is awkward wording. 'The current gets bigger' or 'bigger swings in the current' would be clearer to her.
+- **4.6 right answer** [new, a teacher would correct it] "Yes: the coil moves further and faster, so a bigger potential difference is induced, and the current varies by more." — The question says only that the diaphragm moves 'further'; 'and faster' appears from nowhere. The link (further in the same time means faster) is the whole explanation and is never given. The same gap is in both wrong-answer replies.
+- **4.6 don't know (first time)** [F7, a teacher would correct it] "Faster movement gives a bigger induced potential difference." — This is a bare statement, not an easier question, and it is about 'faster' when she was told 'further', so it does not connect to what she was asked.
+- **4.6 don't know (again)** [new, minor] "Louder means the coil moves further and faster, so a bigger potential difference is induced." — The final answer stops at the potential difference and never answers the question asked, which was what happens to the current.
+- **4.7** [new, minor] "The coil moves in a magnetic field, so a varying potential difference is induced" — The question asks how sound becomes a varying current, but neither checked point mentions the current. A line can be told it 'makes every point' without answering the question.
+- **Summary, points 1 to 4** [F1, minor] "Faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger." — The four summary points are the four own-words model answers word for word. They leave out direction and reversing, the opposing rule, and the AC and DC graphs, so the summary does not sum up what was taught.
+- **Every wrong-answer reply (for example 2.7) and every own-words reply (1.9, 2.8, 3.10, 4.7)** [new, minor] "Not quite: two north poles repel. The coil pushes back on the magnet. / Yes: your line makes every point." — Every wrong answer, however far off, gets 'Not quite:', and every own-words success gets the identical 'Yes: your line makes every point.' It reads as a machine and tells her nothing about her own line.
+- **Whole script** [P14, a teacher would correct it] "Then push a magnet into the coil." — Nothing is hands-on. The magnet-and-coil experiment is only described, and there is no widget to push the magnet faster, flip it or add turns, though this topic is ideal for one. With the rotating coil also described in words only, I would expect her to drift (M1).
+
+## Overall
+
+Not quite as it stands, though it is close. The sequence is sound and the physics is mostly right. Before she uses it I would fix the places that would really mislead or lose her: the 1.4 feedback 'when nothing moves, there is no current', which 1.6 then contradicts; the 1.6 example that depends on a fact not yet given; the 'Yes:' reply to a 'No' answer at 1.8; the plane-of-the-coil message at 3.6; and the unexplained 'further and faster' at 4.6. Several 'don't know' steps are harder than the question, or are not questions at all, or do not fit the buttons. The rotating-coil steps and the experiment need a picture or something she can try, since at present the whole lesson is words and buttons.

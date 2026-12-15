@@ -1,0 +1,374 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 15950,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 11889,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 6643
+    },
+    "iterations": [
+      {
+        "input_tokens": 15950,
+        "output_tokens": 11889,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.60316,
+  "seconds": 111,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"F3\",\"turn\":\"1.1b\",\"quote\":\"Yes: AC keeps reversing direction, like the output of an alternator.\",\"what\":\"\\\"Alternator\\\" is used without any reminder of what one is. If she has forgotten it, the comparison adds nothing.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"1.1b don't know (first time)\",\"quote\":\"Think of the alternator's graph: a wave above and below zero.\",\"what\":\"The hint for a girl who is already stuck leans on an alternator and its graph, neither of which this lesson has explained. It will not help her if she does not remember AC.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.1b wrong answer (keeps getting bigger)\",\"quote\":\"Not quite: AC keeps reversing direction.\",\"what\":\"The reply only states the right answer. It does not say what is wrong with her idea that the current keeps growing.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"1.2\",\"quote\":\"A transformer is a device that changes the size of an alternating potential difference.\",\"what\":\"She has only been told what an alternating current is. \\\"Alternating potential difference\\\" is used without saying it is a potential difference that keeps reversing direction.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"1.2\",\"quote\":\"A transformer is a device that changes the size of an alternating potential difference.\",\"what\":\"This repeats the welcome almost word for word (\\\"a device that changes the size of a potential difference\\\"). The welcome could simply have named the transformer.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.5\",\"quote\":\"Both coils are wound on the iron core.\",\"what\":\"\\\"The iron core\\\" arrives as if she already knows it. Nothing says it is a piece of iron that links the two coils, and no message points her to a picture, so she cannot imagine the arrangement.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"1.7\",\"quote\":\"What do you think the changing field does to the secondary coil?\",\"what\":\"The answer was given in the reply to 1.1a (\\\"a changing magnetic field induces a potential difference across the coil\\\"), and 1.6 has just said \\\"this changing field\\\". It is a recall question dressed up as a prediction.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.7 right answer\",\"quote\":\"Yes: a changing magnetic field induces a potential difference, here an alternating one.\",\"what\":\"\\\"Here an alternating one\\\" is slipped in with no reason. She is not told that the output alternates because the field keeps reversing.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.7 wrong answer (permanent magnet)\",\"quote\":\"Not quite: the changing field induces a potential difference across the secondary coil.\",\"what\":\"The reply states the right answer but does not touch her idea about a permanent magnet.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"1.9\",\"quote\":\"The transformer is connected to a steady direct current (DC) instead.\",\"what\":\"Direct current has not been explained on the main path; it is named only if she picked one wrong button at 1.1b. She needs \\\"a current that flows one way only\\\" before this question.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P8\",\"turn\":\"1.9\",\"quote\":\"No, as the field does not change\",\"what\":\"The right button contains the explanation, so she can pick it without thinking. Together with the hint \\\"Does a steady current make a field that changes?\\\" the answer is handed over.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9 wrong answer (a bigger potential difference)\",\"quote\":\"Not quite: steady DC makes a steady field, and a field that does not change induces nothing.\",\"what\":\"This is the same reply as for the other wrong button. It does not fit an answer about a bigger potential difference.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.10 some points\",\"quote\":\"Partly there: your line makes 1 of the 2 points. Still needed: The changing field induces a potential difference across the secondary coil.\",\"what\":\"Counting points reads like a mark scheme, not a teacher. It does not say which part she got right, and she gets no chance to add the missing part herself.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"1.10 none\",\"quote\":\"Here is what a good line says: It makes a changing magnetic field in the iron core.\",\"what\":\"\\\"It\\\" has nothing to refer to inside the message. It should say \\\"The alternating current in the primary coil\\\".\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"2.1\",\"quote\":\"The two coils can have different numbers of turns.\",\"what\":\"\\\"Turns\\\" is never explained as the loops of wire in a coil, yet all of key point 2 depends on the word.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.3\",\"quote\":\"Suppose the secondary has twice as many turns as the primary. How do you think the output compares with the input?\",\"what\":\"She has only been told that more secondary turns give a bigger total. Nothing links the input potential difference to the primary turns, so \\\"twice\\\" is a guess rather than something she can reason out.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P7\",\"turn\":\"2.3 don't know (first time)\",\"quote\":\"Each turn of the secondary coil adds the same amount.\",\"what\":\"This restates 2.2, which she has just read. It is not an easier step or a smaller question.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.3 don't know (again)\",\"quote\":\"More turns on the secondary coil give a bigger output potential difference.\",\"what\":\"The final reply does not answer the question. It never says the output is twice the input, so she leaves the step without the answer.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.3 wrong answer (the same)\",\"quote\":\"Not quite: each turn adds to the total, so more turns give a bigger output.\",\"what\":\"The reply does not give the actual answer, that the output is twice as big.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.5\",\"quote\":\"A transformer with fewer turns on the secondary coil makes the potential difference smaller.\",\"what\":\"Fewer than what? It should say fewer turns on the secondary than on the primary. Step 2.4 has the same gap with \\\"more turns on the secondary coil\\\".\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.6\",\"quote\":\"Here is the transformer equation: Vp/Vs = np/ns.\",\"what\":\"The equation is dropped in with no link to what she has just worked out (twice the turns, twice the output). She is not shown that it says the two ratios are equal.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.7 first step\",\"quote\":\"Rearrange the equation: Vs = Vp × (ns/np).\",\"what\":\"The rearrangement is done in one unexplained jump from Vp/Vs = np/ns. Many 15-year-olds cannot do this algebra themselves, and she has to reuse it in the next question.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"2.7 card\",\"quote\":\"The primary potential difference is 230 V. What is the secondary potential difference?\",\"what\":\"Step 2.6 called these the input and output potential differences. The card switches to \\\"primary\\\" and \\\"secondary potential difference\\\" without saying they are the same things.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.8 first wrong number\",\"quote\":\"Check your working and have one more go: Your turn. A transformer has 500 turns on its primary coil and 25 on its secondary.\",\"what\":\"The whole question is pasted in again, \\\"Your turn.\\\" included, with no hint. If she typed 80000 she is not told the ratio is upside down until her second try has also failed.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.10\",\"quote\":\"\\\"Step-up has more turns on the secondary coil than on the primary\\\", \\\"Step-down has fewer turns on the secondary coil\\\"\",\"what\":\"A good one-line answer such as \\\"whether the secondary has more or fewer turns than the primary\\\" may be marked as missing a point. The canned replies then tell a girl who understood that she is only \\\"partly there\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"3.1\",\"quote\":\"If a transformer were 100% efficient, the power output would equal the power input.\",\"what\":\"\\\"100% efficient\\\" is not explained as meaning no energy is wasted. The sentence defines the term by the very thing it is being used to explain.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"3.2\",\"quote\":\"Power = potential difference × current. For a 100% efficient transformer, Vs × Is = Vp × Ip. Vs × Is is the power output, and Vp × Ip the power input, in watts (W). Ip is the input current and Is the output current, in amperes (A).\",\"what\":\"One bubble holds the power equation, the transformer power equation, what each side means and two new symbols. It should be split, with P = V × I recalled first.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.3\",\"quote\":\"What must the output current do?\",\"what\":\"The output current does not \\\"do\\\" or \\\"become\\\" anything; it is a tenth of the input current. \\\"Become 10 times smaller\\\" does not say smaller than what, and \\\"10 times smaller\\\" is itself loose wording.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.3\",\"quote\":\"Yes: the power stays the same, so the current becomes 10 times smaller.\",\"what\":\"From earlier circuit work she expects a bigger potential difference to push a bigger current. Nowhere here or in key point 4 is that clash addressed, so she is likely to think the two ideas contradict each other.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F3\",\"turn\":\"3.4 card\",\"quote\":\"The primary current is 20 A. What is the secondary current?\",\"what\":\"Step 3.2 called Ip and Is the \\\"input current\\\" and \\\"output current\\\". The card changes to \\\"primary current\\\" and \\\"secondary current\\\" without saying so.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"3.5\",\"quote\":\"You can also find the current drawn from the supply, which is the primary current, for a given power output: Ip = (Vs × Is) ÷ Vp.\",\"what\":\"The exact formula for the next question is handed over just before it, so 3.6 is only substitution. \\\"For a given power output\\\" is also wording a 15-year-old would not follow.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6 first wrong number\",\"quote\":\"Check your working and have one more go: Your turn. A transformer is connected to the 230 V mains.\",\"what\":\"Again the question is repeated word for word, \\\"Your turn.\\\" included, with no hint about what might have gone wrong.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6 wrong answer (200)\",\"quote\":\"Not quite: 2 A. Divide the power output by the supply's potential difference, 230 V: 460 ÷ 230 = 2 A.\",\"what\":\"460 appears with no working. The reply should first show power output = 23 × 20 = 460 W.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.8 some points\",\"quote\":\"Partly there: your line makes 1 of the 2 points. Still needed: Power output equals power input.\",\"what\":\"This is the same mark-scheme reply as before. It does not link the missing point to what she wrote.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"4.4\",\"quote\":\"For the same power, a higher potential difference means a smaller current, because power = potential difference × current.\",\"what\":\"This was taught and tested in 3.3 and 3.8, and \\\"Power = potential difference × current\\\" was stated in 3.2. It is said again as if new.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"4.5\",\"quote\":\"Why is electricity sent along the cables at a very high potential difference?\",\"what\":\"Step 4.4 has just said a higher potential difference means a smaller current, and 4.3 that less current means less heat. The right button only joins the two, and the hint \\\"What happens to the current when the potential difference is higher?\\\" asks for what 4.4 stated.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.5 wrong answer (travels faster)\",\"quote\":\"Not quite: the reason is that the current is smaller, so less heat is lost.\",\"what\":\"The reply does not say why \\\"faster\\\" is wrong; it only gives the right answer.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"4.7\",\"quote\":\"In one line: why does sending electricity at a high potential difference waste less energy?\",\"what\":\"This is the question from 4.5 again, two steps after its answer was shown. The second marking point, \\\"Less power is lost as heat in the cables\\\", is little more than the question's own \\\"waste less energy\\\".\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"4.13 don't know (again)\",\"quote\":\"Is = (Vp × Ip) ÷ Vs = 2000 ÷ 2000 = 1 A.\",\"what\":\"The step 400 × 5 = 2000 is missed out. \\\"2000 ÷ 2000\\\" looks like a slip, when one 2000 is the power in watts and the other is the potential difference in volts.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"Summary, point 1 of 4\",\"quote\":\"The alternating current makes a changing magnetic field in the iron core\",\"what\":\"\\\"The alternating current\\\" does not say where it is. It should say \\\"An alternating current in the primary coil\\\".\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary (points 1 to 4)\",\"quote\":\"Summary, point 2 of 4: A step-up transformer has more turns on the secondary coil than on the primary, and a step-down transformer has fewer.\",\"what\":\"The summary leaves out all three equations (Vp/Vs = np/ns, Vs × Is = Vp × Ip, P = I²R) and the fact that a transformer needs AC. These are the things she most needs to take away.\",\"severity\":\"minor\"},{\"fault\":\"P14\",\"turn\":\"whole script (1.3 to 1.8)\",\"quote\":\"A basic transformer has two coils of wire. The coil connected to the supply is called the primary coil.\",\"what\":\"No message in the script points to a picture or anything to try. The structure is given in words only, through five \\\"Next\\\" bubbles in a row, so she may not form a picture of it and may get bored.\",\"severity\":\"a teacher would correct it\"}],\"counts\":[{\"fault\":\"F3\",\"instances\":8},{\"fault\":\"F8\",\"instances\":4},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"F2\",\"instances\":2},{\"fault\":\"P8\",\"instances\":1},{\"fault\":\"P7\",\"instances\":1},{\"fault\":\"P6\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"new\",\"instances\":22}],\"overall\":\"Not quite as it is. The physics is sound and the order is sensible, but several words are used before they are explained (turns, iron core, direct current, alternating potential difference, 100% efficient). The rearrangement to Vs = Vp × (ns/np) is done in one unexplained jump, and nothing deals with the clash between \\\"higher potential difference, smaller current\\\" and what she already believes about circuits. Several replies do not fit the answer they follow, the retry on calculations gives no hint, and key point 4 asks the same question twice just after answering it. I would fix those, and point her to a picture of the transformer, before letting her use it.\"}",
+  "findings": [
+    {
+      "fault": "F3",
+      "turn": "1.1b",
+      "quote": "Yes: AC keeps reversing direction, like the output of an alternator.",
+      "what": "\"Alternator\" is used without any reminder of what one is. If she has forgotten it, the comparison adds nothing.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1b don't know (first time)",
+      "quote": "Think of the alternator's graph: a wave above and below zero.",
+      "what": "The hint for a girl who is already stuck leans on an alternator and its graph, neither of which this lesson has explained. It will not help her if she does not remember AC.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1b wrong answer (keeps getting bigger)",
+      "quote": "Not quite: AC keeps reversing direction.",
+      "what": "The reply only states the right answer. It does not say what is wrong with her idea that the current keeps growing.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.2",
+      "quote": "A transformer is a device that changes the size of an alternating potential difference.",
+      "what": "She has only been told what an alternating current is. \"Alternating potential difference\" is used without saying it is a potential difference that keeps reversing direction.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.2",
+      "quote": "A transformer is a device that changes the size of an alternating potential difference.",
+      "what": "This repeats the welcome almost word for word (\"a device that changes the size of a potential difference\"). The welcome could simply have named the transformer.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.5",
+      "quote": "Both coils are wound on the iron core.",
+      "what": "\"The iron core\" arrives as if she already knows it. Nothing says it is a piece of iron that links the two coils, and no message points her to a picture, so she cannot imagine the arrangement.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.7",
+      "quote": "What do you think the changing field does to the secondary coil?",
+      "what": "The answer was given in the reply to 1.1a (\"a changing magnetic field induces a potential difference across the coil\"), and 1.6 has just said \"this changing field\". It is a recall question dressed up as a prediction.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.7 right answer",
+      "quote": "Yes: a changing magnetic field induces a potential difference, here an alternating one.",
+      "what": "\"Here an alternating one\" is slipped in with no reason. She is not told that the output alternates because the field keeps reversing.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.7 wrong answer (permanent magnet)",
+      "quote": "Not quite: the changing field induces a potential difference across the secondary coil.",
+      "what": "The reply states the right answer but does not touch her idea about a permanent magnet.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.9",
+      "quote": "The transformer is connected to a steady direct current (DC) instead.",
+      "what": "Direct current has not been explained on the main path; it is named only if she picked one wrong button at 1.1b. She needs \"a current that flows one way only\" before this question.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P8",
+      "turn": "1.9",
+      "quote": "No, as the field does not change",
+      "what": "The right button contains the explanation, so she can pick it without thinking. Together with the hint \"Does a steady current make a field that changes?\" the answer is handed over.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 wrong answer (a bigger potential difference)",
+      "quote": "Not quite: steady DC makes a steady field, and a field that does not change induces nothing.",
+      "what": "This is the same reply as for the other wrong button. It does not fit an answer about a bigger potential difference.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.10 some points",
+      "quote": "Partly there: your line makes 1 of the 2 points. Still needed: The changing field induces a potential difference across the secondary coil.",
+      "what": "Counting points reads like a mark scheme, not a teacher. It does not say which part she got right, and she gets no chance to add the missing part herself.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.10 none",
+      "quote": "Here is what a good line says: It makes a changing magnetic field in the iron core.",
+      "what": "\"It\" has nothing to refer to inside the message. It should say \"The alternating current in the primary coil\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.1",
+      "quote": "The two coils can have different numbers of turns.",
+      "what": "\"Turns\" is never explained as the loops of wire in a coil, yet all of key point 2 depends on the word.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3",
+      "quote": "Suppose the secondary has twice as many turns as the primary. How do you think the output compares with the input?",
+      "what": "She has only been told that more secondary turns give a bigger total. Nothing links the input potential difference to the primary turns, so \"twice\" is a guess rather than something she can reason out.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P7",
+      "turn": "2.3 don't know (first time)",
+      "quote": "Each turn of the secondary coil adds the same amount.",
+      "what": "This restates 2.2, which she has just read. It is not an easier step or a smaller question.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3 don't know (again)",
+      "quote": "More turns on the secondary coil give a bigger output potential difference.",
+      "what": "The final reply does not answer the question. It never says the output is twice the input, so she leaves the step without the answer.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.3 wrong answer (the same)",
+      "quote": "Not quite: each turn adds to the total, so more turns give a bigger output.",
+      "what": "The reply does not give the actual answer, that the output is twice as big.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.5",
+      "quote": "A transformer with fewer turns on the secondary coil makes the potential difference smaller.",
+      "what": "Fewer than what? It should say fewer turns on the secondary than on the primary. Step 2.4 has the same gap with \"more turns on the secondary coil\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.6",
+      "quote": "Here is the transformer equation: Vp/Vs = np/ns.",
+      "what": "The equation is dropped in with no link to what she has just worked out (twice the turns, twice the output). She is not shown that it says the two ratios are equal.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.7 first step",
+      "quote": "Rearrange the equation: Vs = Vp × (ns/np).",
+      "what": "The rearrangement is done in one unexplained jump from Vp/Vs = np/ns. Many 15-year-olds cannot do this algebra themselves, and she has to reuse it in the next question.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.7 card",
+      "quote": "The primary potential difference is 230 V. What is the secondary potential difference?",
+      "what": "Step 2.6 called these the input and output potential differences. The card switches to \"primary\" and \"secondary potential difference\" without saying they are the same things.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8 first wrong number",
+      "quote": "Check your working and have one more go: Your turn. A transformer has 500 turns on its primary coil and 25 on its secondary.",
+      "what": "The whole question is pasted in again, \"Your turn.\" included, with no hint. If she typed 80000 she is not told the ratio is upside down until her second try has also failed.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.10",
+      "quote": "\"Step-up has more turns on the secondary coil than on the primary\", \"Step-down has fewer turns on the secondary coil\"",
+      "what": "A good one-line answer such as \"whether the secondary has more or fewer turns than the primary\" may be marked as missing a point. The canned replies then tell a girl who understood that she is only \"partly there\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.1",
+      "quote": "If a transformer were 100% efficient, the power output would equal the power input.",
+      "what": "\"100% efficient\" is not explained as meaning no energy is wasted. The sentence defines the term by the very thing it is being used to explain.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "3.2",
+      "quote": "Power = potential difference × current. For a 100% efficient transformer, Vs × Is = Vp × Ip. Vs × Is is the power output, and Vp × Ip the power input, in watts (W). Ip is the input current and Is the output current, in amperes (A).",
+      "what": "One bubble holds the power equation, the transformer power equation, what each side means and two new symbols. It should be split, with P = V × I recalled first.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.3",
+      "quote": "What must the output current do?",
+      "what": "The output current does not \"do\" or \"become\" anything; it is a tenth of the input current. \"Become 10 times smaller\" does not say smaller than what, and \"10 times smaller\" is itself loose wording.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.3",
+      "quote": "Yes: the power stays the same, so the current becomes 10 times smaller.",
+      "what": "From earlier circuit work she expects a bigger potential difference to push a bigger current. Nowhere here or in key point 4 is that clash addressed, so she is likely to think the two ideas contradict each other.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F3",
+      "turn": "3.4 card",
+      "quote": "The primary current is 20 A. What is the secondary current?",
+      "what": "Step 3.2 called Ip and Is the \"input current\" and \"output current\". The card changes to \"primary current\" and \"secondary current\" without saying so.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.5",
+      "quote": "You can also find the current drawn from the supply, which is the primary current, for a given power output: Ip = (Vs × Is) ÷ Vp.",
+      "what": "The exact formula for the next question is handed over just before it, so 3.6 is only substitution. \"For a given power output\" is also wording a 15-year-old would not follow.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6 first wrong number",
+      "quote": "Check your working and have one more go: Your turn. A transformer is connected to the 230 V mains.",
+      "what": "Again the question is repeated word for word, \"Your turn.\" included, with no hint about what might have gone wrong.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6 wrong answer (200)",
+      "quote": "Not quite: 2 A. Divide the power output by the supply's potential difference, 230 V: 460 ÷ 230 = 2 A.",
+      "what": "460 appears with no working. The reply should first show power output = 23 × 20 = 460 W.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.8 some points",
+      "quote": "Partly there: your line makes 1 of the 2 points. Still needed: Power output equals power input.",
+      "what": "This is the same mark-scheme reply as before. It does not link the missing point to what she wrote.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "4.4",
+      "quote": "For the same power, a higher potential difference means a smaller current, because power = potential difference × current.",
+      "what": "This was taught and tested in 3.3 and 3.8, and \"Power = potential difference × current\" was stated in 3.2. It is said again as if new.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.5",
+      "quote": "Why is electricity sent along the cables at a very high potential difference?",
+      "what": "Step 4.4 has just said a higher potential difference means a smaller current, and 4.3 that less current means less heat. The right button only joins the two, and the hint \"What happens to the current when the potential difference is higher?\" asks for what 4.4 stated.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.5 wrong answer (travels faster)",
+      "quote": "Not quite: the reason is that the current is smaller, so less heat is lost.",
+      "what": "The reply does not say why \"faster\" is wrong; it only gives the right answer.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.7",
+      "quote": "In one line: why does sending electricity at a high potential difference waste less energy?",
+      "what": "This is the question from 4.5 again, two steps after its answer was shown. The second marking point, \"Less power is lost as heat in the cables\", is little more than the question's own \"waste less energy\".",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "4.13 don't know (again)",
+      "quote": "Is = (Vp × Ip) ÷ Vs = 2000 ÷ 2000 = 1 A.",
+      "what": "The step 400 × 5 = 2000 is missed out. \"2000 ÷ 2000\" looks like a slip, when one 2000 is the power in watts and the other is the potential difference in volts.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "Summary, point 1 of 4",
+      "quote": "The alternating current makes a changing magnetic field in the iron core",
+      "what": "\"The alternating current\" does not say where it is. It should say \"An alternating current in the primary coil\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary (points 1 to 4)",
+      "quote": "Summary, point 2 of 4: A step-up transformer has more turns on the secondary coil than on the primary, and a step-down transformer has fewer.",
+      "what": "The summary leaves out all three equations (Vp/Vs = np/ns, Vs × Is = Vp × Ip, P = I²R) and the fact that a transformer needs AC. These are the things she most needs to take away.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script (1.3 to 1.8)",
+      "quote": "A basic transformer has two coils of wire. The coil connected to the supply is called the primary coil.",
+      "what": "No message in the script points to a picture or anything to try. The structure is given in words only, through five \"Next\" bubbles in a row, so she may not form a picture of it and may get bored.",
+      "severity": "a teacher would correct it"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 22
+    },
+    {
+      "fault": "F3",
+      "instances": 8
+    },
+    {
+      "fault": "F8",
+      "instances": 4
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F2",
+      "instances": 2
+    },
+    {
+      "fault": "P8",
+      "instances": 1
+    },
+    {
+      "fault": "P7",
+      "instances": 1
+    },
+    {
+      "fault": "P6",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it is. The physics is sound and the order is sensible, but several words are used before they are explained (turns, iron core, direct current, alternating potential difference, 100% efficient). The rearrangement to Vs = Vp × (ns/np) is done in one unexplained jump, and nothing deals with the clash between \"higher potential difference, smaller current\" and what she already believes about circuits. Several replies do not fit the answer they follow, the retry on calculations gives no hint, and key point 4 asks the same question twice just after answering it. I would fix those, and point her to a picture of the transformer, before letting her use it."
+}

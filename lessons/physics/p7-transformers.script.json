@@ -10,7 +10,7 @@
     {
      "id": "1.1",
      "type": "say",
-     "text": "Welcome! This lesson is about a device that changes the size of a potential difference, and about why electricity is sent along cables at a very high potential difference."
+     "text": "Welcome! This lesson is about transformers, and about why electricity is sent along cables at a very high potential difference."
     },
     {
      "id": "1.1a",
@@ -63,15 +63,15 @@
        "branch": "big"
       }
      ],
-     "right": "Yes: AC keeps reversing direction, like the output of an alternator.",
+     "right": "Yes: AC keeps reversing direction, again and again.",
      "wrong": {
       "other": "Not quite: a current that keeps reversing direction.",
-      "dc": "Not quite: that is direct current (DC). AC keeps reversing direction.",
-      "big": "Not quite: AC keeps reversing direction."
+      "dc": "Not quite: a current that flows one way only is direct current (DC). AC keeps reversing direction.",
+      "big": "Not quite: the size of AC goes up and down, but the key thing is that its direction keeps reversing."
      },
      "idk": [
       {
-       "hint": "Think of the alternator's graph: a wave above and below zero."
+       "hint": "The word alternating means taking turns, first one way, then the other."
       }
      ],
      "answerWhy": "Alternating current keeps reversing direction."
@@ -79,7 +79,7 @@
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. A transformer is a device that changes the size of an alternating potential difference."
+     "text": "Now this lesson. A transformer is a device that changes the size of an alternating potential difference: one that keeps reversing direction, like AC."
     },
     {
      "id": "1.3",
@@ -94,7 +94,7 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "Both coils are wound on the iron core. Iron is used because it is easily magnetised."
+     "text": "Both coils are wound round the same iron core: a ring of iron that links the two coils. The core carries the changing magnetic field from one coil to the other. Iron is used because it is easily magnetised: it becomes a strong magnet as soon as a field acts on it."
     },
     {
      "id": "1.6",
@@ -105,26 +105,26 @@
      "id": "1.7",
      "type": "ask",
      "kind": "tap",
-     "question": "What do you think the changing field does to the secondary coil?",
+     "question": "No wire joins the two coils. Do you think anything happens in the secondary coil?",
      "options": [
       {
-       "text": "Induces a potential difference across it",
+       "text": "Yes, a potential difference is induced across it",
        "branch": "right"
       },
       {
-       "text": "Nothing, as no wire joins the coils",
+       "text": "No, as no wire joins the coils",
        "branch": "nowire"
       },
       {
-       "text": "Turns it into a permanent magnet",
+       "text": "Yes, it becomes a permanent magnet",
        "branch": "perm"
       }
      ],
-     "right": "Yes: a changing magnetic field induces a potential difference, here an alternating one.",
+     "right": "Yes: the changing field induces a potential difference. The field keeps reversing, so this potential difference alternates too.",
      "wrong": {
-      "other": "Not quite: induces a potential difference across it.",
+      "other": "Not quite: yes, a potential difference is induced across it.",
       "nowire": "Not quite: no wire is needed. The changing field induces a potential difference across the secondary coil.",
-      "perm": "Not quite: the changing field induces a potential difference across the secondary coil."
+      "perm": "Not quite: a permanent magnet keeps its magnetism, but here the field keeps changing. That changing field induces a potential difference across the secondary coil."
      },
      "idk": [
       {
@@ -139,13 +139,18 @@
      "text": "If the secondary coil is part of a complete circuit, an alternating current flows in it too."
     },
     {
+     "id": "1.2b",
+     "type": "say",
+     "text": "A current that flows one way only, like the current from a cell, is called direct current (DC)."
+    },
+    {
      "id": "1.9",
      "type": "ask",
      "kind": "tap",
-     "question": "The transformer is connected to a steady direct current (DC) instead. Is anything induced across the secondary coil?",
+     "question": "The primary coil is connected to a steady DC supply, such as a battery, instead. Is anything induced across the secondary coil?",
      "options": [
       {
-       "text": "No, as the field does not change",
+       "text": "No, nothing is induced",
        "branch": "right"
       },
       {
@@ -159,9 +164,9 @@
      ],
      "right": "Right: steady DC makes a steady field. With no change, nothing is induced. A transformer only works with AC.",
      "wrong": {
-      "other": "Not quite: no, as the field does not change.",
+      "other": "Not quite: no, nothing is induced.",
       "steady": "Not quite: steady DC makes a steady field, and a field that does not change induces nothing.",
-      "bigger": "Not quite: steady DC makes a steady field, and a field that does not change induces nothing."
+      "bigger": "Not quite: nothing is induced at all, big or small. Steady DC makes a steady field, and a field that does not change induces nothing."
      },
      "idk": [
       {
@@ -175,10 +180,10 @@
      "type": "own",
      "prompt": "In one line: how does an alternating current in the primary coil make a potential difference across the secondary coil?",
      "points": [
-      "It makes a changing magnetic field in the iron core",
+      "The alternating current in the primary coil makes a changing magnetic field in the iron core",
       "The changing field induces a potential difference across the secondary coil"
      ],
-     "idk": "No problem. A good line would be: the alternating current makes a changing magnetic field in the iron core, and that changing field induces a potential difference across the secondary coil."
+     "idk": "No problem. A good line would be: the alternating current in the primary coil makes a changing magnetic field in the iron core, and that changing field induces a potential difference across the secondary coil."
     }
    ]
   },
@@ -189,67 +194,78 @@
     {
      "id": "2.1",
      "type": "say",
-     "text": "The two coils can have different numbers of turns. This sets the size of the output potential difference."
+     "text": "Each loop of wire in a coil is called a turn. The two coils can have different numbers of turns, and this sets the size of the output potential difference."
     },
     {
      "id": "2.2",
      "type": "say",
-     "text": "Here is why. The same changing magnetic field passes through every turn of the secondary coil. Each turn has the same potential difference induced across it, and more turns give a bigger total."
+     "text": "Here is why. The same changing field passes through every turn of both coils, so each turn, on either coil, has the same share of potential difference."
+    },
+    {
+     "id": "2.2b",
+     "type": "say",
+     "text": "The input potential difference is shared out across the primary's turns. The output is the total across all the secondary's turns."
     },
     {
      "id": "2.3",
      "type": "ask",
      "kind": "tap",
-     "question": "Suppose the secondary has twice as many turns as the primary. How do you think the output compares with the input?",
+     "question": "Suppose the secondary has twice as many turns as the primary. How do you think the output potential difference compares with the input?",
      "options": [
       {
-       "text": "It is twice as big",
+       "text": "It is twice the input",
        "branch": "right"
       },
       {
-       "text": "It is half as big",
+       "text": "It is half the input",
        "branch": "smaller"
       },
       {
-       "text": "It is the same",
+       "text": "It is the same as the input",
        "branch": "same"
       }
      ],
-     "right": "Yes: twice the turns give twice the output potential difference.",
+     "right": "Yes: each turn has the same share, so twice the turns give an output twice the input.",
      "wrong": {
-      "other": "Not quite: it is twice as big.",
-      "smaller": "Not quite: each turn adds to the total, so twice the turns give twice the output.",
-      "same": "Not quite: each turn adds to the total, so more turns give a bigger output."
+      "other": "Not quite: it is twice the input.",
+      "smaller": "Not quite: half would need half as many secondary turns. With twice the turns, the output is twice the input.",
+      "same": "Not quite: that needs the same number of turns on both coils. With twice the turns, the output is twice the input."
      },
      "idk": [
       {
-       "hint": "Each turn of the secondary coil adds the same amount."
+       "hint": "Each turn has the same share. If the primary has 100 turns and the secondary 200, how do the totals compare?"
       }
      ],
-     "answerWhy": "More turns on the secondary coil give a bigger output potential difference."
+     "answerWhy": "With twice as many turns on the secondary, the output potential difference is twice the input."
     },
     {
      "id": "2.4",
      "type": "say",
-     "text": "A transformer that makes the potential difference bigger, with more turns on the secondary coil, is called a step-up transformer."
+     "text": "If the secondary coil has more turns than the primary, the potential difference goes up. This is called a step-up transformer."
     },
     {
      "id": "2.5",
      "type": "say",
-     "text": "A transformer with fewer turns on the secondary coil makes the potential difference smaller. It is called a step-down transformer."
+     "text": "With fewer secondary turns than primary turns, the potential difference goes down instead: a step-down transformer."
     },
     {
      "id": "2.6",
      "type": "say",
-     "text": "Here is the transformer equation: Vp/Vs = np/ns. Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary."
+     "text": "The transformer equation says the ratio of the potential differences equals the ratio of the turns: Vp/Vs = np/ns."
+    },
+    {
+     "id": "2.6b",
+     "type": "say",
+     "text": "Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary."
     },
     {
      "id": "2.7",
      "type": "worked",
      "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
-     "question": "A transformer has 100 turns on its primary coil and 1000 turns on its secondary coil. The primary potential difference is 230 V. What is the secondary potential difference?",
+     "question": "A transformer has 100 turns on its primary coil and 1000 turns on its secondary coil. The primary (input) potential difference is 230 V. What is the secondary (output) potential difference?",
      "steps": [
-      "Rearrange the equation: Vs = Vp × (ns/np).",
+      "Turn both fractions upside down: Vs/Vp = ns/np. (If two fractions are equal, their upside-down versions are equal too.)",
+      "Multiply both sides by Vp: Vs = Vp × (ns/np).",
       "Put in the numbers: Vs = 230 × (1000 ÷ 100) = 230 × 10.",
       "Work it out: Vs = 2300 V."
      ],
@@ -262,7 +278,7 @@
      "id": "2.8",
      "type": "ask",
      "kind": "number",
-     "question": "Your turn. A transformer has 500 turns on its primary coil and 25 on its secondary. The primary potential difference is 4000 V. What is the secondary potential difference, in V?",
+     "question": "Try one: Vp = 4000 V, np = 500 and ns = 25. What is the secondary potential difference, in V?",
      "answer": {
       "value": 200,
       "unit": "V",
@@ -324,7 +340,7 @@
      "prompt": "In one line: what decides whether a transformer is step-up or step-down?",
      "points": [
       "Step-up has more turns on the secondary coil than on the primary",
-      "Step-down has fewer turns on the secondary coil"
+      "Step-down has fewer turns on the secondary coil than on the primary"
      ],
      "idk": "No problem. A good line would be: a step-up transformer has more turns on the secondary coil than on the primary, and a step-down transformer has fewer."
     }
@@ -337,44 +353,49 @@
     {
      "id": "3.1",
      "type": "say",
-     "text": "Now power. If a transformer were 100% efficient, the power output would equal the power input."
+     "text": "Now power. A 100% efficient transformer wastes no energy, so its power output equals its power input."
     },
     {
      "id": "3.2",
      "type": "say",
-     "text": "Power = potential difference × current. For a 100% efficient transformer, Vs × Is = Vp × Ip. Vs × Is is the power output, and Vp × Ip the power input, in watts (W). Ip is the input current and Is the output current, in amperes (A)."
+     "text": "Remember: power = potential difference × current, in watts (W)."
+    },
+    {
+     "id": "3.2b",
+     "type": "say",
+     "text": "For a 100% efficient transformer this gives Vs × Is = Vp × Ip. Ip is the primary (input) current and Is the secondary (output) current, in amperes (A)."
     },
     {
      "id": "3.3",
      "type": "ask",
      "kind": "tap",
-     "question": "Suppose the output potential difference is 10 times the input. What must the output current do?",
+     "question": "Suppose the output potential difference is 10 times the input. How do you think the output current compares with the input current?",
      "options": [
       {
-       "text": "Become 10 times smaller",
+       "text": "It is a tenth of the input current",
        "branch": "right"
       },
       {
-       "text": "Become 10 times bigger",
+       "text": "It is 10 times the input current",
        "branch": "bigger"
       },
       {
-       "text": "Stay the same",
+       "text": "It is the same as the input current",
        "branch": "same"
       }
      ],
-     "right": "Yes: the power stays the same, so the current becomes 10 times smaller.",
+     "right": "Yes: the power is the same on both sides, so the output current is a tenth of the input current.",
      "wrong": {
-      "other": "Not quite: become 10 times smaller.",
-      "bigger": "Not quite: then the power output would be 100 times the input. The current becomes 10 times smaller.",
-      "same": "Not quite: then the power output would be 10 times the input. The current becomes 10 times smaller."
+      "other": "Not quite: it is a tenth of the input current.",
+      "bigger": "Not quite: then the power output would be 100 times the input. The output current is a tenth of the input current.",
+      "same": "Not quite: then the power output would be 10 times the input. The output current is a tenth of the input current."
      },
      "idk": [
       {
        "hint": "Power output = power input. If the potential difference goes up, what must happen to the current?"
       }
      ],
-     "answerWhy": "The power stays the same, so if the potential difference is 10 times bigger, the current is 10 times smaller."
+     "answerWhy": "The power is the same on both sides, so 10 times the potential difference means a tenth of the current."
     },
     {
      "id": "3.4",
@@ -394,13 +415,18 @@
     {
      "id": "3.5",
      "type": "say",
-     "text": "You can also find the current drawn from the supply, which is the primary current, for a given power output: Ip = (Vs × Is) ÷ Vp."
+     "text": "The power is the same on both sides. So where the potential difference is higher, on the secondary of a step-up transformer, the current is lower."
+    },
+    {
+     "id": "3.5b",
+     "type": "say",
+     "text": "To find the current drawn from the supply, the primary current Ip, divide the power by the supply's potential difference: Ip = (Vs × Is) ÷ Vp."
     },
     {
      "id": "3.6",
      "type": "ask",
      "kind": "number",
-     "question": "Your turn. A transformer is connected to the 230 V mains. It supplies 23 V to a heater, with a current of 20 A. What current is drawn from the supply, in A?",
+     "question": "A 100% efficient transformer is connected to the 230 V mains. It supplies 23 V to a heater, with a current of 20 A. What current is drawn from the supply, in A?",
      "answer": {
       "value": 2,
       "unit": "A",
@@ -415,11 +441,11 @@
      "right": "Yes: power output = 23 × 20 = 460 W, so Ip = 460 ÷ 230 = 2 A.",
      "wrong": {
       "other": "Not quite: 2 A. Power output = 23 × 20 = 460 W. Ip = 460 ÷ 230 = 2 A.",
-      "swap": "Not quite: 2 A. Divide the power output by the supply's potential difference, 230 V: 460 ÷ 230 = 2 A."
+      "swap": "Not quite: 2 A. Power output = 23 × 20 = 460 W. Divide this by the supply's potential difference, 230 V: 460 ÷ 230 = 2 A."
      },
      "idk": [
       {
-       "hint": "First find the power output: 23 V × 20 A."
+       "hint": "The power drawn from the supply equals the power output. First find the power output: 23 V × 20 A."
       }
      ],
      "answerWhy": "Power output = 23 × 20 = 460 W, so the current drawn from the 230 V supply is 460 ÷ 230 = 2 A."
@@ -435,7 +461,7 @@
      "prompt": "In one line: what happens to the current when a transformer steps up the potential difference, and why?",
      "points": [
       "The current goes down",
-      "Power output equals power input"
+      "This is because the power output equals the power input"
      ],
      "idk": "No problem. A good line would be: when a transformer steps up the potential difference the current goes down, because the power output equals the power input."
     }
@@ -490,36 +516,36 @@
     {
      "id": "4.4",
      "type": "say",
-     "text": "For the same power, a higher potential difference means a smaller current, because power = potential difference × current."
+     "text": "The same power can be sent with a very high potential difference and a small current, or a low potential difference and a large current."
     },
     {
      "id": "4.5",
      "type": "ask",
      "kind": "tap",
-     "question": "Why is electricity sent along the cables at a very high potential difference?",
+     "question": "Why do you think electricity is sent along the cables at a very high potential difference?",
      "options": [
       {
        "text": "The current is smaller, so less heat is lost",
        "branch": "right"
       },
       {
-       "text": "The cables' resistance becomes smaller",
-       "branch": "res"
+       "text": "The cables can carry a bigger current",
+       "branch": "bigcur"
       },
       {
        "text": "The energy travels along faster",
        "branch": "fast"
       }
      ],
-     "right": "Yes: a smaller current means much less power is lost as heat in the cables.",
+     "right": "Yes: for the same power, a very high potential difference means a small current, and a small current wastes much less power as heat.",
      "wrong": {
       "other": "Not quite: the current is smaller, so less heat is lost.",
-      "res": "Not quite: the resistance does not change. The current is smaller, so less heat is lost.",
-      "fast": "Not quite: the reason is that the current is smaller, so less heat is lost."
+      "bigcur": "Not quite: a higher potential difference means a smaller current, not a bigger one, so less heat is lost.",
+      "fast": "Not quite: the speed is not the point. For the same power, a higher potential difference means a smaller current, so less heat is lost."
      },
      "idk": [
       {
-       "hint": "What happens to the current when the potential difference is higher?"
+       "hint": "Power = potential difference × current. For the same power, what does a higher potential difference do to the current?"
       }
      ],
      "answerWhy": "A high potential difference means a smaller current, so much less power is lost as heat in the cables."
@@ -527,17 +553,17 @@
     {
      "id": "4.6",
      "type": "say",
-     "text": "Step-up transformers at the power station raise the potential difference to a very high value for the cables. Step-down transformers lower it again, to 230 V for homes."
+     "text": "Step-up transformers at the power station raise the potential difference for the cables. Step-down transformers lower it again for homes."
     },
     {
      "id": "4.7",
      "type": "own",
-     "prompt": "In one line: why does sending electricity at a high potential difference waste less energy?",
+     "prompt": "In one line: why does the National Grid use step-up and step-down transformers?",
      "points": [
-      "The current is smaller",
-      "Less power is lost as heat in the cables"
+      "Step-up transformers raise the potential difference so the current in the cables is small and less energy is lost",
+      "Step-down transformers lower it to 230 V, safe for homes"
      ],
-     "idk": "No problem. A good line would be: a high potential difference means a smaller current, so less power is lost as heat in the cables."
+     "idk": "No problem. A good line would be: step-up transformers raise the potential difference so the current in the cables is small and less energy is lost as heat, and step-down transformers lower it to 230 V for homes."
     },
     {
      "id": "4.8",
@@ -698,7 +724,7 @@
        "hint": "Power input = 400 × 5. Divide that by 2000 V."
       }
      ],
-     "answerWhy": "Is = (Vp × Ip) ÷ Vs = 2000 ÷ 2000 = 1 A.",
+     "answerWhy": "Power input = 400 × 5 = 2000 W. Is = 2000 W ÷ 2000 V = 1 A.",
      "quiz": true
     },
     {

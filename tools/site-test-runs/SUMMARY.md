@@ -226,3 +226,10 @@ One line per run: date | id | mode | result | broken | looks wrong | would quit 
 - 2026-12-13 | p5-newtons-laws | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p5-newtons-laws | $0.0798
 - 2026-12-13 | p6-light | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p6-light | $0.1064
 - 2026-12-13 | p6-sound | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-13/p6-sound | $0.0493
+- 2026-12-15 | p7-motor-effect | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-motor-effect | $0.0584
+- 2026-12-15 | p7-induction | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-induction | $0.0586
+- 2026-12-15 | p7-transformers | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-transformers | $0.0875
+- 2026-12-15 | p7-magnets | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-magnets-2 | $0.0557
+- 2026-12-15 | p7-motor-effect | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-motor-effect-2 | $0.0397
+- 2026-12-15 | p7-induction | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-induction-2 | $0.0393
+- 2026-12-15 | p7-transformers | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-15/p7-transformers-2 | $0.0522

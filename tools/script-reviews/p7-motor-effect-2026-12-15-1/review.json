@@ -1,0 +1,279 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 17388,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 12278,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 8550
+    },
+    "iterations": [
+      {
+        "input_tokens": 17388,
+        "output_tokens": 12278,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.6302240000000001,
+  "seconds": 116,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, two quick questions from the last lesson. What do we call the region around a magnet where its force acts?\",\"what\":\"The lesson opens by testing her on an earlier lesson. A first-time learner has not been told this here, so she can only guess.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.1a don't know (first time)\",\"quote\":\"A compass needle turns anywhere in this region round a magnet.\",\"what\":\"The hint does not make the question easier. It gives another fact about the region but nothing that helps her choose its name.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"1.1b\",\"quote\":\"Second: a current flows in a straight wire. What does the current make around the wire?\",\"what\":\"Nothing in this lesson has told her that a current makes a magnetic field. The whole lesson builds on this idea, yet it is treated as revision.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"1.1b\",\"quote\":\"A permanent magnet\",\"what\":\"'Permanent magnet' is used as an answer choice, and again in 1.3, before anything says what one is.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.3\",\"quote\":\"What do you think happens to the wire?\",\"what\":\"The welcome in 1.1 already said 'a magnet can push on a wire that carries a current', so this prediction has been given away.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.3 don't know (first time)\",\"quote\":\"The current makes the wire a bit like a magnet. What does a magnet do to another magnet nearby?\",\"what\":\"Saying the wire is 'a bit like a magnet' steers her towards the wrong button 'It becomes a permanent magnet'. The hint's own question (attract or repel) is also not what the buttons offer.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.4a\",\"quote\":\"The wire is a conductor: a material that a current can flow through.\",\"what\":\"A wire is an object, not a material. Better: a conductor is something a current can flow through, such as a metal wire.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"1.5\",\"quote\":\"A magnetic field has a direction: from the N (north) pole to the S (south) pole. The force on the wire acts at right angles to both the current and the field.\",\"what\":\"Two new ideas in one message: the field's direction and the force's direction. The second is a hard three-dimensional idea and needs its own step and a picture.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.6 don't know (first time)\",\"quote\":\"Picture the wire lying along the field lines, crossing none of them.\",\"what\":\"The hint relies on the idea that the wire must cross the field to feel a force, which is not taught until 1.7. It gives her nothing to reason from.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.8\",\"quote\":\"The current in the wire is reversed. What do you think happens to the force?\",\"what\":\"In 1.6 the wire was turned parallel to the field and the force was zero, and nothing says it has been turned back. A careful girl would say the force 'stays the same' (zero) or 'becomes zero' and be told she is wrong.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F2\",\"turn\":\"1.10 don't know (first time)\",\"quote\":\"Reverse it once, then reverse it again. Where does it point?\",\"what\":\"'It' is the force, but the force is not named anywhere in the message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.11\",\"quote\":\"In one line: what is the motor effect, and how can you reverse the force?\",\"what\":\"Two separate questions are squeezed into 'one line'. The replies are also mechanical ('Yes: your line makes every point', 'your line makes 1 of the 2 points') and the same stock wording returns at 2.7, 3.9 and 4.10.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"2.4\",\"quote\":\"A memory aid is FBI: thumb for Force, index finger for B, the symbol for the magnetic field, and middle finger for I, the symbol for current.\",\"what\":\"Two new symbols, B and I, arrive in the same message as the thumb rule and the memory aid. B is called 'the symbol for the magnetic field' here but 'magnetic flux density' in 3.3.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F1\",\"turn\":\"2.6b\",\"quote\":\"Yes: reversing the current reverses the force, so it now acts upwards.\",\"what\":\"'Reversing the current reverses the force' has already been asked and told at 1.8, 1.11 and 2.5. This third question on it needs no use of the hand, coming straight after 2.5 and 2.6.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"3.1 don't know (first time)\",\"quote\":\"A bigger current makes a stronger field round the wire. Would that give more push or less?\",\"what\":\"The hint names the right button ('A bigger current'), so the question that follows is already answered.\",\"severity\":\"minor\"},{\"fault\":\"P6\",\"turn\":\"3.4\",\"quote\":\"F is the force in newtons (N), B the magnetic flux density in tesla (T), I the current in amperes (A), and l the length of wire in the field, in metres (m). B I l means B × I × l.\",\"what\":\"The equation, four symbols, four units and the meaning of 'B I l' all come in one bubble of nearly 60 words. That is a lot for a first meeting and would be better built up.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6 first wrong number\",\"quote\":\"Check your working and have one more go:\",\"what\":\"Even when her number shows a known slip (1.2 for leaving out the length, 4.8 for adding), the first reply gives no pointer at all. She only gets help after a second wrong answer.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"3.7\",\"quote\":\"Here is a worked example. Tap \\\"Show the first step\\\" under it to see each step in turn.\",\"what\":\"The message is word for word the same as 3.5. Nothing in the bubble says this example is a new kind, finding the current.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.7 first step\",\"quote\":\"Start from F = B I l. Divide both sides by B × l: I = F ÷ (B l).\",\"what\":\"The rearrangement is done in one jump. Many 15-year-olds need to see F ÷ (B l) = I written out, or the numbers put in first, before this makes sense.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"3.7b\",\"quote\":\"In the same way, B = F ÷ (I l), and l = F ÷ (B I).\",\"what\":\"'In the same way' points back to a card that is no longer in the message. Two more rearrangements are stated with no example or practice.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.8 first wrong number\",\"quote\":\"Check your working and have one more go: Next, a wire is 0.4 m long, the flux density is 0.25 T and the force is 0.5 N.\",\"what\":\"The repeated question keeps its opening word 'Next,', so the retry reads oddly: 'have one more go: Next, a wire…'.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.8\",\"quote\":\"Next, a wire is 0.4 m long, the flux density is 0.25 T and the force is 0.5 N. What is the current, in A?\",\"what\":\"The question does not say the wire is at right angles to the field, though 3.4 said F = B I l only applies then. Every other calculation says it.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.2\",\"quote\":\"On the two sides of the coil, the current flows in opposite directions. What does this mean for the forces on the two sides?\",\"what\":\"With no picture described, she has to imagine a coil, its two sides and why the current is opposite in them. This step is likely to lose her.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"4.3\",\"quote\":\"Each side keeps being pushed the same way: one side up, the other down. After half a turn the two sides have swapped places, so these pushes now turn the coil backwards. It would rock back and forth, then stop.\",\"what\":\"This is the hardest idea in the lesson, and it is told in a single bubble with several steps of reasoning and no question. In words alone, most first-time learners would not follow it.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F8\",\"turn\":\"4.5\",\"quote\":\"Which change do you think gives a motor a bigger turning effect?\",\"what\":\"This is the same question as 3.1, with the same right answer ('A bigger current') and the same wrong choice ('A weaker magnet'). She has been told the answer several times in key point 3.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"4.7\",\"quote\":\"A coil of wire is fixed to a cone, and sits in the field of a permanent magnet.\",\"what\":\"'Cone' and 'permanent magnet' are used without saying what they are. She may not know that the cone is the part of the speaker that moves the air.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"4.15 don't know (first time)\",\"quote\":\"Flux density is the B in F = B I l.\",\"what\":\"The hint does not help her find the unit. Knowing which letter it is gets her no nearer to 'tesla'.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary, point 4 of 4\",\"quote\":\"The varying current gives a varying force on the coil, so the coil and cone move back and forth and make the pressure variations of a sound wave.\",\"what\":\"The summary of key point 4 never says this is a loudspeaker. It also leaves out the motor and the split-ring commutator, which were the main part of that key point.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"Summary, point 3 of 4\",\"quote\":\"A bigger current, a stronger magnetic field and a longer length of wire in the field all make the force bigger.\",\"what\":\"The summary leaves out the equation F = B I l and the tesla, which she spent most of key point 3 using.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"L3\",\"instances\":2},{\"fault\":\"F3\",\"instances\":2},{\"fault\":\"F8\",\"instances\":3},{\"fault\":\"P6\",\"instances\":3},{\"fault\":\"F2\",\"instances\":2},{\"fault\":\"F5\",\"instances\":1},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"new\",\"instances\":14}],\"overall\":\"Not quite as it is. The physics and arithmetic are sound (the left-hand-rule directions and all the calculations check out), but I would fix three things before she uses it. First, 1.8 can mark a careful answer wrong because the wire was left parallel to the field in 1.6. Second, the lesson opens with two recall questions she has not been taught here. Third, the motor section (4.2 to 4.4) explains the coil and commutator in dense text with no picture described, and the closing summary then leaves the motor out altogether. The rest is tidying: hints that do not make the question easier, the reversal fact asked three times, and stock feedback on her own-words lines.\"}",
+  "findings": [
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, two quick questions from the last lesson. What do we call the region around a magnet where its force acts?",
+      "what": "The lesson opens by testing her on an earlier lesson. A first-time learner has not been told this here, so she can only guess.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.1a don't know (first time)",
+      "quote": "A compass needle turns anywhere in this region round a magnet.",
+      "what": "The hint does not make the question easier. It gives another fact about the region but nothing that helps her choose its name.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1b",
+      "quote": "Second: a current flows in a straight wire. What does the current make around the wire?",
+      "what": "Nothing in this lesson has told her that a current makes a magnetic field. The whole lesson builds on this idea, yet it is treated as revision.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1b",
+      "quote": "A permanent magnet",
+      "what": "'Permanent magnet' is used as an answer choice, and again in 1.3, before anything says what one is.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.3",
+      "quote": "What do you think happens to the wire?",
+      "what": "The welcome in 1.1 already said 'a magnet can push on a wire that carries a current', so this prediction has been given away.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.3 don't know (first time)",
+      "quote": "The current makes the wire a bit like a magnet. What does a magnet do to another magnet nearby?",
+      "what": "Saying the wire is 'a bit like a magnet' steers her towards the wrong button 'It becomes a permanent magnet'. The hint's own question (attract or repel) is also not what the buttons offer.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.4a",
+      "quote": "The wire is a conductor: a material that a current can flow through.",
+      "what": "A wire is an object, not a material. Better: a conductor is something a current can flow through, such as a metal wire.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "1.5",
+      "quote": "A magnetic field has a direction: from the N (north) pole to the S (south) pole. The force on the wire acts at right angles to both the current and the field.",
+      "what": "Two new ideas in one message: the field's direction and the force's direction. The second is a hard three-dimensional idea and needs its own step and a picture.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.6 don't know (first time)",
+      "quote": "Picture the wire lying along the field lines, crossing none of them.",
+      "what": "The hint relies on the idea that the wire must cross the field to feel a force, which is not taught until 1.7. It gives her nothing to reason from.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.8",
+      "quote": "The current in the wire is reversed. What do you think happens to the force?",
+      "what": "In 1.6 the wire was turned parallel to the field and the force was zero, and nothing says it has been turned back. A careful girl would say the force 'stays the same' (zero) or 'becomes zero' and be told she is wrong.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.10 don't know (first time)",
+      "quote": "Reverse it once, then reverse it again. Where does it point?",
+      "what": "'It' is the force, but the force is not named anywhere in the message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.11",
+      "quote": "In one line: what is the motor effect, and how can you reverse the force?",
+      "what": "Two separate questions are squeezed into 'one line'. The replies are also mechanical ('Yes: your line makes every point', 'your line makes 1 of the 2 points') and the same stock wording returns at 2.7, 3.9 and 4.10.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "2.4",
+      "quote": "A memory aid is FBI: thumb for Force, index finger for B, the symbol for the magnetic field, and middle finger for I, the symbol for current.",
+      "what": "Two new symbols, B and I, arrive in the same message as the thumb rule and the memory aid. B is called 'the symbol for the magnetic field' here but 'magnetic flux density' in 3.3.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F1",
+      "turn": "2.6b",
+      "quote": "Yes: reversing the current reverses the force, so it now acts upwards.",
+      "what": "'Reversing the current reverses the force' has already been asked and told at 1.8, 1.11 and 2.5. This third question on it needs no use of the hand, coming straight after 2.5 and 2.6.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "3.1 don't know (first time)",
+      "quote": "A bigger current makes a stronger field round the wire. Would that give more push or less?",
+      "what": "The hint names the right button ('A bigger current'), so the question that follows is already answered.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P6",
+      "turn": "3.4",
+      "quote": "F is the force in newtons (N), B the magnetic flux density in tesla (T), I the current in amperes (A), and l the length of wire in the field, in metres (m). B I l means B × I × l.",
+      "what": "The equation, four symbols, four units and the meaning of 'B I l' all come in one bubble of nearly 60 words. That is a lot for a first meeting and would be better built up.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6 first wrong number",
+      "quote": "Check your working and have one more go:",
+      "what": "Even when her number shows a known slip (1.2 for leaving out the length, 4.8 for adding), the first reply gives no pointer at all. She only gets help after a second wrong answer.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "3.7",
+      "quote": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+      "what": "The message is word for word the same as 3.5. Nothing in the bubble says this example is a new kind, finding the current.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.7 first step",
+      "quote": "Start from F = B I l. Divide both sides by B × l: I = F ÷ (B l).",
+      "what": "The rearrangement is done in one jump. Many 15-year-olds need to see F ÷ (B l) = I written out, or the numbers put in first, before this makes sense.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.7b",
+      "quote": "In the same way, B = F ÷ (I l), and l = F ÷ (B I).",
+      "what": "'In the same way' points back to a card that is no longer in the message. Two more rearrangements are stated with no example or practice.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.8 first wrong number",
+      "quote": "Check your working and have one more go: Next, a wire is 0.4 m long, the flux density is 0.25 T and the force is 0.5 N.",
+      "what": "The repeated question keeps its opening word 'Next,', so the retry reads oddly: 'have one more go: Next, a wire…'.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.8",
+      "quote": "Next, a wire is 0.4 m long, the flux density is 0.25 T and the force is 0.5 N. What is the current, in A?",
+      "what": "The question does not say the wire is at right angles to the field, though 3.4 said F = B I l only applies then. Every other calculation says it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.2",
+      "quote": "On the two sides of the coil, the current flows in opposite directions. What does this mean for the forces on the two sides?",
+      "what": "With no picture described, she has to imagine a coil, its two sides and why the current is opposite in them. This step is likely to lose her.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "4.3",
+      "quote": "Each side keeps being pushed the same way: one side up, the other down. After half a turn the two sides have swapped places, so these pushes now turn the coil backwards. It would rock back and forth, then stop.",
+      "what": "This is the hardest idea in the lesson, and it is told in a single bubble with several steps of reasoning and no question. In words alone, most first-time learners would not follow it.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F8",
+      "turn": "4.5",
+      "quote": "Which change do you think gives a motor a bigger turning effect?",
+      "what": "This is the same question as 3.1, with the same right answer ('A bigger current') and the same wrong choice ('A weaker magnet'). She has been told the answer several times in key point 3.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "4.7",
+      "quote": "A coil of wire is fixed to a cone, and sits in the field of a permanent magnet.",
+      "what": "'Cone' and 'permanent magnet' are used without saying what they are. She may not know that the cone is the part of the speaker that moves the air.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "4.15 don't know (first time)",
+      "quote": "Flux density is the B in F = B I l.",
+      "what": "The hint does not help her find the unit. Knowing which letter it is gets her no nearer to 'tesla'.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 4 of 4",
+      "quote": "The varying current gives a varying force on the coil, so the coil and cone move back and forth and make the pressure variations of a sound wave.",
+      "what": "The summary of key point 4 never says this is a loudspeaker. It also leaves out the motor and the split-ring commutator, which were the main part of that key point.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 3 of 4",
+      "quote": "A bigger current, a stronger magnetic field and a longer length of wire in the field all make the force bigger.",
+      "what": "The summary leaves out the equation F = B I l and the tesla, which she spent most of key point 3 using.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 14
+    },
+    {
+      "fault": "F8",
+      "instances": 3
+    },
+    {
+      "fault": "P6",
+      "instances": 3
+    },
+    {
+      "fault": "L3",
+      "instances": 2
+    },
+    {
+      "fault": "F3",
+      "instances": 2
+    },
+    {
+      "fault": "F2",
+      "instances": 2
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F5",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it is. The physics and arithmetic are sound (the left-hand-rule directions and all the calculations check out), but I would fix three things before she uses it. First, 1.8 can mark a careful answer wrong because the wire was left parallel to the field in 1.6. Second, the lesson opens with two recall questions she has not been taught here. Third, the motor section (4.2 to 4.4) explains the coil and commutator in dense text with no picture described, and the closing summary then leaves the motor out altogether. The rest is tidying: hints that do not make the question easier, the reversal fact asked three times, and stock feedback on her own-words lines."
+}

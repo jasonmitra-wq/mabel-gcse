@@ -10,7 +10,7 @@
     {
      "id": "1.1",
      "type": "say",
-     "text": "Welcome! This lesson is about how a magnet can push on a wire that carries a current, and how that push makes motors and loudspeakers work."
+     "text": "Welcome! This lesson is about what happens to a wire carrying a current between the poles of a magnet, and how that makes motors and loudspeakers work."
     },
     {
      "id": "1.1a",
@@ -39,7 +39,7 @@
      },
      "idk": [
       {
-       "hint": "Field lines are drawn to show this region."
+       "hint": "A compass needle turns anywhere in this region round a magnet."
       }
      ],
      "answerWhy": "The region around a magnet where its force acts is called its magnetic field."
@@ -55,8 +55,8 @@
        "branch": "right"
       },
       {
-       "text": "A permanent magnet",
-       "branch": "perm"
+       "text": "Only heat",
+       "branch": "heat"
       },
       {
        "text": "Nothing at all",
@@ -66,12 +66,12 @@
      "right": "Yes: a current in a wire makes a magnetic field, in circles around the wire.",
      "wrong": {
       "other": "Not quite: a magnetic field.",
-      "perm": "Not quite: the wire is not a permanent magnet. Switch the current off and its field goes. The current makes a magnetic field.",
-      "none": "Not quite: plotting compasses turn when the current is switched on. The current makes a magnetic field."
+      "heat": "Not quite: a current does heat a wire, but it also makes a magnetic field around it.",
+      "none": "Not quite: small compasses round the wire turn when the current is switched on. The current makes a magnetic field."
      },
      "idk": [
       {
-       "hint": "Think of the plotting compasses around the wire."
+       "hint": "Last lesson, small compasses round the wire turned when the current was switched on. What turns a compass?"
       }
      ],
      "answerWhy": "A current in a wire makes a magnetic field around the wire."
@@ -96,22 +96,27 @@
        "branch": "none"
       },
       {
-       "text": "It becomes a permanent magnet",
-       "branch": "perm"
+       "text": "It loses its current",
+       "branch": "lose"
       }
      ],
-     "right": "Yes: the wire feels a force, so it moves if it is free to.",
+     "right": "Yes: it is pushed, so it moves if it is free to.",
      "wrong": {
       "other": "Not quite: a force pushes on it.",
       "none": "Not quite: the wire's own field and the magnet's field act on each other, so the wire feels a force.",
-      "perm": "Not quite: it does not become a permanent magnet. It feels a force."
+      "lose": "Not quite: the current keeps flowing. The wire feels a force."
      },
      "idk": [
       {
-       "hint": "The wire has a magnetic field of its own. What happens when two magnetic fields meet?"
+       "hint": "The current makes a magnetic field round the wire. A magnet pushes or pulls on another magnetic field. Would the wire be pushed?"
       }
      ],
      "answerWhy": "A wire carrying a current in a magnetic field feels a force."
+    },
+    {
+     "id": "1.4a",
+     "type": "say",
+     "text": "A conductor is something a current can flow through, such as a metal wire."
     },
     {
      "id": "1.4",
@@ -121,7 +126,17 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "The force acts at right angles to both the current and the magnetic field."
+     "text": "A magnetic field has a direction: from the N (north) pole to the S (south) pole."
+    },
+    {
+     "id": "1.5a",
+     "type": "say",
+     "text": "The force on the wire acts at right angles to both the current and the field."
+    },
+    {
+     "id": "1.5b",
+     "type": "say",
+     "text": "For example, if the field runs from left to right and the current runs away from you, the force is either up or down."
     },
     {
      "id": "1.6",
@@ -145,12 +160,12 @@
      "right": "Yes: when the current is parallel to the field, there is no force.",
      "wrong": {
       "other": "Not quite: it becomes zero.",
-      "bigger": "Not quite: when the current flows along the field lines, the force is zero.",
+      "bigger": "Not quite: a wire lying along the field lines does not cross the field at all, so there is no force.",
       "same": "Not quite: the force depends on how the wire lies. Along the field lines, it is zero."
      },
      "idk": [
       {
-       "hint": "Does a wire that runs along the field lines cut across the field at all?"
+       "hint": "Picture the field lines running left to right, and the wire lying left to right along them."
       }
      ],
      "answerWhy": "When the current is parallel to the field, the force is zero."
@@ -158,13 +173,13 @@
     {
      "id": "1.7",
      "type": "say",
-     "text": "To feel a force, the wire must run at least partly across the field. The force is biggest when the wire is at right angles to the field."
+     "text": "To feel a force, the wire must run at least partly across the field. The force is biggest when the wire crosses the field squarely, at 90°."
     },
     {
      "id": "1.8",
      "type": "ask",
      "kind": "tap",
-     "question": "The current in the wire is reversed. What do you think happens to the force?",
+     "question": "The wire is turned back across the field. Then the current in it is reversed. What do you think happens to the force?",
      "options": [
       {
        "text": "It reverses",
@@ -187,7 +202,7 @@
      },
      "idk": [
       {
-       "hint": "The wire's own field reverses when the current does."
+       "hint": "If the current flows the other way, would you expect the push to stay the same way?"
       }
      ],
      "answerWhy": "Reversing the current reverses the force."
@@ -224,7 +239,7 @@
      },
      "idk": [
       {
-       "hint": "Reverse it once, then reverse it again. Where does it point?"
+       "hint": "Reverse the force once, then reverse it again. Which way does the force point?"
       }
      ],
      "answerWhy": "Reversing both the current and the field reverses the force twice, so it acts the same way as at first."
@@ -235,7 +250,7 @@
      "prompt": "In one line: what is the motor effect, and how can you reverse the force?",
      "points": [
       "A conductor carrying a current in a magnetic field feels a force",
-      "Reverse the current or reverse the magnetic field"
+      "Reversing the current or the magnetic field reverses the force"
      ],
      "idk": "No problem. A good line would be: a conductor carrying a current in a magnetic field feels a force, and reversing the current or the field reverses the force."
     }
@@ -253,17 +268,22 @@
     {
      "id": "2.2",
      "type": "say",
-     "text": "The rule uses conventional current: the direction from + to −, the way positive charges would flow."
+     "text": "Point your index finger along the magnetic field, from N to S, the way the field lines go."
     },
     {
      "id": "2.3",
      "type": "say",
-     "text": "Point your index finger along the magnetic field, from N to S. Point your middle finger along the current."
+     "text": "Point your middle finger along the current. The rule uses conventional current: round the circuit from the + end of the cell to the − end."
     },
     {
      "id": "2.4",
      "type": "say",
-     "text": "Your thumb then points the way the force acts on the wire. A memory aid is FBI: thumb for Force, index finger for B, the magnetic field, and middle finger for I, the current."
+     "text": "Your thumb then points the way the force acts on the wire. Physicists use the letter B for the magnetic field and I for current."
+    },
+    {
+     "id": "2.4b",
+     "type": "say",
+     "text": "A memory aid is FBI: thumb for Force, first finger for B, middle finger for I."
     },
     {
      "id": "2.5",
@@ -292,7 +312,7 @@
      },
      "idk": [
       {
-       "hint": "Try it with your left hand: keep your index finger still and turn your middle finger round."
+       "hint": "Try it: keep your index finger pointing the same way and turn your whole hand until your middle finger points the other way."
       }
      ],
      "answerWhy": "When the current reverses, the thumb in Fleming's left-hand rule points the other way: the force reverses."
@@ -301,33 +321,65 @@
      "id": "2.6",
      "type": "ask",
      "kind": "tap",
-     "question": "In the rule, the field points to the right and the current points away from you. Your thumb points up. Which way is the force?",
+     "question": "Try it. The field points to the right and the current points away from you. Point your index finger right and your middle finger away from you. Which way does the force act?",
      "options": [
       {
-       "text": "Upwards",
+       "text": "Downwards",
        "branch": "right"
+      },
+      {
+       "text": "Upwards",
+       "branch": "up"
       },
       {
        "text": "To the right",
        "branch": "rightw"
+      }
+     ],
+     "right": "Yes: your thumb points down, so the force on the wire is downwards.",
+     "wrong": {
+      "other": "Not quite: downwards.",
+      "up": "Not quite: with your left hand, index finger right and middle finger away from you, the thumb points down.",
+      "rightw": "Not quite: that is the field, your index finger. Your thumb shows the force: downwards."
+     },
+     "idk": [
+      {
+       "hint": "Use your left hand. Once both fingers are set, where does your thumb point?"
+      }
+     ],
+     "answerWhy": "Index finger right, middle finger away from you: the thumb points down, so the force is downwards."
+    },
+    {
+     "id": "2.6b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Now the field still points to the right, but the current flows downwards. Which way does the force act?",
+     "options": [
+      {
+       "text": "Towards you",
+       "branch": "right"
       },
       {
        "text": "Away from you",
        "branch": "away"
+      },
+      {
+       "text": "Upwards",
+       "branch": "up"
       }
      ],
-     "right": "Yes: the thumb shows the force, so it acts upwards.",
+     "right": "Yes: index finger right, middle finger down, and your thumb points towards you.",
      "wrong": {
-      "other": "Not quite: upwards.",
-      "rightw": "Not quite: that is the field. The thumb shows the force, upwards.",
-      "away": "Not quite: that is the current. The thumb shows the force, upwards."
+      "other": "Not quite: towards you.",
+      "away": "Not quite: with index finger right and middle finger down, your left thumb points towards you.",
+      "up": "Not quite: the force is at right angles to the current, so it cannot be up or down. Your thumb points towards you."
      },
      "idk": [
       {
-       "hint": "Which finger shows the force?"
+       "hint": "Index finger right, middle finger pointing down. Where does your thumb point?"
       }
      ],
-     "answerWhy": "The thumb shows the force, so it acts upwards."
+     "answerWhy": "Field to the right and current downwards give a force towards you."
     },
     {
      "id": "2.7",
@@ -373,7 +425,7 @@
      },
      "idk": [
       {
-       "hint": "Which of these makes the wire's own field stronger?"
+       "hint": "Which of these gives the wire a stronger magnetic field of its own?"
       }
      ],
      "answerWhy": "A bigger current gives a bigger force."
@@ -386,12 +438,22 @@
     {
      "id": "3.3",
      "type": "say",
-     "text": "The strength of the magnetic field is called the magnetic flux density, B. It is measured in tesla (T)."
+     "text": "The strength of the magnetic field is called the magnetic flux density, B."
+    },
+    {
+     "id": "3.3b",
+     "type": "say",
+     "text": "The unit of magnetic flux density is the tesla (T)."
     },
     {
      "id": "3.4",
      "type": "say",
-     "text": "When the wire is at 90° to the field, the equation for the force is F = B I l. F is the force in newtons (N), B the magnetic flux density in tesla (T), I the current in amperes (A), and l the length of wire in the field, in metres (m)."
+     "text": "For a wire at 90° to the field, the force is F = B I l, which means B × I × l."
+    },
+    {
+     "id": "3.4b",
+     "type": "say",
+     "text": "F is the force in newtons (N), I the current in amperes (A), and l the length of wire in the field, in metres (m)."
     },
     {
      "id": "3.5",
@@ -412,72 +474,87 @@
      "id": "3.6",
      "type": "ask",
      "kind": "number",
-     "question": "Your turn. A wire 0.25 m long carries a current of 4 A at right angles to a field of flux density 0.5 T. What is the force, in N?",
+     "question": "A wire 0.5 m long carries a current of 4 A at right angles to a field of flux density 0.3 T. What is the force, in N?",
      "answer": {
-      "value": 0.5,
+      "value": 0.6,
       "unit": "N",
       "tolerance": 0.01
      },
      "wrongValues": [
       {
-       "value": 2,
+       "value": 1.2,
        "branch": "nol"
       },
       {
-       "value": 4.75,
+       "value": 4.8,
        "branch": "add"
       }
      ],
-     "right": "Yes: F = B I l = 0.5 × 4 × 0.25 = 0.5 N.",
+     "right": "Yes: F = B I l = 0.3 × 4 × 0.5 = 0.6 N.",
      "wrong": {
-      "other": "Not quite: 0.5 N. F = B I l = 0.5 × 4 × 0.25 = 0.5 N.",
-      "nol": "Not quite: 0.5 N. Multiply by the length too: 0.5 × 4 × 0.25 = 0.5 N.",
-      "add": "Not quite: 0.5 N. Multiply the three values, do not add them: 0.5 × 4 × 0.25 = 0.5 N."
+      "other": "Not quite: 0.6 N. F = B I l = 0.3 × 4 × 0.5 = 0.6 N.",
+      "nol": "Not quite: 0.6 N. Multiply by the length too: 0.3 × 4 × 0.5 = 0.6 N.",
+      "add": "Not quite: 0.6 N. Multiply the three values, do not add them: 0.3 × 4 × 0.5 = 0.6 N."
      },
      "idk": [
       {
-       "hint": "Multiply the flux density, the current and the length: 0.5 × 4 × 0.25."
+       "hint": "Multiply the flux density, the current and the length: 0.3 × 4 × 0.5."
       }
      ],
-     "answerWhy": "F = B I l = 0.5 × 4 × 0.25 = 0.5 N."
+     "answerWhy": "F = B I l = 0.3 × 4 × 0.5 = 0.6 N."
     },
     {
      "id": "3.7",
+     "type": "worked",
+     "text": "Here is a worked example. Tap \"Show the first step\" under it to see each step in turn.",
+     "question": "Sometimes you need the current instead. A wire 0.2 m long is at right angles to a field of flux density 0.5 T. The force on it is 0.3 N. What is the current?",
+     "steps": [
+      "Put the numbers into F = B I l: 0.3 = 0.5 × I × 0.2, so 0.3 = 0.1 × I.",
+      "Divide both sides by 0.1: I = 0.3 ÷ 0.1 = 3 A.",
+      "In symbols, this is I = F ÷ (B l)."
+     ],
+     "answer": {
+      "value": 3,
+      "unit": "A"
+     }
+    },
+    {
+     "id": "3.7b",
      "type": "say",
-     "text": "You can rearrange the equation. To find the current, I = F ÷ (B l). To find the flux density, B = F ÷ (I l). To find the length, l = F ÷ (B I)."
+     "text": "Rearranged for B or l instead: B = F ÷ (I l), and l = F ÷ (B I)."
     },
     {
      "id": "3.8",
      "type": "ask",
      "kind": "number",
-     "question": "A wire 0.2 m long is at right angles to a field of flux density 0.5 T. The force on it is 0.3 N. What is the current, in A?",
+     "question": "The force on a 0.4 m wire at 90° to a 0.25 T field is 0.5 N. What is the current, in A?",
      "answer": {
-      "value": 3,
+      "value": 5,
       "unit": "A",
       "tolerance": 0.01
      },
      "wrongValues": [
       {
-       "value": 0.03,
+       "value": 0.05,
        "branch": "mult"
       }
      ],
-     "right": "Yes: I = F ÷ (B l) = 0.3 ÷ (0.5 × 0.2) = 0.3 ÷ 0.1 = 3 A.",
+     "right": "Yes: I = F ÷ (B l) = 0.5 ÷ (0.25 × 0.4) = 0.5 ÷ 0.1 = 5 A.",
      "wrong": {
-      "other": "Not quite: 3 A. I = F ÷ (B l) = 0.3 ÷ (0.5 × 0.2) = 0.3 ÷ 0.1 = 3 A.",
-      "mult": "Not quite: 3 A. Divide the force by B × l, do not multiply: 0.3 ÷ (0.5 × 0.2) = 3 A."
+      "other": "Not quite: 5 A. I = F ÷ (B l) = 0.5 ÷ (0.25 × 0.4) = 0.5 ÷ 0.1 = 5 A.",
+      "mult": "Not quite: 5 A. Divide the force by B × l, do not multiply: 0.5 ÷ (0.25 × 0.4) = 5 A."
      },
      "idk": [
       {
-       "hint": "First work out B × l = 0.5 × 0.2. Then divide the force by that."
+       "hint": "First work out B × l = 0.25 × 0.4. Then divide the force by that."
       }
      ],
-     "answerWhy": "I = F ÷ (B l) = 0.3 ÷ 0.1 = 3 A."
+     "answerWhy": "I = F ÷ (B l) = 0.5 ÷ 0.1 = 5 A."
     },
     {
      "id": "3.9",
      "type": "own",
-     "prompt": "In one line: what three things make the force on a wire bigger?",
+     "prompt": "In one line: what three things make the force on a wire bigger, as F = B I l shows?",
      "points": [
       "A bigger current",
       "A stronger magnetic field",
@@ -495,6 +572,11 @@
      "id": "4.1",
      "type": "say",
      "text": "An electric motor uses the motor effect to make something turn. A coil of wire sits in a magnetic field, and a current flows round the coil."
+    },
+    {
+     "id": "4.1b",
+     "type": "say",
+     "text": "Picture the coil as a flat rectangle of wire between two magnets. The current goes along one long side, across the end, and back along the other long side."
     },
     {
      "id": "4.2",
@@ -531,54 +613,91 @@
     {
      "id": "4.3",
      "type": "say",
-     "text": "There is a problem. After half a turn, the two sides have swapped places, so the turning effect reverses. The coil would rock back and forth, then stop."
+     "text": "There is a problem. The side that starts on the left is always pushed up, and the other side always pushed down."
+    },
+    {
+     "id": "4.3b",
+     "type": "ask",
+     "kind": "tap",
+     "question": "After half a turn the sides have swapped places. The side now on the right is still pushed up. Which way do the forces now turn the coil?",
+     "options": [
+      {
+       "text": "Backwards, the opposite way",
+       "branch": "right"
+      },
+      {
+       "text": "The same way as before",
+       "branch": "same"
+      },
+      {
+       "text": "They do not turn it at all",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: the forces now turn it back, so the coil would rock back and forth, then stop.",
+     "wrong": {
+      "other": "Not quite: backwards, the opposite way.",
+      "same": "Not quite: the side pushed up is now on the right, so the forces turn the coil backwards. It would rock, then stop.",
+      "none": "Not quite: there are still two forces, but they now turn it backwards. It would rock, then stop."
+     },
+     "idk": [
+      {
+       "hint": "Picture it: pushing the right side up turns the coil which way, compared with pushing the left side up?"
+      }
+     ],
+     "answerWhy": "After half a turn the forces turn the coil backwards, so it rocks back and forth, then stops."
     },
     {
      "id": "4.4",
      "type": "say",
-     "text": "The fix is a split-ring commutator. It reverses the current in the coil every half turn, so the forces keep turning the coil the same way round."
+     "text": "The fix is a split-ring commutator: a ring split into two halves, which turns with the coil. It reverses the current in the coil every half turn, so the forces keep turning the coil the same way round."
+    },
+    {
+     "id": "4.6",
+     "type": "say",
+     "text": "A stronger magnetic field also makes the turning effect bigger. So do more turns of wire on the coil, and an iron core inside the coil."
     },
     {
      "id": "4.5",
      "type": "ask",
      "kind": "tap",
-     "question": "Which change do you think gives a motor a bigger turning effect?",
+     "question": "Which of these would not make a motor's turning effect bigger?",
      "options": [
       {
-       "text": "A bigger current",
+       "text": "Reversing the current",
        "branch": "right"
       },
       {
-       "text": "Reversing the current",
-       "branch": "rev"
+       "text": "A bigger current",
+       "branch": "bigger"
       },
       {
-       "text": "Fewer turns of wire",
-       "branch": "fewer"
+       "text": "An iron core inside the coil",
+       "branch": "core"
       }
      ],
-     "right": "Yes: a bigger current gives bigger forces on the coil.",
+     "right": "Yes: that makes the motor turn the other way, not harder.",
      "wrong": {
-      "other": "Not quite: a bigger current.",
-      "rev": "Not quite: that makes it turn the other way, not harder. A bigger current gives a bigger turning effect.",
-      "fewer": "Not quite: fewer turns give a smaller turning effect. A bigger current gives a bigger one."
+      "other": "Not quite: reversing the current.",
+      "bigger": "Not quite: a bigger current gives bigger forces, so a bigger turning effect. Reversing the current only changes the direction.",
+      "core": "Not quite: an iron core makes the turning effect bigger. Reversing the current only changes the direction."
      },
      "idk": [
       {
-       "hint": "What makes the force on each side bigger?"
+       "hint": "Which one changes the direction of turning, not the size?"
       }
      ],
-     "answerWhy": "A bigger current gives bigger forces on the coil, so a bigger turning effect."
+     "answerWhy": "Reversing the current changes which way the motor turns, not how hard."
     },
     {
-     "id": "4.6",
+     "id": "4.6b",
      "type": "say",
-     "text": "A stronger magnetic field, more turns of wire and an iron core also make the turning effect bigger. A motor turns electrical energy into kinetic energy."
+     "text": "A motor turns electrical energy into rotational kinetic energy: the energy of something spinning."
     },
     {
      "id": "4.7",
      "type": "say",
-     "text": "A moving-coil loudspeaker uses the motor effect too. A coil of wire is fixed to a cone, and sits in the field of a permanent magnet."
+     "text": "A moving-coil loudspeaker uses the motor effect too. A coil of wire is fixed to a cone, the light part at the front that moves the air. The coil sits in the field of a permanent magnet."
     },
     {
      "id": "4.8",
@@ -603,7 +722,7 @@
      "wrong": {
       "other": "Not quite: it moves back and forth.",
       "still": "Not quite: a varying current gives a varying force, so the coil and cone move back and forth.",
-      "spin": "Not quite: there is no commutator and only one coil. It moves back and forth."
+      "spin": "Not quite: the force pushes the whole coil the same way at once, in or out, not one side up and the other down. It moves back and forth."
      },
      "idk": [
       {
@@ -615,14 +734,19 @@
     {
      "id": "4.9",
      "type": "say",
-     "text": "The cone pushes on the air. Its movement makes the pressure variations of a sound wave. Headphones work in the same way, but they are smaller."
+     "text": "The cone pushes the air back and forth, squashing it and letting it spread out. These are the pressure variations of a sound wave."
+    },
+    {
+     "id": "4.9b",
+     "type": "say",
+     "text": "Headphones work in the same way, but they are smaller."
     },
     {
      "id": "4.10",
      "type": "own",
      "prompt": "In one line: how does a loudspeaker turn a varying current into sound?",
      "points": [
-      "The varying current gives a varying force on the coil",
+      "In a loudspeaker, the varying current gives a varying force on the coil",
       "The coil and cone move back and forth and make pressure variations in the air"
      ],
      "idk": "No problem. A good line would be: the varying current gives a varying force on the coil, so the coil and cone move back and forth and make the pressure variations of a sound wave."
@@ -759,7 +883,7 @@
      },
      "idk": [
       {
-       "hint": "Flux density is the B in F = B I l."
+       "hint": "Newtons are for force and amperes are for current. Which is left?"
       }
      ],
      "answerWhy": "Magnetic flux density is measured in tesla (T).",

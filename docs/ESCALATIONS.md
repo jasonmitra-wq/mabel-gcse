@@ -844,3 +844,10 @@ KEEP, with reasons:
 - Induction kp0 "as in a transformer" (sibling-lesson item): p7-transformers teaches it.
 
 OPEN, for the Physics-wide pass after P8: p1-national-grid states 25 kV and 400 kV as grid facts with no source (the figures O3 ruled unsourced in p7-transformers; lesson-auditor bde2ca7-1 finding 10).
+
+
+## P7 scripted (2026-12-15; brief docs/briefs/2026-12-14-p7-b3.md)
+
+- **Spend: the "up to" figure passes the $12 topic cap.** Recorded P7 spend is 6.51 USD. Six tools/review-lesson.js --script calls dropped on the network (TypeError: fetch failed, or terminated mid-stream) and wrote no review: round 1 magnets, motor-effect and transformers (twice), round 2 magnets (twice). Counted at the 1.50 per-call cap each, as for P6, the P7 total is up to 15.61. The dropped calls were billed at most their input (about 0.12 to 0.15 each, from the counted tokens) plus any output streamed before the drop; the true total is likely nearer 7.5. The review tool already streams; the drops were network-side. Planning chat: decide whether a dropped call should be counted at its input cost rather than its cap.
+- **Disputed review findings (P7-ROUND2.md, 26)**, the same kinds as P4 to P6: the shared own-words feedback template and the "Yes:"/"Not quite:" openers and the number retry that repeats the question with no hint (engine); the closing summary taking one own-words line per key point, so the motor and split-ring commutator are not in the motor-effect summary (engine); no P7 picture or widget (S4 list: 13 P7 diagrams); labelled recall from the earlier P7 lesson by design.
+- **Site tests**: the first three runs (motor-effect, induction, transformers, 2026-12-15) used site-test's default 52-exchange cap and stopped before the summary; all four were run again with --whole-lesson (-2 folders), as P6 was. A magnets run without --whole-lesson was stopped by Claude and is not committed (tools/site-test-runs/2026-12-15/p7-magnets, screenshots only).

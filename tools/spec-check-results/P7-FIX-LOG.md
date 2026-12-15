@@ -980,3 +980,10 @@ Brief: docs/briefs/2026-12-14-p7-b3.md. Base fe75358.
   - old: ...greatest when the plane of the coil is parallel to the field lines, and zero when it is at right angles to them.
   - new: ...greatest when the plane of the coil is parallel to the field lines. It is zero when the plane is at right angles to them.
 - **p7-magnets keyPoints[3].content** — the relay paragraph above moved from inside the list of uses to the end of the key point (same text)
+
+
+## 2026-12-14 B5: basics added (the lessons become teach-enabled; Jason approved TEACH_ENABLED for P7 in chat 2026-12-14)
+- **p7-magnets basics** (new): Non-contact forces: A non-contact force acts without the objects touching. Gravity is one. | Current: An electric current is a flow of electric charge, measured in amperes (A).
+- **p7-motor-effect basics** (new): Magnetic field: The magnetic field is the region around a magnet where a force acts on another magnet or a magnetic material. | Field around a wire: A current in a wire makes a magnetic field around the wire. | Force: Force is measured in newtons (N).
+- **p7-induction basics** (new): The motor effect: A wire carrying a current across a magnetic field feels a force: the motor effect. | Potential difference: A potential difference across a component makes a current flow through it, if the circuit is complete.
+- **p7-transformers basics** (new): Induced potential difference: A potential difference is induced across a coil when the magnetic field through it changes. | Alternating current: Alternating current (AC) keeps reversing direction. | Power: Power = potential difference × current, in watts (W).

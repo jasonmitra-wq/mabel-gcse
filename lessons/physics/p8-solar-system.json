@@ -82,7 +82,7 @@
       "keyTerms": [
         {
           "term": "Stable orbit",
-          "def": "An orbit that stays the same size; its radius must change if the object's speed changes"
+          "def": "An orbit at a steady radius. An object moving at a different speed needs an orbit of a different radius to stay stable"
         }
       ],
       "memTip": "Same speed, new direction, new velocity. Faster = closer in.",
@@ -124,11 +124,11 @@
         "Dwarf planets",
         "Natural satellites",
         "Artificial satellites",
-        "Stars"
+        "Small stars"
       ],
       "correct": 1,
       "correctFeedback": "Correct. Moons are natural satellites. They orbit planets and are part of the solar system.",
-      "wrongFeedback": "Moons are natural satellites. Artificial satellites are made by people. Dwarf planets orbit the Sun."
+      "wrongFeedback": "Moons are natural satellites. They are natural objects that orbit planets."
     },
     "1": {
       "question": "What keeps planets, moons and artificial satellites in their orbits?",
@@ -147,7 +147,7 @@
       "options": [
         "It stays the same, because the speed is steady",
         "It changes, because the direction keeps changing",
-        "It falls to zero",
+        "It decreases, because gravity slows the satellite down",
         "It increases, because gravity speeds it up"
       ],
       "correct": 1,

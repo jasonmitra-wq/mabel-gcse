@@ -1,0 +1,38 @@
+{
+  "lesson": "p8-red-shift",
+  "source_file": "lessons/physics/p8-red-shift.json",
+  "lesson_md5": "102243d0797deac8e4edb3806eaba937",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-15T23:26:19.009Z",
+  "specRefs_sent": [
+    "4.8.2"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 4111,
+    "output_tokens": 1507
+  },
+  "cost_usd": 0.046584,
+  "status": "OK",
+  "result": {
+    "lesson": "p8-red-shift",
+    "missing_spec_content": [],
+    "above_gcse": [],
+    "factual_errors": [
+      {
+        "field": "keyPoints[1].content",
+        "text": "Each galaxy's speed changes with its distance. More distant galaxies move away faster.",
+        "correction": "The evidence is that speed differs from galaxy to galaxy depending on distance: galaxies that are further away are receding faster than nearer ones. The sentence 'Each galaxy's speed changes with its distance' can be read as saying that a single galaxy's speed changes as its own distance changes. That is not the observation being described. A clearer wording would be: 'The further away a galaxy is, the faster it is moving away from us.' The spec's phrase is 'the change of each galaxy's speed with distance'. The lesson rewords this in a way that invites the wrong reading.",
+        "basis": "own knowledge"
+      }
+    ],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "The specification lists 'Key opportunities for skills development: WS 1.2; WS 1.1, 1.3'. The text of these working-scientifically statements was not supplied, so I could not check whether the lesson's 'How science works' key point (keyPoints[2]) meets them."
+    ]
+  }
+}

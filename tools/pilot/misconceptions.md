@@ -275,3 +275,32 @@ motors, loudspeakers or microphones; the evidence there is the examiner reports
 (E175, E176, E180, E181, E183: commutator role, loudspeaker and microphone
 swapped, iron "conducts", the field placed round the primary, pd and current
 swapped in the grid).
+
+
+## Phase C, P8 Space physics (solar system, life cycle of a star, red-shift)
+
+Brief docs/briefs/2026-12-15-p8-continue.md, step B1. Sources opened on
+2026-12-15 in the browser pane (IOPSpark misconceptions listing, Earth and
+Space domain, all 39 entries read by title; the eight below opened); the
+wording is ours. Outside the pilot, as for M15–M77. Examiner errors E184 to
+E199 are in data/exam/p8-outcomes.md (local).
+
+| Id | Misconception (our words) | Lesson | Source (opened) |
+|---|---|---|---|
+| M78 | The Earth is at the centre of the solar system and the Sun and Moon go round it. | p8-solar-system | IOPSpark, "Some students use a geocentric model of the solar system i.e. the Earth at the centre": https://spark.iop.org/some-students-use-geocentric-model-solar-system-ie-earth-centre |
+| M79 | The Earth and the Moon both orbit the Sun separately; the Moon is not seen as orbiting the Earth. | p8-solar-system | IOPSpark, "Some students think the Earth and Moon are both orbiting the Sun without the Moon orbiting Earth": https://spark.iop.org/some-students-think-earth-and-moon-are-both-orbiting-sun-without-moon-orbiting-earth |
+| M80 | The Earth, Sun and Moon are about the same size (or the Earth is bigger than the Sun); the distances between planets are far smaller than they are. | p8-solar-system | IOPSpark, "Some students assume the Earth, Sun and Moon are approximately the same size": https://spark.iop.org/some-students-assume-earth-sun-and-moon-are-approximately-same-size ; "…distances between planets in the solar system are much smaller than they are": https://spark.iop.org/solar-system-scale |
+| M81 | There is no gravity in space (or gravity needs air), so nothing pulls on a satellite in orbit. | p8-solar-system | IOPSpark, "Some students get confused by scientific language and think that there is no gravity in space": https://spark.iop.org/some-students-get-confused-scientific-language-and-think-there-no-gravity-space ; "Some students think that gravity requires the presence of air…": https://spark.iop.org/some-students-think-gravity-requires-presence-air-so-there-no-gravity-moon-or-space |
+| M82 | Planetary orbits are either perfect circles or very stretched ellipses (in fact they are only slightly elliptical; the GCSE treats them as circular). | p8-solar-system | IOPSpark, "Some students think that planetary orbits are circular or very elliptical": https://spark.iop.org/some-students-think-planetary-orbits-are-circular-or-very-elliptical |
+| M83 | All stars are the same size; a star looks bright or dim only because of its distance. | p8-life-cycle-of-a-star | IOPSpark, "Some students think that all stars are the same size": https://spark.iop.org/some-students-think-all-stars-are-same-size |
+
+## Not found (P8)
+
+The IOPSpark Earth and Space listing (39 entries, read 2026-12-15) has no
+page on star formation, fusion in stars, the life-cycle stages, red-shift,
+the expanding universe or the Big Bang; its Star node holds only M83. The
+evidence there is the examiner reports (E188 to E192, E194 to E198: fusion
+not named, main sequence forces unknown, life-cycle order and detail, life
+cycle confused with the Big Bang, red-shift as an increase in wavelength,
+red-shift and distance, the early universe thought to be big, "expanding"
+without "at an increasing rate").

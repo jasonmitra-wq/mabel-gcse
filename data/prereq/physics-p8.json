@@ -1,0 +1,235 @@
+{
+  "about": "Prerequisite map for P8 Space physics (brief docs/briefs/2026-12-15-p8-continue.md, Phase C B1, 2026-12-15): every idea the three lessons use, what each depends on (maths included), and where it is taught. Lessons run in syllabus order: p8-solar-system, p8-life-cycle-of-a-star, p8-red-shift. P1 to P7 come first, so gravity and weight, orbits as free fall (p5-gravity), velocity as a vector, resultant force and acceleration, nuclei and isotopes (P4), wavelength and the EM spectrum (P6) may be recalled. Space physics is GCSE Physics only. Used when scripting: each script teaches or recalls an idea before it asks about it. Built before the triage; lesson-file changes from the triage will update it.",
+  "lessons": [
+    "p8-solar-system",
+    "p8-life-cycle-of-a-star",
+    "p8-red-shift"
+  ],
+  "ideas": [
+    {
+      "id": "gravity-weight",
+      "name": "Gravity is a non-contact force of attraction between masses; weight is the force of gravity on an object; field strength falls with distance",
+      "terms": [
+        "gravity",
+        "gravitational force",
+        "weight"
+      ],
+      "dependsOn": [],
+      "taught": "p5-gravity key points 0-1"
+    },
+    {
+      "id": "orbit-free-fall",
+      "name": "An orbiting object is in continuous free fall; its sideways speed keeps it from hitting the planet",
+      "terms": [
+        "orbit",
+        "free fall"
+      ],
+      "dependsOn": [
+        "gravity-weight"
+      ],
+      "taught": "p5-gravity key point 2"
+    },
+    {
+      "id": "vector-velocity",
+      "name": "Speed is a scalar; velocity is speed in a given direction (a vector); a change of direction is a change of velocity",
+      "terms": [
+        "velocity",
+        "vector",
+        "scalar"
+      ],
+      "dependsOn": [],
+      "taught": "p5-forces-motion"
+    },
+    {
+      "id": "force-accel",
+      "name": "A resultant force makes an object accelerate (F = ma); acceleration is a change in velocity",
+      "terms": [
+        "resultant force",
+        "acceleration"
+      ],
+      "dependsOn": [
+        "vector-velocity"
+      ],
+      "taught": "p5-newtons-laws"
+    },
+    {
+      "id": "nucleus",
+      "name": "The nucleus: protons and neutrons; elements differ in proton number; light and heavy nuclei",
+      "terms": [
+        "nucleus",
+        "element"
+      ],
+      "dependsOn": [],
+      "taught": "p4-nuclear-model"
+    },
+    {
+      "id": "fusion-p4",
+      "name": "Fusion: two light nuclei join to form a heavier nucleus, releasing energy",
+      "terms": [
+        "fusion"
+      ],
+      "dependsOn": [
+        "nucleus"
+      ],
+      "taught": "p4-nuclear-fission (fusion key point)"
+    },
+    {
+      "id": "wavelength-em",
+      "name": "Wavelength is the distance from one peak to the next; visible light from red (longest) to violet; the EM spectrum",
+      "terms": [
+        "wavelength",
+        "visible spectrum"
+      ],
+      "dependsOn": [],
+      "taught": "p6-wave-properties; p6-em-spectrum"
+    },
+    {
+      "id": "maths-scale",
+      "name": "Standard form and very large numbers; reading data tables; speed = distance / time",
+      "terms": [],
+      "dependsOn": [],
+      "taught": "Maths; P5 worked examples"
+    },
+    {
+      "id": "solar-system",
+      "name": "Our solar system: one star (the Sun), eight planets, dwarf planets, moons (natural satellites); a small part of the Milky Way galaxy",
+      "terms": [
+        "solar system",
+        "planet",
+        "dwarf planet",
+        "moon",
+        "natural satellite",
+        "Milky Way",
+        "galaxy"
+      ],
+      "dependsOn": [
+        "maths-scale"
+      ],
+      "taught": "p8-solar-system key point 0"
+    },
+    {
+      "id": "satellites",
+      "name": "Planets, moons and artificial satellites compared: all orbit a larger body, held by gravity, near-circular orbits; planets orbit the Sun, moons orbit planets, artificial satellites are made by people",
+      "terms": [
+        "artificial satellite",
+        "orbit"
+      ],
+      "dependsOn": [
+        "solar-system",
+        "gravity-weight",
+        "orbit-free-fall"
+      ],
+      "taught": "p8-solar-system key point 1"
+    },
+    {
+      "id": "orbit-velocity-ht",
+      "name": "(HT) In a circular orbit gravity acts towards the centre, at right angles to the motion: direction changes, speed does not, so velocity changes; a stable orbit at a different speed needs a different radius",
+      "terms": [],
+      "dependsOn": [
+        "satellites",
+        "vector-velocity",
+        "force-accel"
+      ],
+      "taught": "p8-solar-system key point 2"
+    },
+    {
+      "id": "star-formation",
+      "name": "A star forms from a nebula (dust and gas): gravity pulls it together into a protostar, which gets hotter and denser until fusion starts",
+      "terms": [
+        "nebula",
+        "protostar"
+      ],
+      "dependsOn": [
+        "gravity-weight",
+        "fusion-p4"
+      ],
+      "taught": "p8-life-cycle-of-a-star key point 0"
+    },
+    {
+      "id": "main-sequence",
+      "name": "Main sequence: gravitational collapse balanced by expansion due to fusion energy, so the star is stable for most of its life",
+      "terms": [
+        "main sequence star",
+        "equilibrium"
+      ],
+      "dependsOn": [
+        "star-formation"
+      ],
+      "taught": "p8-life-cycle-of-a-star key point 0"
+    },
+    {
+      "id": "sun-life-cycle",
+      "name": "A star about the size of the Sun: main sequence, red giant, white dwarf, black dwarf; the life cycle depends on the size (mass) of the star",
+      "terms": [
+        "red giant",
+        "white dwarf",
+        "black dwarf"
+      ],
+      "dependsOn": [
+        "main-sequence"
+      ],
+      "taught": "p8-life-cycle-of-a-star key point 1"
+    },
+    {
+      "id": "massive-life-cycle",
+      "name": "A star much more massive than the Sun: main sequence, red super giant, supernova, then neutron star or black hole",
+      "terms": [
+        "red super giant",
+        "supernova",
+        "neutron star",
+        "black hole"
+      ],
+      "dependsOn": [
+        "sun-life-cycle"
+      ],
+      "taught": "p8-life-cycle-of-a-star key point 2"
+    },
+    {
+      "id": "elements",
+      "name": "Fusion in stars makes elements up to iron; heavier elements are made in a supernova, which spreads elements through the universe",
+      "terms": [],
+      "dependsOn": [
+        "massive-life-cycle",
+        "fusion-p4",
+        "nucleus"
+      ],
+      "taught": "p8-life-cycle-of-a-star key point 3"
+    },
+    {
+      "id": "red-shift",
+      "name": "Red-shift: an observed increase in the wavelength of light from most distant galaxies, because they are moving away; the further away, the faster they move and the bigger the red-shift",
+      "terms": [
+        "red-shift"
+      ],
+      "dependsOn": [
+        "wavelength-em",
+        "solar-system"
+      ],
+      "taught": "p8-red-shift key point 0"
+    },
+    {
+      "id": "expanding-big-bang",
+      "name": "Red-shift is evidence that the universe is expanding and supports the Big Bang theory: the universe began from a very small, extremely hot and dense region",
+      "terms": [
+        "Big Bang theory",
+        "expanding universe"
+      ],
+      "dependsOn": [
+        "red-shift"
+      ],
+      "taught": "p8-red-shift key point 1"
+    },
+    {
+      "id": "open-questions",
+      "name": "Observations lead to theories, and new observations can change them: since 1998 distant galaxies are seen receding ever faster; dark mass and dark energy are still not understood",
+      "terms": [
+        "dark mass",
+        "dark energy"
+      ],
+      "dependsOn": [
+        "expanding-big-bang"
+      ],
+      "taught": "p8-red-shift key point 2"
+    }
+  ]
+}

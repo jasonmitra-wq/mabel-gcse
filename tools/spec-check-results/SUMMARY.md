@@ -294,3 +294,6 @@ One line per real call: date | lesson | status | findings | tokens in/out | cost
 - 2026-12-13 | p7-motor-effect | OK | missing_spec_content 0, above_gcse 3, factual_errors 2, wrong_terms 4, checkpoint_mismatch 0, not_checked 3 | 6786/3460 | $0.0963
 - 2026-12-13 | p7-induction | OK | missing_spec_content 0, above_gcse 2, factual_errors 0, wrong_terms 0, checkpoint_mismatch 0, not_checked 1 | 6829/2574 | $0.0788
 - 2026-12-13 | p7-transformers | OK | missing_spec_content 1, above_gcse 0, factual_errors 2, wrong_terms 1, checkpoint_mismatch 0, not_checked 3 | 7233/2606 | $0.0811
+- 2026-12-15 | p8-solar-system | OK | missing_spec_content 3, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 0 | 4435/1508 | $0.0479
+- 2026-12-15 | p8-life-cycle-of-a-star | OK | missing_spec_content 2, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 0 | 5416/2135 | $0.0644
+- 2026-12-15 | p8-red-shift | OK | missing_spec_content 0, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 1 | 4111/1507 | $0.0466

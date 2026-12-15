@@ -1,0 +1,48 @@
+{
+  "lesson": "p8-life-cycle-of-a-star",
+  "source_file": "lessons/physics/p8-life-cycle-of-a-star.json",
+  "lesson_md5": "8a33a17e8cb0365db7eb895e3de31632",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-15T23:25:58.278Z",
+  "specRefs_sent": [
+    "4.8.1.1",
+    "4.8.1.2"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 5416,
+    "output_tokens": 2135
+  },
+  "cost_usd": 0.064364,
+  "status": "OK",
+  "result": {
+    "lesson": "p8-life-cycle-of-a-star",
+    "missing_spec_content": [
+      {
+        "specRef": "4.8.1.1",
+        "spec_text": "Within our solar system there is one star, the Sun, plus the eight planets and the dwarf planets that orbit around the Sun. Natural satellites, the moons that orbit planets, are also part of the solar system.",
+        "why": "The lesson uses content from 4.8.1.1 (the Sun forming from a nebula, the equilibrium in a main sequence star). It never teaches what the solar system contains: one star, eight planets, dwarf planets and moons as natural satellites."
+      },
+      {
+        "specRef": "4.8.1.1",
+        "spec_text": "Our solar system is a small part of the Milky Way galaxy.",
+        "why": "The lesson does not mention the Milky Way galaxy at all."
+      }
+    ],
+    "above_gcse": [],
+    "factual_errors": [
+      {
+        "field": "commonMistakes[3]",
+        "text": "Saying all elements are made in a supernova. Only elements heavier than iron are.",
+        "correction": "A supernova does not produce only elements heavier than iron. Elements lighter than iron are also made in the star and in the supernova itself, and the explosion spreads them all through the universe. The correct point is that elements heavier than iron are produced in a supernova, while fusion in stars produces the lighter ones. It is not true that the supernova makes only the heavy ones.",
+        "basis": "own knowledge"
+      }
+    ],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": []
+  }
+}

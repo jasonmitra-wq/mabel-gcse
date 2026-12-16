@@ -45,3 +45,7 @@ missing_spec_content (5), not_checked (1): not changed; listed in P8-TRIAGE-INPU
 - p8-life-cycle-of-a-star | checkpoints["3"] | right answer: «In a supernova, when a massive star explodes» (correct 0)
 - p8-red-shift | checkpoints["2"] | right answer: «What dark energy is» (correct 2)
 - p8-red-shift | checkpoints["0"] | right answer: «An observed increase in the wavelength of light from most distant galaxies» (correct 1; same text as before C0)
+
+## 2026-12-16 B3 (brief docs/briefs/2026-12-16-p8-b3.md)
+
+- p8-life-cycle-of-a-star | keyPoints[0].keyTerms, keyPoints[3].keyTerms | the "Fusion" key term (def unchanged: «The joining of two light nuclei to form a heavier nucleus, releasing energy») moved from key point 3 to key point 0, where the lesson first explains fusion ("In fusion, light nuclei join to form heavier nuclei. Energy is released."). check-script's term order (F3/F4) needs a term listed at the key point that teaches it. Script and lesson file change in the same commit (amendment 3).

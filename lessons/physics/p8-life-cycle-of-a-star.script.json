@@ -1,0 +1,654 @@
+{
+ "lesson": "p8-life-cycle-of-a-star",
+ "version": 1,
+ "about": "The scripted AI lesson for p8-life-cycle-of-a-star (2026-12-16, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-16-p8-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file (spec 4.8.1.1 star formation and the main sequence, 4.8.1.2). Stage names as in the lesson. No figures (no star masses, ages or temperatures). It comes after p8-solar-system and recalls the Sun as our star; fusion is recalled from p4-nuclear-fission. The Fusion key term moved to key point 0, where the lesson first explains it (P8-FIX-LOG 2026-12-16).",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "How a star forms and stays stable",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about the life of a star: how a star forms, why it shines steadily for so long, and how it ends."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, a quick question from the last lesson. What is the Sun?",
+     "options": [
+      {
+       "text": "A star",
+       "branch": "right"
+      },
+      {
+       "text": "A planet",
+       "branch": "planet"
+      },
+      {
+       "text": "A moon",
+       "branch": "moon"
+      }
+     ],
+     "right": "Yes: the Sun is a star, the one star in our solar system.",
+     "wrong": {
+      "other": "Not quite: a star.",
+      "planet": "Not quite: the planets travel round the Sun. The Sun itself is a star.",
+      "moon": "Not quite: moons travel round planets. The Sun is a star."
+     },
+     "idk": [
+      {
+       "hint": "The eight planets travel round it, and it gives out its own light."
+      }
+     ],
+     "answerWhy": "The Sun is a star."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Every star, the Sun included, forms from a nebula: a huge cloud of dust and gas in space."
+    },
+    {
+     "id": "1.3",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What do you think pulls the dust and gas of a nebula together?",
+     "options": [
+      {
+       "text": "Gravity",
+       "branch": "right"
+      },
+      {
+       "text": "Magnetism",
+       "branch": "magnet"
+      },
+      {
+       "text": "The wind",
+       "branch": "wind"
+      }
+     ],
+     "right": "Yes: gravitational attraction pulls the dust and gas together.",
+     "wrong": {
+      "other": "Not quite: gravity.",
+      "magnet": "Not quite: dust and gas are pulled together by gravity, the attraction between masses.",
+      "wind": "Not quite: there is no wind to blow it. Gravity, the attraction between masses, pulls the dust and gas together."
+     },
+     "idk": [
+      {
+       "hint": "Which force acts between any two masses?"
+      }
+     ],
+     "answerWhy": "Gravitational attraction pulls the dust and gas of a nebula together."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "As the dust and gas are pulled together, they make a protostar: the early stage of a star, while gravity is still pulling it together."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "More and more material is pulled in, so the protostar gets hotter and denser. Denser means more matter is packed into the same space."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "Remember fusion from an earlier lesson: fusion is the joining of light nuclei to form heavier nuclei, which releases energy. In time, the protostar is hot and dense enough for fusion to start."
+    },
+    {
+     "id": "1.7",
+     "type": "say",
+     "text": "Once fusion has started, the star is a main sequence star. The Sun is one now. A star spends most of its life at this stage, stable and the same size."
+    },
+    {
+     "id": "1.8",
+     "type": "say",
+     "text": "Why does the main sequence star stay the same size? Two effects act on it. Gravity pulls all its matter inwards. This is called gravitational collapse."
+    },
+    {
+     "id": "1.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "The energy released by fusion makes the star push outwards. What do you think happens when the inward pull and the outward push are equal?",
+     "options": [
+      {
+       "text": "The star stays the same size",
+       "branch": "right"
+      },
+      {
+       "text": "The star shrinks",
+       "branch": "shrink"
+      },
+      {
+       "text": "The star swells up",
+       "branch": "swell"
+      }
+     ],
+     "right": "Yes: the two effects balance. They are in equilibrium, so the star stays stable, neither shrinking nor swelling.",
+     "wrong": {
+      "other": "Not quite: the star stays the same size.",
+      "shrink": "Not quite: it would shrink if gravity won. When the two effects are equal, they balance, so the star stays the same size.",
+      "swell": "Not quite: it would swell if the outward push won. When the two effects are equal, they balance, so the star stays the same size."
+     },
+     "idk": [
+      {
+       "hint": "Think of a tug of war where both teams pull equally hard."
+      }
+     ],
+     "answerWhy": "When gravitational collapse and expansion due to fusion energy balance, the star stays the same size."
+    },
+    {
+     "id": "1.10",
+     "type": "say",
+     "text": "The outward effect is called expansion due to fusion energy. The two effects are in equilibrium: a balance."
+    },
+    {
+     "id": "1.11",
+     "type": "own",
+     "prompt": "In one line: why does a main sequence star stay stable?",
+     "points": [
+      "Gravitational collapse pulls the star inwards",
+      "Expansion due to fusion energy pushes it outwards, and the two are in equilibrium"
+     ],
+     "idk": "No problem. A good line would be: gravitational collapse pulls the star inwards, expansion due to fusion energy pushes it outwards, and the two are in equilibrium, so the star stays stable."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Stars about the size of the Sun",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "A star goes through a life cycle: a series of stages, from forming to ending. How it ends depends on the size of the star."
+    },
+    {
+     "id": "2.2",
+     "type": "say",
+     "text": "First, a star about the same size as the Sun. Its first three stages are the ones you have just met: nebula, protostar, main sequence star."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "In time, the star starts to run out of fuel for fusion. Then it swells up into a much bigger star called a red giant."
+    },
+    {
+     "id": "2.4",
+     "type": "say",
+     "text": "After the red giant stage, the star shrinks to a small, hot core called a white dwarf."
+    },
+    {
+     "id": "2.5",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A white dwarf has no fusion going on any more, so nothing keeps it hot. What do you think happens to it over a very long time?",
+     "options": [
+      {
+       "text": "It cools down",
+       "branch": "right"
+      },
+      {
+       "text": "It gets hotter",
+       "branch": "hotter"
+      },
+      {
+       "text": "It explodes",
+       "branch": "explode"
+      }
+     ],
+     "right": "Yes: it slowly cools until it no longer gives out much energy. It is then called a black dwarf.",
+     "wrong": {
+      "other": "Not quite: it cools down.",
+      "hotter": "Not quite: with no fusion, nothing keeps heating it. It slowly cools down. The cooled star is called a black dwarf.",
+      "explode": "Not quite: a star about the size of the Sun does not explode. It slowly cools down. The cooled star is called a black dwarf."
+     },
+     "idk": [
+      {
+       "hint": "Think of a cup of hot tea left on the table for hours."
+      }
+     ],
+     "answerWhy": "A white dwarf slowly cools down. The cooled star is called a black dwarf."
+    },
+    {
+     "id": "2.6",
+     "type": "say",
+     "text": "The cooled white dwarf is the last stage for a star about the size of the Sun. The full list is: nebula, protostar, main sequence star, red giant, white dwarf, black dwarf."
+    },
+    {
+     "id": "2.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which stage comes straight after the main sequence for a star about the size of the Sun?",
+     "options": [
+      {
+       "text": "Red giant",
+       "branch": "right"
+      },
+      {
+       "text": "White dwarf",
+       "branch": "wd"
+      },
+      {
+       "text": "Black dwarf",
+       "branch": "bd"
+      }
+     ],
+     "right": "Yes: when it starts to run out of fuel for fusion, it swells up into a red giant.",
+     "wrong": {
+      "other": "Not quite: red giant.",
+      "wd": "Not quite: the white dwarf comes after the red giant. Straight after the main sequence, the star swells up into a red giant.",
+      "bd": "Not quite: the black dwarf is the last stage. Straight after the main sequence, the star swells up into a red giant."
+     },
+     "idk": [
+      {
+       "hint": "When it starts to run out of fuel, the star swells up."
+      }
+     ],
+     "answerWhy": "For a star about the size of the Sun, the red giant comes straight after the main sequence."
+    },
+    {
+     "id": "2.8",
+     "type": "own",
+     "prompt": "In one line: what stages does a star about the size of the Sun go through after the main sequence?",
+     "points": [
+      "It becomes a red giant",
+      "Then a white dwarf",
+      "Then a black dwarf"
+     ],
+     "idk": "No problem. A good line would be: after the main sequence, a star about the size of the Sun becomes a red giant, then a white dwarf, then a black dwarf."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "Stars much more massive than the Sun",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Now a star much more massive than the Sun. It starts in the same way: nebula, protostar, main sequence star."
+    },
+    {
+     "id": "3.2",
+     "type": "say",
+     "text": "When it starts to run out of fuel, it swells up into a red super giant: far bigger than the red giant that a Sun-sized star becomes."
+    },
+    {
+     "id": "3.3",
+     "type": "say",
+     "text": "Next, the red super giant explodes. This huge explosion is called a supernova."
+    },
+    {
+     "id": "3.4",
+     "type": "say",
+     "text": "What is left after the supernova becomes one of two things. One is a neutron star: a very small, very dense star."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "The other is a black hole: what can be left after a supernova, with gravity so strong that not even light can escape from it."
+    },
+    {
+     "id": "3.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A star much more massive than the Sun leaves its main sequence. Which list gives its stages in the right order?",
+     "options": [
+      {
+       "text": "Red super giant, supernova, neutron star or black hole",
+       "branch": "right"
+      },
+      {
+       "text": "Red giant, white dwarf, black dwarf",
+       "branch": "sunlike"
+      },
+      {
+       "text": "Supernova, red super giant, black hole",
+       "branch": "order"
+      }
+     ],
+     "right": "Yes: red super giant, then supernova, then a neutron star or a black hole.",
+     "wrong": {
+      "other": "Not quite: red super giant, supernova, neutron star or black hole.",
+      "sunlike": "Not quite: that is the list for a star about the size of the Sun. A much more massive star becomes a red super giant, then a supernova, then a neutron star or a black hole.",
+      "order": "Not quite: the order is wrong. It swells into a red super giant first, then explodes as a supernova, then leaves a neutron star or a black hole."
+     },
+     "idk": [
+      {
+       "hint": "The star swells up first, then explodes."
+      }
+     ],
+     "answerWhy": "A star much more massive than the Sun: red super giant, supernova, then a neutron star or a black hole."
+    },
+    {
+     "id": "3.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which kind of star ends as a supernova?",
+     "options": [
+      {
+       "text": "A star much more massive than the Sun",
+       "branch": "right"
+      },
+      {
+       "text": "A star about the size of the Sun",
+       "branch": "sun"
+      },
+      {
+       "text": "Every star",
+       "branch": "every"
+      }
+     ],
+     "right": "Yes: only a star much more massive than the Sun explodes as a supernova.",
+     "wrong": {
+      "other": "Not quite: a star much more massive than the Sun.",
+      "sun": "Not quite: a star about the size of the Sun ends quietly, as a white dwarf that cools to a black dwarf. A much more massive star explodes as a supernova.",
+      "every": "Not quite: the ending depends on the size of the star. Only a star much more massive than the Sun explodes as a supernova."
+     },
+     "idk": [
+      {
+       "hint": "The ending depends on the size of the star."
+      }
+     ],
+     "answerWhy": "Only a star much more massive than the Sun ends as a supernova."
+    },
+    {
+     "id": "3.8",
+     "type": "own",
+     "prompt": "In one line: what stages does a star much more massive than the Sun go through after the main sequence?",
+     "points": [
+      "It becomes a red super giant",
+      "Then it explodes as a supernova",
+      "Then it becomes a neutron star or a black hole"
+     ],
+     "idk": "No problem. A good line would be: after the main sequence, a much more massive star becomes a red super giant, then explodes as a supernova, then becomes a neutron star or a black hole."
+    }
+   ]
+  },
+  {
+   "kp": 3,
+   "heading": "How stars make the elements",
+   "steps": [
+    {
+     "id": "4.1",
+     "type": "say",
+     "text": "Last, where the elements come from. Each element has its own kind of nucleus. Fusion joins light nuclei to make heavier ones, so fusion turns lighter elements into heavier elements."
+    },
+    {
+     "id": "4.2",
+     "type": "say",
+     "text": "Fusion processes in stars produce all of the naturally occurring elements."
+    },
+    {
+     "id": "4.3",
+     "type": "say",
+     "text": "Fusion in stars can make elements up to iron. Elements heavier than iron, such as gold, are made another way."
+    },
+    {
+     "id": "4.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Where do you think elements heavier than iron are made?",
+     "options": [
+      {
+       "text": "In a supernova",
+       "branch": "right"
+      },
+      {
+       "text": "In a white dwarf",
+       "branch": "wd"
+      },
+      {
+       "text": "In a nebula",
+       "branch": "neb"
+      }
+     ],
+     "right": "Yes: elements heavier than iron are produced in a supernova, the explosion of a massive star.",
+     "wrong": {
+      "other": "Not quite: in a supernova.",
+      "wd": "Not quite: a white dwarf has no fusion going on; it just cools. Elements heavier than iron are produced in a supernova.",
+      "neb": "Not quite: a nebula is cold dust and gas, before any star forms. Elements heavier than iron are produced in a supernova."
+     },
+     "idk": [
+      {
+       "hint": "Which stage releases a huge amount of energy all at once?"
+      }
+     ],
+     "answerWhy": "Elements heavier than iron are produced in a supernova."
+    },
+    {
+     "id": "4.5",
+     "type": "say",
+     "text": "The supernova explosion also throws the elements out into space. It distributes them throughout the universe. Later, new stars and planets can form from them."
+    },
+    {
+     "id": "4.6",
+     "type": "own",
+     "prompt": "In one line: how do stars make the elements, and where are elements heavier than iron made?",
+     "points": [
+      "Fusion in stars joins light nuclei to make heavier elements, up to iron",
+      "Elements heavier than iron are made in a supernova"
+     ],
+     "idk": "No problem. A good line would be: fusion in stars joins light nuclei to make heavier elements, up to iron, and elements heavier than iron are made in a supernova."
+    },
+    {
+     "id": "4.7",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "4.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: what does a star form from?",
+     "options": [
+      {
+       "text": "A cloud of dust and gas, called a nebula",
+       "branch": "right"
+      },
+      {
+       "text": "A black hole that has cooled down",
+       "branch": "bh"
+      },
+      {
+       "text": "A piece broken off a planet",
+       "branch": "planet"
+      }
+     ],
+     "right": "Yes: a star forms from a nebula, a cloud of dust and gas.",
+     "wrong": {
+      "other": "Not quite: a cloud of dust and gas, called a nebula.",
+      "bh": "Not quite: a black hole can be what is left at the end of a massive star. A star forms from a nebula, a cloud of dust and gas.",
+      "planet": "Not quite: a star forms from a nebula, a cloud of dust and gas pulled together by gravity."
+     },
+     "idk": [
+      {
+       "hint": "A star begins as a huge cloud in space."
+      }
+     ],
+     "answerWhy": "A star forms from a nebula: a cloud of dust and gas.",
+     "quiz": true
+    },
+    {
+     "id": "4.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: what starts once a protostar is hot and dense enough?",
+     "options": [
+      {
+       "text": "Fusion",
+       "branch": "right"
+      },
+      {
+       "text": "A supernova",
+       "branch": "sn"
+      },
+      {
+       "text": "Cooling",
+       "branch": "cool"
+      }
+     ],
+     "right": "Yes: fusion starts, and the star becomes a main sequence star.",
+     "wrong": {
+      "other": "Not quite: fusion.",
+      "sn": "Not quite: a supernova is the explosion at the end of a massive star. In a hot, dense protostar, fusion starts.",
+      "cool": "Not quite: the protostar is getting hotter, not cooling. Once it is hot and dense enough, fusion starts."
+     },
+     "idk": [
+      {
+       "hint": "Light nuclei start to join together."
+      }
+     ],
+     "answerWhy": "Once a protostar is hot and dense enough, fusion starts.",
+     "quiz": true
+    },
+    {
+     "id": "4.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: in a main sequence star, what balances gravitational collapse?",
+     "options": [
+      {
+       "text": "Expansion due to fusion energy",
+       "branch": "right"
+      },
+      {
+       "text": "The star's magnetic field",
+       "branch": "mag"
+      },
+      {
+       "text": "Nothing: the star shrinks",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: expansion due to fusion energy balances gravitational collapse, so the star is stable.",
+     "wrong": {
+      "other": "Not quite: expansion due to fusion energy.",
+      "mag": "Not quite: the outward effect comes from fusion energy. Expansion due to fusion energy balances gravitational collapse.",
+      "none": "Not quite: a main sequence star stays the same size. Expansion due to fusion energy balances gravitational collapse."
+     },
+     "idk": [
+      {
+       "hint": "The outward push comes from the energy released inside."
+      }
+     ],
+     "answerWhy": "Expansion due to fusion energy balances gravitational collapse in a main sequence star.",
+     "quiz": true
+    },
+    {
+     "id": "4.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: what will the Sun finally become?",
+     "options": [
+      {
+       "text": "A black dwarf",
+       "branch": "right"
+      },
+      {
+       "text": "A black hole",
+       "branch": "bh"
+      },
+      {
+       "text": "A supernova",
+       "branch": "sn"
+      }
+     ],
+     "right": "Yes: a star about the size of the Sun ends as a black dwarf, a white dwarf that has cooled.",
+     "wrong": {
+      "other": "Not quite: a black dwarf.",
+      "bh": "Not quite: a black hole can be left by a star much more massive than the Sun. The Sun will end as a black dwarf.",
+      "sn": "Not quite: only a much more massive star explodes as a supernova. The Sun will end as a black dwarf."
+     },
+     "idk": [
+      {
+       "hint": "Red giant, then white dwarf, then…"
+      }
+     ],
+     "answerWhy": "The Sun will become a red giant, then a white dwarf, then a black dwarf.",
+     "quiz": true
+    },
+    {
+     "id": "4.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: which stage do only stars much more massive than the Sun go through?",
+     "options": [
+      {
+       "text": "Red super giant",
+       "branch": "right"
+      },
+      {
+       "text": "Red giant",
+       "branch": "rg"
+      },
+      {
+       "text": "Main sequence star",
+       "branch": "ms"
+      }
+     ],
+     "right": "Yes: only a star much more massive than the Sun becomes a red super giant.",
+     "wrong": {
+      "other": "Not quite: red super giant.",
+      "rg": "Not quite: the red giant is the stage for a star about the size of the Sun. A much more massive star becomes a red super giant.",
+      "ms": "Not quite: every star goes through the main sequence. Only much more massive stars become red super giants."
+     },
+     "idk": [
+      {
+       "hint": "Think of the huge swollen stage before the explosion."
+      }
+     ],
+     "answerWhy": "Only stars much more massive than the Sun become red super giants.",
+     "quiz": true
+    },
+    {
+     "id": "4.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: what spreads the elements throughout the universe?",
+     "options": [
+      {
+       "text": "A supernova",
+       "branch": "right"
+      },
+      {
+       "text": "A white dwarf",
+       "branch": "wd"
+      },
+      {
+       "text": "A protostar",
+       "branch": "ps"
+      }
+     ],
+     "right": "Yes: the explosion of a massive star distributes the elements throughout the universe.",
+     "wrong": {
+      "other": "Not quite: a supernova.",
+      "wd": "Not quite: a white dwarf just cools down. A supernova distributes the elements throughout the universe.",
+      "ps": "Not quite: a protostar is a star forming. A supernova distributes the elements throughout the universe."
+     },
+     "idk": [
+      {
+       "hint": "Which stage throws material out into space?"
+      }
+     ],
+     "answerWhy": "A supernova distributes the elements throughout the universe.",
+     "quiz": true
+    },
+    {
+     "id": "4.14",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

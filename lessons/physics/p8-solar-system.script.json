@@ -1,0 +1,644 @@
+{
+ "lesson": "p8-solar-system",
+ "version": 1,
+ "about": "The scripted AI lesson for p8-solar-system (2026-12-16, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-16-p8-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file (spec 4.8.1.1 first part, 4.8.1.3). Key point 2 is Higher content (higherOnly: true), taught with no tier label. Star formation, fusion and the main sequence are in p8-life-cycle-of-a-star, the next lesson. No figures beyond the spec's counts (one star, eight planets). Recalls gravity and orbits as free fall from p5-gravity.",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "What is in our solar system",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about our solar system: what is in it, and what keeps it all moving."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, a quick question from an earlier lesson. What is gravity?",
+     "options": [
+      {
+       "text": "A force of attraction between masses",
+       "branch": "right"
+      },
+      {
+       "text": "A force that only acts where there is air",
+       "branch": "air"
+      },
+      {
+       "text": "A force that pushes masses apart",
+       "branch": "push"
+      }
+     ],
+     "right": "Yes: gravity is a force of attraction between any two masses. It pulls them towards each other.",
+     "wrong": {
+      "other": "Not quite: a force of attraction between masses.",
+      "air": "Not quite: gravity acts in space too, where there is no air. It is a force of attraction between any two masses.",
+      "push": "Not quite: gravity never pushes. It is a force of attraction that pulls masses towards each other."
+     },
+     "idk": [
+      {
+       "hint": "Think of what happens when you drop a ball."
+      }
+     ],
+     "answerWhy": "Gravity is a force of attraction between masses."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "Gravity acts in space as well, even where there is no air. It is what holds our solar system together."
+    },
+    {
+     "id": "1.3",
+     "type": "say",
+     "text": "At the centre of our solar system there is one star: the Sun. The Sun is a star, just like the stars you see at night, but much closer."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "Eight planets travel round the Sun, each on its own path. The Earth is one of them."
+    },
+    {
+     "id": "1.5",
+     "type": "say",
+     "text": "There are also dwarf planets. They are smaller than the planets, and they go round the Sun too. Pluto is a dwarf planet, not a planet."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "Many planets have moons going round them. A moon is a natural satellite: a natural object that travels round a planet. The Earth has one moon, called the Moon."
+    },
+    {
+     "id": "1.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What do you think the Moon travels round?",
+     "options": [
+      {
+       "text": "The Earth",
+       "branch": "right"
+      },
+      {
+       "text": "The Sun, on its own path",
+       "branch": "sun"
+      },
+      {
+       "text": "Nothing: it stays still",
+       "branch": "still"
+      }
+     ],
+     "right": "Yes: the Moon is a natural satellite of the Earth. It travels round the Earth, and the Earth, with the Moon, travels round the Sun.",
+     "wrong": {
+      "other": "Not quite: the Earth.",
+      "sun": "Not quite: the Moon travels round the Earth. It is the Earth's natural satellite, and the two of them travel round the Sun together.",
+      "still": "Not quite: the Moon keeps moving round the Earth. It is the Earth's natural satellite."
+     },
+     "idk": [
+      {
+       "hint": "A moon is a natural satellite of a planet. Which planet is ours?"
+      }
+     ],
+     "answerWhy": "The Moon travels round the Earth: it is the Earth's natural satellite."
+    },
+    {
+     "id": "1.8",
+     "type": "say",
+     "text": "Our solar system is huge, but it is only a small part of a much bigger group of stars: a galaxy. Our galaxy is called the Milky Way."
+    },
+    {
+     "id": "1.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which of these is our solar system a small part of?",
+     "options": [
+      {
+       "text": "The Milky Way galaxy",
+       "branch": "right"
+      },
+      {
+       "text": "The Sun",
+       "branch": "sunpart"
+      },
+      {
+       "text": "The Earth's path round the Sun",
+       "branch": "orbitpart"
+      }
+     ],
+     "right": "Yes: our solar system is a small part of the Milky Way galaxy.",
+     "wrong": {
+      "other": "Not quite: the Milky Way galaxy.",
+      "sunpart": "Not quite: the Sun is part of our solar system, not the other way round. The solar system is a small part of the Milky Way galaxy.",
+      "orbitpart": "Not quite: the Earth's path round the Sun is inside our solar system. The solar system itself is a small part of the Milky Way galaxy."
+     },
+     "idk": [
+      {
+       "hint": "Our galaxy is the much bigger group of stars."
+      }
+     ],
+     "answerWhy": "Our solar system is a small part of the Milky Way galaxy."
+    },
+    {
+     "id": "1.10",
+     "type": "own",
+     "prompt": "In one line: what is in our solar system?",
+     "points": [
+      "One star, the Sun",
+      "The eight planets and the dwarf planets that travel round the Sun",
+      "The moons (natural satellites) that travel round the planets"
+     ],
+     "idk": "No problem. A good line would be: our solar system has one star, the Sun, the eight planets and the dwarf planets that travel round it, and the moons, natural satellites, that travel round the planets."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Planets, moons and artificial satellites",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "An orbit is the path of an object moving round a larger body. An earlier lesson showed that an object in orbit is in continuous free fall: gravity keeps pulling it in, but it moves sideways so fast that it keeps missing the planet."
+    },
+    {
+     "id": "2.2",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which force do you think keeps the planets moving round the Sun?",
+     "options": [
+      {
+       "text": "Gravity",
+       "branch": "right"
+      },
+      {
+       "text": "Magnetic force",
+       "branch": "magnet"
+      },
+      {
+       "text": "Air resistance",
+       "branch": "airres"
+      }
+     ],
+     "right": "Yes: gravity provides the force that keeps the planets in their orbits round the Sun.",
+     "wrong": {
+      "other": "Not quite: gravity.",
+      "magnet": "Not quite: the Sun's pull on the planets is gravity, not magnetism. Gravity keeps them in orbit.",
+      "airres": "Not quite: there is no air in space between the planets. Gravity provides the force that keeps them in orbit."
+     },
+     "idk": [
+      {
+       "hint": "Which force acts between any two masses?"
+      }
+     ],
+     "answerWhy": "Gravity provides the force that keeps the planets in their orbits."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "Gravity also keeps moons in orbit round their planets. Their orbits, like the planets' orbits, are close to circles."
+    },
+    {
+     "id": "2.4",
+     "type": "say",
+     "text": "There is a third kind of object in orbit: an artificial satellite. Artificial means made by people. People put these satellites into orbit, mostly round the Earth."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "Artificial satellites are used for things like weather pictures, phone signals and TV."
+    },
+    {
+     "id": "2.6",
+     "type": "say",
+     "text": "Planets, moons and artificial satellites are alike in three ways. Each one orbits a larger body. Gravity provides the force that keeps it in orbit. Its orbit is close to circular."
+    },
+    {
+     "id": "2.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Now the differences. What does a planet orbit?",
+     "options": [
+      {
+       "text": "The Sun, which is a star",
+       "branch": "right"
+      },
+      {
+       "text": "Another planet",
+       "branch": "planet"
+      },
+      {
+       "text": "The Moon",
+       "branch": "moon"
+      }
+     ],
+     "right": "Yes: planets orbit the Sun. Moons orbit planets, and artificial satellites mostly orbit the Earth.",
+     "wrong": {
+      "other": "Not quite: the Sun, which is a star.",
+      "planet": "Not quite: an object that orbits a planet is a moon or a satellite. Planets orbit the Sun, which is a star.",
+      "moon": "Not quite: the Moon orbits the Earth, not the other way round. Planets orbit the Sun, which is a star."
+     },
+     "idk": [
+      {
+       "hint": "The eight planets, the Earth among them, all go round the same star."
+      }
+     ],
+     "answerWhy": "Planets orbit the Sun, which is a star."
+    },
+    {
+     "id": "2.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A weather satellite was built by people and sent into orbit round the Earth. What kind of satellite is it?",
+     "options": [
+      {
+       "text": "An artificial satellite",
+       "branch": "right"
+      },
+      {
+       "text": "A natural satellite",
+       "branch": "natural"
+      },
+      {
+       "text": "A dwarf planet",
+       "branch": "dwarf"
+      }
+     ],
+     "right": "Yes: it was made by people, so it is an artificial satellite.",
+     "wrong": {
+      "other": "Not quite: an artificial satellite.",
+      "natural": "Not quite: a natural satellite is a moon, a natural object. One made by people is an artificial satellite.",
+      "dwarf": "Not quite: dwarf planets are natural objects that orbit the Sun. One made by people is an artificial satellite."
+     },
+     "idk": [
+      {
+       "hint": "Was it made by nature or by people?"
+      }
+     ],
+     "answerWhy": "A satellite made by people is an artificial satellite."
+    },
+    {
+     "id": "2.9",
+     "type": "own",
+     "prompt": "In one line: give one way a moon and an artificial satellite are alike, and one way they are different.",
+     "points": [
+      "Both orbit a larger body, kept there by gravity",
+      "A moon is natural, but an artificial satellite is made by people"
+     ],
+     "idk": "No problem. A good line would be: a moon and an artificial satellite both orbit a larger body, kept in orbit by gravity, but a moon is a natural satellite and an artificial satellite is made by people."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "Velocity, speed and stable orbits",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Remember: speed is how fast something moves. Velocity is speed in a given direction. Velocity is a vector: it has a size and a direction."
+    },
+    {
+     "id": "3.2",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A car goes round a roundabout at a steady 20 km/h. Is its velocity changing?",
+     "options": [
+      {
+       "text": "Yes, because its direction keeps changing",
+       "branch": "right"
+      },
+      {
+       "text": "No, because its speed is steady",
+       "branch": "steady"
+      },
+      {
+       "text": "No, because it is not speeding up",
+       "branch": "notfast"
+      }
+     ],
+     "right": "Yes: the speed stays the same, but the direction keeps changing, so the velocity keeps changing.",
+     "wrong": {
+      "other": "Not quite: yes, because its direction keeps changing.",
+      "steady": "Not quite: velocity includes direction. The car keeps turning, so its velocity keeps changing, even at a steady speed.",
+      "notfast": "Not quite: velocity changes if either the speed or the direction changes. The car keeps turning, so its velocity changes."
+     },
+     "idk": [
+      {
+       "hint": "Velocity is speed in a given direction. Does the car's direction stay the same?"
+      }
+     ],
+     "answerWhy": "On a curve at steady speed, the direction changes, so the velocity changes."
+    },
+    {
+     "id": "3.3",
+     "type": "say",
+     "text": "Now a satellite in a circular orbit. Gravity always pulls it towards the centre of the orbit, the middle of the circle."
+    },
+    {
+     "id": "3.4",
+     "type": "say",
+     "text": "The pull of gravity is at right angles to the way the satellite is moving. A force at right angles does not speed it up or slow it down. It only turns it."
+    },
+    {
+     "id": "3.5",
+     "type": "ask",
+     "kind": "tap",
+     "question": "So, for a satellite in a circular orbit, what do you think stays the same?",
+     "options": [
+      {
+       "text": "Its speed",
+       "branch": "right"
+      },
+      {
+       "text": "Its velocity",
+       "branch": "velocity"
+      },
+      {
+       "text": "Its direction",
+       "branch": "direction"
+      }
+     ],
+     "right": "Yes: its speed stays the same, but its direction keeps changing. So its velocity keeps changing.",
+     "wrong": {
+      "other": "Not quite: its speed.",
+      "velocity": "Not quite: its direction keeps changing, so its velocity keeps changing. It is the speed that stays the same.",
+      "direction": "Not quite: gravity keeps turning it, so its direction keeps changing. It is the speed that stays the same."
+     },
+     "idk": [
+      {
+       "hint": "Gravity only turns it. Does turning change how fast it goes?"
+      }
+     ],
+     "answerWhy": "In a circular orbit, gravity changes the direction but not the speed: the speed stays the same, the velocity changes."
+    },
+    {
+     "id": "3.6",
+     "type": "say",
+     "text": "One more idea: a stable orbit is an orbit at a steady radius. The radius is the distance from the centre of the orbit."
+    },
+    {
+     "id": "3.7",
+     "type": "say",
+     "text": "For an orbit to stay stable, the radius must change if the speed changes. A faster object needs a smaller orbit, closer in. A slower object needs a larger orbit, further out."
+    },
+    {
+     "id": "3.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Two satellites orbit the Earth in stable orbits. Satellite A orbits much further out than satellite B. Which one moves more slowly?",
+     "options": [
+      {
+       "text": "Satellite A, the one further out",
+       "branch": "right"
+      },
+      {
+       "text": "Satellite B, the one closer in",
+       "branch": "closer"
+      },
+      {
+       "text": "They move at the same speed",
+       "branch": "samespeed"
+      }
+     ],
+     "right": "Yes: a larger orbit, further out, goes with a slower speed. So satellite A moves more slowly.",
+     "wrong": {
+      "other": "Not quite: satellite A, the one further out.",
+      "closer": "Not quite: a smaller orbit, closer in, needs a faster speed. Satellite A, further out, moves more slowly.",
+      "samespeed": "Not quite: different radii need different speeds. Satellite A, further out, moves more slowly."
+     },
+     "idk": [
+      {
+       "hint": "A slower object needs a larger orbit. Which satellite has the larger orbit?"
+      }
+     ],
+     "answerWhy": "In stable orbits, the satellite further out moves more slowly."
+    },
+    {
+     "id": "3.9",
+     "type": "own",
+     "prompt": "In one line: why does the velocity of a satellite in a circular orbit keep changing while its speed stays the same?",
+     "points": [
+      "Gravity acts towards the centre, at right angles to the motion",
+      "It changes the direction but not the speed, so the velocity changes"
+     ],
+     "idk": "No problem. A good line would be: gravity acts towards the centre, at right angles to the motion, so it changes the direction but not the speed, and a change of direction is a change of velocity."
+    },
+    {
+     "id": "3.10",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "3.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: how many stars are there in our solar system?",
+     "options": [
+      {
+       "text": "One, the Sun",
+       "branch": "right"
+      },
+      {
+       "text": "Eight, one for each planet",
+       "branch": "eight"
+      },
+      {
+       "text": "None: the Sun is a planet",
+       "branch": "none"
+      }
+     ],
+     "right": "Yes: our solar system has one star, the Sun.",
+     "wrong": {
+      "other": "Not quite: one, the Sun.",
+      "eight": "Not quite: there are eight planets, but only one star, the Sun.",
+      "none": "Not quite: the Sun is a star. It is the one star in our solar system."
+     },
+     "idk": [
+      {
+       "hint": "The planets all orbit the same star."
+      }
+     ],
+     "answerWhy": "Our solar system has one star, the Sun.",
+     "quiz": true
+    },
+    {
+     "id": "3.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: what is our solar system a small part of?",
+     "options": [
+      {
+       "text": "The Milky Way galaxy",
+       "branch": "right"
+      },
+      {
+       "text": "The Sun",
+       "branch": "sun"
+      },
+      {
+       "text": "The Moon's orbit",
+       "branch": "moon"
+      }
+     ],
+     "right": "Yes: our solar system is a small part of the Milky Way galaxy.",
+     "wrong": {
+      "other": "Not quite: the Milky Way galaxy.",
+      "sun": "Not quite: the Sun is in our solar system. The solar system is a small part of the Milky Way galaxy.",
+      "moon": "Not quite: the Moon's orbit is inside our solar system. The solar system is a small part of the Milky Way galaxy."
+     },
+     "idk": [
+      {
+       "hint": "Our galaxy is a huge group of stars. What is its name?"
+      }
+     ],
+     "answerWhy": "Our solar system is a small part of the Milky Way galaxy.",
+     "quiz": true
+    },
+    {
+     "id": "3.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: what is a natural satellite?",
+     "options": [
+      {
+       "text": "A moon that orbits a planet",
+       "branch": "right"
+      },
+      {
+       "text": "An object made by people that orbits the Earth",
+       "branch": "made"
+      },
+      {
+       "text": "A planet that orbits the Sun",
+       "branch": "planet"
+      }
+     ],
+     "right": "Yes: a natural satellite is a moon, a natural object that orbits a planet.",
+     "wrong": {
+      "other": "Not quite: a moon that orbits a planet.",
+      "made": "Not quite: that is an artificial satellite. A natural satellite is a moon that orbits a planet.",
+      "planet": "Not quite: planets orbit the Sun, but they are not satellites. A natural satellite is a moon that orbits a planet."
+     },
+     "idk": [
+      {
+       "hint": "Natural means not made by people."
+      }
+     ],
+     "answerWhy": "A natural satellite is a moon: a natural object that orbits a planet.",
+     "quiz": true
+    },
+    {
+     "id": "3.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: what provides the force that keeps planets and satellites in their orbits?",
+     "options": [
+      {
+       "text": "Gravity",
+       "branch": "right"
+      },
+      {
+       "text": "Air resistance",
+       "branch": "air"
+      },
+      {
+       "text": "Magnetic force",
+       "branch": "mag"
+      }
+     ],
+     "right": "Yes: gravity provides the force that keeps planets and satellites in orbit.",
+     "wrong": {
+      "other": "Not quite: gravity.",
+      "air": "Not quite: there is no air in space. Gravity keeps them in orbit.",
+      "mag": "Not quite: gravity, not magnetism, keeps them in orbit."
+     },
+     "idk": [
+      {
+       "hint": "Which force of attraction acts between any two masses?"
+      }
+     ],
+     "answerWhy": "Gravity provides the force that keeps planets and satellites in their orbits.",
+     "quiz": true
+    },
+    {
+     "id": "3.15",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: a satellite moves in a circular orbit at a steady speed. What happens to its velocity?",
+     "options": [
+      {
+       "text": "It changes, because its direction keeps changing",
+       "branch": "right"
+      },
+      {
+       "text": "It stays the same, because its speed is steady",
+       "branch": "same"
+      },
+      {
+       "text": "It decreases, because gravity slows it down",
+       "branch": "slow"
+      }
+     ],
+     "right": "Yes: its direction keeps changing, so its velocity keeps changing, even though its speed is steady.",
+     "wrong": {
+      "other": "Not quite: it changes, because its direction keeps changing.",
+      "same": "Not quite: velocity includes direction, and the direction keeps changing. So the velocity changes.",
+      "slow": "Not quite: gravity acts at right angles to the motion, so it does not slow the satellite. It changes the direction, so the velocity changes."
+     },
+     "idk": [
+      {
+       "hint": "Velocity includes direction."
+      }
+     ],
+     "answerWhy": "In a circular orbit, the direction keeps changing, so the velocity changes while the speed stays the same.",
+     "quiz": true
+    },
+    {
+     "id": "3.16",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: a satellite is moved into a stable orbit further from the Earth. How does its speed compare with before?",
+     "options": [
+      {
+       "text": "It is slower",
+       "branch": "right"
+      },
+      {
+       "text": "It is faster",
+       "branch": "faster"
+      },
+      {
+       "text": "It is the same",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: a larger stable orbit, further out, goes with a slower speed.",
+     "wrong": {
+      "other": "Not quite: it is slower.",
+      "faster": "Not quite: a faster object needs a smaller orbit. Further out, the satellite moves more slowly.",
+      "same": "Not quite: for a stable orbit, the radius changes if the speed changes. Further out, it moves more slowly."
+     },
+     "idk": [
+      {
+       "hint": "A slower object needs a larger orbit."
+      }
+     ],
+     "answerWhy": "In a stable orbit further from the Earth, the satellite moves more slowly.",
+     "quiz": true
+    },
+    {
+     "id": "3.17",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

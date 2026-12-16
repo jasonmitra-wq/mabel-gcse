@@ -1,0 +1,595 @@
+{
+ "lesson": "p8-red-shift",
+ "version": 1,
+ "about": "The scripted AI lesson for p8-red-shift (2026-12-16, Phase C, briefs docs/briefs/2026-11-27-phase-c-physics.md and docs/briefs/2026-12-16-p8-b3.md): every word she sees is written here once and checked (tools/check-script.js, tools/review-lesson.js --script). Taught only from the lesson file (spec 4.8.2). No figures except the spec's year 1998. Recalls wavelength and the visible spectrum from p6-em-spectrum, galaxies and the Milky Way from p8-solar-system, and supernovae from p8-life-cycle-of-a-star. Dark mass and dark energy are named as not understood, and not explained.",
+ "keyPoints": [
+  {
+   "kp": 0,
+   "heading": "What red-shift is",
+   "steps": [
+    {
+     "id": "1.1",
+     "type": "say",
+     "text": "Welcome! This lesson is about how light from distant galaxies tells us that the universe is getting bigger, and how it began."
+    },
+    {
+     "id": "1.1a",
+     "type": "ask",
+     "kind": "tap",
+     "question": "First, a quick question from an earlier lesson. What is the wavelength of a wave?",
+     "options": [
+      {
+       "text": "The distance from one peak to the next",
+       "branch": "right"
+      },
+      {
+       "text": "The number of waves each second",
+       "branch": "freq"
+      },
+      {
+       "text": "The height of a wave",
+       "branch": "amp"
+      }
+     ],
+     "right": "Yes: the wavelength is the distance from a point on one wave to the same point on the next, such as peak to peak.",
+     "wrong": {
+      "other": "Not quite: the distance from one peak to the next.",
+      "freq": "Not quite: the number of waves each second is the frequency. The wavelength is the distance from one peak to the next.",
+      "amp": "Not quite: the height of a wave is linked to its amplitude. The wavelength is the distance from one peak to the next."
+     },
+     "idk": [
+      {
+       "hint": "The wavelength is a length, measured along the wave."
+      }
+     ],
+     "answerWhy": "The wavelength is the distance from one peak of a wave to the next."
+    },
+    {
+     "id": "1.2",
+     "type": "say",
+     "text": "In visible light, each colour has its own wavelength. Red light has the longest wavelength. Violet has the shortest."
+    },
+    {
+     "id": "1.3",
+     "type": "say",
+     "text": "Our galaxy is the Milky Way. There are a huge number of other galaxies, far beyond it. Astronomers have measured the light that reaches us from them."
+    },
+    {
+     "id": "1.4",
+     "type": "say",
+     "text": "Light from most distant galaxies arrives with a longer wavelength than expected. Its wavelength is shifted towards the red end of the spectrum, so this effect is called red-shift."
+    },
+    {
+     "id": "1.5",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Light waves from a galaxy are stretched out, so their wavelength gets longer. What do you think the galaxy is doing?",
+     "options": [
+      {
+       "text": "Moving away from us",
+       "branch": "right"
+      },
+      {
+       "text": "Moving towards us",
+       "branch": "towards"
+      },
+      {
+       "text": "Staying still",
+       "branch": "still"
+      }
+     ],
+     "right": "Yes: the galaxy is moving away from us. As it moves away, its light waves are stretched, so their wavelength increases.",
+     "wrong": {
+      "other": "Not quite: moving away from us.",
+      "towards": "Not quite: moving towards us would squash the waves and shorten the wavelength. A longer wavelength means the galaxy is moving away.",
+      "still": "Not quite: if it stayed still, the wavelength would not change. A longer wavelength means the galaxy is moving away."
+     },
+     "idk": [
+      {
+       "hint": "Stretched waves come from a source that is getting further from us."
+      }
+     ],
+     "answerWhy": "A longer wavelength means the galaxy is moving away from us."
+    },
+    {
+     "id": "1.6",
+     "type": "say",
+     "text": "A galaxy that is moving away from us is said to be receding."
+    },
+    {
+     "id": "1.7",
+     "type": "say",
+     "text": "Astronomers found a pattern. The further away the galaxies are, the faster they are moving away. So the further away a galaxy is, the bigger its red-shift."
+    },
+    {
+     "id": "1.8",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Galaxy A is much further away than galaxy B. Which one shows the bigger red-shift?",
+     "options": [
+      {
+       "text": "Galaxy A, the one further away",
+       "branch": "right"
+      },
+      {
+       "text": "Galaxy B, the one closer",
+       "branch": "closer"
+      },
+      {
+       "text": "Both show the same red-shift",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: galaxy A is further away, so it moves away faster and shows the bigger red-shift.",
+     "wrong": {
+      "other": "Not quite: galaxy A, the one further away.",
+      "closer": "Not quite: the further away a galaxy is, the faster it moves away and the bigger its red-shift. Galaxy A shows the bigger red-shift.",
+      "same": "Not quite: red-shift is bigger for galaxies further away. Galaxy A shows the bigger red-shift."
+     },
+     "idk": [
+      {
+       "hint": "The further away, the faster it moves away."
+      }
+     ],
+     "answerWhy": "The galaxy further away moves away faster, so it shows the bigger red-shift."
+    },
+    {
+     "id": "1.9",
+     "type": "own",
+     "prompt": "In one line: what is red-shift, and why does it happen?",
+     "points": [
+      "Red-shift is an observed increase in the wavelength of light from most distant galaxies",
+      "It happens because the galaxies are moving away from us"
+     ],
+     "idk": "No problem. A good line would be: red-shift is an observed increase in the wavelength of light from most distant galaxies, and it happens because the galaxies are moving away from us."
+    }
+   ]
+  },
+  {
+   "kp": 1,
+   "heading": "Evidence for an expanding universe and the Big Bang",
+   "steps": [
+    {
+     "id": "2.1",
+     "type": "say",
+     "text": "Galaxies in every direction are moving away from us, and the most distant ones fastest. The Earth is not special: from any other galaxy, you would see the same pattern."
+    },
+    {
+     "id": "2.2",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What do you think this pattern tells us about the universe?",
+     "options": [
+      {
+       "text": "Space itself is expanding",
+       "branch": "right"
+      },
+      {
+       "text": "The Earth is at the centre",
+       "branch": "centre"
+      },
+      {
+       "text": "The universe is shrinking",
+       "branch": "shrink"
+      }
+     ],
+     "right": "Yes: it is evidence that space itself, the universe, is expanding. The galaxies are carried further apart.",
+     "wrong": {
+      "other": "Not quite: space itself is expanding.",
+      "centre": "Not quite: from any galaxy you would see the same pattern, so the Earth is not the centre. The pattern shows that space itself is expanding.",
+      "shrink": "Not quite: the galaxies are getting further apart, not closer. The pattern shows that space itself is expanding."
+     },
+     "idk": [
+      {
+       "hint": "Are the galaxies getting closer together or further apart?"
+      }
+     ],
+     "answerWhy": "Red-shift is evidence that space itself, the universe, is expanding."
+    },
+    {
+     "id": "2.3",
+     "type": "say",
+     "text": "Think about what that means for the past. If the universe is expanding now, it must have been smaller in the past."
+    },
+    {
+     "id": "2.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Go back further and further in time. What do you think the universe was like at the very start?",
+     "options": [
+      {
+       "text": "A very small region",
+       "branch": "right"
+      },
+      {
+       "text": "Very big, then it shrank",
+       "branch": "big"
+      },
+      {
+       "text": "The same size as now",
+       "branch": "same"
+      }
+     ],
+     "right": "Yes: going far enough back, the universe started from a very small region.",
+     "wrong": {
+      "other": "Not quite: a very small region.",
+      "big": "Not quite: the universe is expanding, so it was smaller in the past, not bigger. It started from a very small region.",
+      "same": "Not quite: if it is expanding, it was smaller in the past. It started from a very small region."
+     },
+     "idk": [
+      {
+       "hint": "If it is getting bigger now, was it bigger or smaller in the past?"
+      }
+     ],
+     "answerWhy": "A universe that is expanding now was smaller in the past, so it began from a very small region."
+    },
+    {
+     "id": "2.5",
+     "type": "say",
+     "text": "The idea that the universe started very small is called the Big Bang theory. It suggests that the universe began from a very small region that was extremely hot and dense."
+    },
+    {
+     "id": "2.6",
+     "type": "say",
+     "text": "The Big Bang was not an explosion in space. Space itself has been expanding ever since."
+    },
+    {
+     "id": "2.7",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Which of these does the Big Bang theory say about the start of the universe?",
+     "options": [
+      {
+       "text": "It was a very small region, extremely hot and dense",
+       "branch": "right"
+      },
+      {
+       "text": "It was a huge, cold cloud of dust and gas",
+       "branch": "cloud"
+      },
+      {
+       "text": "It was an explosion inside empty space",
+       "branch": "explosion"
+      }
+     ],
+     "right": "Yes: the universe began from a very small region that was extremely hot and dense.",
+     "wrong": {
+      "other": "Not quite: it was a very small region, extremely hot and dense.",
+      "cloud": "Not quite: a cloud of dust and gas is a nebula, where a star forms. The universe began from a very small region that was extremely hot and dense.",
+      "explosion": "Not quite: the Big Bang was not an explosion in space. The universe began from a very small region that was extremely hot and dense."
+     },
+     "idk": [
+      {
+       "hint": "The universe was smaller in the past. How small, and how hot?"
+      }
+     ],
+     "answerWhy": "The Big Bang theory says the universe began from a very small region that was extremely hot and dense."
+    },
+    {
+     "id": "2.8",
+     "type": "own",
+     "prompt": "In one line: how does red-shift support the Big Bang theory?",
+     "points": [
+      "Red-shift shows that the universe is expanding",
+      "So the universe was smaller in the past and began from a very small, extremely hot and dense region"
+     ],
+     "idk": "No problem. A good line would be: red-shift shows that the universe is expanding, so it was smaller in the past, and began from a very small, extremely hot and dense region."
+    }
+   ]
+  },
+  {
+   "kp": 2,
+   "heading": "How science works: observations, theories and open questions",
+   "steps": [
+    {
+     "id": "3.1",
+     "type": "say",
+     "text": "Red-shift shows how science works. Astronomers made observations: they measured the light from galaxies. Scientists then found a theory that explains them: the Big Bang theory."
+    },
+    {
+     "id": "3.2",
+     "type": "say",
+     "text": "A theory is accepted when it explains the observations. But new observations can change our ideas."
+    },
+    {
+     "id": "3.3",
+     "type": "say",
+     "text": "In the last lesson you met supernovae: exploding stars. Since 1998, observations of supernovae suggest that distant galaxies are receding ever faster."
+    },
+    {
+     "id": "3.4",
+     "type": "ask",
+     "kind": "tap",
+     "question": "What does this new observation of supernovae suggest about the universe?",
+     "options": [
+      {
+       "text": "It is expanding faster and faster",
+       "branch": "right"
+      },
+      {
+       "text": "It has stopped expanding",
+       "branch": "stopped"
+      },
+      {
+       "text": "It is starting to shrink",
+       "branch": "shrink"
+      }
+     ],
+     "right": "Yes: the expansion of the universe seems to be speeding up.",
+     "wrong": {
+      "other": "Not quite: it is expanding faster and faster.",
+      "stopped": "Not quite: the galaxies are receding faster, not stopping. The expansion seems to be speeding up.",
+      "shrink": "Not quite: the galaxies are still moving apart, and faster. The expansion seems to be speeding up."
+     },
+     "idk": [
+      {
+       "hint": "Receding ever faster means moving apart faster and faster."
+      }
+     ],
+     "answerWhy": "Galaxies receding ever faster suggests the universe is expanding faster and faster."
+    },
+    {
+     "id": "3.5",
+     "type": "say",
+     "text": "There is still much about the universe that is not understood. Two examples are dark mass and dark energy. Scientists are still trying to find out what they are."
+    },
+    {
+     "id": "3.6",
+     "type": "ask",
+     "kind": "tap",
+     "question": "A new observation does not fit the theory scientists use now. What do you think should happen?",
+     "options": [
+      {
+       "text": "The theory may need to change",
+       "branch": "right"
+      },
+      {
+       "text": "The observation should be ignored",
+       "branch": "ignore"
+      },
+      {
+       "text": "Nothing: theories never change",
+       "branch": "never"
+      }
+     ],
+     "right": "Yes: new observations can change our ideas. A theory is kept only while it explains the observations.",
+     "wrong": {
+      "other": "Not quite: the theory may need to change.",
+      "ignore": "Not quite: scientists do not ignore evidence. New observations can change our ideas, so the theory may need to change.",
+      "never": "Not quite: theories can change when new observations do not fit. That is how science moves forward."
+     },
+     "idk": [
+      {
+       "hint": "A theory is accepted when it explains the observations."
+      }
+     ],
+     "answerWhy": "When new observations do not fit, a theory may need to change."
+    },
+    {
+     "id": "3.7",
+     "type": "own",
+     "prompt": "In one line: give one example of something about the universe that is still not understood.",
+     "points": [
+      "Dark mass or dark energy is still not understood"
+     ],
+     "idk": "No problem. A good line would be: dark mass and dark energy are still not understood."
+    },
+    {
+     "id": "3.8",
+     "type": "say",
+     "text": "Now for a short quiz: six questions on the whole lesson. Take your time."
+    },
+    {
+     "id": "3.9",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 1 of 6: what is red-shift?",
+     "options": [
+      {
+       "text": "An observed increase in the wavelength of light from most distant galaxies",
+       "branch": "right"
+      },
+      {
+       "text": "A decrease in the wavelength of light from most distant galaxies",
+       "branch": "decrease"
+      },
+      {
+       "text": "Galaxies slowly turning red as they get older",
+       "branch": "colour"
+      }
+     ],
+     "right": "Yes: red-shift is an observed increase in the wavelength of light from most distant galaxies.",
+     "wrong": {
+      "other": "Not quite: an observed increase in the wavelength of light from most distant galaxies.",
+      "decrease": "Not quite: the wavelength increases, it does not decrease. Red-shift is an observed increase in the wavelength.",
+      "colour": "Not quite: the galaxies do not change colour. Red-shift is an observed increase in the wavelength of their light."
+     },
+     "idk": [
+      {
+       "hint": "The waves are stretched."
+      }
+     ],
+     "answerWhy": "Red-shift is an observed increase in the wavelength of light from most distant galaxies.",
+     "quiz": true
+    },
+    {
+     "id": "3.10",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 2 of 6: why is light from most distant galaxies red-shifted?",
+     "options": [
+      {
+       "text": "The galaxies are moving away from us",
+       "branch": "right"
+      },
+      {
+       "text": "The galaxies are moving towards us",
+       "branch": "towards"
+      },
+      {
+       "text": "The galaxies are very hot",
+       "branch": "hot"
+      }
+     ],
+     "right": "Yes: the galaxies are receding, so their light waves are stretched.",
+     "wrong": {
+      "other": "Not quite: the galaxies are moving away from us.",
+      "towards": "Not quite: that would shorten the wavelength. The galaxies are moving away from us.",
+      "hot": "Not quite: it is about motion, not temperature. The galaxies are moving away from us."
+     },
+     "idk": [
+      {
+       "hint": "Receding means moving away."
+      }
+     ],
+     "answerWhy": "Light from most distant galaxies is red-shifted because they are moving away from us.",
+     "quiz": true
+    },
+    {
+     "id": "3.11",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 3 of 6: galaxy C shows a bigger red-shift than galaxy D. What does this tell you?",
+     "options": [
+      {
+       "text": "Galaxy C is further away and moving away faster",
+       "branch": "right"
+      },
+      {
+       "text": "Galaxy C is closer and moving away more slowly",
+       "branch": "closer"
+      },
+      {
+       "text": "Galaxy C is moving towards us",
+       "branch": "towards"
+      }
+     ],
+     "right": "Yes: a bigger red-shift means a galaxy further away, moving away faster.",
+     "wrong": {
+      "other": "Not quite: galaxy C is further away and moving away faster.",
+      "closer": "Not quite: a bigger red-shift means further away and faster, not closer.",
+      "towards": "Not quite: red-shift means moving away. A bigger red-shift means further away and faster."
+     },
+     "idk": [
+      {
+       "hint": "The further away, the faster, the bigger the red-shift."
+      }
+     ],
+     "answerWhy": "A bigger red-shift means the galaxy is further away and moving away faster.",
+     "quiz": true
+    },
+    {
+     "id": "3.12",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 4 of 6: what does red-shift provide evidence for?",
+     "options": [
+      {
+       "text": "The universe is expanding",
+       "branch": "right"
+      },
+      {
+       "text": "The universe is shrinking",
+       "branch": "shrink"
+      },
+      {
+       "text": "The Earth is at the centre of the universe",
+       "branch": "centre"
+      }
+     ],
+     "right": "Yes: red-shift is evidence that space itself, the universe, is expanding.",
+     "wrong": {
+      "other": "Not quite: the universe is expanding.",
+      "shrink": "Not quite: the galaxies are moving apart, so the universe is expanding.",
+      "centre": "Not quite: every galaxy would see the same pattern. Red-shift is evidence that the universe is expanding."
+     },
+     "idk": [
+      {
+       "hint": "Are the galaxies getting further apart or closer?"
+      }
+     ],
+     "answerWhy": "Red-shift is evidence that the universe is expanding.",
+     "quiz": true
+    },
+    {
+     "id": "3.13",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 5 of 6: what does the Big Bang theory say about how the universe began?",
+     "options": [
+      {
+       "text": "From a very small region that was extremely hot and dense",
+       "branch": "right"
+      },
+      {
+       "text": "From a very large region that was cold",
+       "branch": "large"
+      },
+      {
+       "text": "From an explosion inside empty space",
+       "branch": "explosion"
+      }
+     ],
+     "right": "Yes: the universe began from a very small region that was extremely hot and dense.",
+     "wrong": {
+      "other": "Not quite: from a very small region that was extremely hot and dense.",
+      "large": "Not quite: the universe was smaller in the past. It began from a very small region that was extremely hot and dense.",
+      "explosion": "Not quite: it was not an explosion in space. It began from a very small region that was extremely hot and dense."
+     },
+     "idk": [
+      {
+       "hint": "Very small, and very hot."
+      }
+     ],
+     "answerWhy": "The Big Bang theory: the universe began from a very small region that was extremely hot and dense.",
+     "quiz": true
+    },
+    {
+     "id": "3.14",
+     "type": "ask",
+     "kind": "tap",
+     "question": "Quiz, question 6 of 6: since 1998, what have observations of supernovae suggested?",
+     "options": [
+      {
+       "text": "Distant galaxies are receding ever faster",
+       "branch": "right"
+      },
+      {
+       "text": "Distant galaxies are slowing down",
+       "branch": "slow"
+      },
+      {
+       "text": "Distant galaxies have stopped moving",
+       "branch": "stop"
+      }
+     ],
+     "right": "Yes: distant galaxies seem to be receding ever faster.",
+     "wrong": {
+      "other": "Not quite: distant galaxies are receding ever faster.",
+      "slow": "Not quite: they seem to be receding ever faster, not slowing down.",
+      "stop": "Not quite: they are still moving away, and seem to be receding ever faster."
+     },
+     "idk": [
+      {
+       "hint": "Think of the speed of the most distant galaxies."
+      }
+     ],
+     "answerWhy": "Since 1998, observations of supernovae suggest that distant galaxies are receding ever faster.",
+     "quiz": true
+    },
+    {
+     "id": "3.15",
+     "type": "score",
+     "text": "That's the end of the quiz: you got {right} out of {n}."
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "The lesson is finished. Tap a button to go on.",
+  "buttons": [
+   "Go to the slides",
+   "Home"
+  ]
+ }
+}

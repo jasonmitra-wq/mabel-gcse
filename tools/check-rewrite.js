@@ -20,6 +20,12 @@
  *     from its new content
  *   - a key term that appeared in a key point's old content is missing from
  *     its new content
+ *   - a checkpoint's right-answer text (options[correct]) changed and the topic's
+ *     fix log (tools/spec-check-results/<T>-FIX-LOG.md, T from the lesson id, e.g.
+ *     P8 for p8-red-shift) has no line naming the lesson that says
+ *     right answer: «<new text>»  ->  "correct answer text changed"
+ *     (brief docs/briefs/2026-12-16-p8-b3.md; catches options moved without
+ *     updating correct)
  * Exit code 1 if any lesson fails.
  */
 const fs = require('fs');
@@ -86,6 +92,22 @@ for (const f of changed) {
       if (has(kp.content, t) && !has(nk.content, t)) faults.push(`keyPoints[${i}].content: key term "${t}" lost`);
     }
   });
+
+  // Right-answer text (brief 2026-12-16): for every checkpoint in both versions.
+  const cpList = d => { const c = d.checkpoints || {}; return Array.isArray(c) ? Object.fromEntries(c.map((x, i) => [String(i), x])) : c; };
+  const oc = cpList(oldD), nc = cpList(newD);
+  for (const k of Object.keys(oc)) {
+    const a = oc[k], b = nc[k];
+    if (!a || !b || !Array.isArray(a.options) || !Array.isArray(b.options)) continue;
+    const ta = strip(a.options[a.correct] ?? '').replace(/\s+/g, ' ').trim(), tb = strip(b.options[b.correct] ?? '').replace(/\s+/g, ' ').trim();
+    if (ta === tb) continue;
+    const topic = (path.basename(f, '.json').match(/^([a-z]+\d+)-/) || [])[1];
+    const logF = topic && path.join(ROOT, 'tools', 'spec-check-results', topic.toUpperCase() + '-FIX-LOG.md');
+    const id = path.basename(f, '.json');
+    const lines = logF && fs.existsSync(logF) ? fs.readFileSync(logF, 'utf8').split(/\r?\n/).map(x => x.replace(/\s+/g, ' ')) : [];
+    const logged = tb && lines.some(x => x.includes(id) && x.toLowerCase().includes('right answer: «' + tb.toLowerCase() + '»'));
+    if (!logged) faults.push(`checkpoints[${k}]: correct answer text changed («${ta}» → «${tb}»), not in the fix log`);
+  }
 
   if (faults.length) { failed++; console.log(`FAIL  ${f}`); faults.forEach(x => console.log(`      ${x}`)); }
   else console.log(`ok    ${f}`);

@@ -36,3 +36,12 @@ spec-check run on p8-solar-system ($0.0479), p8-life-cycle-of-a-star ($0.0644), 
 - p8-life-cycle-of-a-star | commonMistakes[3] | «Saying all elements are made in a supernova. Only elements heavier than iron are.» → «Saying fusion in stars makes every element. Fusion in stars makes elements up to iron; elements heavier than iron are made in a supernova.» (the old line said a supernova makes only the heavy elements; spec 4.8.1.2 wording kept)
 - p8-red-shift | keyPoints[1].content | «Each galaxy's speed changes with its distance. More distant galaxies move away faster.» → «The further away a galaxy is, the faster it is moving away from us.» (could be read as one galaxy's speed changing; also auditor 2873279-1 L9)
 missing_spec_content (5), not_checked (1): not changed; listed in P8-TRIAGE-INPUT.md for the triage gate.
+
+## 2026-12-16 small commit (brief docs/briefs/2026-12-16-p8-b3.md, base 721ef43)
+
+- p8-solar-system | keyPoints[2].higherOnly | added: true (spec 4.8.1.3 is Higher only; taught, with no tier label shown; planning chat decision on the triage gate item)
+- check-rewrite now fails a changed right-answer text unless a line here names the lesson and says right answer: «text». Right-answer texts changed in 721ef43 (C0 and auditor round, logged above with their full option lists), recorded in that form:
+- p8-life-cycle-of-a-star | checkpoints["0"] | right answer: «Gravitational collapse is balanced by fusion energy» (correct 1)
+- p8-life-cycle-of-a-star | checkpoints["3"] | right answer: «In a supernova, when a massive star explodes» (correct 0)
+- p8-red-shift | checkpoints["2"] | right answer: «What dark energy is» (correct 2)
+- p8-red-shift | checkpoints["0"] | right answer: «An observed increase in the wavelength of light from most distant galaxies» (correct 1; same text as before C0)

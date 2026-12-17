@@ -1,0 +1,323 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 12726,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 12830,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 8837
+    },
+    "iterations": [
+      {
+        "input_tokens": 12726,
+        "output_tokens": 12830,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.615008,
+  "seconds": 121,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"F8\",\"turn\":\"1.5 then 1.5b\",\"quote\":\"A galaxy moving away sends out each wave peak from a little further away than the one before. So the peaks arrive further apart: the waves are stretched.\",\"what\":\"The message just before the question says a galaxy moving away gives stretched waves, then 1.5b asks what stretched waves tell us about the galaxy. She only has to read the answer back.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.5\",\"quote\":\"sends out each wave peak from a little further away than the one before. So the peaks arrive further apart\",\"what\":\"This is the hardest idea in the lesson and it is given in one dense sentence with no picture and no build-up. A first-time learner is unlikely to follow why the peaks arrive further apart.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"F2\",\"turn\":\"1.5\",\"quote\":\"Here is why.\",\"what\":\"The message opens by pointing back at the previous bubble. Nothing in this message says what is being explained.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.2\",\"quote\":\"Visible light is a mix of colours, from red to violet. Spread out in order, the colours make a spectrum. Red has the longest wavelength, and violet the shortest.\",\"what\":\"Two new terms (visible light, spectrum) and three separate ideas arrive in one message. They should be split.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.2\",\"quote\":\"Visible light is a mix of colours, from red to violet.\",\"what\":\"It is white light that is a mix of colours, not visible light as such. The lesson also never says that light is a wave, so 'Red has the longest wavelength' has nothing to stand on after the recall question about waves in general.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P6\",\"turn\":\"1.4\",\"quote\":\"Each kind of atom gives out light at its own set of wavelengths, which can be measured here on Earth. In light from distant galaxies, astronomers find these wavelengths are all longer than here.\",\"what\":\"Two ideas in one message: atoms give out set wavelengths, and those wavelengths are longer in light from galaxies. The first is new and assumes she knows what an atom is, so it needs its own step.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.4\",\"quote\":\"astronomers find these wavelengths are all longer than here\",\"what\":\"'Longer than here' is muddled. It should say longer than the same wavelengths measured from the same atoms on Earth.\",\"severity\":\"minor\"},{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, a quick question from an earlier lesson. What is the wavelength of a wave?\",\"what\":\"The lesson opens by assuming she has met waves, peaks and wavelength before. If she has not, all she gets is a one-line definition with no picture of a wave.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.4b\",\"quote\":\"the light is shifted towards the red end of the spectrum\",\"what\":\"It does not say that the light does not simply turn red. That misconception is only met as a quiz distractor ('Galaxies slowly turning red as they get older') and was never taught against.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.8\",\"quote\":\"A faster galaxy has its light stretched more.\",\"what\":\"A new fact is slipped into the question stem with no explanation. It should be taught in its own step before she is asked to use it.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"1.9 some\",\"quote\":\"Still needed: It happens because the galaxies are moving away from us.\",\"what\":\"The stored point is pasted in starting with 'It', so the feedback reads oddly and 'It' has no referent in the message.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9 all (also 2.7 and 3.6)\",\"quote\":\"Yes: your line makes every point.\",\"what\":\"This is stock feedback that tells her nothing about what she wrote or what the points were. The same sentence is used for all three own-words tasks.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9 some (also 2.7 and 3.6)\",\"quote\":\"Partly there: your line makes 1 of the 2 points.\",\"what\":\"This is mark-scheme language, not how a teacher talks to a pupil. She was never told there were '2 points'.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.9 none (also 2.7 and 3.6)\",\"quote\":\"Here is what a good line says:\",\"what\":\"The same reply is used whether she wrote something wrong or the check simply failed. It never addresses what she wrote, and a good answer could be treated as a miss.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"2.1 then 2.2\",\"quote\":\"This does not mean the Earth is at the centre.\",\"what\":\"One of the three options in 2.2 ('The Earth is at the centre of it') has been ruled out two messages earlier, so it is a dead distractor.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.1 then 2.2\",\"quote\":\"light from far out in space tells us that the universe is getting bigger\",\"what\":\"The welcome already states the conclusion that 2.2 asks her to work out, that the universe is expanding.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.1b\",\"quote\":\"Picture dots drawn on a balloon.\",\"what\":\"The comparison is never mapped: it does not say the dots stand for galaxies and the rubber for space. She is left to make the link herself in 2.2.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F7\",\"turn\":\"2.2 don't know (first time)\",\"quote\":\"On the balloon, it is the rubber between the dots that stretches.\",\"what\":\"The hint only repeats the first sentence of the question she has just said she cannot answer. It is not an easier step.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.2 still doesn't know\",\"quote\":\"Red-shift is evidence that space itself, the universe, is expanding.\",\"what\":\"The final fallback gives the answer with no reason. She is told the conclusion without the link from galaxies moving apart to space stretching.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.2 right (against 1.5)\",\"quote\":\"space itself, the universe, is expanding, like the stretching rubber\",\"what\":\"Key point 1 said the waves stretch because the galaxy moves away through space. Now it is space itself that stretches, and the lesson never links the two pictures, so a thoughtful pupil will wonder which it is.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F3\",\"turn\":\"2.4\",\"quote\":\"The theory that says so is called the Big Bang theory.\",\"what\":\"'Theory' is used here and through key point 3 without ever saying what a scientific theory is, namely an explanation that fits the evidence.\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"2.7 some\",\"quote\":\"Still needed: So it was smaller in the past and began from a very small region.\",\"what\":\"The feedback sentence starts with 'So it', which follows from nothing in the message.\",\"severity\":\"minor\"},{\"fault\":\"P16\",\"turn\":\"2.7 don't know\",\"quote\":\"red-shift shows the universe is expanding, so it must have begun from a very small region\",\"what\":\"This overstates the science and skips the step 'smaller in the past'. Red-shift is evidence that supports the Big Bang theory; it does not prove the universe 'must have begun' that way.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P16\",\"turn\":\"Summary, point 2 of 3\",\"quote\":\"Red-shift shows the universe is expanding, so it must have begun from a very small region, as the Big Bang theory says.\",\"what\":\"The same overstatement is in the summary she takes away. It should say red-shift is evidence for expansion and so supports the Big Bang theory.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F2\",\"turn\":\"3.3\",\"quote\":\"Here is an example.\",\"what\":\"It does not say what this is an example of. The referent is the question two bubbles back.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.3b to 3.4\",\"quote\":\"Yes: the expansion of the universe seems to be speeding up. Scientists had not expected this.\",\"what\":\"This is offered as an example of an observation changing a theory, but she is never told what scientists expected or which idea changed. She may conclude the Big Bang theory itself was overturned.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P8\",\"turn\":\"3.4\",\"quote\":\"If distant galaxies are speeding up as time goes on, what is happening to the expansion of the universe?\",\"what\":\"The answer 'It is speeding up' is in the wording of the question, and the bubble before it said 'receding ever faster'. No thinking is needed.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.6\",\"quote\":\"New observations that do not fit can change it\",\"what\":\"The marked point just restates the question ('how can new observations change a scientific theory?'). The other marked point, 'A theory is accepted while it explains the observations', is not asked for, so a fair answer gets 'Partly there'.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.10 don't know (first time)\",\"quote\":\"The further away, the faster, the bigger the red-shift.\",\"what\":\"In the quiz, the first hint hands over the whole answer, so the question no longer tests anything.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.12 don't know (first time)\",\"quote\":\"Was the universe bigger or smaller long ago?\",\"what\":\"The hint is a new question, but the buttons underneath are still the three 'From a…' options. She cannot answer what she has just been asked.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.7\",\"quote\":\"six questions on the whole lesson\",\"what\":\"No quiz question covers how theories change, dark mass or dark energy, so it is not on the whole lesson.\",\"severity\":\"minor\"},{\"fault\":\"P14\",\"turn\":\"whole script\",\"quote\":\"Button: Next\",\"what\":\"Nothing in the script is hands-on and no picture is referred to: no wave being stretched, no spectrum with shifted lines, no balloon to blow up. This topic needs at least a diagram of stretched waves.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"M1\",\"turn\":\"1.2 to 1.5\",\"quote\":\"Button: Next\",\"what\":\"Five telling messages in a row (1.2, 1.3, 1.4, 1.4b, 1.5) come before she is asked anything about the new content. When the questions do come, most have distractors that are obviously wrong, so she is likely to switch off.\",\"severity\":\"a teacher would correct it\"}],\"counts\":[{\"fault\":\"F8\",\"instances\":3},{\"fault\":\"F2\",\"instances\":4},{\"fault\":\"F5\",\"instances\":1},{\"fault\":\"P6\",\"instances\":1},{\"fault\":\"L3\",\"instances\":1},{\"fault\":\"F7\",\"instances\":1},{\"fault\":\"F3\",\"instances\":1},{\"fault\":\"P16\",\"instances\":2},{\"fault\":\"P8\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"M1\",\"instances\":1},{\"fault\":\"new\",\"instances\":16}],\"overall\":\"Not quite as it stands. The physics is mostly sound and the order is sensible, but the central explanation of why the waves stretch (1.5) is too dense with no picture, and its answer is then handed straight to her in 1.5b. The supernova 'example' never shows what idea changed and could leave her thinking the Big Bang theory was overturned, and the summary overstates what red-shift proves. I would want 1.5 rebuilt in smaller steps with a diagram, the balloon mapped to galaxies and space, the given-away questions (1.5b, 3.4) reworded, and the own-words feedback and 'must have begun' wording fixed before she uses it.\"}",
+  "findings": [
+    {
+      "fault": "F8",
+      "turn": "1.5 then 1.5b",
+      "quote": "A galaxy moving away sends out each wave peak from a little further away than the one before. So the peaks arrive further apart: the waves are stretched.",
+      "what": "The message just before the question says a galaxy moving away gives stretched waves, then 1.5b asks what stretched waves tell us about the galaxy. She only has to read the answer back.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.5",
+      "quote": "sends out each wave peak from a little further away than the one before. So the peaks arrive further apart",
+      "what": "This is the hardest idea in the lesson and it is given in one dense sentence with no picture and no build-up. A first-time learner is unlikely to follow why the peaks arrive further apart.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.5",
+      "quote": "Here is why.",
+      "what": "The message opens by pointing back at the previous bubble. Nothing in this message says what is being explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.2",
+      "quote": "Visible light is a mix of colours, from red to violet. Spread out in order, the colours make a spectrum. Red has the longest wavelength, and violet the shortest.",
+      "what": "Two new terms (visible light, spectrum) and three separate ideas arrive in one message. They should be split.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.2",
+      "quote": "Visible light is a mix of colours, from red to violet.",
+      "what": "It is white light that is a mix of colours, not visible light as such. The lesson also never says that light is a wave, so 'Red has the longest wavelength' has nothing to stand on after the recall question about waves in general.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P6",
+      "turn": "1.4",
+      "quote": "Each kind of atom gives out light at its own set of wavelengths, which can be measured here on Earth. In light from distant galaxies, astronomers find these wavelengths are all longer than here.",
+      "what": "Two ideas in one message: atoms give out set wavelengths, and those wavelengths are longer in light from galaxies. The first is new and assumes she knows what an atom is, so it needs its own step.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.4",
+      "quote": "astronomers find these wavelengths are all longer than here",
+      "what": "'Longer than here' is muddled. It should say longer than the same wavelengths measured from the same atoms on Earth.",
+      "severity": "minor"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, a quick question from an earlier lesson. What is the wavelength of a wave?",
+      "what": "The lesson opens by assuming she has met waves, peaks and wavelength before. If she has not, all she gets is a one-line definition with no picture of a wave.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.4b",
+      "quote": "the light is shifted towards the red end of the spectrum",
+      "what": "It does not say that the light does not simply turn red. That misconception is only met as a quiz distractor ('Galaxies slowly turning red as they get older') and was never taught against.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.8",
+      "quote": "A faster galaxy has its light stretched more.",
+      "what": "A new fact is slipped into the question stem with no explanation. It should be taught in its own step before she is asked to use it.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "1.9 some",
+      "quote": "Still needed: It happens because the galaxies are moving away from us.",
+      "what": "The stored point is pasted in starting with 'It', so the feedback reads oddly and 'It' has no referent in the message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 all (also 2.7 and 3.6)",
+      "quote": "Yes: your line makes every point.",
+      "what": "This is stock feedback that tells her nothing about what she wrote or what the points were. The same sentence is used for all three own-words tasks.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 some (also 2.7 and 3.6)",
+      "quote": "Partly there: your line makes 1 of the 2 points.",
+      "what": "This is mark-scheme language, not how a teacher talks to a pupil. She was never told there were '2 points'.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 none (also 2.7 and 3.6)",
+      "quote": "Here is what a good line says:",
+      "what": "The same reply is used whether she wrote something wrong or the check simply failed. It never addresses what she wrote, and a good answer could be treated as a miss.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.1 then 2.2",
+      "quote": "This does not mean the Earth is at the centre.",
+      "what": "One of the three options in 2.2 ('The Earth is at the centre of it') has been ruled out two messages earlier, so it is a dead distractor.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.1 then 2.2",
+      "quote": "light from far out in space tells us that the universe is getting bigger",
+      "what": "The welcome already states the conclusion that 2.2 asks her to work out, that the universe is expanding.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.1b",
+      "quote": "Picture dots drawn on a balloon.",
+      "what": "The comparison is never mapped: it does not say the dots stand for galaxies and the rubber for space. She is left to make the link herself in 2.2.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F7",
+      "turn": "2.2 don't know (first time)",
+      "quote": "On the balloon, it is the rubber between the dots that stretches.",
+      "what": "The hint only repeats the first sentence of the question she has just said she cannot answer. It is not an easier step.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.2 still doesn't know",
+      "quote": "Red-shift is evidence that space itself, the universe, is expanding.",
+      "what": "The final fallback gives the answer with no reason. She is told the conclusion without the link from galaxies moving apart to space stretching.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.2 right (against 1.5)",
+      "quote": "space itself, the universe, is expanding, like the stretching rubber",
+      "what": "Key point 1 said the waves stretch because the galaxy moves away through space. Now it is space itself that stretches, and the lesson never links the two pictures, so a thoughtful pupil will wonder which it is.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.4",
+      "quote": "The theory that says so is called the Big Bang theory.",
+      "what": "'Theory' is used here and through key point 3 without ever saying what a scientific theory is, namely an explanation that fits the evidence.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "2.7 some",
+      "quote": "Still needed: So it was smaller in the past and began from a very small region.",
+      "what": "The feedback sentence starts with 'So it', which follows from nothing in the message.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P16",
+      "turn": "2.7 don't know",
+      "quote": "red-shift shows the universe is expanding, so it must have begun from a very small region",
+      "what": "This overstates the science and skips the step 'smaller in the past'. Red-shift is evidence that supports the Big Bang theory; it does not prove the universe 'must have begun' that way.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P16",
+      "turn": "Summary, point 2 of 3",
+      "quote": "Red-shift shows the universe is expanding, so it must have begun from a very small region, as the Big Bang theory says.",
+      "what": "The same overstatement is in the summary she takes away. It should say red-shift is evidence for expansion and so supports the Big Bang theory.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.3",
+      "quote": "Here is an example.",
+      "what": "It does not say what this is an example of. The referent is the question two bubbles back.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.3b to 3.4",
+      "quote": "Yes: the expansion of the universe seems to be speeding up. Scientists had not expected this.",
+      "what": "This is offered as an example of an observation changing a theory, but she is never told what scientists expected or which idea changed. She may conclude the Big Bang theory itself was overturned.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P8",
+      "turn": "3.4",
+      "quote": "If distant galaxies are speeding up as time goes on, what is happening to the expansion of the universe?",
+      "what": "The answer 'It is speeding up' is in the wording of the question, and the bubble before it said 'receding ever faster'. No thinking is needed.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6",
+      "quote": "New observations that do not fit can change it",
+      "what": "The marked point just restates the question ('how can new observations change a scientific theory?'). The other marked point, 'A theory is accepted while it explains the observations', is not asked for, so a fair answer gets 'Partly there'.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.10 don't know (first time)",
+      "quote": "The further away, the faster, the bigger the red-shift.",
+      "what": "In the quiz, the first hint hands over the whole answer, so the question no longer tests anything.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.12 don't know (first time)",
+      "quote": "Was the universe bigger or smaller long ago?",
+      "what": "The hint is a new question, but the buttons underneath are still the three 'From a…' options. She cannot answer what she has just been asked.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.7",
+      "quote": "six questions on the whole lesson",
+      "what": "No quiz question covers how theories change, dark mass or dark energy, so it is not on the whole lesson.",
+      "severity": "minor"
+    },
+    {
+      "fault": "P14",
+      "turn": "whole script",
+      "quote": "Button: Next",
+      "what": "Nothing in the script is hands-on and no picture is referred to: no wave being stretched, no spectrum with shifted lines, no balloon to blow up. This topic needs at least a diagram of stretched waves.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "M1",
+      "turn": "1.2 to 1.5",
+      "quote": "Button: Next",
+      "what": "Five telling messages in a row (1.2, 1.3, 1.4, 1.4b, 1.5) come before she is asked anything about the new content. When the questions do come, most have distractors that are obviously wrong, so she is likely to switch off.",
+      "severity": "a teacher would correct it"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 16
+    },
+    {
+      "fault": "F2",
+      "instances": 4
+    },
+    {
+      "fault": "F8",
+      "instances": 3
+    },
+    {
+      "fault": "P16",
+      "instances": 2
+    },
+    {
+      "fault": "F5",
+      "instances": 1
+    },
+    {
+      "fault": "P6",
+      "instances": 1
+    },
+    {
+      "fault": "L3",
+      "instances": 1
+    },
+    {
+      "fault": "F7",
+      "instances": 1
+    },
+    {
+      "fault": "F3",
+      "instances": 1
+    },
+    {
+      "fault": "P8",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it stands. The physics is mostly sound and the order is sensible, but the central explanation of why the waves stretch (1.5) is too dense with no picture, and its answer is then handed straight to her in 1.5b. The supernova 'example' never shows what idea changed and could leave her thinking the Big Bang theory was overturned, and the summary overstates what red-shift proves. I would want 1.5 rebuilt in smaller steps with a diagram, the balloon mapped to galaxies and space, the given-away questions (1.5b, 3.4) reworded, and the own-words feedback and 'must have begun' wording fixed before she uses it."
+}

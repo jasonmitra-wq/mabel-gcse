@@ -49,3 +49,10 @@ missing_spec_content (5), not_checked (1): not changed; listed in P8-TRIAGE-INPU
 ## 2026-12-16 B3 (brief docs/briefs/2026-12-16-p8-b3.md)
 
 - p8-life-cycle-of-a-star | keyPoints[0].keyTerms, keyPoints[3].keyTerms | the "Fusion" key term (def unchanged: «The joining of two light nuclei to form a heavier nucleus, releasing energy») moved from key point 3 to key point 0, where the lesson first explains fusion ("In fusion, light nuclei join to form heavier nuclei. Energy is released."). check-script's term order (F3/F4) needs a term listed at the key point that teaches it. Script and lesson file change in the same commit (amendment 3).
+
+## 2026-12-17 B4 to B6 (brief docs/briefs/2026-12-16-p8-b3.md)
+
+- p8-solar-system | basics | added: Gravity, Orbits as free fall, Velocity (the lesson is now teach-enabled; Jason approved TEACH_ENABLED for the three P8 lessons 2026-12-16/17)
+- p8-life-cycle-of-a-star | basics | added: The Sun, Gravity, Fusion
+- p8-red-shift | basics | added: Wavelength, Visible light, Galaxies, Supernova
+- p8-solar-system.script.json, p8-life-cycle-of-a-star.script.json, p8-red-shift.script.json | whole script | rewritten after script reviews 1 and 2 (tools/script-reviews/p8-*-2026-12-17-1 and -2; every round-2 finding with its outcome in tools/script-reviews/P8-ROUND2.md). Lesson key points, checkpoints and right answers unchanged; the scripts teach only from the lesson files, with the simplified explanations named in each script's note.

@@ -22,7 +22,8 @@ const Lessons = (() => {
     'p4-nuclear-model', 'p4-radioactivity', 'p4-half-life', 'p4-nuclear-fission',
     'p5-forces-motion', 'p5-newtons-laws', 'p5-stopping-distance', 'p5-momentum', 'p5-gravity', 'p5-elasticity', 'p5-moments', 'p5-fluid-pressure',
     'p6-wave-properties', 'p6-em-spectrum', 'p6-light', 'p6-sound', 'p6-black-body',
-    'p7-magnets', 'p7-motor-effect', 'p7-induction', 'p7-transformers'];
+    'p7-magnets', 'p7-motor-effect', 'p7-induction', 'p7-transformers',
+    'p8-solar-system', 'p8-life-cycle-of-a-star', 'p8-red-shift'];
   // Bored-student testers (2026-10-17): true takes these four off the AI lesson
   // (they failed the text tester). Off since 2026-10-17 (planning chat): a
   // tester FAIL is a measure to improve, never a reason to remove a lesson.

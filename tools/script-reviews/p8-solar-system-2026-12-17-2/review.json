@@ -1,0 +1,291 @@
+{
+  "model": "claude-fable-5-2",
+  "stop_reason": "end_turn",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 14198,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 10333,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 6716
+    },
+    "iterations": [
+      {
+        "input_tokens": 14198,
+        "output_tokens": 10333,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "type": "message",
+        "model": null
+      }
+    ]
+  },
+  "cost": 0.526904,
+  "seconds": 96,
+  "screenshots": [],
+  "raw": "{\"findings\":[{\"fault\":\"new\",\"turn\":\"1.1\",\"quote\":\"what keeps it all moving\",\"what\":\"This suggests a force is needed to keep things moving, which is a common misconception. Gravity keeps the planets in orbit by turning them, as the lesson itself says in 2.2.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"L3\",\"turn\":\"1.1a\",\"quote\":\"First, a quick question from an earlier lesson. What is gravity?\",\"what\":\"The lesson opens by assuming she has done an earlier lesson on gravity and remembers it. A first-time learner may not have, and nothing here has told her yet.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"1.1a right\",\"quote\":\"It pulls any two objects with mass towards each other.\",\"what\":\"\\\"Mass\\\" is used without being explained.\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"1.2\",\"quote\":\"Gravity does not need air: it acts in space too.\",\"what\":\"If she picked the air option she has just read \\\"gravity acts in space too, where there is no air\\\", so the next bubble says the same thing again.\",\"severity\":\"minor\"},{\"fault\":\"F5\",\"turn\":\"1.6b\",\"quote\":\"Anything that goes round a planet is called a satellite. A moon is not made by people, so a moon is a natural satellite.\",\"what\":\"Two new terms, \\\"satellite\\\" and \\\"natural satellite\\\", arrive in one message. \\\"Natural\\\" is contrasted with \\\"made by people\\\" before artificial satellites have been mentioned.\",\"severity\":\"minor\"},{\"fault\":\"F8\",\"turn\":\"1.7\",\"quote\":\"Which of these is a natural satellite?\",\"what\":\"The two messages just before said \\\"The Earth has one moon, called the Moon\\\" and \\\"a moon is a natural satellite\\\". She only has to copy the answer, not think.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"1.9 don't know (first time)\",\"quote\":\"The Earth is inside our solar system. What is our solar system inside?\",\"what\":\"The hint asks a different question from the one on the buttons, which are three ordered lists. She cannot answer the hint's question with any button.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.10 don't know\",\"quote\":\"and it is a small part of the Milky Way\",\"what\":\"The model line includes the Milky Way, which the question (name the kinds of object) did not ask for and the marking does not check. It muddles what a good answer is.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"1.10 all of them\",\"quote\":\"Yes: your line makes every point.\",\"what\":\"This is stock feedback that does not say what the points were, so it teaches nothing. The same line is reused at 2.9 and 3.9.\",\"severity\":\"minor\"},{\"fault\":\"F3\",\"turn\":\"2.1\",\"quote\":\"as it goes round a larger body\",\"what\":\"\\\"Body\\\" in the physics sense is not everyday language for a 15-year-old and is not explained. \\\"Larger object\\\" would do.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.1b\",\"quote\":\"But the Moon is also moving sideways, very fast. So it keeps falling towards the Earth, and keeps missing it.\",\"what\":\"This is the hardest idea in the lesson, given in one bubble with no picture and no build-up. \\\"Falling and missing\\\" would baffle a first-time learner, since the Moon does not look as if it is falling. Later hints (3.7) rely on it.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"new\",\"turn\":\"2.2 don't know (first time)\",\"quote\":\"With no pull, would anything turn it?\",\"what\":\"The hint asks a yes/no question, but the buttons are still the three original options, so the reply does not fit what she can press. \\\"Turning the Moon towards the Earth\\\" is also loose wording for bending its path.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.6 right\",\"quote\":\"Each also orbits a larger body, and each orbit is close to circular.\",\"what\":\"Two of the three similarities appear for the first time in feedback to a right answer. She was never told that artificial satellites' orbits are close to circular, so these points are not properly taught.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"2.8 \\\"A moon\\\"\",\"quote\":\"Mars orbits the Sun, so it is a planet.\",\"what\":\"The reasoning is faulty. She was told in 1.5 that dwarf planets go round the Sun too, so orbiting the Sun does not make something a planet.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"2.8 still doesn't know\",\"quote\":\"Mars orbits the Sun, so it is a planet.\",\"what\":\"The same faulty reasoning again: dwarf planets also orbit the Sun. A sharp pupil would ask why Pluto is not a planet then.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"F8\",\"turn\":\"2.9\",\"quote\":\"In one line: how is a moon different from an artificial satellite?\",\"what\":\"This is the same question as 2.7, two steps earlier, whose feedback said \\\"the Moon is natural and the weather satellite was made by people\\\". The own-words task ignores the main idea of the key point, which is that gravity keeps them all in orbit.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P4\",\"turn\":\"3.1\",\"quote\":\"Velocity is its speed in a given direction.\",\"what\":\"The key point says \\\"Velocity is a vector\\\", but the word vector never appears in the script. That part of the key point is ticked without being taught.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.4\",\"quote\":\"Do you think this pull makes the satellite faster or slower?\",\"what\":\"The question offers two choices, faster or slower, when the right answer is neither. That is a trick wording for a first-time learner.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"P14\",\"turn\":\"3.4\",\"quote\":\"The pull points to the centre, at right angles to the way the satellite is moving.\",\"what\":\"Nothing in the script gives her a picture or anything to try. \\\"At right angles to the motion\\\" and \\\"falling and missing\\\" are very hard to follow in words alone.\",\"severity\":\"would confuse or mislead her\"},{\"fault\":\"P9\",\"turn\":\"3.4 don't know (first time)\",\"quote\":\"Think of swinging a ball round on a string.\",\"what\":\"This is a second everyday comparison for the same idea, after the car on the roundabout (and the dropped ball in 1.1a). The hint also states the answer outright: \\\"keeps going round at the same speed\\\".\",\"severity\":\"minor\"},{\"fault\":\"F1\",\"turn\":\"3.5\",\"quote\":\"the speed stays the same, but the direction keeps changing. A change of direction is a change of velocity, so the velocity keeps changing.\",\"what\":\"This repeats what the feedback at 3.2 and 3.4 has just said, in nearly the same words.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.6b\",\"quote\":\"An orbit whose radius stays the same is called a stable orbit.\",\"what\":\"This is an imprecise definition. A stable orbit is one where the object keeps orbiting without spiralling in or flying off, and \\\"stable\\\" is then used straight away without saying why it matters.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.7 don't know (first time)\",\"quote\":\"Where is the pull strongest?\",\"what\":\"The hint's question cannot be answered with the buttons (Slower / Faster / At the same speed). The question has also just told her the answer to it: \\\"Closer to the Earth, gravity pulls harder\\\".\",\"severity\":\"minor\"},{\"fault\":\"F2\",\"turn\":\"3.9 some\",\"quote\":\"Still needed: It changes the direction but not the speed.\",\"what\":\"When the first point is the one she has made, \\\"It\\\" has nothing to refer to in this message. She cannot tell that \\\"it\\\" means gravity's pull.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"3.14 don't know (first time)\",\"quote\":\"Which force of attraction acts between any two masses?\",\"what\":\"The hint is worded harder than the question it is meant to help with. \\\"Masses\\\" as a noun for objects has not been explained.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"3.16 don't know (first time)\",\"quote\":\"Is gravity stronger or weaker further from the Earth?\",\"what\":\"The hint asks a stronger/weaker question, but the buttons are still same/faster/slower. The reply does not fit the buttons.\",\"severity\":\"minor\"},{\"fault\":\"new\",\"turn\":\"Summary, point 2 of 3\",\"quote\":\"A moon is a natural satellite, but an artificial satellite is made by people.\",\"what\":\"The summary of key point 2 leaves out its main idea, that gravity provides the force keeping planets, moons and satellites in orbit. It is just the model answer from 2.9 pasted in.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"new\",\"turn\":\"Summary, point 3 of 3\",\"quote\":\"A satellite's velocity changes because gravity pulls at right angles to its motion, which changes its direction but not its speed.\",\"what\":\"The summary of key point 3 leaves out the link between speed and radius (closer in means faster, further out means slower), which is half the key point. The own-words task at 3.9 never asks for it either.\",\"severity\":\"a teacher would correct it\"},{\"fault\":\"M1\",\"turn\":\"1.2 to 1.6b\",\"quote\":\"Button: Next\",\"what\":\"After the opening question she presses Next six times in a row through told facts (1.2, 1.3, 1.4, 1.5, 1.6, 1.6b) with nothing to do. This stretch would bore her.\",\"severity\":\"minor\"}],\"counts\":[{\"fault\":\"new\",\"instances\":16},{\"fault\":\"L3\",\"instances\":1},{\"fault\":\"F3\",\"instances\":2},{\"fault\":\"F1\",\"instances\":2},{\"fault\":\"F5\",\"instances\":1},{\"fault\":\"F8\",\"instances\":2},{\"fault\":\"P4\",\"instances\":1},{\"fault\":\"P9\",\"instances\":1},{\"fault\":\"F2\",\"instances\":1},{\"fault\":\"P14\",\"instances\":1},{\"fault\":\"M1\",\"instances\":1}],\"overall\":\"Not quite as it is. The physics is mostly sound and the steps are short, but the central idea of an orbit (\\\"keeps falling and keeps missing\\\", a pull \\\"at right angles\\\") is given in words alone with no picture, and I think she would be lost at 2.1b and 3.4. Several things need correcting before she uses it: \\\"what keeps it all moving\\\", \\\"Mars orbits the Sun, so it is a planet\\\", the faster-or-slower question whose answer is neither, the missing word \\\"vector\\\", and summaries that drop gravity and the speed-radius link. Several questions are answered by the message just before them (1.7, 2.9), and many \\\"don't know\\\" hints ask a question the buttons cannot answer.\"}",
+  "findings": [
+    {
+      "fault": "new",
+      "turn": "1.1",
+      "quote": "what keeps it all moving",
+      "what": "This suggests a force is needed to keep things moving, which is a common misconception. Gravity keeps the planets in orbit by turning them, as the lesson itself says in 2.2.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "L3",
+      "turn": "1.1a",
+      "quote": "First, a quick question from an earlier lesson. What is gravity?",
+      "what": "The lesson opens by assuming she has done an earlier lesson on gravity and remembers it. A first-time learner may not have, and nothing here has told her yet.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "1.1a right",
+      "quote": "It pulls any two objects with mass towards each other.",
+      "what": "\"Mass\" is used without being explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "1.2",
+      "quote": "Gravity does not need air: it acts in space too.",
+      "what": "If she picked the air option she has just read \"gravity acts in space too, where there is no air\", so the next bubble says the same thing again.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F5",
+      "turn": "1.6b",
+      "quote": "Anything that goes round a planet is called a satellite. A moon is not made by people, so a moon is a natural satellite.",
+      "what": "Two new terms, \"satellite\" and \"natural satellite\", arrive in one message. \"Natural\" is contrasted with \"made by people\" before artificial satellites have been mentioned.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F8",
+      "turn": "1.7",
+      "quote": "Which of these is a natural satellite?",
+      "what": "The two messages just before said \"The Earth has one moon, called the Moon\" and \"a moon is a natural satellite\". She only has to copy the answer, not think.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "1.9 don't know (first time)",
+      "quote": "The Earth is inside our solar system. What is our solar system inside?",
+      "what": "The hint asks a different question from the one on the buttons, which are three ordered lists. She cannot answer the hint's question with any button.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.10 don't know",
+      "quote": "and it is a small part of the Milky Way",
+      "what": "The model line includes the Milky Way, which the question (name the kinds of object) did not ask for and the marking does not check. It muddles what a good answer is.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "1.10 all of them",
+      "quote": "Yes: your line makes every point.",
+      "what": "This is stock feedback that does not say what the points were, so it teaches nothing. The same line is reused at 2.9 and 3.9.",
+      "severity": "minor"
+    },
+    {
+      "fault": "F3",
+      "turn": "2.1",
+      "quote": "as it goes round a larger body",
+      "what": "\"Body\" in the physics sense is not everyday language for a 15-year-old and is not explained. \"Larger object\" would do.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.1b",
+      "quote": "But the Moon is also moving sideways, very fast. So it keeps falling towards the Earth, and keeps missing it.",
+      "what": "This is the hardest idea in the lesson, given in one bubble with no picture and no build-up. \"Falling and missing\" would baffle a first-time learner, since the Moon does not look as if it is falling. Later hints (3.7) rely on it.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "new",
+      "turn": "2.2 don't know (first time)",
+      "quote": "With no pull, would anything turn it?",
+      "what": "The hint asks a yes/no question, but the buttons are still the three original options, so the reply does not fit what she can press. \"Turning the Moon towards the Earth\" is also loose wording for bending its path.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.6 right",
+      "quote": "Each also orbits a larger body, and each orbit is close to circular.",
+      "what": "Two of the three similarities appear for the first time in feedback to a right answer. She was never told that artificial satellites' orbits are close to circular, so these points are not properly taught.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8 \"A moon\"",
+      "quote": "Mars orbits the Sun, so it is a planet.",
+      "what": "The reasoning is faulty. She was told in 1.5 that dwarf planets go round the Sun too, so orbiting the Sun does not make something a planet.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "2.8 still doesn't know",
+      "quote": "Mars orbits the Sun, so it is a planet.",
+      "what": "The same faulty reasoning again: dwarf planets also orbit the Sun. A sharp pupil would ask why Pluto is not a planet then.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "F8",
+      "turn": "2.9",
+      "quote": "In one line: how is a moon different from an artificial satellite?",
+      "what": "This is the same question as 2.7, two steps earlier, whose feedback said \"the Moon is natural and the weather satellite was made by people\". The own-words task ignores the main idea of the key point, which is that gravity keeps them all in orbit.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P4",
+      "turn": "3.1",
+      "quote": "Velocity is its speed in a given direction.",
+      "what": "The key point says \"Velocity is a vector\", but the word vector never appears in the script. That part of the key point is ticked without being taught.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.4",
+      "quote": "Do you think this pull makes the satellite faster or slower?",
+      "what": "The question offers two choices, faster or slower, when the right answer is neither. That is a trick wording for a first-time learner.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "P14",
+      "turn": "3.4",
+      "quote": "The pull points to the centre, at right angles to the way the satellite is moving.",
+      "what": "Nothing in the script gives her a picture or anything to try. \"At right angles to the motion\" and \"falling and missing\" are very hard to follow in words alone.",
+      "severity": "would confuse or mislead her"
+    },
+    {
+      "fault": "P9",
+      "turn": "3.4 don't know (first time)",
+      "quote": "Think of swinging a ball round on a string.",
+      "what": "This is a second everyday comparison for the same idea, after the car on the roundabout (and the dropped ball in 1.1a). The hint also states the answer outright: \"keeps going round at the same speed\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "F1",
+      "turn": "3.5",
+      "quote": "the speed stays the same, but the direction keeps changing. A change of direction is a change of velocity, so the velocity keeps changing.",
+      "what": "This repeats what the feedback at 3.2 and 3.4 has just said, in nearly the same words.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.6b",
+      "quote": "An orbit whose radius stays the same is called a stable orbit.",
+      "what": "This is an imprecise definition. A stable orbit is one where the object keeps orbiting without spiralling in or flying off, and \"stable\" is then used straight away without saying why it matters.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.7 don't know (first time)",
+      "quote": "Where is the pull strongest?",
+      "what": "The hint's question cannot be answered with the buttons (Slower / Faster / At the same speed). The question has also just told her the answer to it: \"Closer to the Earth, gravity pulls harder\".",
+      "severity": "minor"
+    },
+    {
+      "fault": "F2",
+      "turn": "3.9 some",
+      "quote": "Still needed: It changes the direction but not the speed.",
+      "what": "When the first point is the one she has made, \"It\" has nothing to refer to in this message. She cannot tell that \"it\" means gravity's pull.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "3.14 don't know (first time)",
+      "quote": "Which force of attraction acts between any two masses?",
+      "what": "The hint is worded harder than the question it is meant to help with. \"Masses\" as a noun for objects has not been explained.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "3.16 don't know (first time)",
+      "quote": "Is gravity stronger or weaker further from the Earth?",
+      "what": "The hint asks a stronger/weaker question, but the buttons are still same/faster/slower. The reply does not fit the buttons.",
+      "severity": "minor"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 2 of 3",
+      "quote": "A moon is a natural satellite, but an artificial satellite is made by people.",
+      "what": "The summary of key point 2 leaves out its main idea, that gravity provides the force keeping planets, moons and satellites in orbit. It is just the model answer from 2.9 pasted in.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "new",
+      "turn": "Summary, point 3 of 3",
+      "quote": "A satellite's velocity changes because gravity pulls at right angles to its motion, which changes its direction but not its speed.",
+      "what": "The summary of key point 3 leaves out the link between speed and radius (closer in means faster, further out means slower), which is half the key point. The own-words task at 3.9 never asks for it either.",
+      "severity": "a teacher would correct it"
+    },
+    {
+      "fault": "M1",
+      "turn": "1.2 to 1.6b",
+      "quote": "Button: Next",
+      "what": "After the opening question she presses Next six times in a row through told facts (1.2, 1.3, 1.4, 1.5, 1.6, 1.6b) with nothing to do. This stretch would bore her.",
+      "severity": "minor"
+    }
+  ],
+  "counts": [
+    {
+      "fault": "new",
+      "instances": 16
+    },
+    {
+      "fault": "F3",
+      "instances": 2
+    },
+    {
+      "fault": "F1",
+      "instances": 2
+    },
+    {
+      "fault": "F8",
+      "instances": 2
+    },
+    {
+      "fault": "L3",
+      "instances": 1
+    },
+    {
+      "fault": "F5",
+      "instances": 1
+    },
+    {
+      "fault": "P4",
+      "instances": 1
+    },
+    {
+      "fault": "P14",
+      "instances": 1
+    },
+    {
+      "fault": "P9",
+      "instances": 1
+    },
+    {
+      "fault": "F2",
+      "instances": 1
+    },
+    {
+      "fault": "M1",
+      "instances": 1
+    }
+  ],
+  "overall": "Not quite as it is. The physics is mostly sound and the steps are short, but the central idea of an orbit (\"keeps falling and keeps missing\", a pull \"at right angles\") is given in words alone with no picture, and I think she would be lost at 2.1b and 3.4. Several things need correcting before she uses it: \"what keeps it all moving\", \"Mars orbits the Sun, so it is a planet\", the faster-or-slower question whose answer is neither, the missing word \"vector\", and summaries that drop gravity and the speed-radius link. Several questions are answered by the message just before them (1.7, 2.9), and many \"don't know\" hints ask a question the buttons cannot answer."
+}

@@ -56,3 +56,7 @@ missing_spec_content (5), not_checked (1): not changed; listed in P8-TRIAGE-INPU
 - p8-life-cycle-of-a-star | basics | added: The Sun, Gravity, Fusion
 - p8-red-shift | basics | added: Wavelength, Visible light, Galaxies, Supernova
 - p8-solar-system.script.json, p8-life-cycle-of-a-star.script.json, p8-red-shift.script.json | whole script | rewritten after script reviews 1 and 2 (tools/script-reviews/p8-*-2026-12-17-1 and -2; every round-2 finding with its outcome in tools/script-reviews/P8-ROUND2.md). Lesson key points, checkpoints and right answers unchanged; the scripts teach only from the lesson files, with the simplified explanations named in each script's note.
+
+## 2026-12-17 diagram-pass small fix (brief docs/briefs/2026-12-17-p5-diagrams.md)
+
+- p8-solar-system | keyPoints[0].keyTerms "Natural satellite" def | «A moon: a natural object that orbits a planet» → «A moon: a natural object that goes round a planet» (orbit is taught in key point 1; the P8 site test's live answer used "orbits" in key point 0, ESCALATIONS "P8 scripted"). No other use of the definition before key point 2: the script uses "orbits a planet" only from 2.8 and in the quiz, after orbit is defined at 2.1.

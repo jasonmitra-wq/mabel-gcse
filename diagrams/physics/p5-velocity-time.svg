@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" width="100%" role="img" aria-label="Velocity-time graph: a line sloping up is accelerating, a flat line is constant velocity, a line sloping down is decelerating; the area under the line is the distance travelled">
+<defs><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="rgba(245,240,232,0.85)"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8a040"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4ecfaa"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8705a"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="rgba(245,240,232,0.68)"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b9cf0"/></marker></defs>
+<rect x="0" y="0" width="480" height="410" fill="#0f0e0c" stroke="none" stroke-width="3"/>
+<text x="20" y="30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f0e8">A velocity-time graph</text>
+<path d="M70 320 L170 160 L330 160 L430 320 Z" fill="rgba(78,207,170,0.16)" stroke="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="70" y1="320" x2="455" y2="320" stroke="rgba(245,240,232,0.85)" stroke-width="2.5" marker-end="url(#aw)" stroke-linecap="round"/>
+<line x1="70" y1="320" x2="70" y2="62" stroke="rgba(245,240,232,0.85)" stroke-width="2.5" marker-end="url(#aw)" stroke-linecap="round"/>
+<text x="455" y="350" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="end" fill="rgba(245,240,232,0.68)">time</text>
+<text x="62" y="50" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="rgba(245,240,232,0.68)">velocity</text>
+<line x1="70" y1="320" x2="170" y2="160" stroke="#e8a040" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="170" y1="160" x2="330" y2="160" stroke="#5b9cf0" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="330" y1="160" x2="430" y2="320" stroke="#e8705a" stroke-width="3.5" stroke-linecap="round"/>
+<text x="146" y="228" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e8a040">accelerating</text>
+<text x="250" y="146" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="#5b9cf0">constant velocity</text>
+<text x="345" y="124" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#e8705a">decelerating</text>
+<text x="262" y="274" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4ecfaa">area under the line</text>
+<text x="262" y="296" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4ecfaa">= distance travelled</text>
+<text x="20" y="368" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#f5f0e8">Gradient (steepness) = acceleration.</text>
+<text x="20" y="392" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="rgba(245,240,232,0.68)">Flat line: steady velocity, no acceleration.</text>
+</svg>

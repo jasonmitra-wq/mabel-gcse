@@ -20,7 +20,20 @@
       "content": "<strong>Newton's First Law</strong>: an object stays at rest, or keeps moving in a straight line at constant speed. This only changes if a resultant (net) force acts on it.\n\n<strong>Inertia</strong> is the tendency of objects to resist changes in their motion. A more massive object has greater inertia. It is harder to start moving, stop or change direction.\n\nIf the resultant force on an object is zero, there is no acceleration. The object either stays still or keeps the same velocity. This is NOT the same as saying there are no forces. Think of a book sitting on a table. Its weight acts downward, and a normal reaction force acts upward. Both forces are real. But they balance, so the resultant is zero and the book doesn't move.\n\nReal examples: a spaceship drifting far from any gravity feels almost no force. So it keeps going at constant velocity for ever. A skater on frictionless ice (ignoring air resistance) would never slow down. Friction and air resistance are forces that act against motion. They are what slow real objects down.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-balanced-forces",
+      "diagramCaption": "A book on a table: weight and normal reaction are equal and opposite, so the resultant force is zero.",
+      "pictures": [
+        {
+          "diagram": "p5-balanced-forces",
+          "caption": "A book on a table: weight and normal reaction are equal and opposite, so the resultant force is zero.",
+          "labels": [
+            "book",
+            "normal reaction (the table pushing up)",
+            "weight (gravity pulling down)",
+            "resultant force = 0"
+          ]
+        }
+      ],
       "writeBullets": [
         "Newton's First Law — object stays at rest or moves at constant velocity unless a resultant force acts",
         "Inertia — tendency to resist changes in motion; greater mass = greater inertia",
@@ -99,7 +112,21 @@
       "content": "<strong>Weight</strong> is the force of gravity acting on an object. Equation: <strong>W = mg</strong>. W in newtons (N), m in kilograms (kg), g = gravitational field strength in N/kg. On Earth's surface, g ≈ 9.8 N/kg. It is sometimes rounded to 10 N/kg in exam calculations. The question will say which to use.\n\nThe force of gravity close to the Earth is due to the gravitational field around the Earth. An object's weight depends on the gravitational field strength where it is. The weight of an object may be considered to act at a single point, called its <strong>centre of mass</strong>.\n\nWeight and mass are directly proportional: W ∝ m. The symbol ∝ means \"is directly proportional to\". Double the mass and the weight doubles. Weight is measured with a calibrated spring-balance, called a <strong>newtonmeter</strong>.\n\n<strong>Mass</strong> is the amount of matter in an object. It is the same everywhere in the universe. <strong>Weight varies with location</strong> because g varies.\n\nWorked example: a 70kg person. On Earth: W = 70 × 9.8 = <strong>686N</strong>. On the Moon (g ≈ 1.6 N/kg): W = 70 × 1.6 = <strong>112N</strong>. In deep space (g ≈ 0): W ≈ 0N. But the mass is still 70kg.\n\n<strong>Free body diagrams</strong> show all the forces acting on a single object. Each force is an arrow from (or on) the object. The arrow length is proportional to the size of the force. The arrow direction shows the direction of the force. Labels should name the force and give its value if known. To find the resultant force, add forces in the same direction and subtract forces in opposite directions. If resultant ≠ 0, the object accelerates in the direction of the resultant force.\n\nTo find the resultant of two forces that are not in a line, use a scale drawing. Draw each force as an arrow to scale, tip to tail. The arrow from the start of the first to the end of the second is the resultant. Measure its length and angle for its size and direction. If the arrows join up into a closed shape, the resultant is zero: the object is in equilibrium.\n\nA single force can be resolved into two components acting at right angles to each other. The two components together have the same effect as the single force.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-scale-resultant",
+      "diagramCaption": "Draw two forces to scale, tip to tail. The resultant joins the first one's start to the second one's end.",
+      "pictures": [
+        {
+          "diagram": "p5-scale-resultant",
+          "caption": "Draw two forces to scale, tip to tail. The resultant joins the first one's start to the second one's end.",
+          "labels": [
+            "force 1",
+            "force 2",
+            "resultant",
+            "angle",
+            "tip to tail, to scale"
+          ]
+        }
+      ],
       "writeBullets": [
         "Weight W = mg (N); g = 9.8 N/kg on Earth's surface",
         "Mass (kg) — amount of matter, constant everywhere",
@@ -130,7 +157,19 @@
       "content": "In this practical you investigate two things. First, the effect of varying the force on the acceleration of an object of constant mass. Second, the effect of varying the mass of an object on the acceleration produced by a constant force.\n\nMethod: a trolley on a bench is pulled by a string. The string runs over a pulley to masses hanging on the end. The weight of the hanging masses gives the pulling force. Light gates time the trolley, and the acceleration is worked out from their readings.\n\nPart 1, changing the force: move masses one at a time from the trolley to the hanger. The force goes up, but the total mass being pulled stays the same. The force is the independent variable, the acceleration is the dependent variable, and the total mass is a control variable.\n\nPart 2, changing the mass: keep the hanging masses the same, so the force is constant. Add masses to the trolley, and measure the acceleration each time.\n\nResults: a graph of acceleration against force is a straight line through the origin. So the acceleration is directly proportional to the force. As the mass goes up with a constant force, the acceleration goes down.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-acceleration-force",
+      "diagramCaption": "With the total mass kept the same, acceleration against force is a straight line through the origin.",
+      "pictures": [
+        {
+          "diagram": "p5-acceleration-force",
+          "caption": "With the total mass kept the same, acceleration against force is a straight line through the origin.",
+          "labels": [
+            "acceleration",
+            "force",
+            "straight line through the origin"
+          ]
+        }
+      ],
       "writeBullets": [
         "Trolley pulled by a string over a pulley; hanging masses give the force",
         "Light gates time the trolley so the acceleration can be worked out",

@@ -21,7 +21,22 @@
       "content": "Physics quantities are split into two types. <strong>Scalar quantities</strong> have magnitude (size) only. There is no direction attached. Examples include distance, speed, mass, energy and temperature. <strong>Vector quantities</strong> have both magnitude AND direction. You must state both to fully describe them. Examples include displacement, velocity, acceleration, force and weight.\n\n<strong>Distance</strong> (m) is how far an object has moved along its path. It is scalar. <strong>Displacement</strong> (m) is how far an object is from its starting point, and in which direction. It is vector. Example: you walk 300m east then 400m north. Distance = 700m. Displacement = 500m, in a direction you can find with a scale drawing. You can work out this straight-line distance from start to finish using Pythagoras.\n\n<strong>Speed</strong> (m/s) = distance ÷ time. It is scalar. <strong>Velocity</strong> (m/s) = displacement ÷ time. It is vector. Speed and velocity can have the same number. But velocity must always include a direction. 'A car drives at 20 m/s' gives speed. 'A car drives at 20 m/s due north' gives velocity.\n\nAn object moving in a circle at constant speed has a changing velocity. Its speed stays the same, but its direction keeps changing.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-displacement",
+      "diagramCaption": "Walk 300 m east then 400 m north: you travel 700 m, but end up 500 m from the start.",
+      "pictures": [
+        {
+          "diagram": "p5-displacement",
+          "caption": "Walk 300 m east then 400 m north: you travel 700 m, but end up 500 m from the start.",
+          "labels": [
+            "start",
+            "finish",
+            "300 m east",
+            "400 m north",
+            "displacement 500 m",
+            "distance 700 m"
+          ]
+        }
+      ],
       "writeBullets": [
         "Scalar — magnitude only: distance, speed, mass, energy, temperature",
         "Vector — magnitude AND direction: displacement, velocity, acceleration, force, weight",
@@ -44,7 +59,23 @@
       "content": "<strong>Average speed</strong> = total distance ÷ total time. Equation: <strong>v = d/t</strong>. Rearrangements: d = vt, t = d/v.\n\nWorked example: a cyclist travels 450m in 30s. Speed = 450 ÷ 30 = <strong>15 m/s</strong>.\n\nTypical speeds to remember:\n- walking ≈ 1.5 m/s\n- running ≈ 3 m/s\n- cycling ≈ 6 m/s\n- car on a motorway ≈ 30 m/s\n- speed of sound in air ≈ 330 m/s\n- speed of light ≈ 3 × 10⁸ m/s\n\nEach type of transport has its own typical speed. A car on a motorway, at about 30 m/s, is one example.\n\nSpeed is rarely constant. When people walk, run or travel in a car, their speed keeps changing. How fast a person walks, runs or cycles depends on age, terrain, fitness and distance travelled. The speed of sound and the speed of the wind also vary.\n\nTo find a speed, measure a distance and a time, then divide the distance by the time. Measure the distance with a tape measure or a trundle wheel. Time it with a stopwatch, or with light gates for short times.\n\n<strong>Distance-time (d-t) graphs</strong>: the gradient (slope) of a d-t graph equals the speed. A <strong>horizontal line</strong> means the object is stationary (distance not changing). A <strong>straight diagonal line</strong> means constant speed (distance increasing at a steady rate). A <strong>curved line</strong> means the speed is changing. If the curve is getting steeper, the object is speeding up. If it is flattening, it is slowing down. A steeper gradient on a d-t graph always means a faster speed.\n\nIf an object is accelerating, draw a tangent to the curve at the time you want. The gradient of the tangent is the speed.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-distance-time",
+      "diagramCaption": "On a distance-time graph, the gradient is the speed: flat means stopped, steeper means faster.",
+      "pictures": [
+        {
+          "diagram": "p5-distance-time",
+          "caption": "On a distance-time graph, the gradient is the speed: flat means stopped, steeper means faster.",
+          "labels": [
+            "distance",
+            "time",
+            "steady speed",
+            "stationary",
+            "faster: steeper",
+            "slowing down",
+            "gradient = speed"
+          ]
+        }
+      ],
       "writeBullets": [
         "Average speed (m/s) = total distance (m) ÷ total time (s), equation: v = d/t",
         "d-t graph gradient = speed — steeper means faster",
@@ -66,7 +97,23 @@
       "content": "<strong>Acceleration</strong> is the rate of change of velocity. Equation: <strong>a = (v − u) / t</strong>, where v = final velocity, u = initial velocity, t = time. Unit: m/s².\n\nWorked example: a car accelerates from 0 to 30 m/s in 10s. a = (30 − 0) ÷ 10 = <strong>3 m/s²</strong>.\n\n<strong>Deceleration</strong> is negative acceleration. The velocity is decreasing. If u = 20 m/s, v = 0, t = 4s: a = (0 − 20) ÷ 4 = −5 m/s² (negative sign means decelerating).\n\n<strong>Velocity-time (v-t) graphs</strong>: the gradient of a v-t graph equals acceleration. The area under a v-t graph equals the distance travelled. A <strong>horizontal line</strong> on a v-t graph means constant velocity (zero acceleration). An <strong>upward slope</strong> means the object is accelerating. A <strong>downward slope</strong> means it is decelerating. A <strong>curved line</strong> on a v-t graph means the acceleration itself is changing (non-uniform acceleration).\n\nFor a triangle on a v-t graph: area = ½ × base × height. For a trapezium: area = ½ × (sum of parallel sides) × height.\n\nIf the line on a v-t graph is curved, find the area by counting the squares under it. Multiply the number of squares by the distance one square stands for.\n\nEveryday accelerations are a few metres per second squared. A car speeding up from 0 to 30 m/s in 10 s accelerates at 3 m/s². An object falling freely near the Earth accelerates at about 9.8 m/s².",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-velocity-time",
+      "diagramCaption": "On a velocity-time graph, the gradient is the acceleration and the area under the line is the distance.",
+      "pictures": [
+        {
+          "diagram": "p5-velocity-time",
+          "caption": "On a velocity-time graph, the gradient is the acceleration and the area under the line is the distance.",
+          "labels": [
+            "velocity",
+            "time",
+            "accelerating",
+            "constant velocity",
+            "decelerating",
+            "area under the line = distance travelled",
+            "gradient = acceleration"
+          ]
+        }
+      ],
       "writeBullets": [
         "Acceleration (m/s²) = change in velocity ÷ time: a = (v − u) / t",
         "Deceleration — negative acceleration, velocity is decreasing",
@@ -106,7 +153,21 @@
       "content": "<strong>Uniform acceleration</strong>: the acceleration is constant. Velocity changes by the same amount each second. This gives a straight line on a v-t graph.\n\n<strong>Non-uniform acceleration</strong>: the rate of change of velocity is itself changing. This gives a curved line on a v-t graph.\n\n<strong>Free fall</strong>: ignore air resistance. Then all objects near Earth's surface fall with the same acceleration, g ≈ 9.8 m/s² downward. Mass does not affect the rate of free fall.\n\n<strong>Terminal velocity</strong>: as an object falls, air resistance increases with speed. At some point, air resistance equals weight. Resultant force = 0 → no more acceleration → the object falls at a constant (terminal) velocity.\n\nSkydiver story:\n(1) Jumps. Accelerates downward; air resistance is small.\n(2) As speed increases, air resistance increases. The net force and the acceleration both decrease.\n(3) Terminal velocity is reached (~55 m/s). Constant speed.\n(4) Parachute opens. Drag increases hugely, so the net force is now upward. Decelerates rapidly.\n(5) A new, lower terminal velocity is reached (~5 m/s). Lands safely.\n\nOn a v-t graph, the skydiver's fall shows a curve that levels off at terminal velocity. Then there is a sharp drop when the parachute opens. Then it levels off again at the lower terminal velocity.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-terminal-velocity",
+      "diagramCaption": "A skydiver speeds up to terminal velocity, slows when the parachute opens, then falls at a lower terminal velocity.",
+      "pictures": [
+        {
+          "diagram": "p5-terminal-velocity",
+          "caption": "A skydiver speeds up to terminal velocity, slows when the parachute opens, then falls at a lower terminal velocity.",
+          "labels": [
+            "velocity",
+            "time",
+            "terminal velocity, about 55 m/s",
+            "parachute opens",
+            "lower terminal velocity, about 5 m/s"
+          ]
+        }
+      ],
       "writeBullets": [
         "Uniform acceleration — constant a, straight line on v-t graph",
         "Non-uniform acceleration — changing a, curved line on v-t graph",

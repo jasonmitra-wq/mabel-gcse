@@ -22,7 +22,22 @@
       "content": "<strong>Stopping distance</strong> is the total distance a vehicle travels before it stops. It starts when the driver first notices a hazard. It has two separate stages.\n\n<strong>Thinking distance</strong>: the distance travelled while the driver reacts, from seeing the hazard to pressing the brake. Thinking distance = speed × reaction time.\n\n<strong>Braking distance</strong>: the distance travelled once the brakes are on, while the car slows to a stop.\n\n<strong>Stopping distance = thinking distance + braking distance</strong>.\n\nExample values:\n- at 30 mph: thinking distance ≈ 9 m, braking distance ≈ 14 m, stopping distance ≈ 23 m\n- at 70 mph: thinking distance ≈ 21 m, braking distance ≈ 75 m, stopping distance ≈ 96 m\n\nThat is roughly 6 car-lengths compared with 24 car-lengths.\n\nYou can use these values to estimate an emergency stop. At 70 mph the stopping distance is about 96 m: about four times the 23 m at 30 mph.\n\nGraphs of stopping distance against speed can be drawn for different vehicles. On such a graph you can read each vehicle's stopping distance at a given speed and compare them.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-stopping-graph",
+      "diagramCaption": "Stopping distance grows faster than speed: for a car, about 23 m at 30 mph, 96 m at 70 mph.",
+      "pictures": [
+        {
+          "diagram": "p5-stopping-graph",
+          "caption": "Stopping distance grows faster than speed: for a car, about 23 m at 30 mph, 96 m at 70 mph.",
+          "labels": [
+            "stopping distance (m)",
+            "speed (mph)",
+            "car",
+            "another vehicle",
+            "23 m at 30 mph",
+            "96 m at 70 mph"
+          ]
+        }
+      ],
       "writeBullets": [
         "Stopping distance = thinking distance + braking distance",
         "Thinking distance: the distance travelled while the driver reacts (before the brakes are on)",

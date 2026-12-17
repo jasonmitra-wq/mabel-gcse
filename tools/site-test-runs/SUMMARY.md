@@ -236,3 +236,4 @@ One line per run: date | id | mode | result | broken | looks wrong | would quit 
 - 2026-12-17 | p8-solar-system | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-17/p8-solar-system | $0.0352
 - 2026-12-17 | p8-life-cycle-of-a-star | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-17/p8-life-cycle-of-a-star | $0.0324
 - 2026-12-17 | p8-red-shift | lesson | PASS | 0 | 0 | false | tools/site-test-runs/2026-12-17/p8-red-shift | $0.0280
+- 2026-12-17 | p5-forces-motion | lesson | FAIL | 1 | 0 | false | tools/site-test-runs/2026-12-17/p5-forces-motion | $0.0094

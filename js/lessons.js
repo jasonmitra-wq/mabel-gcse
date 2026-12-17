@@ -1188,12 +1188,14 @@ const Lessons = (() => {
   function _renderInlineDiagram(diagramId, data, caption, showExamTip) {
     const diagDef = data.diagrams?.find(d => d.id === diagramId) ||
                     data.allDiagrams?.find(d => d.id === diagramId);
-    const title   = diagDef?.title || diagramId;
+    // Defect 7 (2026-12-17): the title is the key point's diagramCaption (or a
+    // diagram list's own title), never the file id; no title if there is none.
+    const title   = caption || diagDef?.title || '';
     const subject = data.subject || 'biology';
-    const cap     = caption || diagDef?.caption || '';
+    const cap     = diagDef?.caption && diagDef.caption !== title ? diagDef.caption : '';
     return `<div id="diag_${diagramId}" class="diag-plate">
-      <div class="diag-plate-title">${title}</div>
-      <img src="diagrams/${subject}/${diagramId}.svg" alt="${title}"
+      ${title ? `<div class="diag-plate-title">${title}</div>` : ''}
+      <img src="diagrams/${subject}/${diagramId}.svg" alt="${(title || 'Diagram').replace(/"/g, '&quot;')}"
         onerror="this.style.display='none';document.getElementById('diagFallback_${diagramId}').style.display='block'"
         style="width:100%;height:auto;display:block;border-radius:6px">
       <div id="diagFallback_${diagramId}" style="display:none;color:var(--muted);font-size:0.83rem;font-style:italic;padding:0.5rem;text-align:center">

@@ -460,5 +460,5 @@
     return { start, reply, calls, show, shown, points: kps.length, _marking: { mark, matchOption, ownPoints } };
   }
 
-  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, MARK_ROUTE_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 18 };
+  return { create, uses, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, MARK_ROUTE_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 19 };
 });

@@ -76,7 +76,22 @@
       "content": "In a required practical, you investigate how the extension of a spring depends on the force.\n\nMethod:\n- Hang the spring from a clamp. Put a ruler next to it.\n- Measure the spring's first length.\n- Hang a mass on the spring. Measure the new length.\n- Work out the extension. Extension = new length − first length.\n- Add more masses one at a time. Measure the length each time.\n\nThe force on the spring is the weight of the masses. Work it out with W = mg.\n\nPlot a graph of force against extension. Two shapes can appear.\n- A <strong>linear</strong> relationship gives a straight line. For a spring, the line goes through the origin, so force and extension are directly proportional.\n- A <strong>non-linear</strong> relationship gives a curve. This happens once the limit of proportionality is passed.\n\nOn the straight part, the gradient of the force–extension graph is the spring constant.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-force-extension",
+      "diagramCaption": "Straight through the origin, then curved past the limit of proportionality. The straight part's gradient is the spring constant.",
+      "pictures": [
+        {
+          "diagram": "p5-force-extension",
+          "caption": "Straight through the origin, then curved past the limit of proportionality. The straight part's gradient is the spring constant.",
+          "labels": [
+            "force",
+            "extension",
+            "linear",
+            "non-linear",
+            "limit of proportionality",
+            "gradient = spring constant"
+          ]
+        }
+      ],
       "writeBullets": [
         "Hang spring from a clamp with a ruler beside it; measure first length",
         "Add masses one at a time; measure the length each time",

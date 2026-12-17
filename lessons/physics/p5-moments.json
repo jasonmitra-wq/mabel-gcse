@@ -20,7 +20,20 @@
       "content": "A force, or a system of forces, can make an object <strong>rotate</strong> (turn). Examples: pushing a door open, turning a nut with a spanner, a child on a see-saw.\n\nThe turning effect of a force is called the <strong>moment</strong> of the force. The object turns about a fixed point called the <strong>pivot</strong>.\n\nThe equation is <strong>M = Fd</strong>.\n- M is the moment of the force, in newton-metres (Nm).\n- F is the force, in newtons (N).\n- d is the <strong>perpendicular distance</strong> from the pivot to the line of action of the force, in metres (m).\n\nA bigger force gives a bigger moment. So does a force further from the pivot. This is why a long spanner makes a nut easier to turn.\n\nWorked example: you push a door with 20 N, 0.8 m from the hinge. M = 20 × 0.8 = <strong>16 Nm</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-moment",
+      "diagramCaption": "Pushing a door with 20 N, 0.8 m from the hinge, gives a moment of 16 Nm.",
+      "pictures": [
+        {
+          "diagram": "p5-moment",
+          "caption": "Pushing a door with 20 N, 0.8 m from the hinge, gives a moment of 16 Nm.",
+          "labels": [
+            "hinge (pivot)",
+            "20 N",
+            "d = 0.8 m",
+            "M = F × d = 16 Nm"
+          ]
+        }
+      ],
       "writeBullets": [
         "A force can make an object rotate about a pivot",
         "Moment = the turning effect of a force",
@@ -46,7 +59,23 @@
       "content": "A moment can turn an object <strong>clockwise</strong> or <strong>anticlockwise</strong>.\n\nIf an object is balanced, the total clockwise moment about a pivot equals the total anticlockwise moment about that pivot.\n\nYou can use this to find an unknown force or distance.\n\nWorked example: a see-saw is balanced. A child of weight 400 N sits 1.5 m to the left of the pivot. An adult of weight 600 N sits on the right. How far from the pivot is the adult?\n- Anticlockwise moment = 400 × 1.5 = 600 Nm.\n- Clockwise moment = 600 × d.\n- Balanced, so 600 × d = 600. So d = <strong>1.0 m</strong>.\n\nThe heavier person sits closer to the pivot.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-balanced-seesaw",
+      "diagramCaption": "The see-saw balances: 400 N × 1.5 m anticlockwise equals 600 N × 1.0 m clockwise.",
+      "pictures": [
+        {
+          "diagram": "p5-balanced-seesaw",
+          "caption": "The see-saw balances: 400 N × 1.5 m anticlockwise equals 600 N × 1.0 m clockwise.",
+          "labels": [
+            "400 N",
+            "600 N",
+            "1.5 m",
+            "1.0 m",
+            "pivot",
+            "anticlockwise 600 Nm",
+            "clockwise 600 Nm"
+          ]
+        }
+      ],
       "writeBullets": [
         "Moments can be clockwise or anticlockwise",
         "Balanced: total clockwise moment = total anticlockwise moment (about the same pivot)",
@@ -67,7 +96,21 @@
       "content": "A simple <strong>lever</strong> and a simple <strong>gear</strong> system both pass on (transmit) the rotational effects of forces.\n\n<strong>Levers</strong>: a lever is a bar that turns about a pivot. You push far from the pivot, so your small force makes a large moment. The load is close to the pivot. There, the same moment gives a large force on the load. Examples: a crowbar, a spanner, a wheelbarrow.\n\n<strong>Gears</strong>: gears are wheels with teeth that fit together. When one gear turns, its teeth push on the teeth of the next gear. So the next gear turns the other way.\n- A small gear driving a larger gear: the larger gear turns more slowly. It has a bigger moment, because its teeth are further from its centre.\n- A large gear driving a smaller gear: the smaller gear turns faster, with a smaller moment.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-lever-gears",
+      "diagramCaption": "Lever: a small force becomes a large one. A small gear turns a larger gear the other way, more slowly.",
+      "pictures": [
+        {
+          "diagram": "p5-lever-gears",
+          "caption": "Lever: a small force becomes a large one. A small gear turns a larger gear the other way, more slowly.",
+          "labels": [
+            "pivot",
+            "small force, far from the pivot",
+            "large force on the load",
+            "small gear",
+            "larger gear"
+          ]
+        }
+      ],
       "writeBullets": [
         "Levers and gears transmit the rotational effects of forces",
         "Lever: small force far from the pivot → large force close to the pivot",

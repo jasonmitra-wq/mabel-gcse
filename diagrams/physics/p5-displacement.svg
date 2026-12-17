@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="100%" role="img" aria-label="A walk of 300 m east then 400 m north: distance 700 m; the displacement arrow from start to finish is 500 m">
+<defs><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="rgba(245,240,232,0.85)"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8a040"/></marker><marker id="at" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4ecfaa"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e8705a"/></marker><marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="rgba(245,240,232,0.68)"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5b9cf0"/></marker></defs>
+<rect x="0" y="0" width="480" height="400" fill="#0f0e0c" stroke="none" stroke-width="3"/>
+<text x="20" y="36" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#f5f0e8">Distance and displacement</text>
+<line x1="90" y1="300" x2="240" y2="300" stroke="#4ecfaa" stroke-width="3" marker-end="url(#at)" stroke-linecap="round"/>
+<line x1="240" y1="300" x2="240" y2="100" stroke="#4ecfaa" stroke-width="3" marker-end="url(#at)" stroke-linecap="round"/>
+<line x1="90" y1="300" x2="237" y2="105" stroke="#e8a040" stroke-width="4" marker-end="url(#aa)" stroke-linecap="round"/>
+<circle cx="90" cy="300" r="6" fill="#f5f0e8" stroke="#f5f0e8" stroke-width="1"/>
+<text x="90" y="328" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="#f5f0e8">start</text>
+<text x="252" y="104" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#f5f0e8">finish</text>
+<text x="165" y="328" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="#4ecfaa">300 m east</text>
+<text x="254" y="206" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#4ecfaa">400 m north</text>
+<text x="150" y="168" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="end" fill="#e8a040">displacement</text>
+<text x="150" y="190" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#e8a040">500 m</text>
+<line x1="420" y1="130" x2="420" y2="70" stroke="rgba(245,240,232,0.68)" stroke-width="2" marker-end="url(#am)" stroke-linecap="round"/>
+<text x="420" y="150" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" text-anchor="middle" fill="rgba(245,240,232,0.68)">N</text>
+<text x="20" y="358" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#f5f0e8">Distance along the path: 300 m + 400 m = 700 m.</text>
+<text x="20" y="382" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="rgba(245,240,232,0.68)">The arrow's length shows the size; it points the way.</text>
+</svg>

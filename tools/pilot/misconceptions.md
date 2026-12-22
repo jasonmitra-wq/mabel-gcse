@@ -304,3 +304,41 @@ not named, main sequence forces unknown, life-cycle order and detail, life
 cycle confused with the Big Bang, red-shift as an increase in wavelength,
 red-shift and distance, the early universe thought to be big, "expanding"
 without "at an increasing rate").
+
+
+## Phase C, G1 The challenge of natural hazards
+
+Brief docs/briefs/2026-12-22-g1-groundwork.md, step 7. Sources opened on
+2026-12-22; the wording is ours. Lesson ids are those planned in
+docs/briefs/2026-12-22-g1-plan.md; five of the eight do not exist yet. The SERC
+list was put together by geology teachers, not measured in a study, and most of
+the evidence is from US students. Examiner errors E200 to E224 are in
+data/exam/g1-outcomes.md (local).
+
+| Id | Misconception (our words) | Lesson | Source (opened) |
+|---|---|---|---|
+| M84 | The mantle is a liquid, so the plates float on a sea of melted rock. | g1-tectonic-hazards | Clark and Libarkin (2008), Geological Society of America abstract, 495 US college students: https://gsa.confex.com/gsa/2008AM/webprogram/Paper148647.html ; also SERC (Carleton College), Teach the Earth, list of common misconceptions, "Earth's Structure": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M85 | Magma comes from a melted layer just under the crust, and rock melts only because it gets hotter. | g1-tectonic-hazards | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Volcanoes": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M86 | Only the continents move, and the edge of a continent is always the edge of a plate. | g1-tectonic-hazards | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Plate Tectonics": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M87 | In an earthquake the ground opens and swallows people, or the shaking itself kills. | g1-tectonic-effects | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Earthquakes": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M88 | Volcanoes are only a danger, never a useful resource. | g1-living-with-hazards | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Volcanoes": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M89 | A place that has just been hit is now safe for years; a "one in 100 years" event cannot come twice close together. | g1-natural-hazards | NOAA National Hurricane Center staff, "Common Misperceptions" (NOAA text, reprinted by WeatherNation, 2018): https://www.weathernationtv.com/news/hurricanes-common-misperceptions-heard-from-the-national-hurricane-center |
+| M90 | The Equator is hotter because it is closer to the Sun. | g1-weather-hazards | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Climate": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M91 | The Sun has nothing to do with wind (the moon or clouds make it, or wind blows at night so it cannot be the Sun). | g1-weather-hazards | Polito and others, American Meteorological Society conference paper: over 54% of 64 US 6th-grade students saw no link: https://ams.confex.com/ams/pdfpapers/141857.pdf |
+| M92 | Outside the forecast cone you are safe from a tropical storm (the cone shows only where the centre may go). | g1-storm-effects | NOAA National Hurricane Center staff, as for M89: https://www.weathernationtv.com/news/hurricanes-common-misperceptions-heard-from-the-national-hurricane-center |
+| M93 | The hole in the ozone layer causes global warming, or the ozone layer is what traps the heat. | g1-climate-change | Shepardson and others (2011), Climatic Change 104: 481–507, study of 51 US school students and review of earlier studies: https://sciencepolicy.colorado.edu/students/envs_4800/shepardson_2011.pdf |
+| M94 | Sunlight coming in and heat going out from the Earth are the same thing, so what greenhouse gases trap is "the Sun's rays". | g1-climate-change | Shepardson and others (2011), Climatic Change 104: 481–507, study of 51 US school students and review of earlier studies: https://sciencepolicy.colorado.edu/students/envs_4800/shepardson_2011.pdf |
+| M95 | The greenhouse effect is caused only by people (there is a natural one too). | g1-climate-change | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Greenhouse Warming": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+| M96 | Ice ages are over for good, and there have always been ice caps on Earth. | g1-climate-change | SERC (Carleton College), Teach the Earth, list of common misconceptions, "Glacial Systems": https://serc.carleton.edu/NAGTWorkshops/intro/misconception_list.html |
+
+## Not found (G1)
+
+- The study closest to the topic, Lane and Coutts (2012), on school geography
+  students' ideas about tropical cyclones, refused to open (403), so nothing is
+  taken from it.
+- No source was opened showing that students think low pressure sucks up the
+  sea in a storm surge. The US National Weather Service page opened gives the
+  correct physics only (tools/pilot/g1-figures.md).
+- No source was opened on UK extreme weather, on effects against responses, or
+  on the types of plate margin. The evidence there is the examiner reports
+  (E200, E203, E209, E211, E216).

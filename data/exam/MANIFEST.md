@@ -202,3 +202,35 @@ Downloaded 2026-11-28 (brief docs/briefs/2026-11-27-phase-c-physics.md, Phase C 
 | AQA-84632H-MS-JUN24.pdf | Mark scheme (Higher): Paper 2 - June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-84632H-MS-JUN24_PDF/2609e931025b6c3fbb82b127bc95de301de739b7.pdf | 4d6347e39de1a50774a524888cca2591 |
 | AQA-84632H-QP-JUN24.pdf | Question paper (Higher): Paper 2 - June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-84632H-QP-JUN24_PDF/88dead88a2f67d2ef4e871edeec476e011774e40.pdf | 0503e67e4a90dfd650f1053275e27c74 |
 | AQA-84632H-WRE-JUN24.pdf | Examiners report (Higher): Paper 2 - June 2024 | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-84632H-WRE-JUN24_PDF/61199e6d82057bd6b047366f096530842ce90645.pdf | f429c7a6296e50aa27af8b32ecdd729e |
+
+## Geography Paper 1 (8035/1) for G1 (2026-12-22)
+
+Brief docs/briefs/2026-12-22-g1-groundwork.md, step 4. 25 files from the exam board, taken from the Geography 8035 "Assessment resources" listing (171 resources, all 18 pages read). Every download returned HTTP 200 and matches the SHA-1 the board puts in its URL; none was blocked. Standard-print papers, mark schemes, examiner reports and inserts only (modified papers and modified inserts not downloaded). The board does not list June 2018 or June 2019, nor any June 2026 Paper 1, and lists no standard June 2025 insert. The file named EX-SPEC is the board's "answers and commentary" document; its questions are June 2023's. Section A (The challenge of natural hazards) is question 01. Text extracted with pdftotext -layout 4.00 to data/exam/txt/ (local). Local too: data/exam/g1-urls.txt and data/exam/g1-outcomes.md (question types with marks, points credited, examiner-named errors E200 to E224).
+
+| File | Source URL | md5 |
+|---|---|---|
+| AQA-80351-QP-SPEC.pdf | https://www.aqa.org.uk/files/resources.geography.AQA-80351-SQP-CR_PDF/0175f5fddf3542a6a5a72effe77fec5140eecfa4.pdf | 082f1a9937bcc8c58227828839ccc51e |
+| AQA-80351-MS-SPEC.pdf | https://www.aqa.org.uk/files/resources.geography.AQA-80351-SMS_PDF/7b210934518e3f5856b753e72ffeebc059c5c69a.pdf | 39454ae808b8cbcd279ae018f315111b |
+| AQA-80351-EX-SPEC.pdf | https://www.aqa.org.uk/files/resources.geography.AQA-80351-EX_PDF/6b73861d82b833a510d41ea6cb40570a4df14070.pdf | 59440cbf64251fb03da4fd761a74f30f |
+| AQA-80351-INS-SPEC.pdf | https://www.aqa.org.uk/files/resources.geography.AQA-80351-SIN-CR_PDF/9a9dd9526a0145b4d909d25df19816b622115cd8.pdf | 5a53c81d477719b1e9e8a3edcb70aea9 |
+| AQA-80351-QP-NOV20.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-80351-QP-NOV20-CR_PDF/e4e93cb5b96c9ff540d0b195e82c2d22a66f2ba5.pdf | a4f3861dce0e8bdf850b711a38c7486d |
+| AQA-80351-MS-NOV20.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-80351-W-MS-NOV20_PDF/1cc4fd3fbecbe80f996c4fe5b50f177504e07446.pdf | ebc0c4d0e9f5ff2ae12236a7da76dee0 |
+| AQA-80351-WRE-NOV20.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2020.november.AQA-80351-WRE-NOV20_PDF/9da493b7ed6928778dd6bff20300b6dfa0235222.pdf | 95b3fd6e4a860dd330c3d9773fde0be2 |
+| AQA-80351-QP-NOV21.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-80351-QP-NOV21_PDF/6558863720e646df9f266723447ed8348477bd30.pdf | e96513fedd153f89deba8491d665eeed |
+| AQA-80351-MS-NOV21.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-80351-MS-NOV21_PDF/5cfc0c7c360f6d19ab75ee321b450d250894a50a.pdf | f33769e857a765aae807edecd645c0f1 |
+| AQA-80351-WRE-NOV21.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-80351-WRE-NOV21_PDF/f54d7fb1b0d974816d658ff7a497b725ee0ffa36.pdf | 704b3f58796a4b816fca74eaa70517ce |
+| AQA-80351-INS-NOV21.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2021.november.AQA-80351-INS-NOV21_PDF/ef6addcfb1f52e6d651dfd665ecd09f2cbb35f59.pdf | eeeb76d4ec8b64496ce271efbcafb2be |
+| AQA-80351-QP-JUN22.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-80351-QP-JUN22_PDF/c9a9e488d7d02cfd5c691cc951064d9a26802759.pdf | 27611ace65f2f8f5850928cd9a918c46 |
+| AQA-80351-MS-JUN22.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-80351-MS-JUN22_PDF/deb9f4df9b7ddc871b843e831efc701bc2768ed8.pdf | c757d9acdda1a862a6051a09b1e552db |
+| AQA-80351-WRE-JUN22.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2022.june.AQA-80351-WRE-JUN22_PDF/308bc7ac444a3fc66436afefd6bc36378a67d585.pdf | 1d22f391a2fbdb93af941c10757ec0c3 |
+| AQA-80351-QP-JUN23.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-80351-QP-JUN23-CR_PDF/a1b3fba285cd7d5c6329e0383df538ff4d65a9a7.pdf | b6049fbd083bf0ad9b3969da812bc011 |
+| AQA-80351-MS-JUN23.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-80351-MS-JUN23_PDF/80083c166306730f2d3146aae5314ce04ef693e1.pdf | 7133004d3e9bc3d0f7ebf6173b0792c6 |
+| AQA-80351-WRE-JUN23.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-80351-WRE-JUN23_PDF/f8d1755661edbb8076881d69ef2b85bfbaff4be6.pdf | c29941a5e3eefd147d3fe28c8ec2afde |
+| AQA-80351-INS-JUN23.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2023.june.AQA-80351-INS-OS-JUN23_PDF/3f9e5b051b4f87e7d5706130580084b55f3875f3.pdf | 851fdc51e7e846fb6fe45d5dd538d42d |
+| AQA-80351-QP-JUN24.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-80351-QP-JUN24-CR_PDF/47063e9fef9c5080b4a77a28fc30354c3d19e363.pdf | 2818f602e2d567f7d29813293ffd378e |
+| AQA-80351-MS-JUN24.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-80351-MS-JUN24_PDF/fcdbb40bfbd8bb523304277f74aa45fdad734ab9.pdf | e72d51254aeb5e00ba4d6550ae19b2ec |
+| AQA-80351-WRE-JUN24.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-80351-WRE-JUN24_PDF/8d11d161a5ac189c23afd8807f0379857f826f90.pdf | 178898b40050a58ab1122a7fe1e675e2 |
+| AQA-80351-INS-JUN24.pdf | https://www.aqa.org.uk/files/sample-papers-and-mark-schemes.2024.June.AQA-80351-INS-JUN24_PDF/0d4dc0519fa85966fecff03dd7edafc9d9f7ab27.pdf | e2c256ab5e7fbeeeb5f1e8be5189d010 |
+| AQA-80351-QP-JUN25.pdf | https://www.aqa.org.uk/files/5a5db571-34a9-4f95-a1d0-8d3311201df5/64670034175bd2f294ed1ed9a3d159f46903a702.pdf | 19e707f4f94488fe48f6f2b11706dcba |
+| AQA-80351-MS-JUN25.pdf | https://www.aqa.org.uk/files/2vT3LmcUzNO62qpl9IGZTD/c0b2adecbe1ddb3d7be035ff60b948743c186a82.pdf | 27d87fc5ab6f0ac7bf0fda0158c32565 |
+| AQA-80351-WRE-JUN25.pdf | https://www.aqa.org.uk/files/fHDU1dLPgDwvQhfFoKtGBw/c16a965341826359bd92dfcd3729b7dbca2c3644.pdf | 6b5a8d0291eee3000fd6757d5c2f1caa |

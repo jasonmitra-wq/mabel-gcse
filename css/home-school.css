@@ -77,9 +77,12 @@ html.hs .btn.pri:focus-visible { outline: 3px solid var(--hs-blue); }
 html.hs .topic-card:hover, html.hs .subtopic-card:hover, html.hs .mode-card:hover { transform: none; }
 html.hs .flag, html.hs .chip, html.hs .st-chip { border-radius: 3px; }
 
-/* Old diagrams keep their dark ground until stage 2, framed like a lantern slide.
+/* Biology's older diagrams keep their dark ground until they are redrawn, framed like a lantern slide.
    Ten of the Biology ones have no ground of their own and need this one. */
 html.hs img[src^="diagrams/"] { background: #0f0e0c; padding: 8px; border: 3px solid var(--hs-gilt); border-radius: 3px !important; box-sizing: border-box; }
+
+/* Diagrams drawn for this look (tools/art/diagrams.py) sit on the page inside a plain rule. */
+html.hs img[src^="diagrams/home-school/"] { background: none; padding: 0; border: 1px solid var(--hs-ink); }
 
 html.hs .diag-plate { background: var(--s1); border: 1px solid var(--border2); border-radius: 4px; box-shadow: none; }
 html.hs .diag-plate::before { display: none; }

@@ -60,6 +60,9 @@ on. Never ask Jason anything except the STOP cases in section 2.
   `node tools/skin-tokens.js --write`, then `--check` (free). A colour it
   has no job for stops the script: give it one in its JOB table. The look
   is switched by HOME_SCHOOL in js/home-school.js.
+- After changing or adding a Physics or Geography diagram, run
+  `python3 tools/art/diagrams.py --write`, then `--check` (free). It draws the
+  Home School copies she sees; a new diagram without them shows no picture.
 
 - Read docs/RETROSPECTIVE-ai-tutor.md before any work on the AI lesson.
 - A scripted AI lesson (lessons/<subject>/<id>.script.json, js/teach-script.js) is

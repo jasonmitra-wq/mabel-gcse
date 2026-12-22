@@ -24,6 +24,22 @@ const HS = (() => {
     const b = document.getElementById('hsTone');
     if (b) b.innerHTML = tone() === 'evening' ? 'Daytime<span> look</span>' : 'Evening<span> look</span>';
     document.querySelectorAll('.hs-pic[data-art]').forEach(_paint);
+    _swapDiagrams(document);
+  }
+  // The diagrams in this look (stage 2): tools/art/diagrams.py draws a day and an evening copy of each
+  // original into diagrams/home-school/. A subject not listed keeps its originals, in the brass frame.
+  const DIAGRAM_SUBJECTS = ['physics', 'geography'];
+  const DIAGRAM = new RegExp(`^diagrams/(?:home-school/)?(${DIAGRAM_SUBJECTS.join('|')})/([\\w-]+?)(?:_n)?\\.svg$`);
+  function _swapDiagram(img) {
+    const src = img.getAttribute('src') || '', m = DIAGRAM.exec(src);
+    if (!m) return;
+    const to = `diagrams/home-school/${m[1]}/${m[2]}${tone() === 'evening' ? '_n' : ''}.svg`;
+    if (to !== src) img.setAttribute('src', to);
+  }
+  function _swapDiagrams(node) {
+    if (node.nodeType !== 1 && node.nodeType !== 9) return;
+    if (node.tagName === 'IMG') _swapDiagram(node);
+    node.querySelectorAll('img[src^="diagrams/"]').forEach(_swapDiagram);
   }
   function _paint(el) { el.style.backgroundImage = `url(img/home-school/${el.dataset.art}${tone() === 'evening' ? '_n' : ''}.png)`; }
   function toggleTone() {
@@ -34,6 +50,9 @@ const HS = (() => {
   if (HOME_SCHOOL) {
     root.classList.add('hs');
     root.dataset.tone = tone();
+    new MutationObserver(list => list.forEach(m => {
+      if (m.type === 'attributes') _swapDiagrams(m.target); else m.addedNodes.forEach(_swapDiagrams);
+    })).observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
     try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', _apply); } catch (e) { /* old browser: stays as loaded */ }
     document.addEventListener('DOMContentLoaded', () => {
       const right = document.querySelector('.hdr-right');

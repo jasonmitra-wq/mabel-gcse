@@ -45,7 +45,7 @@ const WidgetView = (() => {
   // after the lamp), switch (a switch to open), voltmeter (across the lamp),
   // energy (run the circuit for a time: charge out, charge back, energy),
   // redraw (the same loop drawn another way).
-  const WIRE = 'rgba(245,240,232,0.85)', AMB = '#e8a040', TXT = '#f5f0e8', BG = '#0f0e0c';
+  const WIRE = 'var(--k-f5f0e8-85, rgba(245,240,232,0.85))', AMB = 'var(--k-e8a040, #e8a040)', TXT = 'var(--k-f5f0e8, #f5f0e8)', BG = 'var(--k-0f0e0c, #0f0e0c)';
   function _meter(x, y, letter, sub) {
     return `<circle cx="${x}" cy="${y}" r="17" fill="${BG}" stroke="${AMB}" stroke-width="3"/><text x="${x}" y="${y + 6}" text-anchor="middle" font-size="17" font-weight="600" fill="${AMB}">${letter}${sub ? `<tspan font-size="11" dy="4">${sub}</tspan>` : ''}</text>`;
   }
@@ -186,16 +186,16 @@ const WidgetView = (() => {
       const s = scales();
       const pts = Array.from({ length: 121 }, (_, k) => s.min + (s.max - s.min) * k / 120).map(v => `${s.X(v).toFixed(1)},${s.Y(M.iv(comp, v).current).toFixed(1)}`).join(' ');
       const r = M.iv(comp, V);
-      svg.innerHTML = `<rect width="360" height="260" fill="#0f0e0c" rx="8"/>
-        <line x1="${box.x0}" y1="${s.oy}" x2="${box.x1}" y2="${s.oy}" stroke="rgba(245,240,232,0.6)" stroke-width="2"/>
-        <line x1="${s.ox}" y1="${box.y1}" x2="${s.ox}" y2="${box.y0}" stroke="rgba(245,240,232,0.6)" stroke-width="2"/>
-        <text x="${s.ox + 6}" y="${box.y0 + 12}" font-size="13" fill="rgba(245,240,232,0.75)">current (A)</text>
-        <text x="${box.x1}" y="${Math.min(s.oy + 18, 256)}" text-anchor="end" font-size="13" fill="rgba(245,240,232,0.75)">potential difference (V)</text>
-        <text x="${s.ox - 5}" y="${s.oy + 15}" text-anchor="end" font-size="12" fill="rgba(245,240,232,0.75)">0</text>
-        <polyline points="${pts}" fill="none" stroke="#4ecfaa" stroke-width="3"/>
-        <line x1="${s.X(V)}" y1="${s.oy}" x2="${s.X(V)}" y2="${s.Y(r.current)}" stroke="#e8a040" stroke-dasharray="4 4"/>
-        <line x1="${s.ox}" y1="${s.Y(r.current)}" x2="${s.X(V)}" y2="${s.Y(r.current)}" stroke="#e8a040" stroke-dasharray="4 4"/>
-        <circle data-pt cx="${s.X(V)}" cy="${s.Y(r.current)}" r="10" fill="#e8a040" stroke="#0f0e0c" stroke-width="2" style="cursor:grab"/>`;
+      svg.innerHTML = `<rect width="360" height="260" fill="var(--k-0f0e0c, #0f0e0c)" rx="8"/>
+        <line x1="${box.x0}" y1="${s.oy}" x2="${box.x1}" y2="${s.oy}" stroke="var(--k-f5f0e8-60, rgba(245,240,232,0.6))" stroke-width="2"/>
+        <line x1="${s.ox}" y1="${box.y1}" x2="${s.ox}" y2="${box.y0}" stroke="var(--k-f5f0e8-60, rgba(245,240,232,0.6))" stroke-width="2"/>
+        <text x="${s.ox + 6}" y="${box.y0 + 12}" font-size="13" fill="var(--k-f5f0e8-75, rgba(245,240,232,0.75))">current (A)</text>
+        <text x="${box.x1}" y="${Math.min(s.oy + 18, 256)}" text-anchor="end" font-size="13" fill="var(--k-f5f0e8-75, rgba(245,240,232,0.75))">potential difference (V)</text>
+        <text x="${s.ox - 5}" y="${s.oy + 15}" text-anchor="end" font-size="12" fill="var(--k-f5f0e8-75, rgba(245,240,232,0.75))">0</text>
+        <polyline points="${pts}" fill="none" stroke="var(--k-4ecfaa, #4ecfaa)" stroke-width="3"/>
+        <line x1="${s.X(V)}" y1="${s.oy}" x2="${s.X(V)}" y2="${s.Y(r.current)}" stroke="var(--k-e8a040, #e8a040)" stroke-dasharray="4 4"/>
+        <line x1="${s.ox}" y1="${s.Y(r.current)}" x2="${s.X(V)}" y2="${s.Y(r.current)}" stroke="var(--k-e8a040, #e8a040)" stroke-dasharray="4 4"/>
+        <circle data-pt cx="${s.X(V)}" cy="${s.Y(r.current)}" r="10" fill="var(--k-e8a040, #e8a040)" stroke="var(--k-0f0e0c, #0f0e0c)" stroke-width="2" style="cursor:grab"/>`;
       range.min = s.min; range.max = s.max; range.value = V;
       el.querySelector('[data-v]').textContent = `${f2(V)} V`;
       read.innerHTML = `<span>Potential difference: <b>${f2(V)} V</b></span><span>Current: <b>${f2(r.current)} A</b></span><span>Resistance (V ÷ I): <b>${r.current === 0 ? (V === 0 ? '—' : 'very high') : fmtR(r.resistance)}</b></span>`;
@@ -267,7 +267,7 @@ const WidgetView = (() => {
     .wdg-pred-opts button { text-align:left; }
     .wdg-pred-opts button.right { border-color:var(--teal); color:var(--teal); }
     .wdg-pred-opts button.on { border-color:var(--amber); color:var(--amber); opacity:1; }
-    .wdg-pred-opts button.wrong { border-color:#e8705a; color:#e8705a; }
+    .wdg-pred-opts button.wrong { border-color:var(--k-e8705a, #e8705a); color:var(--k-e8705a, #e8705a); }
     .wdg-pred-title { font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--amber); margin-bottom:0.3rem; }
     .wdg-pred textarea { width:100%; box-sizing:border-box; font:inherit; padding:0.45rem 0.6rem; border-radius:8px; border:1px solid var(--border2); background:var(--bg); color:var(--text); margin-top:0.35rem; }
     .wdg-pred .fb { margin-top:0.45rem; line-height:1.55; }

@@ -257,7 +257,7 @@ const Lessons = (() => {
     //   slides 1–5  → red (you're just getting started)
     //   slides 6–11 → amber (halfway through)
     //   slides 12+  → green (deep into the lesson)
-    const _barCol = _stepIdx >= 11 ? '#52C97A' : _stepIdx >= 5 ? '#E8A838' : '#E05252';
+    const _barCol = (typeof HS !== 'undefined' && HS.on) ? 'var(--hs-gilt)' : _stepIdx >= 11 ? 'var(--k-52c97a, #52C97A)' : _stepIdx >= 5 ? 'var(--k-e8a838, #E8A838)' : 'var(--k-e05252, #E05252)';
     // Only for lessons that have a conversational mode to go back to, and only
     // when it could actually open. Every other lesson's header is unchanged.
     const _teachLink = (TEACH_ENABLED.includes(_subtopicId) && AI.hasKey())
@@ -277,7 +277,7 @@ const Lessons = (() => {
           </span>
           <button class="back-btn" onclick="showHome()" style="flex-shrink:0;padding:0.25rem 0.45rem;line-height:0" title="Home">${Icons.inline('home', 22)}</button>
         </div>
-        <div style="height:8px;background:rgba(255,255,255,0.10);border-radius:4px;overflow:hidden;margin-bottom:0.5rem">
+        <div style="height:8px;background:var(--k-ffffff-10, rgba(255,255,255,0.10));border-radius:4px;overflow:hidden;margin-bottom:0.5rem">
           <div style="height:100%;width:${pct}%;background:${_barCol};border-radius:4px;transition:width 0.4s ease"></div>
         </div>
         ${_teachLink}
@@ -503,7 +503,7 @@ const Lessons = (() => {
     return `
       <div style="padding:1.25rem 0 0.75rem">
         <div style="margin-bottom:1rem">${Icons.get('intro', 56)}</div>
-        <h2 style="font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:800;line-height:1.2;margin-bottom:0.75rem">
+        <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.7rem;font-weight:800;line-height:1.2;margin-bottom:0.75rem">
           ${_current.title || _subtopicName}
         </h2>
         <p style="font-size:1.1rem;color:var(--muted);line-height:1.75;margin-bottom:1.5rem">
@@ -825,18 +825,18 @@ const Lessons = (() => {
             if (dash !== -1) {
               const term = b.slice(0, dash);
               const def  = b.slice(dash + 3);
-              return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:700;font-size:18px;color:#fff">${term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:17px;color:rgba(255,255,255,0.85)">${def}</span></li>`;
+              return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:700;font-size:18px;color:var(--k-ffffff, #fff)">${term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:17px;color:var(--k-ffffff-85, rgba(255,255,255,0.85))">${def}</span></li>`;
             }
-            return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:400;font-size:17px;color:rgba(255,255,255,0.85)">${b}</span></li>`;
+            return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:400;font-size:17px;color:var(--k-ffffff-85, rgba(255,255,255,0.85))">${b}</span></li>`;
           }).join('')}
         </ul>` : ''}
         ${hasTerms ? `
           <p style="font-size:13px;font-weight:600;color:var(--teal);margin-bottom:0.5rem;letter-spacing:0.08em;display:flex;align-items:center;gap:0.45rem">${Icons.inline('key', 18)} Key terms</p>
           <ul style="list-style:none;padding:0;margin:0 0 0.85rem;display:flex;flex-direction:column;gap:0.55rem">
-            ${kp.keyTerms.map(t => `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--muted);font-weight:300;font-size:15px">→</span><span style="font-weight:700;font-size:16px;color:var(--teal)">${t.term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:15px;color:rgba(255,255,255,0.80)">${_cleanKeyTermDef(t.term, t.def)}</span></li>`).join('')}
+            ${kp.keyTerms.map(t => `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--muted);font-weight:300;font-size:15px">→</span><span style="font-weight:700;font-size:16px;color:var(--teal)">${t.term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:15px;color:var(--k-ffffff-80, rgba(255,255,255,0.80))">${_cleanKeyTermDef(t.term, t.def)}</span></li>`).join('')}
           </ul>` : ''}
         ${kp.memTip ? `<div class="mem-tip-box">💡 <strong>Memory tip:</strong> ${kp.memTip}</div>` : ''}
-        ${kp.tutor_note ? `<div style="border-left:3px solid var(--purple);background:rgba(199,125,255,0.08);border-radius:0 6px 6px 0;padding:12px 16px;margin-bottom:1rem;font-size:16px;color:#F0EAD6;line-height:1.7">${kp.tutor_note}</div>` : ''}
+        ${kp.tutor_note ? `<div style="border-left:3px solid var(--purple);background:var(--k-c77dff-08, rgba(199,125,255,0.08));border-radius:0 6px 6px 0;padding:12px 16px;margin-bottom:1rem;font-size:16px;color:var(--k-f0ead6, #F0EAD6);line-height:1.7">${kp.tutor_note}</div>` : ''}
         <label class="done-check-label">
           <input type="checkbox" id="stepDoneCheck" onchange="Lessons._tryUnlockNext()">
           <span>Done — I've written these into my notes</span>
@@ -926,7 +926,7 @@ const Lessons = (() => {
     }).join('');
     return `
       <div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;margin-bottom:0.35rem">Further watching</h3>
+        <h3 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.25rem;font-weight:700;margin-bottom:0.35rem">Further watching</h3>
         <p style="font-size:0.92rem;color:var(--muted);margin-bottom:1rem">Watch these to see it explained a different way — pause, rewind, come back.</p>
         ${cards}
       </div>`;
@@ -935,7 +935,7 @@ const Lessons = (() => {
   function _renderAskMeStep() {
     return `
       <div class="askme-wrap">
-        <h3 style="font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;margin-bottom:0.3rem">Anything you're not sure about?</h3>
+        <h3 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.25rem;font-weight:700;margin-bottom:0.3rem">Anything you're not sure about?</h3>
         <p style="font-size:0.92rem;color:var(--muted);margin-bottom:0.75rem">Ask me anything from this lesson and I'll explain it a different way. There are no silly questions.</p>
         <div class="askme-thread" id="askmeThread"></div>
         <div class="askme-input-row">
@@ -1004,7 +1004,7 @@ const Lessons = (() => {
             style="display:flex;align-items:center;gap:0.75rem;text-decoration:none;
                    background:var(--s2);border:1px solid var(--border2);border-radius:10px;
                    padding:0.6rem;transition:border-color 0.18s"
-            onmouseover="this.style.borderColor='rgba(107,189,227,0.45)'"
+            onmouseover="this.style.borderColor='var(--k-6bbde3-45, rgba(107,189,227,0.45))'"
             onmouseout="this.style.borderColor='var(--border2)'">
             ${thumb}
             <div style="flex:1;min-width:0">
@@ -1019,7 +1019,7 @@ const Lessons = (() => {
       }).join('');
       _videoHtml = `
         <div style="margin-bottom:1.25rem">
-          <p style="font-size:14px;color:#6BBDE3;font-weight:600;margin:0 0 0.65rem;letter-spacing:0.02em">Watch to go deeper</p>
+          <p style="font-size:14px;color:var(--k-6bbde3, #6BBDE3);font-weight:600;margin:0 0 0.65rem;letter-spacing:0.02em">Watch to go deeper</p>
           <div style="display:flex;flex-direction:column;gap:0.55rem">
             ${_thumbCards}
           </div>
@@ -1140,7 +1140,7 @@ const Lessons = (() => {
     return `<div class="checkpoint" id="${id}">
       <div class="checkpoint-q"><span>CHECK</span>${cp.question}</div>
       <div class="cp-opts">${opts}</div>
-      <div class="cp-hint-box" id="${id}_hint" style="display:none;margin-top:0.55rem;padding:0.55rem 0.75rem;background:rgba(255,214,0,0.1);border:1px solid rgba(255,214,0,0.3);border-radius:8px;font-size:0.85rem;line-height:1.55"></div>
+      <div class="cp-hint-box" id="${id}_hint" style="display:none;margin-top:0.55rem;padding:0.55rem 0.75rem;background:var(--k-ffd600-10, rgba(255,214,0,0.1));border:1px solid var(--k-ffd600-30, rgba(255,214,0,0.3));border-radius:8px;font-size:0.85rem;line-height:1.55"></div>
       <button class="btn" id="${id}_hintBtn" style="margin-top:0.5rem;font-size:0.8rem;padding:0.3rem 0.75rem" onclick="Lessons._cpHint('${id}')">💡 Hint</button>
       <div class="cp-feedback" id="${id}_fb"></div>
     </div>`;
@@ -1224,7 +1224,7 @@ const Lessons = (() => {
       const btn = document.createElement('button');
       btn.id = `csave_${i}`;
       btn.textContent = '+ Save';
-      btn.style.cssText = 'flex-shrink:0;background:rgba(107,203,119,0.1);border:1.5px solid rgba(107,203,119,0.3);color:var(--green);font-family:"Inter",sans-serif;font-size:0.73rem;font-weight:600;padding:0.25rem 0.6rem;border-radius:6px;cursor:pointer;transition:all 0.18s';
+      btn.style.cssText = 'flex-shrink:0;background:var(--k-6bcb77-10, rgba(107,203,119,0.1));border:1.5px solid var(--k-6bcb77-30, rgba(107,203,119,0.3));color:var(--green);font-family:var(--hs-text, "Inter"),sans-serif;font-size:0.73rem;font-weight:600;padding:0.25rem 0.6rem;border-radius:6px;cursor:pointer;transition:all 0.18s';
       btn.onclick = () => _saveOneCard(i, btn, row);
       row.appendChild(num); row.appendChild(text); row.appendChild(btn);
       list.appendChild(row);
@@ -1246,7 +1246,7 @@ const Lessons = (() => {
     const added = Store.addCards([card]);
     btn.textContent = added ? '✓ Saved' : '✓ Already';
     btn.disabled = true; btn.style.opacity = '0.55';
-    if (added) row.style.borderColor = 'rgba(107,203,119,0.3)';
+    if (added) row.style.borderColor = 'var(--k-6bcb77-30, rgba(107,203,119,0.3))';
     App.toast(added ? '1 card saved to deck' : 'Already in deck');
   }
 

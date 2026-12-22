@@ -29,7 +29,7 @@ const Questions = (() => {
     document.getElementById('qInner').innerHTML = `
       <div style="max-width:500px;margin:2rem auto;text-align:center">
         <div style="font-size:2rem;margin-bottom:0.75rem">✏️</div>
-        <h2 style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:0.4rem">Practice questions</h2>
+        <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.2rem;margin-bottom:0.4rem">Practice questions</h2>
         <p style="color:var(--muted);font-size:0.88rem;margin-bottom:1.5rem">${topicName}</p>
         <div style="display:flex;flex-direction:column;gap:0.55rem;max-width:280px;margin:0 auto">
           <button class="btn pri full" onclick="Questions._load(${JSON.stringify(lessonData).replace(/"/g,'&quot;')},'${topicName}','${topicId}',3)">3 questions — quick</button>
@@ -374,7 +374,7 @@ const Questions = (() => {
 
         ${examinerNote ? `
           <div style="margin-top:0.6rem;padding:0.5rem 0.75rem;border-left:3px solid var(--yellow);
-            background:rgba(255,180,0,0.07);border-radius:0 8px 8px 0;font-size:0.82rem;line-height:1.55">
+            background:var(--k-ffb400-07, rgba(255,180,0,0.07));border-radius:0 8px 8px 0;font-size:0.82rem;line-height:1.55">
             <strong>Common mistake:</strong> ${examinerNote}
           </div>` : ''}
 
@@ -413,20 +413,20 @@ const Questions = (() => {
 
       const badge = (label, bg) =>
         `<span style="display:inline-block;font-size:0.71rem;font-weight:700;padding:0.12rem 0.55rem;
-          border-radius:12px;background:${bg};color:#fff;margin-bottom:0.3rem">${label}</span>`;
+          border-radius:12px;background:${bg};color:var(--k-ffffff, #fff);margin-bottom:0.3rem">${label}</span>`;
 
       box.innerHTML = `
         <p style="font-size:0.76rem;font-weight:700;color:var(--blue);margin:0 0 0.6rem">GRADED SAMPLE ANSWERS</p>
         ${sa.grade4 ? `<div style="margin-bottom:0.65rem">
-          ${badge('A basic answer (Grade 4)', '#888')}
+          ${badge('A basic answer (Grade 4)', 'var(--k-888888, #888)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade4}</p>
         </div>` : ''}
         ${sa.grade6 ? `<div style="margin-bottom:0.65rem">
-          ${badge('A good answer (Grade 6)', '#3a8fc4')}
+          ${badge('A good answer (Grade 6)', 'var(--k-3a8fc4, #3a8fc4)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade6}</p>
         </div>` : ''}
         ${sa.grade8 ? `<div>
-          ${badge('An excellent answer (Grade 8)', '#2a7a52')}
+          ${badge('An excellent answer (Grade 8)', 'var(--k-2a7a52, #2a7a52)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade8}</p>
         </div>` : ''}`;
     } else {
@@ -595,7 +595,7 @@ const Questions = (() => {
     document.getElementById('qInner').innerHTML = `
       <div style="max-width:480px;margin:2.5rem auto;padding:0 1.25rem">
         <div style="font-size:2rem;margin-bottom:0.75rem">🔑</div>
-        <h2 style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:800;margin-bottom:0.5rem">
+        <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.3rem;font-weight:800;margin-bottom:0.5rem">
           ${isBadKey ? 'API key rejected — try again' : 'API key setup'}
         </h2>
         <p style="color:var(--muted);font-size:0.9rem;line-height:1.6;margin-bottom:0.5rem">
@@ -608,7 +608,7 @@ const Questions = (() => {
         </p>
         <input type="password" id="apiKeyInput" placeholder="sk-ant-api03-…"
           style="width:100%;padding:0.7rem 0.9rem;background:var(--s2);border:1.5px solid var(--border2);
-            border-radius:10px;color:var(--text);font-family:'Inter',sans-serif;font-size:0.9rem;
+            border-radius:10px;color:var(--text);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.9rem;
             margin-bottom:0.75rem;outline:none"
           onkeydown="if(event.key==='Enter')Questions._confirmKey()">
         <button class="btn pri full" onclick="Questions._confirmKey()">Save key</button>

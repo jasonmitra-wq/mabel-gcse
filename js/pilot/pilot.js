@@ -65,7 +65,7 @@ const Pilot = (() => {
     const card = (icon, name, chip, onclick, muted) => {
       const c = document.createElement('div');
       c.className = `subtopic-card${muted ? ' unavailable' : ''}`;
-      c.innerHTML = `<div class="st-check">${icon}</div><div class="st-name" style="flex:1">${esc(name)}</div>${chip ? `<span class="st-chip" style="background:rgba(160,160,180,0.1);color:var(--muted);border:1px solid var(--border2)">${esc(chip)}</span>` : ''}`;
+      c.innerHTML = `<div class="st-check">${icon}</div><div class="st-name" style="flex:1">${esc(name)}</div>${chip ? `<span class="st-chip" style="background:var(--k-a0a0b4-10, rgba(160,160,180,0.1));color:var(--muted);border:1px solid var(--border2)">${esc(chip)}</span>` : ''}`;
       if (onclick) c.onclick = onclick;
       box.appendChild(c);
     };
@@ -76,7 +76,7 @@ const Pilot = (() => {
     if (T.SHORT_CHECK && !done('diagnostic')) {
       const c = box.lastElementChild;
       c.style.border = '2px solid var(--amber)';
-      c.querySelector('.st-chip').style.cssText = 'background:rgba(232,160,64,0.12);color:var(--amber);border:1px solid rgba(232,160,64,0.4)';
+      c.querySelector('.st-chip').style.cssText = 'background:var(--k-e8a040-12, rgba(232,160,64,0.12));color:var(--amber);border:1px solid var(--k-e8a040-40, rgba(232,160,64,0.4))';
     }
     for (const [lid, tid] of Object.entries(POST)) {
       const t = T.TESTS[tid];
@@ -175,8 +175,8 @@ const Pilot = (() => {
     const W = 360, H = 250, x0 = 52, x1 = 344, y0 = 16, y1 = 206;
     const X = v => x0 + (x1 - x0) * v / g.x.max, Y = v => y1 - (y1 - y0) * v / g.y.max;
     let grid = '';
-    for (let v = 0; v <= g.x.max + 1e-9; v += g.x.step) grid += `<line x1="${X(v)}" y1="${y0}" x2="${X(v)}" y2="${y1}" stroke="rgba(245,240,232,0.15)"/><text x="${X(v)}" y="${y1 + 15}" text-anchor="middle" font-size="11" fill="rgba(245,240,232,0.8)">${+v.toFixed(2)}</text>`;
-    for (let v = 0; v <= g.y.max + 1e-9; v += g.y.step) grid += `<line x1="${x0}" y1="${Y(v)}" x2="${x1}" y2="${Y(v)}" stroke="rgba(245,240,232,0.15)"/><text x="${x0 - 5}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="rgba(245,240,232,0.8)">${+v.toFixed(2)}</text>`;
+    for (let v = 0; v <= g.x.max + 1e-9; v += g.x.step) grid += `<line x1="${X(v)}" y1="${y0}" x2="${X(v)}" y2="${y1}" stroke="var(--k-f5f0e8-15, rgba(245,240,232,0.15))"/><text x="${X(v)}" y="${y1 + 15}" text-anchor="middle" font-size="11" fill="var(--k-f5f0e8-80, rgba(245,240,232,0.8))">${+v.toFixed(2)}</text>`;
+    for (let v = 0; v <= g.y.max + 1e-9; v += g.y.step) grid += `<line x1="${x0}" y1="${Y(v)}" x2="${x1}" y2="${Y(v)}" stroke="var(--k-f5f0e8-15, rgba(245,240,232,0.15))"/><text x="${x0 - 5}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="var(--k-f5f0e8-80, rgba(245,240,232,0.8))">${+v.toFixed(2)}</text>`;
     const P = g.points.map(([a, b]) => [X(a), Y(b)]);
     let d = `M${P[0][0].toFixed(1)} ${P[0][1].toFixed(1)}`;
     if (g.smooth) for (let i = 0; i < P.length - 1; i++) {
@@ -184,13 +184,13 @@ const Pilot = (() => {
       const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6], c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
       d += ` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
     } else for (let i = 1; i < P.length; i++) d += ` L${P[i][0].toFixed(1)} ${P[i][1].toFixed(1)}`;
-    const mark = g.mark ? `<circle cx="${X(g.mark[0])}" cy="${Y(g.mark[1])}" r="6" fill="#e8a040"/>` : '';
+    const mark = g.mark ? `<circle cx="${X(g.mark[0])}" cy="${Y(g.mark[1])}" r="6" fill="var(--k-e8a040, #e8a040)"/>` : '';
     return `<svg class="pl-graph" viewBox="0 0 ${W} ${H}" role="img" aria-label="A graph of ${esc(g.y.label)} against ${esc(g.x.label)}">
-      <rect width="${W}" height="${H}" fill="#0f0e0c" rx="8"/>${grid}
-      <line x1="${x0}" y1="${y1}" x2="${x1}" y2="${y1}" stroke="rgba(245,240,232,0.8)" stroke-width="2"/><line x1="${x0}" y1="${y1}" x2="${x0}" y2="${y0}" stroke="rgba(245,240,232,0.8)" stroke-width="2"/>
-      <path d="${d}" fill="none" stroke="#4ecfaa" stroke-width="3"/>${mark}
-      <text x="${(x0 + x1) / 2}" y="${H - 4}" text-anchor="middle" font-size="12" fill="rgba(245,240,232,0.9)">${esc(g.x.label)}</text>
-      <text x="12" y="${(y0 + y1) / 2}" text-anchor="middle" font-size="12" fill="rgba(245,240,232,0.9)" transform="rotate(-90 12 ${(y0 + y1) / 2})">${esc(g.y.label)}</text></svg>`;
+      <rect width="${W}" height="${H}" fill="var(--k-0f0e0c, #0f0e0c)" rx="8"/>${grid}
+      <line x1="${x0}" y1="${y1}" x2="${x1}" y2="${y1}" stroke="var(--k-f5f0e8-80, rgba(245,240,232,0.8))" stroke-width="2"/><line x1="${x0}" y1="${y1}" x2="${x0}" y2="${y0}" stroke="var(--k-f5f0e8-80, rgba(245,240,232,0.8))" stroke-width="2"/>
+      <path d="${d}" fill="none" stroke="var(--k-4ecfaa, #4ecfaa)" stroke-width="3"/>${mark}
+      <text x="${(x0 + x1) / 2}" y="${H - 4}" text-anchor="middle" font-size="12" fill="var(--k-f5f0e8-90, rgba(245,240,232,0.9))">${esc(g.x.label)}</text>
+      <text x="12" y="${(y0 + y1) / 2}" text-anchor="middle" font-size="12" fill="var(--k-f5f0e8-90, rgba(245,240,232,0.9))" transform="rotate(-90 12 ${(y0 + y1) / 2})">${esc(g.y.label)}</text></svg>`;
   }
   function _question() {
     const t = T.TESTS[_run.testId], it = t.items[_run.k];
@@ -204,7 +204,7 @@ const Pilot = (() => {
     if (it.nums) body = it.nums.map(x => `<label class="pl-num"><span>${esc(x.label)} (${esc(x.unit)})</span><input inputmode="decimal" data-k="${esc(x.key)}" autocomplete="off"></label>`).join('');
     main.innerHTML = `<div class="pl-wrap">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem"><span class="pl-muted">${esc(t.name)}</span><span class="pl-muted">${_run.k + 1} of ${n}</span></div>
-      <div style="height:6px;background:rgba(255,255,255,0.1);border-radius:3px;margin:0.4rem 0 0.2rem"><div style="height:100%;width:${Math.round(100 * _run.k / n)}%;background:var(--amber);border-radius:3px"></div></div>
+      <div style="height:6px;background:var(--k-ffffff-10, rgba(255,255,255,0.1));border-radius:3px;margin:0.4rem 0 0.2rem"><div style="height:100%;width:${Math.round(100 * _run.k / n)}%;background:var(--amber);border-radius:3px"></div></div>
       <div class="pl-card"><p style="margin:0;line-height:1.6">${esc(it.question)}</p>${it.graph ? _graphSvg(it.graph) : ''}${body}</div>
       <div class="pl-row" style="justify-content:space-between"><button class="btn" data-dk>I don't know</button><button class="btn pri" data-next>${_run.k + 1 < n ? 'Next' : 'Finish'}</button></div></div>`;
     const resp = { o: null, p: (it.parts || []).map(() => null) };
@@ -246,7 +246,7 @@ const Pilot = (() => {
     else html = `<p style="margin:0"><strong>${dk ? 'That\'s fine.' : 'Not quite.'}</strong></p><ul class="pl-list">${(f.why || []).slice(0, 3).map(l => `<li>${esc(l)}</li>`).join('')}</ul>`;
     main.innerHTML = `<div class="pl-wrap">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem"><span class="pl-muted">${esc(t.name)}</span><span class="pl-muted">${_run.k + 1} of ${n}</span></div>
-      <div style="height:6px;background:rgba(255,255,255,0.1);border-radius:3px;margin:0.4rem 0 0.2rem"><div style="height:100%;width:${Math.round(100 * (_run.k + 1) / n)}%;background:var(--amber);border-radius:3px"></div></div>
+      <div style="height:6px;background:var(--k-ffffff-10, rgba(255,255,255,0.1));border-radius:3px;margin:0.4rem 0 0.2rem"><div style="height:100%;width:${Math.round(100 * (_run.k + 1) / n)}%;background:var(--amber);border-radius:3px"></div></div>
       <div class="pl-card"><p class="pl-muted" style="margin:0 0 0.5rem">${esc(it.question)}</p>${html}
         <div data-similar></div>
         <p style="margin:0.8rem 0 0" data-inlesson>${esc(it.inLesson.text)}</p></div>

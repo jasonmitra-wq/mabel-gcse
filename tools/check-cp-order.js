@@ -41,6 +41,11 @@ const baseSrc = execFileSync('git', ['show', `${base}:js/lessons.js`], { cwd: RO
 const flagLine = (nowSrc.match(/const CP_SHUFFLE = (\w+);/) || [])[1];
 const renderOn = build(nowSrc, true), renderOff = build(nowSrc, false), renderBase = build(baseSrc, undefined);
 
+// The Home School look (2026-12-22) wraps each colour as var(--k-name, <old value>) and each font
+// as var(--hs-…, <old value>). Take the wrapping off before the comparison; nothing else is ignored.
+const unwrapSkin = html => html.replace(/var\(--k-[0-9a-f]{6}(?:-\d+)?, (#[0-9a-fA-F]{3,6}|rgba?\([^)]*\))\)/g, '$1')
+  .replace(/var\(--hs-(?:text|display), (["']?(?:Inter|Playfair Display)["']?)\)/g, '$1');
+
 const BTN_RE = /<button class="cp-btn" id="([^"]+)_opt_(\d+)" data-correct="(true|false)" data-cpid="[^"]*" data-idx="(\d+)"/g;
 let total = 0, identical = 0, byOptions = {};
 const posOn = [], posOff = [], fair = [];
@@ -61,7 +66,7 @@ for (const subject of fs.readdirSync(path.join(ROOT, 'lessons')).sort()) {
       total++;
       const n = cp.options.length;
       const offHtml = renderOff(cp, id), baseHtml = renderBase(cp, id), onHtml = renderOn(cp, id);
-      if (offHtml === baseHtml) identical++; else fails.push(`${where}: flag off differs from ${base}`);
+      if (unwrapSkin(offHtml) === baseHtml) identical++; else fails.push(`${where}: flag off differs from ${base}`);
       const read = html => [...html.matchAll(BTN_RE)].map(m => ({ opt: +m[2], correct: m[3] === 'true', idx: +m[4], cpid: m[1] }));
       const on = read(onHtml), off = read(offHtml);
       bump(posOff, off.findIndex(b => b.opt === cp.correct));

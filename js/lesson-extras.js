@@ -31,11 +31,11 @@ const LessonExtras = (() => {
     .lx-ans { display:flex; gap:0.4rem; margin-top:0.45rem; }
     .lx-ans input { flex:1; min-width:0; font:inherit; padding:0.4rem 0.6rem; border-radius:8px; border:1px solid var(--border2); background:var(--bg); color:var(--text); }
     .lx-fb { margin-top:0.45rem; line-height:1.55; }
-    .lx-fb.ok { color:var(--teal); } .lx-fb.no { color:#e8705a; }
+    .lx-fb.ok { color:var(--teal); } .lx-fb.no { color:var(--k-e8705a, #e8705a); }
     .lx-opts { display:flex; flex-direction:column; gap:0.4rem; margin-top:0.45rem; }
     .lx-opts button { text-align:left; }
     .lx-opts button.right { border-color:var(--teal); color:var(--teal); }
-    .lx-opts button.wrong { border-color:#e8705a; color:#e8705a; }
+    .lx-opts button.wrong { border-color:var(--k-e8705a, #e8705a); color:var(--k-e8705a, #e8705a); }
     .lx-check li { list-style:none; margin:0.25rem 0; }
     .lx-card textarea { width:100%; box-sizing:border-box; font:inherit; padding:0.45rem 0.6rem; border-radius:8px; border:1px solid var(--border2); background:var(--bg); color:var(--text); }`;
   function _style() {

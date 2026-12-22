@@ -98,7 +98,7 @@ const Teach = (() => {
       .teach-diagram-full img { display:block; }
       .teach-diagram-full .teach-diagram-cap { margin-top:10px; }
       .teach-diagram-close { position:absolute; top:0.5rem; right:0.5rem; z-index:1;
-        background:rgba(24,21,16,0.92); border:1px solid var(--border2); color:var(--text);
+        background:var(--k-181510-92, rgba(24,21,16,0.92)); border:1px solid var(--border2); color:var(--text);
         border-radius:999px; width:2.25rem; height:2.25rem; cursor:pointer; font-size:1rem; line-height:1; }
       .teach-diagram-close:hover { border-color:var(--amber); }
       /* A diagram inside the conversation (TEACH_INLINE_DIAGRAMS): the full
@@ -121,7 +121,7 @@ const Teach = (() => {
         .teach-diagram-thumb { margin-top:0; }
         .teach-diagram-thumb img { height:120px; }   /* 64px was too small to read (site test 2026-10-26) */
         .teach-diagram-thumb::after { content:"Tap to see it full size"; position:absolute; left:0; right:0; bottom:0;
-          padding:0.15rem 0.4rem; font-size:0.72rem; color:var(--text); background:rgba(15,14,12,0.82); text-align:center; }
+          padding:0.15rem 0.4rem; font-size:0.72rem; color:var(--text); background:var(--k-0f0e0c-82, rgba(15,14,12,0.82)); text-align:center; }
         .teach-diagram .teach-diagram-cap { display:none; }
         /* .teach-side in front: the general button rules come later in this sheet and won otherwise. */
         .teach-side .teach-jump-btn { padding-top:0.22rem; padding-bottom:0.22rem; font-size:0.84rem; }
@@ -140,13 +140,13 @@ const Teach = (() => {
         font-family:inherit; font-size:0.88rem; line-height:1.35; padding:0.45rem 0.6rem;
         border-radius:8px; cursor:pointer; transition:all 0.15s; }
       .teach-jump-btn:hover:not(:disabled) { border-color:var(--amber); color:var(--text); }
-      .teach-jump-btn.covered { border-color:rgba(78,207,170,0.35); color:var(--teal); }
+      .teach-jump-btn.covered { border-color:var(--k-4ecfaa-35, rgba(78,207,170,0.35)); color:var(--teal); }
       /* Three states that must read differently at a glance: done = teal with a
          tick, current = solid amber block, not started = plain. */
       .teach-jump-btn.current, .teach-jump-btn.current.covered {
-        background:var(--amber); border-color:var(--amber); color:#1a1408; font-weight:700;
-        box-shadow:0 0 0 3px rgba(232,160,64,0.22); }
-      .teach-jump-btn.current:hover:not(:disabled) { color:#1a1408; filter:brightness(1.06); }
+        background:var(--amber); border-color:var(--amber); color:var(--k-1a1408, #1a1408); font-weight:700;
+        box-shadow:0 0 0 3px var(--k-e8a040-22, rgba(232,160,64,0.22)); }
+      .teach-jump-btn.current:hover:not(:disabled) { color:var(--k-1a1408, #1a1408); filter:brightness(1.06); }
       .teach-jump-btn:disabled { opacity:0.5; cursor:default; }
       .teach-jump-mark { flex-shrink:0; width:1.1em; font-size:0.85em; }
 
@@ -157,25 +157,25 @@ const Teach = (() => {
       .teach-terms-group:first-child .teach-terms-point { margin-top:0; }
       .teach-term { margin-bottom:0.7rem; font-size:0.88rem; line-height:1.55; }
       .teach-term strong { display:block; color:var(--teal); font-size:0.92rem; }
-      .teach-term span { color:rgba(255,255,255,0.8); }
+      .teach-term span { color:var(--k-ffffff-80, rgba(255,255,255,0.8)); }
       .teach-terms-empty { font-size:0.88rem; color:var(--muted); line-height:1.55; margin:0; }
 
       /* A group that has just unlocked: flashed and badged so it reads as new
          rather than looking like nothing happened. */
       .teach-terms-group.is-new { border-radius:8px; animation:teachTermsNew 2.6s ease-out 1; }
       @keyframes teachTermsNew {
-        0%, 55% { background:rgba(78,207,170,0.16); box-shadow:0 0 0 6px rgba(78,207,170,0.16); }
-        100%    { background:transparent; box-shadow:0 0 0 6px rgba(78,207,170,0); }
+        0%, 55% { background:var(--k-4ecfaa-16, rgba(78,207,170,0.16)); box-shadow:0 0 0 6px var(--k-4ecfaa-16, rgba(78,207,170,0.16)); }
+        100%    { background:transparent; box-shadow:0 0 0 6px var(--k-4ecfaa-00, rgba(78,207,170,0)); }
       }
       .teach-terms-badge { margin-left:0.4rem; padding:0.05rem 0.4rem; border-radius:999px;
-        background:var(--teal); color:#07201a; font-size:0.66rem; letter-spacing:0.05em; vertical-align:middle; }
+        background:var(--teal); color:var(--k-07201a, #07201a); font-size:0.66rem; letter-spacing:0.05em; vertical-align:middle; }
       @media (prefers-reduced-motion: reduce) { .teach-terms-group.is-new { animation:none; } }
 
       .teach-note { align-self:center; font-size:0.8rem; color:var(--amber); font-weight:600;
         letter-spacing:0.04em; text-transform:uppercase;
         padding:0.25rem 0.9rem; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
-      .teach-recap { align-self:flex-start; max-width:95%; background:rgba(232,160,64,0.07);
-        border:1.5px solid rgba(232,160,64,0.22); border-radius:12px; padding:0.8rem 1rem; }
+      .teach-recap { align-self:flex-start; max-width:95%; background:var(--k-e8a040-07, rgba(232,160,64,0.07));
+        border:1.5px solid var(--k-e8a040-22, rgba(232,160,64,0.22)); border-radius:12px; padding:0.8rem 1rem; }
       .teach-recap-title { font-size:11px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
         color:var(--amber); margin-bottom:0.5rem; }
       .teach-recap-list { margin:0 0 0.4rem; padding-left:1.1rem; font-size:0.9rem; line-height:1.6; }
@@ -501,7 +501,7 @@ const Teach = (() => {
     return `<span style="font-size:0.75rem;color:var(--muted)">Are you sure? This clears your progress on this lesson only and starts it fresh.</span>
       <span style="display:inline-flex;gap:0.5rem;align-items:center;margin-left:0.5rem">
         <button onclick="Teach.cancelReset()" style="background:none;border:none;color:var(--muted);font-size:0.75rem;cursor:pointer;padding:0.15rem 0.35rem;font-family:inherit">Cancel</button>
-        <button onclick="Teach.confirmReset()" style="background:#E05252;border:none;color:#fff;font-size:0.75rem;font-weight:600;border-radius:6px;padding:0.2rem 0.6rem;cursor:pointer;font-family:inherit">Yes, start over</button>
+        <button onclick="Teach.confirmReset()" style="background:var(--k-e05252, #E05252);border:none;color:var(--k-ffffff, #fff);font-size:0.75rem;font-weight:600;border-radius:6px;padding:0.2rem 0.6rem;cursor:pointer;font-family:inherit">Yes, start over</button>
       </span>`;
   }
 

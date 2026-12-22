@@ -167,10 +167,10 @@ const Maths = (() => {
     }).join('');
 
     const testSection = hasBadge
-      ? `<div style="background:rgba(245,184,0,0.08);border:1px solid rgba(245,184,0,0.3);
+      ? `<div style="background:var(--k-f5b800-08, rgba(245,184,0,0.08));border:1px solid var(--k-f5b800-30, rgba(245,184,0,0.3));
              border-radius:12px;padding:0.85rem 1.1rem;display:flex;align-items:center;gap:0.6rem">
            <span style="font-size:1.1rem">🏅</span>
-           <span style="font-size:0.88rem;color:#f5b800;font-weight:600">Badge earned for ${t.name}</span>
+           <span style="font-size:0.88rem;color:var(--k-f5b800, #f5b800);font-weight:600">Badge earned for ${t.name}</span>
          </div>`
       : onCooldown
         ? `<button class="btn" disabled style="opacity:0.5;cursor:not-allowed">
@@ -297,8 +297,8 @@ const Maths = (() => {
     // Key facts panel — shown on last slide
     const keyFacts = _lessonData?.keyFacts || [];
     const keyFactsHtml = isLast && keyFacts.length ? `
-      <div style="margin-top:1.25rem;padding:0.85rem 1rem;background:rgba(58,143,196,0.07);
-        border:1px solid rgba(58,143,196,0.2);border-radius:12px">
+      <div style="margin-top:1.25rem;padding:0.85rem 1rem;background:var(--k-3a8fc4-07, rgba(58,143,196,0.07));
+        border:1px solid var(--k-3a8fc4-20, rgba(58,143,196,0.2));border-radius:12px">
         <div style="font-size:0.72rem;font-weight:700;color:var(--blue);letter-spacing:0.06em;margin-bottom:0.55rem">KEY FACTS</div>
         ${keyFacts.map(kf => `
           <div style="margin-bottom:0.55rem">
@@ -326,7 +326,7 @@ const Maths = (() => {
       const egSteps = (slide.steps || []).map((s, i) => `
         <div style="display:flex;gap:0.65rem;margin-bottom:0.6rem;align-items:flex-start">
           <div style="min-width:22px;width:22px;height:22px;border-radius:50%;background:var(--blue);
-            color:#fff;font-size:0.72rem;font-weight:700;display:flex;align-items:center;
+            color:var(--k-ffffff, #fff);font-size:0.72rem;font-weight:700;display:flex;align-items:center;
             justify-content:center;flex-shrink:0;margin-top:0.1rem">${s.stepNumber || i+1}</div>
           <div>
             <div style="font-size:0.86rem;font-weight:600;color:var(--text)">${s.instruction || ''}</div>
@@ -345,9 +345,9 @@ const Maths = (() => {
 
     } else if (slide.type === 'commonMistakes') {
       const mistakesHtml = (slide.mistakes || []).map(m => `
-        <div style="margin-bottom:0.75rem;padding:0.65rem 0.85rem;background:rgba(220,53,69,0.05);
-          border-left:3px solid rgba(220,53,69,0.35);border-radius:0 8px 8px 0">
-          <div style="font-size:0.85rem;color:#c0392b;font-weight:600;margin-bottom:0.2rem">✗ ${m.mistake}</div>
+        <div style="margin-bottom:0.75rem;padding:0.65rem 0.85rem;background:var(--k-dc3545-05, rgba(220,53,69,0.05));
+          border-left:3px solid var(--k-dc3545-35, rgba(220,53,69,0.35));border-radius:0 8px 8px 0">
+          <div style="font-size:0.85rem;color:var(--k-c0392b, #c0392b);font-weight:600;margin-bottom:0.2rem">✗ ${m.mistake}</div>
           <div style="font-size:0.83rem;color:var(--muted)">✓ ${m.correction}</div>
         </div>`).join('');
       slideHtml = `
@@ -969,20 +969,20 @@ const Maths = (() => {
 
       const badge = (label, bg) =>
         `<span style="display:inline-block;font-size:0.71rem;font-weight:700;padding:0.12rem 0.55rem;
-          border-radius:12px;background:${bg};color:#fff;margin-bottom:0.3rem">${label}</span>`;
+          border-radius:12px;background:${bg};color:var(--k-ffffff, #fff);margin-bottom:0.3rem">${label}</span>`;
 
       box.innerHTML = `
         <p style="font-size:0.76rem;font-weight:700;color:var(--blue);margin:0 0 0.6rem">SAMPLE ANSWERS</p>
         ${sa.grade4 ? `<div style="margin-bottom:0.65rem">
-          ${badge('A basic answer (Grade 4)', '#888')}
+          ${badge('A basic answer (Grade 4)', 'var(--k-888888, #888)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade4}</p>
         </div>` : ''}
         ${sa.grade6 ? `<div style="margin-bottom:0.65rem">
-          ${badge('A good answer (Grade 6)', '#3a8fc4')}
+          ${badge('A good answer (Grade 6)', 'var(--k-3a8fc4, #3a8fc4)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade6}</p>
         </div>` : ''}
         ${sa.grade8 ? `<div>
-          ${badge('An excellent answer (Grade 8)', '#2a7a52')}
+          ${badge('An excellent answer (Grade 8)', 'var(--k-2a7a52, #2a7a52)')}
           <p style="font-size:0.83rem;margin:0;line-height:1.6;color:var(--text)">${sa.grade8}</p>
         </div>` : ''}`;
     } else {
@@ -1227,11 +1227,11 @@ const Maths = (() => {
     overlay.innerHTML = `
       <div class="maths-badge-box">
         <svg class="maths-badge-svg" width="120" height="120" viewBox="0 0 120 120">
-          <circle cx="60" cy="60" r="52" fill="rgba(245,184,0,0.12)" stroke="#f5b800" stroke-width="4"/>
-          <circle cx="60" cy="60" r="42" fill="rgba(245,184,0,0.08)" stroke="rgba(245,184,0,0.45)" stroke-width="2"/>
+          <circle cx="60" cy="60" r="52" fill="var(--k-f5b800-12, rgba(245,184,0,0.12))" stroke="var(--k-f5b800, #f5b800)" stroke-width="4"/>
+          <circle cx="60" cy="60" r="42" fill="var(--k-f5b800-08, rgba(245,184,0,0.08))" stroke="var(--k-f5b800-45, rgba(245,184,0,0.45))" stroke-width="2"/>
           <text x="60" y="56" text-anchor="middle" font-size="30">🏅</text>
           <text x="60" y="80" text-anchor="middle" font-size="10" font-weight="700"
-            fill="#f5b800" font-family="Inter,sans-serif" letter-spacing="1.5">MASTER</text>
+            fill="var(--k-f5b800, #f5b800)" font-family="Inter,sans-serif" letter-spacing="1.5">MASTER</text>
         </svg>
         <div class="maths-badge-name">${t.name}</div>
         <div class="maths-badge-sub">You scored 80%+ on the ${t.name} topic test.</div>

@@ -333,7 +333,7 @@ const MathsWarmup = (() => {
       <div style="max-width:480px;width:100%">
         <div style="text-align:center;margin-bottom:1.25rem">
           <div style="font-size:2rem;margin-bottom:0.4rem">🧮</div>
-          <h2 style="font-family:'Playfair Display',serif;font-size:1.35rem;margin-bottom:0.25rem;letter-spacing:-0.02em">Quick warm-up</h2>
+          <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.35rem;margin-bottom:0.25rem;letter-spacing:-0.02em">Quick warm-up</h2>
           <p style="font-size:0.87rem;color:var(--muted);margin-bottom:0.3rem">${_subtitle}</p>
           ${_current === 0 ? `<a onclick="MathsWarmup.skipWarmup()" style="font-size:0.76rem;color:var(--muted);text-decoration:underline;cursor:pointer;opacity:0.7">Skip today</a>` : `<p style="font-size:0.78rem;color:var(--muted);opacity:0.6">question ${_current + 1} of 5</p>`}
         </div>
@@ -343,14 +343,14 @@ const MathsWarmup = (() => {
           <div style="display:flex;gap:0.5rem;align-items:stretch">
             <input type="text" id="wu-answer-input" placeholder="Your answer…"
               style="flex:1;background:var(--s2);border:1.5px solid var(--border2);color:var(--text);
-              font-family:'Inter',sans-serif;font-size:1.05rem;padding:0.65rem 1rem;border-radius:10px;
+              font-family:var(--hs-text, 'Inter'),sans-serif;font-size:1.05rem;padding:0.65rem 1rem;border-radius:10px;
               outline:none;min-width:0;transition:border-color 0.18s"
               onfocus="this.style.borderColor='var(--amber)'"
               onblur="this.style.borderColor='var(--border2)'"
               onkeydown="if(event.key==='Enter')MathsWarmup.submit()">
             <button onclick="MathsWarmup.submit()"
-              style="background:var(--amber);border:none;border-radius:10px;color:#0f0e0c;
-              font-family:'Inter',sans-serif;font-size:0.9rem;font-weight:700;
+              style="background:var(--amber);border:none;border-radius:10px;color:var(--k-0f0e0c, #0f0e0c);
+              font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.9rem;font-weight:700;
               padding:0.65rem 1.1rem;cursor:pointer;white-space:nowrap;flex-shrink:0">
               Check →
             </button>
@@ -409,14 +409,14 @@ const MathsWarmup = (() => {
       <div style="text-align:center;max-width:420px;margin:0 auto">
         <div style="display:flex;gap:5px;justify-content:center;margin-bottom:1.5rem">${pips}</div>
         <div style="font-size:2.5rem;margin-bottom:0.6rem">${icon}</div>
-        <div style="font-family:'Playfair Display',serif;font-size:1.65rem;font-weight:800;
+        <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.65rem;font-weight:800;
           letter-spacing:-0.02em;margin-bottom:0.4rem">${_score} out of 5</div>
         <p style="font-size:0.9rem;color:var(--muted);line-height:1.7;max-width:340px;margin:0 auto 1.75rem">
           ${_tutorLine(_score)}
         </p>
         <button onclick="MathsWarmup.dismiss()"
           style="width:100%;max-width:260px;background:var(--amber);border:none;border-radius:12px;
-          color:#0f0e0c;font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;
+          color:var(--k-0f0e0c, #0f0e0c);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:1rem;font-weight:700;
           padding:0.8rem 1.5rem;cursor:pointer">
           Let's go →
         </button>

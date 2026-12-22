@@ -310,7 +310,7 @@ const Personality = (() => {
         <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center">
           <input type="text" id="pqInput_${q.id}" placeholder="Type your answer…"
             style="flex:1;min-width:160px;background:var(--s1);border:1.5px solid var(--border2);
-            color:var(--text);font-family:'Inter',sans-serif;font-size:0.88rem;
+            color:var(--text);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.88rem;
             padding:0.5rem 0.75rem;border-radius:8px;outline:none"
             onkeydown="if(event.key==='Enter')Personality.answerQuestion('${q.id}')">
           <button class="btn grn" onclick="Personality.answerQuestion('${q.id}')">Save</button>

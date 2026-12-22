@@ -156,7 +156,7 @@ function showHome(hasSaved) {
     : _dbPct <= 60 ? 'Getting there'
     : _dbPct <= 80 ? 'Most of it covered'
     : 'Nearly exam-ready';
-  const _dbBarCol = _dbPct >= 80 ? '#52C97A' : _dbPct >= 71 ? '#4ecfaa' : _dbPct >= 41 ? '#e8a040' : '#E05252';
+  const _dbBarCol = _dbPct >= 80 ? 'var(--k-52c97a, #52C97A)' : _dbPct >= 71 ? 'var(--k-4ecfaa, #4ecfaa)' : _dbPct >= 41 ? 'var(--k-e8a040, #e8a040)' : 'var(--k-e05252, #E05252)';
 
   App.setStage('Home');
   window.scrollTo(0, 0);   // a new screen opens at its top (site test 2026-10-26: the heading was under the top bar)
@@ -182,6 +182,12 @@ function showHome(hasSaved) {
   let greeting = _pickGreeting();
   if (mathsFix && !(last?.subtopicId && last?.subtopicName) && !mathsTest && /^Pick up where you left off/.test(greeting)) {
     greeting = "Small sessions add up. Let's do one now.";
+  }
+
+  // The Home School look has its own home screen (js/home-school.js, flag HOME_SCHOOL).
+  if (typeof HS !== 'undefined' && HS.on) {
+    HS.home({ last, greeting, mathsTest, dueCount, errorCount, streak: streak.currentStreak });
+    return;
   }
 
   // ── Continue card ───────────────────────────────────────────
@@ -233,17 +239,17 @@ function showHome(hasSaved) {
       <p>Everything you need to do well in your exams.</p>
       ${streakHtml}
     </div>
-    <p style="font-size:16px;color:rgba(245,240,232,0.7);margin:0.1rem 0 1.1rem;line-height:1.6;font-style:italic">${greeting}</p>
+    <p style="font-size:16px;color:var(--k-f5f0e8-70, rgba(245,240,232,0.7));margin:0.1rem 0 1.1rem;line-height:1.6;font-style:italic">${greeting}</p>
 
     ${continueHtml}
 
     <div class="home-main-grid">
       <div class="home-main-tile" onclick="showSubjectPicker()">
         <div style="width:30px;height:30px;display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-bottom:0.5rem">
-          <div style="background:#4ecfaa;border-radius:3px"></div>
-          <div style="background:#e8a040;border-radius:3px"></div>
-          <div style="background:#c77dff;border-radius:3px"></div>
-          <div style="background:#6bcb77;border-radius:3px"></div>
+          <div style="background:var(--k-4ecfaa, #4ecfaa);border-radius:3px"></div>
+          <div style="background:var(--k-e8a040, #e8a040);border-radius:3px"></div>
+          <div style="background:var(--k-c77dff, #c77dff);border-radius:3px"></div>
+          <div style="background:var(--k-6bcb77, #6bcb77);border-radius:3px"></div>
         </div>
         <div style="font-size:17px;font-weight:700;margin-bottom:0.3rem">Revise a topic</div>
         <div style="font-size:14px;color:var(--muted);line-height:1.5">Pick a subject & topic. Read, learn, write it down.</div>
@@ -262,7 +268,7 @@ function showHome(hasSaved) {
         <div style="font-size:1.1rem;margin-bottom:0.25rem">📊</div>
         <div style="font-size:15px;font-weight:700;margin-bottom:0.2rem">Dashboard</div>
         <div style="font-size:12px;color:var(--amber);font-weight:600">${_dbPhase}</div>
-        <div style="height:4px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden;margin-top:0.4rem">
+        <div style="height:4px;background:var(--k-ffffff-10, rgba(255,255,255,0.1));border-radius:2px;overflow:hidden;margin-top:0.4rem">
           ${_dbPct > 0 ? `<div style="height:100%;width:${_dbPct}%;background:${_dbBarCol};border-radius:2px"></div>` : ''}
         </div>
         <div style="font-size:11px;color:var(--muted);margin-top:0.3rem">${_dbPct}% across all subjects</div>
@@ -274,8 +280,8 @@ function showHome(hasSaved) {
         <div style="font-size:15px;font-weight:700;margin-bottom:0.2rem">Card deck</div>
         <div style="font-size:12px;color:var(--muted)">${dueCount > 0 ? `${dueCount} cards due — five minutes will do.` : deckSize > 0 ? `${deckSize} cards saved` : 'No cards yet'}</div>
         ${dueCount > 0 ? `<div style="display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:0.5rem">
-          <span style="background:rgba(232,160,64,0.15);border:1px solid rgba(232,160,64,0.35);color:var(--amber);border-radius:20px;padding:0.15rem 0.5rem;font-size:11px;font-weight:700">⏰ ${dueCount} due today</span>
-          <span style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:800">${dueCount}</span>
+          <span style="background:var(--k-e8a040-15, rgba(232,160,64,0.15));border:1px solid var(--k-e8a040-35, rgba(232,160,64,0.35));color:var(--amber);border-radius:20px;padding:0.15rem 0.5rem;font-size:11px;font-weight:700">⏰ ${dueCount} due today</span>
+          <span style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.4rem;font-weight:800">${dueCount}</span>
         </div>` : ''}
       </div>
 
@@ -332,8 +338,8 @@ function _renderUpcomingTests() {
 
     upcoming.forEach((t, i) => {
       const isUrgent = t.days < 7;
-      const urgBg    = isUrgent ? 'rgba(255,107,107,0.06)' : t.days < 21 ? 'rgba(255,217,61,0.05)' : 'rgba(107,203,119,0.05)';
-      const urgBdr   = isUrgent ? 'rgba(255,107,107,0.25)' : t.days < 21 ? 'rgba(255,217,61,0.25)' : 'rgba(107,203,119,0.2)';
+      const urgBg    = isUrgent ? 'var(--k-ff6b6b-06, rgba(255,107,107,0.06))' : t.days < 21 ? 'var(--k-ffd93d-05, rgba(255,217,61,0.05))' : 'var(--k-6bcb77-05, rgba(107,203,119,0.05))';
+      const urgBdr   = isUrgent ? 'var(--k-ff6b6b-25, rgba(255,107,107,0.25))' : t.days < 21 ? 'var(--k-ffd93d-25, rgba(255,217,61,0.25))' : 'var(--k-6bcb77-20, rgba(107,203,119,0.2))';
       const dayStr   = t.days === 0 ? 'today' : t.days === 1 ? 'tomorrow' : `${t.days} days away`;
       const topicStr = t.topic ? ` — ${t.topic}` : '';
       const chip     = isUrgent
@@ -370,8 +376,9 @@ function _renderUpcomingTests() {
 // pct: 0-100 or null. done/total optional — renders "3/8" fraction label when supplied.
 function _masteryBar(pct, done, total) {
   if (pct === null || pct === undefined) return '';
-  const fillCol  = pct >= 80 ? '#52C97A' : pct >= 71 ? '#6BBDE3' : pct >= 41 ? '#E8A838' : '#E05252';
-  const labelCol = pct >= 80 ? '#52C97A' : pct >= 71 ? '#6BBDE3' : pct >= 41 ? '#E8A838' : 'var(--muted)';
+  // Home School look: how far through is brass, never red; a low number is not a mistake.
+  const fillCol  = (typeof HS !== 'undefined' && HS.on) ? 'var(--hs-gilt)' : pct >= 80 ? 'var(--k-52c97a, #52C97A)' : pct >= 71 ? 'var(--k-6bbde3, #6BBDE3)' : pct >= 41 ? 'var(--k-e8a838, #E8A838)' : 'var(--k-e05252, #E05252)';
+  const labelCol = pct >= 80 ? 'var(--k-52c97a, #52C97A)' : pct >= 71 ? 'var(--k-6bbde3, #6BBDE3)' : pct >= 41 ? 'var(--k-e8a838, #E8A838)' : 'var(--muted)';
   const fill     = pct > 0
     ? `<div style="height:100%;width:${pct}%;background:${fillCol};border-radius:4px;transition:width 0.5s ease"></div>`
     : '';
@@ -379,7 +386,7 @@ function _masteryBar(pct, done, total) {
     ? `<span style="font-size:12px;color:${labelCol};font-weight:600;white-space:nowrap;flex-shrink:0">${done}/${total}</span>`
     : '';
   return `<div style="display:flex;align-items:center;gap:0.5rem;margin-top:4px">
-    <div style="flex:1;height:8px;background:rgba(255,255,255,0.10);border-radius:4px;overflow:hidden">${fill}</div>
+    <div style="flex:1;height:8px;background:var(--k-ffffff-10, rgba(255,255,255,0.10));border-radius:4px;overflow:hidden">${fill}</div>
     ${label}
   </div>`;
 }
@@ -390,7 +397,7 @@ function _masteryArc(pct) {
   const filled = pct != null && pct > 0;
   const offset = filled ? +(circ * (1 - pct / 100)).toFixed(1) : circ;
   const stroke = pct == null ? 'none'
-    : pct >= 71 ? 'var(--green)' : pct >= 41 ? '#f59e0b' : 'var(--red)';
+    : pct >= 71 ? 'var(--green)' : pct >= 41 ? 'var(--k-f59e0b, #f59e0b)' : 'var(--red)';
   return `<svg width="40" height="40" viewBox="0 0 40 40"
       style="position:absolute;top:12px;right:12px;flex-shrink:0;pointer-events:none">
     <circle cx="20" cy="20" r="${r}" fill="none" stroke="var(--border2)" stroke-width="4"/>
@@ -629,7 +636,7 @@ function showTopics() {
     const covPct = total ? Math.round((done / total) * 100) : 0;
 
     const badgeHtml = (avail && code === _badgeCode)
-      ? `<span style="font-size:11px;font-weight:600;background:var(--blue);color:#fff;padding:3px 8px;border-radius:999px;white-space:nowrap;line-height:1">${_badgeText}</span>`
+      ? `<span style="font-size:11px;font-weight:600;background:var(--blue);color:var(--k-ffffff, #fff);padding:3px 8px;border-radius:999px;white-space:nowrap;line-height:1">${_badgeText}</span>`
       : (!avail ? `<span class="chip chip-gold">Coming soon</span>` : '');
 
     const card = document.createElement('div');
@@ -639,7 +646,7 @@ function showTopics() {
       <div class="tc-body">
         <div class="tc-name">${t.name}</div>
         ${t.description ? `<div style="font-size:14px;color:var(--muted);margin-top:2px;line-height:1.6">${t.description}</div>` : ''}
-        ${complete > 0 ? `<div style="font-size:0.72rem;color:#52C97A;margin-top:3px">${complete} secure</div>` : ''}
+        ${complete > 0 ? `<div style="font-size:0.72rem;color:var(--k-52c97a, #52C97A);margin-top:3px">${complete} secure</div>` : ''}
         ${avail ? _masteryBar(covPct, done, total) : ''}
       </div>
       <div class="tc-right">${badgeHtml}</div>`;
@@ -682,11 +689,11 @@ function showSubtopics(topicCode, topicData, opts = {}) {
 
     let chipHtml = '';
     if (!avail) {
-      chipHtml = `<span class="st-chip" style="background:rgba(232,160,64,0.1);color:var(--amber);border:1px solid rgba(232,160,64,0.3)">Soon</span>`;
+      chipHtml = `<span class="st-chip" style="background:var(--k-e8a040-10, rgba(232,160,64,0.1));color:var(--amber);border:1px solid var(--k-e8a040-30, rgba(232,160,64,0.3))">Soon</span>`;
     } else if (complete) {
-      chipHtml = `<span class="st-chip" style="background:rgba(107,203,119,0.1);color:var(--green);border:1px solid rgba(107,203,119,0.3)">✓ Complete</span>`;
+      chipHtml = `<span class="st-chip" style="background:var(--k-6bcb77-10, rgba(107,203,119,0.1));color:var(--green);border:1px solid var(--k-6bcb77-30, rgba(107,203,119,0.3))">✓ Complete</span>`;
     } else if (!started) {
-      chipHtml = `<span class="st-chip" style="background:rgba(160,160,180,0.1);color:var(--muted);border:1px solid var(--border2)">Not started</span>`;
+      chipHtml = `<span class="st-chip" style="background:var(--k-a0a0b4-10, rgba(160,160,180,0.1));color:var(--muted);border:1px solid var(--border2)">Not started</span>`;
     }
 
     const barHtml = started && mastery !== null ? _masteryBar(mastery) : '';
@@ -791,13 +798,13 @@ function showDashboard() {
       const done = subs.filter(st => _progress.covered[st.id]).length;
       if (!done) return;
       const pct    = Math.round((done / subs.length) * 100);
-      const barCol = pct >= 80 ? '#52C97A' : pct >= 71 ? '#6BBDE3' : pct >= 41 ? '#E8A838' : '#E05252';
+      const barCol = pct >= 80 ? 'var(--k-52c97a, #52C97A)' : pct >= 71 ? 'var(--k-6bbde3, #6BBDE3)' : pct >= 41 ? 'var(--k-e8a838, #E8A838)' : 'var(--k-e05252, #E05252)';
       html += `<div style="margin-bottom:0.6rem">
         <div style="display:flex;justify-content:space-between;font-size:0.82rem;margin-bottom:0.25rem">
           <span>${t.icon} ${t.name}</span>
           <span style="color:var(--muted)">${done}/${subs.length} · ${pct}%</span>
         </div>
-        <div style="height:8px;background:rgba(255,255,255,0.10);border-radius:4px;overflow:hidden">
+        <div style="height:8px;background:var(--k-ffffff-10, rgba(255,255,255,0.10));border-radius:4px;overflow:hidden">
           ${pct > 0 ? `<div style="height:100%;width:${pct}%;background:${barCol};border-radius:4px;transition:width 0.5s ease"></div>` : ''}
         </div>
       </div>`;
@@ -832,27 +839,27 @@ function showDashboard() {
     html += `<div class="dash-section"><h3>How you learn</h3>`;
 
     if (totalRated === 0) {
-      html += `<div style="background:rgba(77,150,255,0.06);border:1px solid rgba(77,150,255,0.2);border-radius:12px;padding:0.85rem 1rem;font-size:0.84rem;color:var(--muted)">
+      html += `<div style="background:var(--k-4d96ff-06, rgba(77,150,255,0.06));border:1px solid var(--k-4d96ff-20, rgba(77,150,255,0.2));border-radius:12px;padding:0.85rem 1rem;font-size:0.84rem;color:var(--muted)">
         Rate a few lessons and I'll start building your learning profile. The more you rate, the better your practice questions get.
       </div>`;
     } else {
-      html += `<div style="background:rgba(77,150,255,0.06);border:1px solid rgba(77,150,255,0.2);border-radius:12px;padding:0.85rem 1rem;font-size:0.84rem;line-height:1.7">
+      html += `<div style="background:var(--k-4d96ff-06, rgba(77,150,255,0.06));border:1px solid var(--k-4d96ff-20, rgba(77,150,255,0.2));border-radius:12px;padding:0.85rem 1rem;font-size:0.84rem;line-height:1.7">
         ${profile.summary ? `<p style="margin-bottom:0.65rem">${profile.summary}</p>` : ''}
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;margin-bottom:0.65rem">
-          <div style="background:rgba(107,203,119,0.08);border:1px solid rgba(107,203,119,0.2);border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
-            <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:800;color:var(--green)">${liked.length}</div>
+          <div style="background:var(--k-6bcb77-08, rgba(107,203,119,0.08));border:1px solid var(--k-6bcb77-20, rgba(107,203,119,0.2));border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
+            <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.1rem;font-weight:800;color:var(--green)">${liked.length}</div>
             <div style="font-size:0.7rem;color:var(--muted)">👍 Worked well</div>
           </div>
-          <div style="background:rgba(255,217,61,0.06);border:1px solid rgba(255,217,61,0.2);border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
-            <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:800;color:var(--amber)">${wantsExamples}</div>
+          <div style="background:var(--k-ffd93d-06, rgba(255,217,61,0.06));border:1px solid var(--k-ffd93d-20, rgba(255,217,61,0.2));border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
+            <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.1rem;font-weight:800;color:var(--amber)">${wantsExamples}</div>
             <div style="font-size:0.7rem;color:var(--muted)">🔁 Wants examples</div>
           </div>
-          <div style="background:rgba(78,205,196,0.06);border:1px solid rgba(78,205,196,0.2);border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
-            <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:800;color:var(--teal)">${wantsMore}</div>
+          <div style="background:var(--k-4ecdc4-06, rgba(78,205,196,0.06));border:1px solid var(--k-4ecdc4-20, rgba(78,205,196,0.2));border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
+            <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.1rem;font-weight:800;color:var(--teal)">${wantsMore}</div>
             <div style="font-size:0.7rem;color:var(--muted)">🔍 Wants more detail</div>
           </div>
-          <div style="background:rgba(199,125,255,0.06);border:1px solid rgba(199,125,255,0.2);border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
-            <div style="font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:800;color:var(--purple)">${wantsSimpler}</div>
+          <div style="background:var(--k-c77dff-06, rgba(199,125,255,0.06));border:1px solid var(--k-c77dff-20, rgba(199,125,255,0.2));border-radius:8px;padding:0.45rem 0.65rem;text-align:center">
+            <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.1rem;font-weight:800;color:var(--purple)">${wantsSimpler}</div>
             <div style="font-size:0.7rem;color:var(--muted)">✂️ Wants simpler</div>
           </div>
         </div>
@@ -883,7 +890,7 @@ function showDashboard() {
       // Skating: prefer contextual line from personality layer
       const skatingLine = Personality.getDashboardLine();
 
-      html += `<div style="background:rgba(199,125,255,0.05);border:1px solid rgba(199,125,255,0.15);border-radius:12px;padding:0.75rem 1rem;margin-top:0.5rem;font-size:0.82rem;line-height:1.85">`;
+      html += `<div style="background:var(--k-c77dff-05, rgba(199,125,255,0.05));border:1px solid var(--k-c77dff-15, rgba(199,125,255,0.15));border-radius:12px;padding:0.75rem 1rem;margin-top:0.5rem;font-size:0.82rem;line-height:1.85">`;
       if (silverLine)  html += `<div>🐱 ${silverLine}</div>`;
       if (skatingLine) html += `<div style="margin-top:${silverLine ? '0.4rem' : '0'}">${skatingLine}</div>`;
       html += `</div>`;
@@ -911,7 +918,7 @@ function showDashboard() {
   </div>
   <div style="text-align:center;margin-top:1.5rem">
     <span id="resetProgressWrap">
-      <button onclick="_showResetConfirm()" style="background:none;border:none;color:rgba(224,82,82,0.70);font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Reset progress</button>
+      <button onclick="_showResetConfirm()" style="background:none;border:none;color:var(--k-e05252-70, rgba(224,82,82,0.70));font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Reset progress</button>
     </span>
   </div></div>`;
 
@@ -931,14 +938,14 @@ function _showResetConfirm() {
     <span style="font-size:13px;color:var(--muted)">Are you sure? This can't be undone.</span>
     <span style="display:inline-flex;gap:0.5rem;align-items:center;margin-left:0.6rem">
       <button onclick="_resetCancel()" style="background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;padding:0.2rem 0.4rem;font-family:inherit">Cancel</button>
-      <button onclick="_resetConfirm()" style="background:#E05252;border:none;color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:0.25rem 0.7rem;cursor:pointer;font-family:inherit">Yes, reset</button>
+      <button onclick="_resetConfirm()" style="background:var(--k-e05252, #E05252);border:none;color:var(--k-ffffff, #fff);font-size:13px;font-weight:600;border-radius:6px;padding:0.25rem 0.7rem;cursor:pointer;font-family:inherit">Yes, reset</button>
     </span>`;
 }
 
 function _resetCancel() {
   const wrap = document.getElementById('resetProgressWrap');
   if (!wrap) return;
-  wrap.innerHTML = `<button onclick="_showResetConfirm()" style="background:none;border:none;color:rgba(224,82,82,0.70);font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Reset progress</button>`;
+  wrap.innerHTML = `<button onclick="_showResetConfirm()" style="background:none;border:none;color:var(--k-e05252-70, rgba(224,82,82,0.70));font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Reset progress</button>`;
 }
 
 function _resetConfirm() {
@@ -1046,7 +1053,7 @@ function showSessionHistory() {
     return `${mins} min${mins !== 1 ? 's' : ''}`;
   };
 
-  const _scoreCol = pct => pct >= 70 ? 'var(--green)' : pct >= 40 ? '#f59e0b' : 'var(--red)';
+  const _scoreCol = pct => pct >= 70 ? 'var(--green)' : pct >= 40 ? 'var(--k-f59e0b, #f59e0b)' : 'var(--red)';
 
   let html = `
     <div style="max-width:680px">
@@ -1136,16 +1143,16 @@ function showTestPrep() {
         }</p>
         <div style="display:flex;flex-direction:column;gap:0.5rem;margin-bottom:1rem">
           <select id="testSubject" onchange="_populateTopicDropdown(this.value)"
-            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:'Inter',sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none;width:100%;cursor:pointer">
+            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none;width:100%;cursor:pointer">
             ${[['biology', 'Biology'], ['chemistry', 'Chemistry'], ['physics', 'Physics'], ['maths', 'Maths']]
               .filter(([id]) => Ready.subject(id)).map(([id, l]) => `<option value="${id}">${l}</option>`).join('')}
           </select>
           <select id="testTopic"
-            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:'Inter',sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none;width:100%;cursor:pointer">
+            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none;width:100%;cursor:pointer">
             <option>Loading topics…</option>
           </select>
           <input id="testDate" type="date"
-            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:'Inter',sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none">
+            style="background:var(--s2);border:1.5px solid var(--border2);color:var(--text);font-family:var(--hs-text, 'Inter'),sans-serif;font-size:0.88rem;padding:0.6rem 0.85rem;border-radius:8px;outline:none">
         </div>
         <button class="btn pri full" onclick="_buildTestPlan()">📋 Build revision plan</button>
       </div>
@@ -1278,7 +1285,7 @@ function _renderSchedule(tests) {
   } else {
     const urgentCount = _scheduleTests.filter(t => t.urgency === 'urgent').length;
     if (urgentCount) {
-      html += `<div style="background:rgba(255,107,107,0.06);border:1px solid rgba(255,107,107,0.2);border-radius:12px;padding:0.7rem 1rem;margin-bottom:1rem;font-size:0.84rem;color:var(--red)">
+      html += `<div style="background:var(--k-ff6b6b-06, rgba(255,107,107,0.06));border:1px solid var(--k-ff6b6b-20, rgba(255,107,107,0.2));border-radius:12px;padding:0.7rem 1rem;margin-bottom:1rem;font-size:0.84rem;color:var(--red)">
         🚨 ${urgentCount} test${urgentCount !== 1 ? 's' : ''} in the next 7 days — click one to build a plan now.
       </div>`;
     }
@@ -1466,8 +1473,8 @@ function _renderTestPlan(plan, topic, daysUntil) {
     const urgency = daysUntil <= 3 ? 'var(--red)' : daysUntil <= 7 ? 'var(--yellow)' : 'var(--green)';
     // Forward-looking framing — "days to prepare" not "days left/until"
     const prepLabel = daysUntil <= 3 ? '🎯 Make it count' : daysUntil <= 7 ? '⚡ Good time to focus' : '✅ Good time to prepare';
-    html += `<div style="background:rgba(255,107,107,0.06);border:1px solid rgba(255,107,107,0.2);border-radius:12px;padding:0.85rem 1rem;margin-bottom:1rem;display:flex;align-items:center;gap:0.75rem">
-      <div style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;color:${urgency}">${daysUntil}</div>
+    html += `<div style="background:var(--k-ff6b6b-06, rgba(255,107,107,0.06));border:1px solid var(--k-ff6b6b-20, rgba(255,107,107,0.2));border-radius:12px;padding:0.85rem 1rem;margin-bottom:1rem;display:flex;align-items:center;gap:0.75rem">
+      <div style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:2rem;font-weight:800;color:${urgency}">${daysUntil}</div>
       <div><div style="font-weight:600">day${daysUntil!==1?'s':''} to prepare</div>
       <div style="font-size:0.78rem;color:var(--muted)">${prepLabel}</div></div>
     </div>`;
@@ -1479,7 +1486,7 @@ function _renderTestPlan(plan, topic, daysUntil) {
   (plan.days || []).forEach(d => {
     html += `<div style="background:var(--s1);border:1px solid var(--border2);border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
       <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.4rem">
-        <div style="width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;color:#fff;flex-shrink:0">${d.day}</div>
+        <div style="width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;color:var(--k-ffffff, #fff);flex-shrink:0">${d.day}</div>
         <strong style="font-size:0.88rem">${d.label || 'Day ' + d.day}</strong>
         <span style="margin-left:auto;font-size:0.75rem;color:var(--muted)">⏱ ${d.mins || 45} mins</span>
       </div>
@@ -1489,7 +1496,7 @@ function _renderTestPlan(plan, topic, daysUntil) {
   });
 
   if (plan.dayBefore) {
-    html += `<div style="background:rgba(255,217,61,0.06);border:1px solid rgba(255,217,61,0.25);border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
+    html += `<div style="background:var(--k-ffd93d-06, rgba(255,217,61,0.06));border:1px solid var(--k-ffd93d-25, rgba(255,217,61,0.25));border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
       <div style="font-weight:700;color:var(--amber);margin-bottom:0.35rem">🌙 Night before</div>
       <div style="font-size:0.83rem;color:var(--muted)">${(plan.dayBefore.tasks||[]).map(t => '• ' + t).join('<br>')}</div>
     </div>`;
@@ -1560,7 +1567,7 @@ function _renderFullTimetable(plan) {
     const chips = (d.subjects || []).map(s => `<span class="chip chip-blue" style="font-size:0.7rem">${s}</span>`).join('');
     html += `<div style="background:var(--s1);border:1px solid var(--border2);border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
       <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.35rem">
-        <div style="width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;color:#fff;flex-shrink:0">${d.day}</div>
+        <div style="width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--green));display:flex;align-items:center;justify-content:center;font-size:0.72rem;font-weight:700;color:var(--k-ffffff, #fff);flex-shrink:0">${d.day}</div>
         <strong style="font-size:0.88rem">${d.label || 'Day ' + d.day}</strong>
         <span style="font-size:0.72rem;color:var(--muted);margin-left:auto">⏱ ${d.mins || 45} mins</span>
       </div>
@@ -1573,7 +1580,7 @@ function _renderFullTimetable(plan) {
   if (plan.tests?.length) {
     html += `<div class="section-label" style="margin-top:1rem">Night-before plans</div>`;
     plan.tests.forEach(t => {
-      html += `<div style="background:rgba(255,217,61,0.06);border:1px solid rgba(255,217,61,0.25);border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
+      html += `<div style="background:var(--k-ffd93d-06, rgba(255,217,61,0.06));border:1px solid var(--k-ffd93d-25, rgba(255,217,61,0.25));border-radius:12px;padding:0.85rem 1rem;margin-bottom:0.5rem">
         <div style="font-weight:700;color:var(--amber);margin-bottom:0.35rem">🌙 Night before: ${t.name}</div>
         <div style="font-size:0.83rem;color:var(--muted)">${(t.nightBefore?.tasks||[]).map(task => '• ' + task).join('<br>')}</div>
       </div>`;

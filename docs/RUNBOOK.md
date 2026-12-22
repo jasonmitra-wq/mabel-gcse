@@ -54,6 +54,13 @@ on. Never ask Jason anything except the STOP cases in section 2.
   docs/briefs/2026-12-13-mark-route-own.md. Not the older
   tools/check-marking.js, the live tutor's marking check.)
 
+- Colours and fonts (Home School look, 2026-12-22): never write a new
+  colour or 'Inter'/'Playfair Display' straight into a file that
+  tools/skin-tokens.js lists. After any change to those files run
+  `node tools/skin-tokens.js --write`, then `--check` (free). A colour it
+  has no job for stops the script: give it one in its JOB table. The look
+  is switched by HOME_SCHOOL in js/home-school.js.
+
 - Read docs/RETROSPECTIVE-ai-tutor.md before any work on the AI lesson.
 - A scripted AI lesson (lessons/<subject>/<id>.script.json, js/teach-script.js) is
   checked with `node tools/check-script.js <id>` (free: schema, and every path

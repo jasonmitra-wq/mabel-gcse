@@ -53,7 +53,7 @@ const Cards = (() => {
             ${statCell('✅', known,    'Known')}
           </div>
 
-          ${due > 0 ? `<div style="background:rgba(232,160,64,0.08);border:1px solid rgba(232,160,64,0.25);border-radius:12px;padding:0.7rem 1rem;margin:0.5rem 0;font-size:0.85rem">
+          ${due > 0 ? `<div style="background:var(--k-e8a040-08, rgba(232,160,64,0.08));border:1px solid var(--k-e8a040-25, rgba(232,160,64,0.25));border-radius:12px;padding:0.7rem 1rem;margin:0.5rem 0;font-size:0.85rem">
             ⏰ <strong style="color:var(--amber)">${due} card${due!==1?'s':''} due for review today</strong>
           </div>` : ''}
 
@@ -115,7 +115,7 @@ const Cards = (() => {
       const kn  = cards.filter(c => c.status === 'known').length;
       const due = cards.filter(c => !c.nextReview || c.nextReview <= now).length;
       const pct    = Math.round((kn / cards.length) * 100);
-      const barCol = pct >= 80 ? '#52C97A' : pct >= 71 ? '#6BBDE3' : pct >= 41 ? '#E8A838' : '#E05252';
+      const barCol = pct >= 80 ? 'var(--k-52c97a, #52C97A)' : pct >= 71 ? 'var(--k-6bbde3, #6BBDE3)' : pct >= 41 ? 'var(--k-e8a838, #E8A838)' : 'var(--k-e05252, #E05252)';
       const dueBadge = due > 0
         ? `<span style="font-size:0.72rem;color:var(--amber);margin-left:0.3rem">⏰ ${due} due</span>`
         : '';
@@ -124,7 +124,7 @@ const Cards = (() => {
           padding:0.65rem 0.9rem;margin-bottom:0.4rem;display:flex;align-items:center;gap:0.6rem">
           <div style="flex:1;font-size:0.85rem;font-weight:500">${topic}${dueBadge}</div>
           <div style="font-size:0.75rem;color:var(--muted)">${cards.length} cards</div>
-          <div style="width:64px;height:8px;background:rgba(255,255,255,0.10);border-radius:4px;overflow:hidden;flex-shrink:0">
+          <div style="width:64px;height:8px;background:var(--k-ffffff-10, rgba(255,255,255,0.10));border-radius:4px;overflow:hidden;flex-shrink:0">
             ${pct > 0 ? `<div style="height:100%;width:${pct}%;background:${barCol};border-radius:4px;transition:width 0.5s ease"></div>` : ''}
           </div>
           <div style="font-size:0.72rem;color:${pct===100?'var(--green)':'var(--muted)'};min-width:28px">${pct}%</div>
@@ -132,7 +132,7 @@ const Cards = (() => {
     });
     wrap.insertAdjacentHTML('beforeend', `
       <div id="clearDeckWrap" style="text-align:center;margin-top:1.5rem">
-        <button onclick="Cards.showClearDeckConfirm()" style="background:none;border:none;color:rgba(224,82,82,0.70);font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Clear entire deck</button>
+        <button onclick="Cards.showClearDeckConfirm()" style="background:none;border:none;color:var(--k-e05252-70, rgba(224,82,82,0.70));font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Clear entire deck</button>
       </div>`);
   }
 
@@ -185,7 +185,7 @@ const Cards = (() => {
     const pNum   = _drillIdx + 1;
     const pTotal = _drillQueue.length;
     const _drillPct    = Math.round(((pNum - 1) / pTotal) * 100);
-    const _drillBarCol = _drillPct >= 80 ? '#52C97A' : _drillPct >= 71 ? '#6BBDE3' : _drillPct >= 41 ? '#E8A838' : '#E05252';
+    const _drillBarCol = _drillPct >= 80 ? 'var(--k-52c97a, #52C97A)' : _drillPct >= 71 ? 'var(--k-6bbde3, #6BBDE3)' : _drillPct >= 41 ? 'var(--k-e8a838, #E8A838)' : 'var(--k-e05252, #E05252)';
 
     const diff = card.difficulty;
     const statusLabel = diff === 'easy'  ? '✅ Mastered'
@@ -197,7 +197,7 @@ const Cards = (() => {
                       : '👀 New';
     const statusColor = (diff === 'easy' || card.status === 'known')    ? 'var(--green)'
                       : (diff === 'good' || diff === 'hard' || card.status === 'learning') ? 'var(--amber)'
-                      : diff === 'again' ? '#ff6b6b'
+                      : diff === 'again' ? 'var(--k-ff6b6b, #ff6b6b)'
                       : 'var(--muted)';
 
     el.innerHTML = `
@@ -225,7 +225,7 @@ const Cards = (() => {
             <button class="btn red"  onclick="Cards.rate('again')" style="line-height:1.3">❌ Again<br><small style="opacity:0.7;font-size:0.72rem">show again now</small></button>
             <button class="btn yel"  onclick="Cards.rate('hard')"  style="line-height:1.3">😬 Hard<br><small style="opacity:0.7;font-size:0.72rem">1 day</small></button>
             <button class="btn grn"  onclick="Cards.rate('good')"  style="line-height:1.3">👍 Good<br><small style="opacity:0.7;font-size:0.72rem">3 days</small></button>
-            <button class="btn"      onclick="Cards.rate('easy')"  style="line-height:1.3;background:var(--green,#3dba7a);color:#fff">⭐ Easy<br><small style="opacity:0.7;font-size:0.72rem">7 days</small></button>
+            <button class="btn"      onclick="Cards.rate('easy')"  style="line-height:1.3;background:var(--green,var(--k-3dba7a, #3dba7a));color:var(--k-ffffff, #fff)">⭐ Easy<br><small style="opacity:0.7;font-size:0.72rem">7 days</small></button>
           </div>
         </div>
 
@@ -427,14 +427,14 @@ const Cards = (() => {
       <span style="font-size:13px;color:var(--muted)">Are you sure? This can't be undone.</span>
       <span style="display:inline-flex;gap:0.5rem;align-items:center;margin-left:0.6rem">
         <button onclick="Cards.cancelClearDeck()" style="background:none;border:none;color:var(--muted);font-size:13px;cursor:pointer;padding:0.2rem 0.4rem;font-family:inherit">Cancel</button>
-        <button onclick="Cards.confirmClearDeck()" style="background:#E05252;border:none;color:#fff;font-size:13px;font-weight:600;border-radius:6px;padding:0.25rem 0.7rem;cursor:pointer;font-family:inherit">Yes, clear</button>
+        <button onclick="Cards.confirmClearDeck()" style="background:var(--k-e05252, #E05252);border:none;color:var(--k-ffffff, #fff);font-size:13px;font-weight:600;border-radius:6px;padding:0.25rem 0.7rem;cursor:pointer;font-family:inherit">Yes, clear</button>
       </span>`;
   }
 
   function cancelClearDeck() {
     const wrap = document.getElementById('clearDeckWrap');
     if (!wrap) return;
-    wrap.innerHTML = `<button onclick="Cards.showClearDeckConfirm()" style="background:none;border:none;color:rgba(224,82,82,0.70);font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Clear entire deck</button>`;
+    wrap.innerHTML = `<button onclick="Cards.showClearDeckConfirm()" style="background:none;border:none;color:var(--k-e05252-70, rgba(224,82,82,0.70));font-size:13px;cursor:pointer;padding:0.25rem 0.5rem;font-family:inherit">🗑️ Clear entire deck</button>`;
   }
 
   function confirmClearDeck() {

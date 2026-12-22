@@ -236,8 +236,8 @@
   }
 </style>
 <link rel="stylesheet" href="css/home-school-tokens.css?v=1">
-<link rel="stylesheet" href="css/home-school.css?v=4">
-<script src="js/home-school.js?v=2"></script>
+<link rel="stylesheet" href="css/home-school.css?v=5">
+<script src="js/home-school.js?v=3"></script>
 </head>
 <body>
 
@@ -311,7 +311,7 @@
 
       <!-- Field 2: Personal interests grid -->
       <div class="s-field">
-        <label class="s-label">Personal interests</label>
+        <div class="s-label" id="lblInterests">Personal interests</div>
         <div class="interest-grid" id="interestGrid"></div>
         <button class="add-interest-btn" id="addInterestBtn" onclick="_addInterest()">
           + Add another interest
@@ -319,12 +319,12 @@
       </div>
 
       <!-- Field 3: Clear personality checkbox -->
-      <div class="s-checkbox-row" onclick="_toggleCb()">
+      <label class="s-checkbox-row">
         <input type="checkbox" id="cbClearPersonality" checked>
         <span class="s-cb-label">
-          Clear all stored personality details for the previous child — Silver, skating info, and all gathered preferences will be reset so the app learns about the new learner fresh.
+          Forget what the app has learned about the last child (her cat, her skating, what she likes), so it starts fresh with the new one.
         </span>
-      </div>
+      </label>
 
       <!-- Save button -->
       <button class="btn grn full" style="margin-top:1.1rem;font-size:14px;padding:0.7rem 1rem"
@@ -508,10 +508,10 @@ function _renderInterestGrid() {
     <div class="interest-row">
       <input class="s-input" type="text" value="${_esc(item.value)}"
         placeholder="${INTEREST_PLACEHOLDERS[idx] || 'e.g. Another interest'}"
-        maxlength="60"
+        maxlength="60" aria-label="Interest ${idx + 1}"
         oninput="_onInterestInput(${idx}, this.value)"
         onblur="_onInterestInput(${idx}, this.value)">
-      <button class="interest-remove" title="Remove"
+      <button class="interest-remove" title="Remove" aria-label="Remove interest ${idx + 1}"
         onclick="_removeInterest(${idx})">×</button>
     </div>`).join('');
 
@@ -552,12 +552,6 @@ function _updatePreviewCard(name, interests) {
   const filled = interests.map(i => i.value.trim()).filter(Boolean);
   document.getElementById('previewInterests').textContent =
     filled.length ? filled.join(' · ') : 'No interests added yet';
-}
-
-// ── Checkbox toggle ──────────────────────────────────────
-function _toggleCb() {
-  const cb = document.getElementById('cbClearPersonality');
-  cb.checked = !cb.checked;
 }
 
 // ── Save handler ─────────────────────────────────────────

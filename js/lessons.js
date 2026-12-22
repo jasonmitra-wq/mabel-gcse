@@ -88,7 +88,7 @@ const Lessons = (() => {
     // short "Coming soon" card instead, whatever route it was opened from.
     if (!_ready(subtopicId, subject)) {
       inner.innerHTML = `
-        <div style="padding-top:0.75rem"><button class="back-btn" onclick="Lessons.close()">← Topics</button></div>
+        <div style="padding-top:0.75rem"><button class="back-btn" onclick="Lessons.close()">← ${typeof HS !== 'undefined' && HS.simple ? 'Lessons' : 'Topics'}</button></div>
         <div style="text-align:center;padding:3rem 1rem">
           <div style="font-size:2.5rem;margin-bottom:1rem">🚧</div>
           <h3 style="margin:0 0 0.5rem">Coming soon</h3>
@@ -109,6 +109,7 @@ const Lessons = (() => {
     panel.classList.add('open');
 
     Store.setLastPosition({ subtopicId, subtopicName, topicCode, subject });
+    if (typeof HS !== 'undefined' && HS.simple) HS.lessonOpened();
 
     let data;
     try {
@@ -168,7 +169,7 @@ const Lessons = (() => {
     });
     _prereqGo = go;
     document.getElementById('lessonInner').innerHTML = `
-      <div style="padding-top:0.75rem"><button class="back-btn" onclick="Lessons.close()">← Topics</button></div>
+      <div style="padding-top:0.75rem"><button class="back-btn" onclick="Lessons.close()">← ${typeof HS !== 'undefined' && HS.simple ? 'Lessons' : 'Topics'}</button></div>
       <div class="prereq-card">
         <h3>Words from earlier lessons</h3>
         <p style="color:var(--muted);margin:0 0 0.75rem">This lesson uses words from an earlier lesson. Go there first, or carry on: their meanings are below.</p>
@@ -209,6 +210,7 @@ const Lessons = (() => {
     panel.style.transform = 'translateX(100vw)';
     setTimeout(() => { panel.style.cssText = ''; panel.classList.remove('open'); }, 340);
     _current = null;
+    if (typeof HS !== 'undefined' && HS.simple) HS.lessonClosed();
   }
 
   // ── Build step list ────────────────────────────────────────
@@ -268,14 +270,14 @@ const Lessons = (() => {
     const header = `
       <div style="position:sticky;top:0;z-index:10;background:var(--bg);padding:0.75rem 0 0">
         <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.4rem">
-          <button class="back-btn" onclick="Lessons.close()" style="flex-shrink:0">← Topics</button>
+          <button class="back-btn" onclick="Lessons.close()" style="flex-shrink:0">← ${typeof HS !== 'undefined' && HS.simple ? 'Lessons' : 'Topics'}</button>
           <div style="flex:1;font-size:0.8rem;color:var(--muted);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">
             ${_current.title || _subtopicName}
           </div>
           <span style="font-size:0.8rem;color:var(--muted);white-space:nowrap;flex-shrink:0">
             ${_stepIdx + 1}/${_steps.length}
           </span>
-          <button class="back-btn" onclick="showHome()" style="flex-shrink:0;padding:0.25rem 0.45rem;line-height:0" title="Home">${Icons.inline('home', 22)}</button>
+          <button class="back-btn" onclick="showHome()" style="flex-shrink:0;padding:0.25rem 0.45rem;line-height:${typeof HS !== 'undefined' && HS.simple ? 1.4 : 0}" title="Home">${typeof HS !== 'undefined' && HS.simple ? 'Home' : Icons.inline('home', 22)}</button>
         </div>
         <div style="height:8px;background:var(--k-ffffff-10, rgba(255,255,255,0.10));border-radius:4px;overflow:hidden;margin-bottom:0.5rem">
           <div style="height:100%;width:${pct}%;background:${_barCol};border-radius:4px;transition:width 0.4s ease"></div>
@@ -307,7 +309,7 @@ const Lessons = (() => {
     // Nav footer
     const needsGate = (step.type === 'kp-check' || step.type === 'kp-notes' || step.type === 'table') && !isLast;
     const nextBtnId = 'stepNextBtn';
-    const gatedAttrs = needsGate ? 'data-gated="true" title="Tick the box above first"' : '';
+    const gatedAttrs = needsGate ? `data-gated="true" title="${step.type === 'kp-check' ? 'Answer the question above first' : 'Tick the box above first'}"` : '';
 
     const nav = isLast ? `
       <div class="step-nav">
@@ -325,6 +327,10 @@ const Lessons = (() => {
     // Silver's corner, at the natural break: the end of the lesson, under the buttons, never over them.
     const silver = isLast ? `<div id="silverSlot" class="silver-slot"></div>` : '';
     inner.innerHTML = header + body + nav + silver;
+    // A lesson with no end quiz is finished when she reaches its last page. (Lessons
+    // with a quiz are finished when the quiz is.) Before 2026-12-22 these could
+    // never show as finished, so a topic's progress stayed at nought.
+    if (isLast && !_steps.some(x => x.type === 'quiz') && Store.markFinished) Store.markFinished(_subtopicId);
     if (_isV31(_current)) _mountV31(step);
     // Evidence layer: her record (time per key point), and the end of a pilot lesson.
     if (typeof Record !== 'undefined') Record.step(_subtopicId, Number.isInteger(step.i) ? step.i : null, step.type);
@@ -1066,7 +1072,13 @@ const Lessons = (() => {
 
   // ── Navigation ─────────────────────────────────────────────
   function _nextStep() {
-    if (document.getElementById('stepNextBtn')?.dataset?.gated) return;
+    const nextBtn = document.getElementById('stepNextBtn');
+    if (nextBtn?.dataset?.gated) {
+      // Never a dead button: say what opens it.
+      const box = document.getElementById('stepDoneCheck');
+      App.toast(box ? 'Tick the box above first.' : 'Answer the question above first.');
+      return;
+    }
     if (_stepIdx < _steps.length - 1) {
       _stepIdx++;
       _renderStep();

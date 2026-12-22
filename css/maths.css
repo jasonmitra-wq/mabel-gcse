@@ -744,3 +744,7 @@
   color: var(--muted);
   margin-bottom: 0.6rem;
 }
+
+/* The hint links are buttons (2026-12-22), so the keyboard reaches them; they look the same. */
+button.maths-hint-link { background: none; border: 0; padding: 0; font-family: inherit; text-align: left; }
+button.maths-tab { border-width: 0 0 2px; border-style: solid; border-radius: 0; font-family: inherit; }

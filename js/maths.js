@@ -63,7 +63,8 @@ const Maths = (() => {
 
     if (!_syllabus) await _loadSyllabus();
 
-    if (MathsWarmup.needsWarmup()) {
+    // The simple home (js/home-school.js) goes straight to the topics; the warm-up is a button there.
+    if (!(typeof HS !== 'undefined' && HS.simple) && MathsWarmup.needsWarmup()) {
       MathsWarmup.start(_showHome);
     } else {
       _showHome();
@@ -86,6 +87,10 @@ const Maths = (() => {
     const badges    = Store.get(K.badges)    || {};
     const attempted = Store.get(K.attempted) || {};
     const topics    = _syllabus?.topics || {};
+    if (typeof HS !== 'undefined' && HS.simple) {
+      HS.mathsTopics(Object.entries(topics).map(([code, t]) => ({ code, name: t.name, total: (t.subtopics || []).length, done: (t.subtopics || []).filter(st => attempted[st.id]).length })));
+      return;
+    }
 
     const earnedBadges = Object.entries(badges)
       .filter(([, b]) => b.earned)
@@ -185,6 +190,13 @@ const Maths = (() => {
            Carry on your topic test (question ${Math.min(saved.testQIdx + (saved.questionDone ? 2 : 1), saved.testQids.length)} of ${saved.testQids.length}) →
          </button></div>`
       : '';
+
+    if (typeof HS !== 'undefined' && HS.simple) {
+      HS.mathsTopic({ code: topicCode, name: t.name,
+        test: hasBadge ? '<p>You have passed this test.</p>' : resume + testSection,
+        rows: (t.subtopics || []).map(st => ({ name: st.name, sub: MathsQuestions.hasQuestions(st.id) ? '' : 'Questions coming soon', done: !!attempted[st.id], state: attempted[st.id] ? '✓ Tried' : '', fn: () => _selectSubtopic(st.id, st.name, topicCode, !!st.hasLesson) })) });
+      return;
+    }
 
     document.getElementById('main').innerHTML = `
       <div style="max-width:640px">
@@ -454,8 +466,8 @@ const Maths = (() => {
           <button class="back-btn" onclick="Maths._showTopic('${topicCode}')">← Back to topic</button>
         </div>
         <div class="maths-tabs">
-          <div class="maths-tab active" id="tabQ"  onclick="Maths._switchTab('question')">Question</div>
-          <div class="maths-tab"        id="tabEg" onclick="Maths._switchTab('example')">Worked example</div>
+          <button type="button" class="maths-tab active" id="tabQ"  onclick="Maths._switchTab('question')">Question</button>
+          <button type="button" class="maths-tab"        id="tabEg" onclick="Maths._switchTab('example')">Worked example</button>
         </div>
         <div class="maths-tutor-bar" id="mathsTutorBar">
           <span class="mtb-icon">💬</span>
@@ -539,14 +551,14 @@ const Maths = (() => {
         <div class="maths-step-feedback" id="stepFeedback_${i}"></div>
         <div id="stepHintBox_${i}" class="maths-hint-box"></div>
         ${isSkip
-          ? `<a class="maths-hint-link" style="color:var(--teal)"
-               onclick="Maths._skipStep(${i})">Mark as understood →</a>`
-          : `<a class="maths-hint-link" id="stepHintLink_${i}"
-               onclick="Maths._showHint(${i})">I need a hint</a>`
+          ? `<button type="button" class="maths-hint-link" style="color:var(--teal)"
+               onclick="Maths._skipStep(${i})">Mark as understood →</button>`
+          : `<button type="button" class="maths-hint-link" id="stepHintLink_${i}"
+               onclick="Maths._showHint(${i})">I need a hint</button>`
         }
         ${MATHS_INPUT_FIXES && !isSkip
-          ? `<a class="maths-hint-link" id="stepShowAns_${i}" style="display:none;margin-left:1rem"
-               onclick="Maths._showAnswer(${i})">Show me the answer</a>`
+          ? `<button type="button" class="maths-hint-link" id="stepShowAns_${i}" style="display:none;margin-left:1rem"
+               onclick="Maths._showAnswer(${i})">Show me the answer</button>`
           : ''}
       </div>`;
   }
@@ -578,7 +590,12 @@ const Maths = (() => {
     const input = document.getElementById(`stepInput_${stepIdx}`);
     if (!input) return;
     const raw = input.value.trim();
-    if (!raw) return;
+    if (!raw) {
+      const fb = document.getElementById(`stepFeedback_${stepIdx}`);
+      if (fb) { fb.className = 'maths-step-feedback err'; fb.textContent = 'Type your answer in the box first.'; }
+      input.focus();
+      return;
+    }
 
     const problem = _inputProblem(raw, step);
     if (problem) {
@@ -1117,8 +1134,8 @@ const Maths = (() => {
     document.getElementById('main').innerHTML = `
       <div class="maths-q-page" id="mathsQPage">
         ${showExample ? `<div class="maths-tabs">
-          <div class="maths-tab active" id="tabQ"  onclick="Maths._switchTab('question')">Question</div>
-          <div class="maths-tab"        id="tabEg" onclick="Maths._switchTab('example')">Worked example</div>
+          <button type="button" class="maths-tab active" id="tabQ"  onclick="Maths._switchTab('question')">Question</button>
+          <button type="button" class="maths-tab"        id="tabEg" onclick="Maths._switchTab('example')">Worked example</button>
         </div>` : ''}
         <div class="maths-tutor-bar" id="mathsTutorBar">
           <span class="mtb-icon">📝</span>

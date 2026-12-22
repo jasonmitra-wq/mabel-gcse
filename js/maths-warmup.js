@@ -335,7 +335,7 @@ const MathsWarmup = (() => {
           <div style="font-size:2rem;margin-bottom:0.4rem">🧮</div>
           <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.35rem;margin-bottom:0.25rem;letter-spacing:-0.02em">Quick warm-up</h2>
           <p style="font-size:0.87rem;color:var(--muted);margin-bottom:0.3rem">${_subtitle}</p>
-          ${_current === 0 ? `<a onclick="MathsWarmup.skipWarmup()" style="font-size:0.76rem;color:var(--muted);text-decoration:underline;cursor:pointer;opacity:0.7">Skip today</a>` : `<p style="font-size:0.78rem;color:var(--muted);opacity:0.6">question ${_current + 1} of 5</p>`}
+          ${_current === 0 ? `<button type="button" onclick="MathsWarmup.skipWarmup()" style="background:none;border:0;padding:0.5rem;font-family:inherit;font-size:0.76rem;color:var(--muted);text-decoration:underline;cursor:pointer;opacity:0.7">Skip today</button>` : `<p style="font-size:0.78rem;color:var(--muted);opacity:0.6">question ${_current + 1} of 5</p>`}
         </div>
         <div style="display:flex;gap:5px;justify-content:center;margin-bottom:1.5rem">${pips}</div>
         <div id="wu-card" style="background:var(--s1);border:1.5px solid var(--border2);border-radius:16px;padding:1.75rem">

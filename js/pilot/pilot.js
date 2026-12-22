@@ -63,7 +63,8 @@ const Pilot = (() => {
     const box = document.createElement('div');
     box.className = 'pl-topic';
     const card = (icon, name, chip, onclick, muted) => {
-      const c = document.createElement('div');
+      const c = document.createElement('button');   // a button, so the keyboard reaches it too
+      c.type = 'button'; c.disabled = !onclick;
       c.className = `subtopic-card${muted ? ' unavailable' : ''}`;
       c.innerHTML = `<div class="st-check">${icon}</div><div class="st-name" style="flex:1">${esc(name)}</div>${chip ? `<span class="st-chip" style="background:var(--k-a0a0b4-10, rgba(160,160,180,0.1));color:var(--muted);border:1px solid var(--border2)">${esc(chip)}</span>` : ''}`;
       if (onclick) c.onclick = onclick;

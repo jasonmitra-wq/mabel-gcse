@@ -400,11 +400,11 @@ const Teach = (() => {
     inner.innerHTML = `
       <div id="teachHeader" style="position:sticky;top:0;z-index:10;background:var(--bg);padding:0.75rem 0 0">
         <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.4rem">
-          <button class="back-btn" onclick="Lessons.close()" style="flex-shrink:0">← Topics</button>
+          <button class="back-btn" onclick="Lessons.close()" style="flex-shrink:0">← ${typeof HS !== 'undefined' && HS.simple ? 'Lessons' : 'Topics'}</button>
           <div style="flex:1;font-size:0.8rem;color:var(--muted);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">
             ${_data.title || _subtopicName}
           </div>
-          <button class="back-btn" onclick="showHome()" style="flex-shrink:0;padding:0.25rem 0.45rem;line-height:0" title="Home">${Icons.inline('home', 22)}</button>
+          <button class="back-btn" onclick="showHome()" style="flex-shrink:0;padding:0.25rem 0.45rem;line-height:${typeof HS !== 'undefined' && HS.simple ? 1.4 : 0}" title="Home">${typeof HS !== 'undefined' && HS.simple ? 'Home' : Icons.inline('home', 22)}</button>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem">
           <span style="font-size:0.75rem;color:var(--muted)">${coveredCount}/${_points.length} covered</span>
@@ -420,7 +420,7 @@ const Teach = (() => {
             <div class="teach-finished">
               <p style="font-size:0.85rem;color:var(--muted);margin:0 0 0.6rem">${_core.KP_LOOP_FIX && !_state.complete ? 'Your place is saved.' : 'Lesson finished.'}</p>
               <div style="display:flex;flex-wrap:wrap;gap:0.5rem">
-                <button class="btn" onclick="Lessons.close()">← Topics</button>
+                <button class="btn" onclick="Lessons.close()">← ${typeof HS !== 'undefined' && HS.simple ? 'Lessons' : 'Topics'}</button>
                 <button class="btn" onclick="Teach.showSlides()">Show me the slides</button>
                 <button class="btn pri" onclick="Teach.reopenInput()">Ask something else</button>
               </div>
@@ -1007,7 +1007,7 @@ const Teach = (() => {
     const input = document.getElementById('teachInput');
     if (!input) return;
     const text = input.value.trim();
-    if (!text) return;
+    if (!text) { App.toast('Type your answer first.'); input.focus(); return; }
 
     input.value = '';
     _busy = true;

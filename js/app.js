@@ -189,11 +189,15 @@ function showHome(hasSaved) {
   document.getElementById('hdrTopic').style.display = 'none';
   document.getElementById('hdrScore').style.display = 'none';
 
-  const _lp = document.getElementById('lessonPanel');
-  _lp.style.transition = 'transform 0.32s cubic-bezier(0.4,0,0.2,1)';
-  _lp.style.transform = 'translateX(100vw)';
-  setTimeout(() => { _lp.style.cssText = ''; _lp.classList.remove('open'); }, 340);
-  document.getElementById('qPanel').classList.remove('open');
+  // The simple home closes the panels itself, at once. This timer could shut a
+  // lesson she opened straight after coming home (found 2026-12-22).
+  if (!(typeof HS !== 'undefined' && HS.simple)) {
+    const _lp = document.getElementById('lessonPanel');
+    _lp.style.transition = 'transform 0.32s cubic-bezier(0.4,0,0.2,1)';
+    _lp.style.transform = 'translateX(100vw)';
+    setTimeout(() => { _lp.style.cssText = ''; _lp.classList.remove('open'); }, 340);
+    document.getElementById('qPanel').classList.remove('open');
+  }
 
   const streak = Store.getStreak();
   const streakHtml = streak.currentStreak >= 2
@@ -500,6 +504,7 @@ function _homeSubjectLine() {
 
 // ── SUBJECT PICKER ─────────────────────────────────────────────
 function showSubjectPicker() {
+  if (typeof HS !== 'undefined' && HS.simple) { showHome(); return; }   // the greeting page is the list of subjects
   if (SHADE_UNREADY && !Ready.loaded) { Ready.load().then(showSubjectPicker); return; }
   App.setStage('Subjects');
   window.scrollTo(0, 0);   // a new screen opens at its top (site test 2026-10-26: the heading was under the top bar)
@@ -588,6 +593,7 @@ function _comingSoonSubject(subjectName) {
 
 // ── TOPIC BROWSER ──────────────────────────────────────────────
 function showTopics() {
+  if (typeof HS !== 'undefined' && HS.simple) { HS.topics(); return; }
   App.setStage('Topics');
   window.scrollTo(0, 0);   // a new screen opens at its top (site test 2026-10-26: the heading was under the top bar)
   _progress = Store.getProgress();
@@ -691,6 +697,7 @@ function showSubtopics(topicCode, topicData, opts = {}) {
   // Shorter quick check (brief 2026-10-26): opening Electricity offers the quick check on its own
   // screen, once per visit, until it is done. "Not now" shows the lessons.
   if (opts.arrived && typeof Pilot !== 'undefined' && Pilot.offer && Pilot.offer(topicCode, _activeSubject, () => showSubtopics(topicCode, topicData))) return;
+  if (typeof HS !== 'undefined' && HS.simple) { HS.topic(topicCode, topicData); return; }
   _progress = Store.getProgress();
 
   const main = document.getElementById('main');

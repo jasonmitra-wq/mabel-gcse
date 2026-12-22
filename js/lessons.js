@@ -341,6 +341,7 @@ const Lessons = (() => {
     // Post-render hooks
     if (step.type === 'cards' && _current.revisionCardBullets?.length) {
       _buildCardList(_current.revisionCardBullets);
+      if (typeof Glossary !== 'undefined' && Glossary.joinUnits) Glossary.joinUnits(document.getElementById('cardList'));
     }
 
     // Scroll to top of panel
@@ -484,15 +485,25 @@ const Lessons = (() => {
     return first + ' ' + _shortenSentence(rest);
   }
 
-  // Filter exam-strategy sentences, keep ≤ 3, shorten each to ≤ 15 words
+  // WHOLE_INTRO (2026-12-22): the whole introduction, in paragraphs of three sentences
+  // (a last one left alone joins the paragraph before it). It used to stop after three
+  // sentences, often mid-thought. false brings that back.
+  const WHOLE_INTRO = true;
+
+  // Filter exam-strategy sentences, keep ≤ 3 (WHOLE_INTRO: all), shorten each to ≤ 15 words.
+  // Returns the paragraphs.
   function _processIntro(text) {
-    if (!text) return '';
+    if (!text) return [];
     const sents    = _splitPlainSentences(text);
     const filtered = sents.filter(s => !_EXAM_RE.test(s));
     const pool     = filtered.length ? filtered : sents;
     // _shortenSentence may produce multiple sentences; flatten, take first 3
     const expanded = pool.flatMap(s => _splitPlainSentences(_shortenSentence(s)));
-    return expanded.slice(0, 3).join(' ');
+    if (!WHOLE_INTRO) return [expanded.slice(0, 3).join(' ')];
+    const paras = [];
+    for (let i = 0; i < expanded.length; i += 3) paras.push(expanded.slice(i, i + 3));
+    if (paras.length > 1 && paras[paras.length - 1].length === 1) paras[paras.length - 2].push(...paras.pop());
+    return paras.map(p => p.join(' '));
   }
 
   // Filter exam-strategy bullets and shorten each to ≤ 15 words
@@ -513,9 +524,9 @@ const Lessons = (() => {
         <h2 style="font-family:var(--hs-display, 'Playfair Display'),serif;font-size:1.7rem;font-weight:800;line-height:1.2;margin-bottom:0.75rem">
           ${_current.title || _subtopicName}
         </h2>
-        <p style="font-size:1.1rem;color:var(--muted);line-height:1.75;margin-bottom:1.5rem">
-          ${intro}
-        </p>
+        ${(intro.length ? intro : ['']).map((p, i, all) => `<p style="font-size:1.1rem;color:var(--muted);line-height:1.75;margin-bottom:${i < all.length - 1 ? '0.8rem' : '1.5rem'}">
+          ${p}
+        </p>`).join('')}
         <div class="tips-box">
           <h4 style="display:flex;align-items:center;gap:0.55rem">
             ${Icons.inline('exam', 22)} What matters:

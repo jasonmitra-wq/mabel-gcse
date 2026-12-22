@@ -660,6 +660,7 @@ function showTopics() {
 
 function showSubtopics(topicCode, topicData, opts = {}) {
   App.setStage('Topics');
+  App.setTopicChip(topicData.name);
   window.scrollTo(0, 0);   // a new screen opens at its top (site test 2026-10-26: the heading was under the top bar)
   // Shorter quick check (brief 2026-10-26): opening Electricity offers the quick check on its own
   // screen, once per visit, until it is done. "Not now" shows the lessons.
@@ -708,7 +709,7 @@ function showSubtopics(topicCode, topicData, opts = {}) {
 
     if (avail) {
       card.onclick = () => {
-        App.setTopicChip(`${topicCode}: ${topicData.name}`);
+        App.setTopicChip(topicData.name);
         Lessons.open(st.id, st.name, topicCode, _activeSubject);
       };
     }
@@ -1599,6 +1600,7 @@ function _renderFullTimetable(plan) {
 const App = {
   setStage(s) {
     document.getElementById('hdrStage').textContent = s;
+    document.getElementById('hdrTopic').style.display = 'none';   // the topic belongs to one screen; that screen sets it again
   },
   setTopicChip(text) {
     const el = document.getElementById('hdrTopic');

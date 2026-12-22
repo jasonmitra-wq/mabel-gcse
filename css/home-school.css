@@ -136,6 +136,7 @@ html.hs .hs-shelf strong { font-weight: 800; font-size: 1.1rem; }
 html.hs .hs-shelf .here strong { border-bottom: 4px solid var(--hs-gilt); }
 html.hs .hs-more { border-top: 1px solid var(--hs-ink); padding-top: 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 32px; }
 html.hs:has(.hs-home) #hdrStage { display: none; }
+html.hs:has(.hs-home):not(:has(.lesson-panel.open)) #hdrTopic { display: none !important; }
 @media (max-width: 620px) { html.hs .main { padding-left: 1.1rem; padding-right: 1.1rem; } html.hs .hdr-title { font-size: 1.2rem; } html.hs .hs-tone { padding: 0 0.4rem !important; font-size: 12px; } html.hs .hs-tone span { display: none; } html.hs:has(.hs-home):not(:has(.lesson-panel.open)) .hdr-text { visibility: hidden; } }
 /* Phone header: the name on two lines, never cut; settings drops its label so the way back fits on one. */
 @media (max-width: 600px) { html.hs .hdr { gap: 0.5rem; } html.hs .hdr-title { font-size: 1.12rem; line-height: 0.98; white-space: normal; overflow: visible; width: min-content; } html.hs #hdrPage { display: none; } html.hs .hdr-right .hdr-btn { white-space: nowrap; } }

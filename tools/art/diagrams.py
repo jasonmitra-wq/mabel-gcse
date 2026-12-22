@@ -4,7 +4,7 @@
   python3 tools/art/diagrams.py --write   draw diagrams/home-school/<subject>/<id>.svg (day) and <id>_n.svg (evening)
   python3 tools/art/diagrams.py --check   every original has both, up to date, with the same shapes, places and words
 
-Only colours, fonts and font sizes change (and the three labels in MOVE); a line of text is never wider than it was.
+Only colours, fonts and font sizes change (and the labels and titles in MOVE); a line of text is never wider than it was.
 The originals in diagrams/<subject>/ stay as they are: change those, then run --write.
 A colour keeps one job: blue = first part, cold, negative, south; red = second part, hot,
 positive, north; green = useful, better; brass = everything else that is picked out.
@@ -60,8 +60,16 @@ FIT = {('g5-nigeria-context', 'Conflict'): 262, ('g5-development-gap-causes', 'R
        ('p4-penetration', 'alpha'): 66, ('p4-penetration', 'beta'): 57, ('p4-penetration', 'gamma'): 74}
 # A shape whose colour is not its label's: the sheet of paper, then the metals, darker as they stop more.
 SHAPE = {('p4-penetration', '#f5f0e8'): 'paleMetal', ('p4-penetration', '#b8b8c0'): 'grey'}
-# The only things moved: three labels that touched their arrows, up a little. (old, new)
-MOVE = {'p4-penetration': [('y="118"', 'y="113"'), ('y="208"', 'y="203"'), ('y="298"', 'y="293"')]}
+# The only things moved, all up a little: three labels that touched their arrows, and titles
+# that sat on the label below them. (old, new)
+MOVE = {'p4-penetration': [('y="118"', 'y="113"'), ('y="208"', 'y="203"'), ('y="298"', 'y="293"')],
+        'p2-parallel-circuit': [('x="20" y="36"', 'x="20" y="32"')],
+        'p5-acceleration-force': [('x="20" y="30"', 'x="20" y="26"')],
+        'p5-distance-time': [('x="20" y="30"', 'x="20" y="26"')],
+        'p5-force-extension': [('x="20" y="30"', 'x="20" y="26"')],
+        'p5-stopping-graph': [('x="20" y="30"', 'x="20" y="26"')],
+        'p5-terminal-velocity': [('x="20" y="30"', 'x="20" y="26"')],
+        'p5-velocity-time': [('x="20" y="30"', 'x="20" y="26"')],}
 def moved(src, did):
     for a, b in MOVE.get(did, []):
         if src.count(a) != 1: raise SystemExit(f'{did}: {a} is there {src.count(a)} times')
@@ -132,7 +140,7 @@ def convert(src, did, n):
         fill = re.search(r'fill="([^"]+)"', tag)[1]
         title = bold and (idx[0] == 0 or (size == sizes[0][0] and fill == '#f5f0e8' and len(s) > 4))
         k = ('d', 0) if title else ('t', bold)
-        want = size * 1.22 if title else size
+        want = size * (1.1 if did in MOVE else 1.22) if title else size   # a smaller title where the room above a graph is short
         have = width(s, size, os.path.join(INTER, 'Inter-SemiBold.otf' if bold else 'Inter-Regular.otf'))
         got = width(s, want, ours(k), None if title else ours(('d', bold)))
         limit = min(have * (1.06 if title else 1.0), next((v for (d, t), v in FIT.items() if d == did and s.startswith(t)), 9999))

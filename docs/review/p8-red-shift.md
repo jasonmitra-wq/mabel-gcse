@@ -49,6 +49,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 11. [1.5c] Tutor: The second peak has further to travel to reach us. So the peaks arrive further apart than they were sent: the wavelength is longer.
+   (Under it, a picture: "The light from the galaxy has a longer wavelength than the same light on Earth.", labelled wavelength, galaxy.)
    Button: Next
 
 12. [1.6] Tutor: A galaxy that is moving away from us is said to be receding.

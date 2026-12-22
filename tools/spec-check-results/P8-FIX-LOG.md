@@ -60,3 +60,8 @@ missing_spec_content (5), not_checked (1): not changed; listed in P8-TRIAGE-INPU
 ## 2026-12-17 diagram-pass small fix (brief docs/briefs/2026-12-17-p5-diagrams.md)
 
 - p8-solar-system | keyPoints[0].keyTerms "Natural satellite" def | «A moon: a natural object that orbits a planet» → «A moon: a natural object that goes round a planet» (orbit is taught in key point 1; the P8 site test's live answer used "orbits" in key point 0, ESCALATIONS "P8 scripted"). No other use of the definition before key point 2: the script uses "orbits a planet" only from 2.8 and in the quiz, after orbit is defined at 2.1.
+
+## 2026-12-22 P8 diagrams (brief docs/briefs/2026-12-22-p8-diagrams.md)
+5 drawings (tools/draw-p8-diagrams.js). Lesson files: `diagram`, `diagramCaption` and `pictures` added to solar-system kp2, life-cycle kp0, kp1 and kp2, red-shift kp0. Scripts: one `picture` on steps solar-system 3.5; life-cycle 1.10, 2.9, 3.9; red-shift 1.5c.
+Two script steps added (say), after the own-words questions they would otherwise answer: p8-life-cycle-of-a-star 2.9 "Here is the whole life cycle of a star about the size of the Sun, in order." and 3.9 "Here is the whole life cycle of a star much more massive than the Sun, in order." No other words changed.
+The list (stretched waves, the two life cycles, an orbit): all covered. Added from the lesson text: the balance in a main sequence star.

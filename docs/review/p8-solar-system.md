@@ -172,6 +172,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A pull at right angles to the motion changes only the direction, not the speed.
 
 32. [3.5] Tutor: A satellite in a circular orbit, then, has a steady speed but a changing velocity.
+   (Under it, a picture: "Gravity always pulls towards the Earth, so the direction keeps changing while the speed stays the same.", labelled satellite, gravity, motion, Earth.)
    Button: Next
 
 33. [3.6] Tutor: The distance from the centre of an orbit out to the satellite is the radius of the orbit.

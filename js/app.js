@@ -17,13 +17,29 @@ const AI = (() => {
   function clearKey() { localStorage.removeItem(_KEY_STORE); }
   function hasKey()   { return !!getKey(); }
 
+  // CONNECTION_FIX (2026-12-22): a dropped connection is said out loud and given up on sooner.
+  // It tries 3 times, 2 s apart (was 5 times, 3 s apart); a call made while the connection is
+  // still down tries once. A request that hangs is stopped. false = as before.
+  const CONNECTION_FIX = true;
+  const RETRIES = 2, RETRY_WAIT = 2000, STILL_DOWN = 20000;
+  let _downAt = 0;
+  const _isDown = () => CONNECTION_FIX && Date.now() - _downAt < STILL_DOWN;
+  const _limit = tokens => (tokens || 2000) <= 600 ? (_isDown() ? 8000 : 15000) : (_isDown() ? 20000 : 60000);
+  function _sayDropped() {
+    document.querySelectorAll('.askme-a-bubble.loading').forEach(el => { el.textContent = 'The connection has dropped. Trying again…'; });
+  }
+
   async function _call(sys, user, tokens, attempt = 0, params = null) {
     const key = getKey();
     if (!key) throw new Error('NO_KEY');
     const MAX = 4;
+    const wasDown = _isDown();
+    const stop = CONNECTION_FIX ? new AbortController() : null;
+    const timer = stop ? setTimeout(() => stop.abort(), _limit(tokens)) : null;
     try {
       const resp = await fetch('https://api.anthropic.com/v1/messages', {
         method: 'POST',
+        ...(stop ? { signal: stop.signal } : {}),
         headers: {
           'Content-Type': 'application/json',
           'x-api-key': key,
@@ -39,6 +55,7 @@ const AI = (() => {
         })
       });
 
+      _downAt = 0;
       if ((resp.status === 429 || resp.status === 529) && attempt < MAX) {
         await new Promise(r => setTimeout(r, 4000 * Math.pow(2, attempt)));
         return _call(sys, user, tokens, attempt + 1, params);
@@ -51,12 +68,21 @@ const AI = (() => {
       return data.content.filter(b => b.type === 'text').map(b => b.text).join('');
     } catch(e) {
       if (e.message === 'NO_KEY' || e.message === 'BAD_KEY') throw e;
+      if (CONNECTION_FIX && !String(e.message).match(/^\d\d\d$/)) {
+        const hung = !!stop && stop.signal.aborted;
+        _downAt = Date.now();
+        _sayDropped();
+        // One more round of waiting would not help if it was already down, or the request hung.
+        if (hung || attempt >= RETRIES || (attempt === 0 && wasDown)) throw hung ? new TypeError('Failed to fetch') : e;
+        await new Promise(r => setTimeout(r, RETRY_WAIT));
+        return _call(sys, user, tokens, attempt + 1, params);
+      }
       if (attempt < MAX && !String(e.message).match(/^[45]\d\d$/)) {
         await new Promise(r => setTimeout(r, 3000));
         return _call(sys, user, tokens, attempt + 1, params);
       }
       throw e;
-    }
+    } finally { clearTimeout(timer); }
   }
 
   // .catch first: a rejected call must not poison the queue for every call after it.

@@ -423,8 +423,9 @@ const Glossary = (() => {
     document.getElementById('glossaryBackdrop').classList.add('open');
   }
 
-  // One line of a definition: its first sentence.
-  function oneLine(def) { return String(def || '').split(/(?<=[.!?;])\s+/)[0].replace(/[;.]\s*$/, '') + '.'; }
+  // One line of a definition: its first sentence. The full stop in "e.g.", "i.e.",
+  // "approx.", "etc.", "vs." or "Dr." is not the end of one.
+  function oneLine(def) { return String(def || '').split(/(?<=[.!?;])(?<!\b(?:e\.g|i\.e|approx|etc|vs|dr)\.)\s+/i)[0].replace(/[;.]\s*$/, '') + '.'; }
 
   // ── "Words I've learned": terms from lessons she has opened, by topic ──
   async function showWordsPage() {

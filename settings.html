@@ -236,7 +236,7 @@
   }
 </style>
 <link rel="stylesheet" href="css/home-school-tokens.css?v=1">
-<link rel="stylesheet" href="css/home-school.css?v=1">
+<link rel="stylesheet" href="css/home-school.css?v=2">
 <script src="js/home-school.js?v=1"></script>
 </head>
 <body>
@@ -258,7 +258,7 @@
     <div class="hdr-title">Mabel's GCSE Tutor</div>
   </div>
   <div class="hdr-right">
-    <span class="chip chip-blue">Settings</span>
+    <span class="chip chip-blue" id="hdrPage">Settings</span>
     <a href="index.html" class="hdr-btn" style="text-decoration:none;display:flex;align-items:center;gap:0.3rem;font-size:13px;color:var(--muted)">
       ← Back to app
     </a>
@@ -432,7 +432,7 @@
 <script src="js/storage.js?v=2"></script>
 <script>
 /* Brief 2026-11-26 Part A: the header uses the name set in Settings (textContent: a parent types it). */
-function _setHeaderName() { try { var h = document.querySelector('.hdr-title'); if (h) h.textContent = HS.on ? HS.NAME : Store.getChildName() + "'s GCSE Tutor"; } catch (e) { /* the HTML text stays */ } }
+function _setHeaderName() { try { if (HS.on) document.title = 'Settings — ' + HS.NAME; var h = document.querySelector('.hdr-title'); if (h) h.textContent = HS.on ? HS.NAME : Store.getChildName() + "'s GCSE Tutor"; } catch (e) { /* the HTML text stays */ } }
 _setHeaderName();
 </script>
 <script>

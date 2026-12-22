@@ -441,10 +441,17 @@ const Lessons = (() => {
     return result.filter(Boolean);
   }
 
+  // WHOLE_SENTENCES (2026-12-22): show each sentence as it was written. The splitter
+  // below cut at a dash, a comma or word 12 and put a full stop there ("the grip
+  // between the. Tyres and the road."). A long sentence is rewritten in the lesson
+  // file, never cut here. false brings the splitter back.
+  const WHOLE_SENTENCES = true;
+
   // Recursively split a sentence until each part is ≤ 15 words.
   // Prefers em-dash > semicolon > comma+conjunction > comma > word-12 fallback.
   function _shortenSentence(s) {
     s = (s || '').trim();
+    if (WHOLE_SENTENCES) return s;
     const words = s.split(/\s+/);
     if (words.length <= 15) return s;
     // Build char offset for each word start

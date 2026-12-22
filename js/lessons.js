@@ -747,6 +747,8 @@ const Lessons = (() => {
         </div>
         ${kp.list ? _renderKpList(kp.content, kp.list) : _formatKpContent(kp.content)}`;
     if (kp.diagram) html += _renderInlineDiagram(kp.diagram, _current, kp.diagramCaption, kp.diagramExamTip);
+    // A key point with two pictures (2026-12-22): the others follow the first.
+    (kp.pictures || []).filter(p => p.diagram && p.diagram !== kp.diagram).forEach(p => { html += _renderInlineDiagram(p.diagram, _current, p.caption); });
     const vids = _watchable(_current.videoLinks);
     if (vids.length) {
       html += `<div class="kp-video-strip">

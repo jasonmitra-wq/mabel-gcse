@@ -758,6 +758,8 @@ const Teach = (() => {
       if (end) thread.appendChild(end);
     }
     _updateDiagramSlot();
+    // JOIN_UNITS (js/glossary.js): numbers stay with their units in cards, captions and notes too.
+    if (typeof Glossary !== 'undefined' && Glossary.joinUnits) [thread, document.getElementById('teachDiagramSlot')].forEach(el => { if (el) Glossary.joinUnits(el); });
     _renderOpeningStatus();
     thread.lastElementChild?.scrollIntoView({ block: 'nearest' });
   }

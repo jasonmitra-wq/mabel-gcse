@@ -121,7 +121,7 @@ const LessonExtras = (() => {
     const steps = (x.steps || []).map(s => (typeof s === 'string' ? s : s.text));
     let k = 0;
     const btn = _el(`<button class="btn">Show the first step</button>`);
-    const show = () => { const li = document.createElement('li'); li.innerHTML = steps[k++]; ol.appendChild(li); };
+    const show = () => { const li = document.createElement('li'); li.innerHTML = steps[k++]; ol.appendChild(li); if (typeof Glossary !== 'undefined' && Glossary.joinUnits) Glossary.joinUnits(li); };
     btn.onclick = () => {
       show();
       if (k >= steps.length) btn.remove(); else btn.textContent = opts ? 'Next step' : 'Show the next step';

@@ -115,7 +115,18 @@
       "content": "An <strong>echo</strong> is a sound wave reflecting off a hard surface. You can use echo timing to work out distances: <strong>distance = speed × time</strong>. But remember the sound travels <strong>there and back</strong>. So the distance to the reflector = (speed × time) ÷ 2.\n\nExample: an echo returns after 0.4 s. The speed of sound in air is 330 m/s → total distance = 330 × 0.4 = 132 m → distance to the wall = 132 ÷ 2 = <strong>66 m</strong>.\n\n<strong>Ultrasound</strong> waves have a frequency higher than the upper limit of human hearing. When they meet a boundary between two different media, they are <strong>partially reflected</strong>. Some of the wave reflects back, and the rest carries on to deeper boundaries. The time taken for each reflection to reach a detector shows how far away that boundary is. Uses:\n- <strong>medical imaging</strong>: ultrasound pulses reflect off boundaries between tissues, such as between a baby and the fluid around it. The reflected pulses are used to build up an image.\n- <strong>echo sounding</strong>: ships send high-frequency sound pulses toward the seabed. They time the returning echo to measure the water depth.\n- <strong>industrial imaging</strong>: ultrasound finds hidden flaws, such as cracks, inside materials. A crack reflects part of the pulse back early.\n\nUltrasound is used instead of X-rays for pregnancy scans because it does not ionise tissue. It is safe for the baby.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p6-echo-sounding",
+      "diagramCaption": "The sound goes down to the seabed and back up, so the depth is half the distance it travels.",
+      "pictures": [
+        {
+          "diagram": "p6-echo-sounding",
+          "caption": "The sound goes down to the seabed and back up, so the depth is half the distance it travels.",
+          "labels": [
+            "echo sounding",
+            "echo"
+          ]
+        }
+      ],
       "writeBullets": [
         "Echo — a sound wave reflecting off a hard surface",
         "Distance = speed × time. But sound travels there AND back, so divide by 2",
@@ -156,7 +167,19 @@
       "content": "Waves travel through solids and liquids at different speeds. Some are absorbed or reflected at boundaries. Scientists use these differences to explore structures they cannot see directly.\n\n<strong>Seismic waves</strong> are produced by earthquakes. There are two types.\n- <strong>P-waves</strong> are longitudinal seismic waves. They travel at different speeds through solids and liquids.\n- <strong>S-waves</strong> are transverse seismic waves. They <strong>cannot travel through a liquid</strong>.\n\nDetectors around the world record the waves from an earthquake. S-waves are not detected on the far side of the Earth. So part of the Earth's core must be liquid. S-waves are absorbed by the liquid outer core and cannot travel through it. This absorption is evidence that the outer core is liquid. P-waves change speed at the boundary of the core, so their paths bend. Where they arrive shows the size of the core.\n\nSo P-waves and S-waves give evidence for the structure and size of the Earth's core. The study of seismic waves gave new evidence about parts of the Earth that cannot be observed directly.\n\n<strong>Echo sounding</strong> uses high frequency sound waves. It detects objects in deep water and measures water depth.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p6-seismic-waves",
+      "diagramCaption": "S-waves stop at the liquid outer core. P-waves go through it, and their paths bend.",
+      "pictures": [
+        {
+          "diagram": "p6-seismic-waves",
+          "caption": "S-waves stop at the liquid outer core. P-waves go through it, and their paths bend.",
+          "labels": [
+            "P-waves",
+            "S-waves",
+            "outer core"
+          ]
+        }
+      ],
       "writeBullets": [
         "Seismic waves are produced by earthquakes",
         "P-waves: longitudinal; travel at different speeds through solids and liquids",

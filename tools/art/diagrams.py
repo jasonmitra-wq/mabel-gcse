@@ -26,12 +26,15 @@ INK = {'paper': ('#F2E9C9', '#122C3A'), 'ink': ('#1E1A14', '#F3EAD0'), 'muted': 
        'green': ('#2C6040', '#A5D0A5'), 'grey': ('#857962', '#A3ADA8'), 'paleMetal': ('#B3AA92', '#9FB0B5'),
        'darkMetal': ('#6B6350', '#5F7682'), 'cable': ('#D6C99F', '#23485A'), 'brown': ('#8A4B22', '#C88A5A'),
        'yellow': ('#D9B72E', '#E8D040'), 'wireGreen': ('#2F7A45', '#3FAE5A'),
+       # the colours of visible light, the same day and evening
+       **{'vis' + c: ('#' + c, '#' + c) for c in ('c8452f', 'd9802e', 'e3c23a', '4f9a4a', '3a78b5', '3d4f9e', '7a4a9e')},
        'ballLight': ('#E9C98E', '#F8DDB0'), 'ballMid': ('#C08C40', '#E3AE63'), 'ballDark': ('#855010', '#9A6A2A')}
 BASE = {'#0f0e0c': 'paper', '#f5f0e8': 'ink', '#e8a040': 'brass', '#4ecfaa': 'blue', '#e8705a': 'red', '#e05252': 'red',
         '#5b9cf0': 'blue', '#4d96ff': 'blue', '#9a948a': 'grey', '#7a7468': 'grey', '#b8b8c0': 'paleMetal', '#6a6e78': 'darkMetal',
         '#2a2620': 'cable', '#a8693a': 'brown', '#e8d040': 'yellow', '#3fae5a': 'wireGreen',
         '#ffd9a0': 'ballLight', '#8a5a1c': 'ballDark', '#ff9b9b': 'red', '#7d1f1f': 'red',
         '245,240,232': 'ink', '232,160,64': 'brass', '78,207,170': 'blue', '91,156,240': 'blue', '224,82,82': 'red', '232,112,90': 'red'}
+BASE.update({k[3:] and '#' + k[3:]: k for k in INK if k.startswith('vis')})
 A, T, B, R = ('#e8a040', '232,160,64'), ('#4ecfaa', '78,207,170'), ('#5b9cf0', '#4d96ff', '91,156,240'), ('#e8705a', '#e05252', '224,82,82', '232,112,90')
 def _m(**kw):
     out = {}
@@ -152,6 +155,7 @@ def convert(src, did, n):
         tag = re.sub(r'font-family="[^"]*"', f'font-family="{fam}, Georgia, serif"', tag)
         tag = re.sub(r'font-size="[^"]*"', f'font-size="{new:g}"', tag)
         if title: tag = re.sub(r' font-weight="[^"]*"', '', tag)
+        tag = re.sub(r'stroke="([^"]+)"', lambda c: f'stroke="{paint(c[1], did, n)}"', tag)
         tag = tag.replace(f'fill="{fill}"', f'fill="{paint(fill, did, n, s)}"')
         return f'<text{tag}>{body}</text>'
     out = []; last = 0

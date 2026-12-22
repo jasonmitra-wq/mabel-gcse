@@ -315,13 +315,13 @@ const Glossary = (() => {
   // Skips text inside buttons, links, headings, and existing key-term spans.
   // JOIN_UNITS (2026-12-22): a number stays on the same line as its unit ("23 m"), and
   // "49 000" stays together. Display only: the space becomes a non-breaking one, never
-  // in a button or a box she types in. false leaves the spaces as written.
+  // in a button, a widget, her own message or a box she types in. false leaves the spaces as written.
   const JOIN_UNITS = true;
   const _UNIT = 'm/s²|m/s|mph|km|cm³|cm²|cm|mm|m³|m²|m|kg/m³|g/cm³|kg|g|N/kg|N/m²|N/m|Nm|N|J/kg°C|J/kg|J/s|kJ/kg|kJ|MJ|J|kWh|kW|MW|GW|W|kV|V|mA|A|kΩ|Ω|°C|K|kHz|MHz|Hz|kPa|Pa|Bq|mSv|Sv|C|T|seconds?|minutes?|mins?|hours?|days?|years?|s|million|billion|%';
   const _JOIN = new RegExp(`(\\d) (?=(?:${_UNIT})(?![\\w/°²³])|\\d{3}(?!\\d))`, 'g');
   function joinUnits(container) {
     const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
-      acceptNode: n => (n.parentElement && n.parentElement.closest('button, textarea, script, style, svg, [contenteditable]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+      acceptNode: n => (n.parentElement && n.parentElement.closest('button, textarea, script, style, svg, [contenteditable], .askme-q-bubble, [class*="wdg"]')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
     });
     let n;
     while ((n = walker.nextNode())) {

@@ -52,6 +52,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: With the magnet held still, nothing changes, so there is no current.
 
 8. [1.5] Tutor: You can move the magnet or the wire: either works. When a wire and a magnetic field move relative to each other, a potential difference is made across the wire, with no cell. This is called an induced potential difference.
+   (Under it, a picture: "The needle moves only while the magnet moves. With the magnet still, there is no current.", labelled coil, magnet, ammeter.)
    Button: Next
 
 9. [1.5b] Tutor: As the wire moves across the field, we say it cuts through the magnetic field lines.
@@ -184,6 +185,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: Below zero means the potential difference has reversed.
 
 34. [3.6] Tutor: The plane of the coil is the flat face it lies in. The potential difference is greatest when that face is parallel to the field lines, as its sides then cut the lines fastest.
+   (Under it, a picture: "The output goes above and below zero, because it reverses every half turn.", labelled coil, slip rings, brush, potential difference, time.)
    Button: Next
 
 35. [3.6b] Tutor: When the face is at right angles to the field lines, the sides move along the lines for a moment, cutting none, so the potential difference is zero.
@@ -204,7 +206,11 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") A dynamo's output stays one way, so its graph is humps, all on one side of zero.
    - She asks to move on or skip: A dynamo's output stays one way, so its graph is humps, all on one side of zero.
 
-39. [3.9] Tutor asks: The alternator's coil is spun faster. What do you think happens to its graph?
+39. [3.8b] Tutor: A dynamo's graph is a row of humps. Each hump rises from zero and falls back to it, and none goes below zero.
+   (Under it, a picture: "The output rises and falls, but it always stays on the same side of zero.", labelled coil, split-ring commutator, brush, potential difference, time.)
+   Button: Next
+
+40. [3.9] Tutor asks: The alternator's coil is spun faster. What do you think happens to its graph?
    Buttons: "Higher peaks and more cycles each second" / "Lower peaks and fewer cycles each second" / "No change at all" (she can also type)
    - Right ("Higher peaks and more cycles each second"): Yes: faster movement gives a bigger potential difference, so higher peaks. The coil also goes round more times each second, so there are more cycles. A stronger magnet would give higher peaks only.
    - "Lower peaks and fewer cycles each second" (wrong idea lower: ): Not quite: faster movement gives a bigger potential difference, so higher peaks, and more times round each second gives more cycles.
@@ -213,7 +219,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Spinning faster gives higher peaks and more cycles each second.
    - She asks to move on or skip: Spinning faster gives higher peaks and more cycles each second.
 
-40. [3.10] Tutor: In one line: how is a dynamo different from an alternator?
+41. [3.10] Tutor: In one line: how is a dynamo different from an alternator?
    She types one line. The AI checks which of these points it makes: "A dynamo has a split-ring commutator, but an alternator has slip rings", "A dynamo gives DC, but an alternator gives AC".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: A dynamo gives DC, but an alternator gives AC.
@@ -222,16 +228,16 @@ At any point she can ask a question of her own. The AI answers it from the lesso
 
 ## Key point 4: The microphone
 
-41. [4.1] Tutor: A microphone uses the generator effect to turn sound into a varying current. It works the opposite way to a loudspeaker, which you met in the motor effect lesson.
+42. [4.1] Tutor: A microphone uses the generator effect to turn sound into a varying current. It works the opposite way to a loudspeaker, which you met in the motor effect lesson.
    Button: Next
 
-42. [4.2] Tutor: Sound waves are made of air being squashed and stretched: pressure variations. Inside the microphone, a thin sheet called a diaphragm moves back and forth when sound waves reach it.
+43. [4.2] Tutor: Sound waves are made of air being squashed and stretched: pressure variations. Inside the microphone, a thin sheet called a diaphragm moves back and forth when sound waves reach it.
    Button: Next
 
-43. [4.3] Tutor: A coil of wire is fixed to the diaphragm, and sits in the field of a permanent magnet.
+44. [4.3] Tutor: A coil of wire is fixed to the diaphragm, and sits in the field of a permanent magnet.
    Button: Next
 
-44. [4.4] Tutor asks: Sound makes the diaphragm and coil move back and forth in the magnetic field. What is induced across the coil?
+45. [4.4] Tutor asks: Sound makes the diaphragm and coil move back and forth in the magnetic field. What is induced across the coil?
    Buttons: "Nothing, as there is no cell" / "A steady potential difference" / "A potential difference that keeps changing" (she can also type)
    - Right ("A potential difference that keeps changing"): Yes: the coil keeps moving back and forth in the field, so the potential difference keeps changing size and direction.
    - "A steady potential difference" (wrong idea steady: ): Not quite: the coil keeps changing direction, so what is induced keeps varying.
@@ -240,10 +246,11 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") The coil moves in a magnetic field, so a varying potential difference is induced across it.
    - She asks to move on or skip: The coil moves in a magnetic field, so a varying potential difference is induced across it.
 
-45. [4.5] Tutor: The varying potential difference drives a varying current round the circuit. The current varies in the same pattern as the sound wave.
+46. [4.5] Tutor: The varying potential difference drives a varying current round the circuit. The current varies in the same pattern as the sound wave.
+   (Under it, a picture: "Sound moves the diaphragm and coil in the magnetic field, so a varying current is induced.", labelled diaphragm, coil, permanent magnet, varying current.)
    Button: Next
 
-46. [4.6] Tutor asks: A singer gets louder, so in the same time the diaphragm moves further, and so faster. What do you think happens to the current?
+47. [4.6] Tutor asks: A singer gets louder, so in the same time the diaphragm moves further, and so faster. What do you think happens to the current?
    Buttons: "It swings bigger each way" / "It stops" / "It stays exactly the same" (she can also type)
    - Right ("It swings bigger each way"): Yes: the coil moves faster, so a bigger potential difference is induced, and the current swings bigger each way.
    - "It stops" (wrong idea stop: ): Not quite: the coil is still moving in the field. It moves faster, so the current swings bigger each way.
@@ -252,17 +259,17 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Louder means the coil moves faster, so a bigger potential difference is induced and the current swings bigger each way.
    - She asks to move on or skip: Louder means the coil moves faster, so a bigger potential difference is induced and the current swings bigger each way.
 
-47. [4.7] Tutor: In one line: how does a microphone turn sound into a varying current?
+48. [4.7] Tutor: In one line: how does a microphone turn sound into a varying current?
    She types one line. The AI checks which of these points it makes: "Sound moves the diaphragm and the coil", "The coil moves in a magnetic field, so a varying potential difference is induced and a varying current flows".
    - All of them: Yes: your line makes every point.
    - Some (for example the first only): Partly there: your line makes 1 of the 2 points. Still needed: The coil moves in a magnetic field, so a varying potential difference is induced and a varying current flows.
    - None (or the check fails): Here is what a good line says: Sound moves the diaphragm and the coil. The coil moves in a magnetic field, so a varying potential difference is induced and a varying current flows.
    - Don't know: A good line would be: sound moves the diaphragm and coil, and the coil moving in a magnetic field induces a varying potential difference, so a varying current flows. (with the turn-taking opener)
 
-48. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
+49. [4.8] Tutor: Now for a short quiz: six questions on the whole lesson. Take your time.
    Button: Next
 
-49. [4.9] Tutor asks: Quiz, question 1 of 6: a magnet is held still inside a coil. What is induced?
+50. [4.9] Tutor asks: Quiz, question 1 of 6: a magnet is held still inside a coil. What is induced?
    Buttons: "A steady current" / "Nothing" / "A large potential difference" (she can also type)
    - Right ("Nothing"): Yes: with no movement and no change, nothing is induced.
    - "A steady current" (wrong idea steady: ): Not quite: nothing moves or changes, so nothing is induced.
@@ -271,7 +278,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") With no movement and no change in the field, nothing is induced.
    - She asks to move on or skip: With no movement and no change in the field, nothing is induced.
 
-50. [4.10] Tutor asks: Quiz, question 2 of 6: which change gives a bigger induced potential difference?
+51. [4.10] Tutor asks: Quiz, question 2 of 6: which change gives a bigger induced potential difference?
    Buttons: "More turns on the coil" / "A weaker magnet" / "Fewer turns on the coil" (she can also type)
    - Right ("More turns on the coil"): Yes: more turns give a bigger induced potential difference.
    - "Fewer turns on the coil" (wrong idea fewer: ): Not quite: fewer turns give a smaller one. More turns give a bigger one.
@@ -280,7 +287,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") More turns on the coil give a bigger induced potential difference.
    - She asks to move on or skip: More turns on the coil give a bigger induced potential difference.
 
-51. [4.11] Tutor asks: Quiz, question 3 of 6: what does an alternator make?
+52. [4.11] Tutor asks: Quiz, question 3 of 6: what does an alternator make?
    Buttons: "A steady magnetic field" / "Direct current" / "Alternating current" (she can also type)
    - Right ("Alternating current"): Yes: an alternator makes AC.
    - "Direct current" (wrong idea dc: ): Not quite: a dynamo makes direct current. An alternator makes alternating current.
@@ -289,7 +296,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") An alternator makes alternating current (AC).
    - She asks to move on or skip: An alternator makes alternating current (AC).
 
-52. [4.12] Tutor asks: Quiz, question 4 of 6: which part does a dynamo have that an alternator does not?
+53. [4.12] Tutor asks: Quiz, question 4 of 6: which part does a dynamo have that an alternator does not?
    Buttons: "A coil of wire" / "A split-ring commutator" / "Slip rings" (she can also type)
    - Right ("A split-ring commutator"): Yes: the commutator keeps a dynamo's output one way.
    - "Slip rings" (wrong idea slip: ): Not quite: slip rings are in an alternator. A dynamo has a split-ring commutator.
@@ -298,7 +305,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") A dynamo has a split-ring commutator; an alternator has slip rings.
    - She asks to move on or skip: A dynamo has a split-ring commutator; an alternator has slip rings.
 
-53. [4.13] Tutor asks: Quiz, question 5 of 6: what does the magnetic field of an induced current do?
+54. [4.13] Tutor asks: Quiz, question 5 of 6: what does the magnetic field of an induced current do?
    Buttons: "Helps the change along" / "Has no effect" / "Opposes the change that made it" (she can also type)
    - Right ("Opposes the change that made it"): Yes: it opposes the movement or the change in the field.
    - "Helps the change along" (wrong idea help: ): Not quite: it opposes the change, which is why you have to push the magnet harder.
@@ -307,7 +314,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") An induced current's magnetic field opposes the change that made it.
    - She asks to move on or skip: An induced current's magnetic field opposes the change that made it.
 
-54. [4.14] Tutor asks: Quiz, question 6 of 6: in a microphone, what moves the coil?
+55. [4.14] Tutor asks: Quiz, question 6 of 6: in a microphone, what moves the coil?
    Buttons: "The diaphragm, moved by sound" / "A current from a cell" / "The magnet spinning round" (she can also type)
    - Right ("The diaphragm, moved by sound"): Yes: sound moves the diaphragm, and the coil moves with it.
    - "A current from a cell" (wrong idea cell: ): Not quite: there is no cell. Sound moves the diaphragm, and the coil with it.
@@ -316,15 +323,15 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - Still doesn't know: (an opener at most every other time: none, "No problem.", none, "OK.", none, "Fair enough.") Sound moves the diaphragm, and the coil fixed to it moves too.
    - She asks to move on or skip: Sound moves the diaphragm, and the coil fixed to it moves too.
 
-55. [4.15] Tutor: That's the end of the quiz: you got <her number right> out of <the number asked>.
+56. [4.15] Tutor: That's the end of the quiz: you got <her number right> out of <the number asked>.
    Button: Next
 
 ## The end
 
-56. Tutor: Summary, point 1 of 4: A potential difference is induced when a conductor moves relative to a magnetic field, or when the field around it changes.
-57. Tutor: Summary, point 2 of 4: Faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger.
-58. Tutor: Summary, point 3 of 4: A dynamo has a split-ring commutator and gives DC, while an alternator has slip rings and gives AC.
-59. Tutor: Summary, point 4 of 4: Sound moves the diaphragm and coil, and the coil moving in a magnetic field induces a varying potential difference, so a varying current flows.
+57. Tutor: Summary, point 1 of 4: A potential difference is induced when a conductor moves relative to a magnetic field, or when the field around it changes.
+58. Tutor: Summary, point 2 of 4: Faster movement, a stronger magnetic field and more turns on the coil all make the induced potential difference bigger.
+59. Tutor: Summary, point 3 of 4: A dynamo has a split-ring commutator and gives DC, while an alternator has slip rings and gives AC.
+60. Tutor: Summary, point 4 of 4: Sound moves the diaphragm and coil, and the coil moving in a magnetic field induces a varying potential difference, so a varying current flows.
 
-60. Tutor: The lesson is finished. Tap a button to go on.
+61. Tutor: The lesson is finished. Tap a button to go on.
    Buttons: "Go to the slides" / "Home"

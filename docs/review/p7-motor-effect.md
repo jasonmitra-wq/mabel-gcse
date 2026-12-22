@@ -109,6 +109,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 21. [2.4b] Tutor: A memory aid is FBI: thumb for Force, first finger for B, middle finger for I.
+   (Under it, a picture: "Left hand: thumb for force, first finger for field, second finger for current.", labelled force, field, current.)
    Button: Next
 
 22. [2.5] Tutor asks: Now the current reverses, so your middle finger must point the other way. What happens to the direction your thumb points?
@@ -246,6 +247,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: After half a turn the forces turn the coil backwards, so it rocks back and forth, then stops.
 
 43. [4.4] Tutor: The fix is a split-ring commutator: a ring split into two halves, which turns with the coil. It reverses the current in the coil every half turn, so the forces keep turning the coil the same way round.
+   (Under it, a picture: "One side of the coil is pushed up and the other is pushed down, so the coil turns.", labelled coil, split-ring commutator, brush, force, current.)
    Button: Next
 
 44. [4.6] Tutor: A stronger magnetic field also makes the turning effect bigger. So do more turns of wire on the coil, and an iron core inside the coil.
@@ -276,6 +278,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A varying current gives a varying force that reverses with the current, so the coil and cone move back and forth.
 
 49. [4.9] Tutor: The cone pushes the air back and forth, squashing it and letting it spread out. These are the pressure variations of a sound wave.
+   (Under it, a picture: "The varying current makes the coil and cone move back and forth, which makes the sound.", labelled permanent magnet, coil, cone, varying current.)
    Button: Next
 
 50. [4.9b] Tutor: Headphones work in the same way, but they are smaller.

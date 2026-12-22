@@ -136,6 +136,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The lines are closest near the pole, so the force is bigger at 1 cm.
 
 28. [2.6b] Tutor: The field is strongest at the poles, where the lines are closest together.
+   (Under it, a picture: "The lines loop from the north pole to the south pole. They are closest together at the poles.", labelled magnetic field lines, north pole, south pole, compass.)
    Button: Next
 
 29. [2.7] Tutor: Field lines never cross. If they did, a north pole at that point would be pushed in two directions at once, which is impossible.
@@ -247,6 +248,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: A bigger current gives a stronger field near the wire.
 
 49. [3.7] Tutor: Moving away from the wire, the field gets weaker.
+   (Under it, a picture: "The field makes circles around the wire. Further from the wire, the circles are more spread out.", labelled current, magnetic field, compass.)
    Button: Next
 
 50. [3.8] Tutor: A solenoid is a wire wound into a coil. Each loop of the coil is called a turn.
@@ -262,6 +264,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 54. [3.10] Tutor: For a solenoid, the grip rule is used the other way round. Curl your right-hand fingers the way the current goes round the coil. Your thumb then points to the north pole.
+   (Under it, a picture: "Outside, the field is like a bar magnet. Inside, the lines are straight and evenly spaced.", labelled solenoid, current, north pole, south pole.)
    Button: Next
 
 55. [3.10b] Tutor asks: For a solenoid, what does your right thumb show?
@@ -328,6 +331,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    Button: Next
 
 66. [4.7b] Tutor: A spring holds the iron piece away from the coil whenever the coil is not a magnet.
+   (Under it, a picture: "The small current in the coil closes the contacts, so a large current flows in the other circuit.", labelled relay, pivot, spring, contacts, small current, large current.)
    Button: Next
 
 67. [4.8] Tutor asks: The small current in the relay's coil stops. What happens to the large current?

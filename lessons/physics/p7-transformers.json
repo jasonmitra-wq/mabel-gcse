@@ -18,7 +18,19 @@
       "content": "A basic transformer has two coils of wire, the <strong>primary coil</strong> and the <strong>secondary coil</strong>. Both are wound on an <strong>iron core</strong>.\n\nAn alternating current (AC) in the primary coil creates a <strong>continuously changing magnetic field</strong> in the iron core. This changing field passes through the secondary coil. It induces an alternating potential difference across the secondary coil. If the secondary coil is part of a complete circuit, an alternating current is induced too.\n\nThe core is made of iron because iron is <strong>easily magnetised</strong>.\n\n<strong>Transformers only work with AC</strong>. Direct current (DC) makes a constant magnetic field that does not change. So once the DC is steady, no potential difference is induced across the secondary coil.\n\nIf the secondary coil has more turns than the primary, the output potential difference is higher (step-up). If it has fewer turns, the output potential difference is lower (step-down).",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-transformer",
+      "diagramCaption": "The changing field in the iron core links the primary coil to the secondary coil.",
+      "pictures": [
+        {
+          "diagram": "p7-transformer",
+          "caption": "The changing field in the iron core links the primary coil to the secondary coil.",
+          "labels": [
+            "primary coil",
+            "secondary coil",
+            "iron core"
+          ]
+        }
+      ],
       "writeBullets": [
         "Primary coil → AC → a changing magnetic field in the iron core",
         "The changing field induces an alternating potential difference across the secondary coil",

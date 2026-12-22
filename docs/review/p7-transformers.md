@@ -52,6 +52,7 @@ At any point she can ask a question of her own. The AI answers it from the lesso
    - She asks to move on or skip: The changing field induces an alternating potential difference across the secondary coil.
 
 10. [1.8] Tutor: If the secondary coil is part of a complete circuit, an alternating current flows in it too.
+   (Under it, a picture: "The changing field in the iron core links the primary coil to the secondary coil.", labelled primary coil, secondary coil, iron core.)
    Button: Next
 
 11. [1.2b] Tutor: A current that flows one way only, like the current from a cell, is called direct current (DC).

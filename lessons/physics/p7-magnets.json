@@ -46,7 +46,20 @@
       "content": "A <strong>magnetic field</strong> is the region around a magnet where a force acts on another magnet or a magnetic material. The magnetic materials are iron, steel, cobalt and nickel. We show magnetic fields using <strong>magnetic field lines</strong>.\n\nA field line shows the direction of the force on a north pole placed at that point. So field lines go from the <strong>north</strong> pole to the <strong>south</strong> pole.\n\nKey rules for field lines:\n- Field lines <strong>never cross</strong>. If they did, that point would have two field directions, which is impossible.\n- Where field lines are <strong>closer together</strong>, the field is stronger. Where they spread apart, the field is weaker. The field is strongest at the poles, and gets weaker further from the magnet.\n- Arrows on field lines always point from N to S.\n\nTo <strong>plot field lines</strong>, use a small plotting compass. Place it near the magnet. The compass needle lines up with the local field direction. Move the compass along, marking each position, to trace out the field lines.\n\n<strong>Earth's magnetic field</strong>: Earth acts like a giant bar magnet. Its field lines come out near the geographic South Pole and go in near the geographic North Pole. So Earth's magnetic south pole is near its geographic north pole. A compass needle's north pole is attracted to Earth's magnetic south. So compass needles point toward geographic north.\n\nA <strong>compass</strong> contains a small bar magnet. Its needle points in the direction of the Earth's magnetic field. A compass needle lines up with this field wherever it is used, so the Earth has a magnetic field. This is evidence that the Earth's core must be magnetic.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-bar-magnet-field",
+      "diagramCaption": "The lines loop from the north pole to the south pole. They are closest together at the poles.",
+      "pictures": [
+        {
+          "diagram": "p7-bar-magnet-field",
+          "caption": "The lines loop from the north pole to the south pole. They are closest together at the poles.",
+          "labels": [
+            "magnetic field lines",
+            "north pole",
+            "south pole",
+            "compass"
+          ]
+        }
+      ],
       "writeBullets": [
         "Magnetic field — the region around a magnet where a force acts on another magnet or a magnetic material",
         "Field lines run from the N pole to the S pole",
@@ -74,7 +87,29 @@
       "content": "When a current flows through a wire, a <strong>magnetic field</strong> is produced around the wire. This links electricity and magnetism.\n\nTo show the <strong>magnetic effect of a current</strong>, place small plotting compasses around a straight wire. You could also sprinkle iron filings on a card around it. Switch the current on, and the compasses turn to point in circles around the wire. Reverse the current, and the compasses reverse.\n\nThe field around a straight wire forms <strong>concentric circles</strong> around the wire. Its direction follows the <strong>right-hand grip rule</strong>. Wrap your right hand around the wire, with your thumb pointing the way the <strong>conventional current</strong> flows (from + to −). Your fingers curl in the direction of the magnetic field. Reverse the current → the field reverses direction.\n\nWhat affects the strength of the field around a wire:\n- <strong>Current</strong>: more current → a stronger magnetic field\n- <strong>Distance from the wire</strong>: further away → a weaker field\n\nA <strong>solenoid</strong> is a coil of wire. Shaping a wire into a solenoid makes its magnetic field stronger, because the fields of all the turns add together. The field inside a solenoid is strong and uniform. The overall field pattern is the same as a bar magnet's. There is a north pole at one end and a south pole at the other. The right-hand grip rule still applies. Grip the solenoid with your right hand, fingers curling the way the current flows round the coil. Your thumb points to the north pole.\n\nAn <strong>iron core</strong> inside the solenoid makes the magnetic field much stronger, because iron concentrates the field lines. This is the basis of an electromagnet.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-straight-wire-field",
+      "diagramCaption": "The field makes circles around the wire. Further from the wire, the circles are more spread out.",
+      "pictures": [
+        {
+          "diagram": "p7-straight-wire-field",
+          "caption": "The field makes circles around the wire. Further from the wire, the circles are more spread out.",
+          "labels": [
+            "current",
+            "magnetic field",
+            "compass"
+          ]
+        },
+        {
+          "diagram": "p7-solenoid-field",
+          "caption": "Outside, the field is like a bar magnet. Inside, the lines are straight and evenly spaced.",
+          "labels": [
+            "solenoid",
+            "current",
+            "north pole",
+            "south pole"
+          ]
+        }
+      ],
       "writeBullets": [
         "A current-carrying wire produces a circular magnetic field around it",
         "Show the magnetic effect of a current: compasses around a wire turn when the current is switched on",
@@ -107,7 +142,22 @@
       "content": "An <strong>electromagnet</strong> is a solenoid with an iron core. It is far stronger than a solenoid without a core, because the iron concentrates and strengthens the magnetic field. Most importantly, it can be <strong>switched on and off</strong> by controlling the current. This makes it hugely useful compared with permanent magnets.\n\nWhat affects the strength of an electromagnet:\n- <strong>Number of coil turns</strong>: more turns → a stronger field\n- <strong>Current</strong>: a larger current → a stronger field\n- <strong>Iron core</strong>: much stronger than a solenoid with an air core\n\nKey uses of electromagnets:\n- <strong>Electric bells</strong>: a current switches on the electromagnet → it attracts the iron striker → the striker hits the bell. This breaks the circuit → the electromagnet turns off → a spring returns the striker. The circuit closes again, and it repeats.\n- <strong>Relays</strong>: switches controlled electrically. A small current in a control circuit switches on an electromagnet. This closes a switch in a separate high-current circuit. They are used where switching large currents by hand is dangerous.\n- <strong>Circuit breakers</strong>: a fault current creates a large magnetic force. This trips a lever and breaks the circuit. Unlike fuses, they can be reset.\n- <strong>Scrapyard cranes</strong>: large electromagnets lift and drop steel and iron scrap. Permanent magnets could not do this.\n\nHow a relay works, step by step. A small current flows through the relay's coil. The coil becomes an electromagnet and attracts a small iron piece on a pivot. The iron piece moves and pushes two contacts together. This completes the second circuit, so a large current flows, for example to a car's starter motor. When the small current stops, a spring pulls the iron piece back. The contacts open again.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-relay",
+      "diagramCaption": "The small current in the coil closes the contacts, so a large current flows in the other circuit.",
+      "pictures": [
+        {
+          "diagram": "p7-relay",
+          "caption": "The small current in the coil closes the contacts, so a large current flows in the other circuit.",
+          "labels": [
+            "relay",
+            "pivot",
+            "spring",
+            "contacts",
+            "small current",
+            "large current"
+          ]
+        }
+      ],
       "writeBullets": [
         "Electromagnet = a solenoid with an iron core. It can be switched, and is much stronger than an air core",
         "Made stronger by: more turns, a larger current, an iron core",

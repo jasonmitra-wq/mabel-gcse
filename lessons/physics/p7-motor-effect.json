@@ -46,7 +46,19 @@
       "content": "<strong>Fleming's left-hand rule</strong> gives the direction of the force on a current-carrying conductor in a magnetic field. Use your <strong>left hand</strong>:\n- point your <strong>index finger</strong> in the direction of the magnetic <strong>Field</strong> (from the N to the S pole)\n- point your <strong>middle finger</strong> in the direction of conventional <strong>Current</strong> (from + to −, the way positive charges would flow)\n- your <strong>thumb</strong> then points in the direction of the <strong>Force</strong> on the conductor\n\nAll three fingers must be held at right angles to each other.\n\nMemory aid: <strong>FBI</strong>. Force (thumb), B for the magnetic field (index) and I for current (middle). Always use conventional current (from + to −), not electron flow.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-left-hand-rule",
+      "diagramCaption": "Left hand: thumb for force, first finger for field, second finger for current.",
+      "pictures": [
+        {
+          "diagram": "p7-left-hand-rule",
+          "caption": "Left hand: thumb for force, first finger for field, second finger for current.",
+          "labels": [
+            "force",
+            "field",
+            "current"
+          ]
+        }
+      ],
       "writeBullets": [
         "Fleming's left-hand rule — the left hand is for the motor effect",
         "Index finger → magnetic Field direction (N to S)",
@@ -100,7 +112,31 @@
       "content": "An <strong>electric motor</strong> uses the motor effect to turn electrical energy into rotational kinetic energy. A coil of wire sits in a magnetic field. When current flows, the two sides of the coil feel forces in <strong>opposite directions</strong>. This follows from Fleming's left-hand rule on each side. So the coil rotates.\n\nThe problem: if the current direction stays the same, the turning effect reverses after half a turn. The coil rocks, then stops. The <strong>split-ring commutator</strong> solves this. It reverses the current direction in the coil every half turn. So the forces always push the same way round, and the motor keeps spinning.\n\nTo make the turning effect bigger, increase the current or the field strength. Or add more turns of wire, or use an iron core.\n\nA <strong>moving-coil loudspeaker</strong> also uses the motor effect. A coil of wire is fixed to a cone and sits in the field of a permanent magnet. A varying current in the coil gives a varying force on it. The force reverses each time the current reverses. So the coil and cone move back and forth. The cone pushes on the air and makes the pressure variations of a sound wave.\n\n<strong>Headphones</strong> work in the same way, but they are smaller.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-motor",
+      "diagramCaption": "One side of the coil is pushed up and the other is pushed down, so the coil turns.",
+      "pictures": [
+        {
+          "diagram": "p7-motor",
+          "caption": "One side of the coil is pushed up and the other is pushed down, so the coil turns.",
+          "labels": [
+            "coil",
+            "split-ring commutator",
+            "brush",
+            "force",
+            "current"
+          ]
+        },
+        {
+          "diagram": "p7-loudspeaker",
+          "caption": "The varying current makes the coil and cone move back and forth, which makes the sound.",
+          "labels": [
+            "permanent magnet",
+            "coil",
+            "cone",
+            "varying current"
+          ]
+        }
+      ],
       "writeBullets": [
         "Electric motor — a coil in a magnetic field. Its opposite sides feel opposite forces → rotation",
         "Split-ring commutator — reverses the current every half turn. Keeps the motor spinning",

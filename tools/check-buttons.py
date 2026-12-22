@@ -35,6 +35,10 @@ FIND = r"""()=>{const out=[];const vis=e=>{const r=e.getBoundingClientRect(),c=g
      out.push({i,tag:e.tagName.toLowerCase(),name:n.slice(0,70),icon,off:!!e.disabled||getComputedStyle(e).pointerEvents==='none'||(e.tagName==='LABEL'&&!e.control)||e.classList.contains('unavailable')||e.matches('.maths-tab.active'),href:e.getAttribute('href')||'',type:e.type||'',kb:!(e.tagName==='A'&&!e.hasAttribute('href')&&!e.hasAttribute('tabindex'))&&(e.matches('button,a[href],summary,select,input,label')||e.tabIndex>=0),h:Math.round(e.getBoundingClientRect().height),w:Math.round(e.getBoundingClientRect().width)})});return out}"""
 SIG = r"""()=>{let s=location.href+'|'+Math.round(scrollY/40)+'|';document.querySelectorAll('.lesson-panel,.q-panel').forEach(p=>{s+=p.className+Math.round(p.scrollTop/40)});s+=document.documentElement.dataset.tone+'|';
    s+=[...document.querySelectorAll('body *')].filter(e=>!e.children.length||e.matches('button,input,select,details')).map(e=>(e.textContent||'').slice(0,60)+(e.value||'')+(e.checked||'')+(e.open||'')+(e.disabled||'')+e.className+(e.getAttribute('style')||'')).join('~')+[...document.querySelectorAll('body *')].map(e=>typeof e.className==='string'?e.className:'').join('~');return s+JSON.stringify(localStorage)+(document.activeElement&&document.activeElement.tagName==='INPUT'?document.activeElement.id+'f':'')}"""
+HEAD = "()=>{const l=document.getElementById('lessonPanel');return l&&l.classList.contains('open')?(document.getElementById('main').innerText||'').slice(0,60):null}"
+HIDDEN = """([head,home])=>{const l=document.getElementById('lessonPanel'),open=!!l&&l.classList.contains('open');
+   if(home&&(open||!document.querySelector('.hs-hello')))return 'DID NOT GO HOME';
+   if(head!==null&&open&&(document.getElementById('main').innerText||'').slice(0,60)!==head)return 'THE PAGE CHANGED BEHIND THE LESSON';return ''}"""
 def main():
     size = 'phone' if 'phone' in sys.argv else 'laptop'; pick = [a for a in sys.argv[1:] if a not in SIZE]
     class H(http.server.SimpleHTTPRequestHandler):
@@ -70,11 +74,15 @@ def main():
                 if e['href'].startswith('mailto'): continue
                 c, g, er = fresh(js); g.evaluate(find); before = g.evaluate(SIG); q = g.query_selector(f"[data-chk='{e['i']}']")
                 if not q: c.close(); continue
-                try: q.scroll_into_view_if_needed(timeout=1500); before = g.evaluate(SIG); q.click(timeout=2500)
+                try: q.scroll_into_view_if_needed(timeout=1500); before = g.evaluate(SIG); head = g.evaluate(HEAD); q.click(timeout=2500)
                 except Exception as x: faults.append((name, lab, 'could not be pressed: ' + re.sub(r'\s+', ' ', str(x))[120:520])); c.close(); continue
                 pressed += 1; g.wait_for_timeout(500)
                 try: after = g.evaluate(SIG)
                 except Exception: g.wait_for_timeout(500); after = g.url
+                # A page that changed behind an open lesson, or Home that did not go home, is a fault even though something changed.
+                try: behind = name != 'settings' and g.evaluate(HIDDEN, [head, bool(re.fullmatch(r'\W*Home( School.*)?', lab))])
+                except Exception: behind = ''
+                if behind: faults.append((name, lab, behind))
                 real = [x for x in er if x not in ('dialog', 'popup', 'chooser', 'download')]
                 if real: faults.append((name, lab, 'error: ' + real[0]))
                 elif after == before and not er: faults.append((name, lab, 'NOTHING HAPPENS'))

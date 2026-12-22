@@ -11,7 +11,10 @@
       "paper": 1,
       "available": false,
       "subtopics": [
-        { "id": "g1-tectonic-hazards",   "name": "Tectonic hazards — earthquakes and volcanoes",               "available": true},
+        { "id": "g1-natural-hazards",    "name": "Natural hazards — what they are and who is at risk",          "available": true, "specRef": ["3.1.1.1"]},
+        { "id": "g1-tectonic-hazards",   "name": "Tectonic hazards — plates, earthquakes and volcanoes",       "available": true, "specRef": ["3.1.1.2"]},
+        { "id": "g1-tectonic-effects",   "name": "Two earthquakes compared — Haiti 2010 and Japan 2011",       "available": true, "specRef": ["3.1.1.2"]},
+        { "id": "g1-living-with-hazards","name": "Living with tectonic hazards — why stay, and staying safer", "available": true, "specRef": ["3.1.1.2"]},
         { "id": "g1-weather-hazards",    "name": "Weather hazards — tropical storms and extreme weather",       "available": true},
         { "id": "g1-climate-change",     "name": "Climate change — causes, effects and responses",              "available": true}
       ]

@@ -1,324 +1,287 @@
 {
   "id": "g1-weather-hazards",
-  "title": "Weather hazards — tropical storms and extreme UK weather",
+  "title": "Global Winds and Tropical Storms",
   "topic": "G1",
-  "examTip": "Expect questions on tropical storm formation, structure, primary/secondary effects, and a case study comparison (LIC vs HIC). UK extreme weather is often tested in shorter 4-mark questions. Typhoon Haiyan 2013 is your go-to LIC case study.",
-  "introTips": [
-    "Covers global atmospheric circulation and why tropical storms form where they do",
-    "You'll be able to explain the structure and effects of tropical storms with precision",
-    "By the end you can compare LIC and HIC responses to tropical storms — a common 6–8 mark task"
+  "figuresSourced": true,
+  "sources": [
+    {
+      "figure": "Air rises near the Equator and sinks further out, making high pressure and hot deserts; trade winds blow back towards the Equator",
+      "year": "page undated",
+      "source": "Met Office, Global circulation patterns",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/global-circulation-patterns",
+      "opened": "2026-12-22"
+    },
+    {
+      "figure": "Pressure belts: rising air and low pressure at the Equator and near 60 degrees, sinking air and high pressure near 30 degrees and at the poles",
+      "year": "page undated",
+      "source": "NASA Earth Observatory, The General Circulation",
+      "url": "https://earthobservatory.nasa.gov/features/Cheyenne/cheyenne3a.php",
+      "opened": "2026-12-22"
+    },
+    {
+      "figure": "Tropical storms need sea water of at least 26.5 degrees Celsius, and form at least about 500 km from the Equator",
+      "year": "page undated",
+      "source": "US National Oceanic and Atmospheric Administration, How do tropical cyclones form?",
+      "url": "https://www.aoml.noaa.gov/hrd/tcfaq/A15.html",
+      "opened": "2026-12-22"
+    },
+    {
+      "figure": "Tropical storms: a larger share are now very strong; no clear change in how many; in the western North Pacific they peak further north; higher winds expected as the world warms",
+      "year": "2021",
+      "source": "IPCC, Sixth Assessment Report, Working Group I",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf",
+      "opened": "2026-12-22"
+    }
   ],
-  "intro": "Every year, tropical storms cause billions of pounds of damage and kill thousands of people. Knowing why they form, where they strike, and why some countries cope far better than others is exactly what you need to explain. This topic also connects directly to climate change — understanding atmospheric circulation helps you explain why extreme weather is changing.",
+  "examTip": "Learn how a storm forms as a chain of steps. Each step should lead to the next one.",
+  "introTips": [
+    "Rising air gives low pressure and rain. Sinking air gives high pressure and dry weather.",
+    "Know why tropical storms need a warm sea.",
+    "Learn the eye, the eye wall and the bands of cloud."
+  ],
+  "intro": "Why is it so wet in a rainforest and so dry in the Sahara? And why do some of the biggest storms on Earth form in the same few seas? The answer to both starts with warm air rising. This lesson shows how air moves around the world, and how a tropical storm is born.",
+  "basics": [
+    {
+      "idea": "Air pressure",
+      "text": "Air has weight, so it presses down on the ground. That push is called air pressure."
+    },
+    {
+      "idea": "Warm air rises",
+      "text": "Warm air is lighter than cool air, so it rises. Cool air is heavier, so it sinks."
+    },
+    {
+      "idea": "The Equator",
+      "text": "The Equator is the line around the middle of the Earth. Places further away have a higher latitude."
+    },
+    {
+      "idea": "Evaporation",
+      "text": "Evaporation is when a liquid turns into a gas. The Sun's heat turns sea water into water vapour."
+    },
+    {
+      "idea": "Condensation",
+      "text": "Condensation is when a gas cools and turns into a liquid. Water vapour turns into tiny drops, which make clouds."
+    }
+  ],
   "keyPoints": [
     {
-      "heading": "Global atmospheric circulation: why the wind blows where it does",
-      "content": "The atmosphere circulates in a pattern of three cells per hemisphere, driven by differences in solar heating. The <strong>Hadley Cell</strong> sits between 0° and 30°. At the equator, intense solar heating causes air to rise, creating the <strong>Inter-Tropical Convergence Zone (ITCZ)</strong> — a belt of low pressure, cloud, and heavy rainfall. This rising air spreads out and descends at around 30° north and south, creating high pressure belts — this is why the world's major <strong>hot deserts</strong> sit at 30° (e.g. Sahara, Arabian Desert). The <strong>Ferrel Cell</strong> sits between 30° and 60°, with surface winds blowing towards the poles (these are the <strong>Westerlies</strong>). The <strong>Polar Cell</strong> sits above 60°. <strong>Trade Winds</strong> blow from 30° towards the equator (northeast in the northern hemisphere, southeast in the southern hemisphere) as air returns to fill the rising zone at the ITCZ. This global pattern determines where rainfall falls, where deserts form, and — crucially — where tropical storms develop.",
+      "heading": "Pressure belts: where air rises and sinks",
+      "content": "The Sun heats some parts of the Earth more than others. At the Equator, sunlight comes almost straight down. It is spread over a small area, so it heats the ground strongly. Nearer the poles, sunlight arrives at a slant and spreads out more. So it is colder there. Some people think the Equator is hot because it is nearer the Sun. That is wrong.\n\nThis uneven heating moves air around the whole planet. It is called <strong>global atmospheric circulation</strong>.\n\n<strong>At the Equator</strong>, hot air rises. Rising air means <strong>low pressure</strong> at the ground. The air cools as it goes up. Its water vapour condenses into thick cloud, and heavy rain falls. That is why rainforests grow there.\n\n<strong>At about 30° north and south</strong>, the air sinks again. Sinking air means <strong>high pressure</strong>. It is dry, with few clouds. That is why many hot deserts, such as the Sahara, are found there.\n\n<strong>At about 60°</strong>, air rises again, so there is low pressure and rain. <strong>At the poles</strong>, cold air sinks, so there is high pressure.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Hadley Cell — 0–30°; hot air rises at equator (ITCZ), descends at 30° creating deserts",
-        "Ferrel Cell — 30–60°; surface Westerlies blow poleward",
-        "Polar Cell — 60–90°; cold air descends at poles",
-        "ITCZ — Inter-Tropical Convergence Zone; belt of rising air, cloud, and heavy rain at equator",
-        "Trade Winds — blow from 30° toward equator; drive tropical storm tracks",
-        "Deserts at 30° — descending dry air creates high pressure and low rainfall"
+        "Rising air: low pressure, cloud and rain (Equator and 60°)",
+        "Sinking air: high pressure, dry and clear (30° and the poles)",
+        "The Sun heats the Equator most, because its light comes straight down"
       ],
       "keyTerms": [
         {
-          "term": "Hadley Cell",
-          "def": "Atmospheric circulation cell from equator to 30°; hot air rises at equator, descends at 30°"
+          "term": "Global atmospheric circulation",
+          "def": "The movement of air around the whole planet, caused by the Sun heating some places more than others."
         },
         {
-          "term": "ITCZ",
-          "def": "Inter-Tropical Convergence Zone; a belt of low pressure and heavy rain along the equator"
+          "term": "Low pressure",
+          "def": "Found where air rises. It brings cloud and rain."
         },
         {
-          "term": "Trade Winds",
-          "def": "Surface winds that blow from 30° back toward the equator, driving tropical storm movement"
-        },
-        {
-          "term": "Ferrel Cell",
-          "def": "Mid-latitude circulation cell (30–60°) with surface Westerly winds"
+          "term": "High pressure",
+          "def": "Found where air sinks. It brings dry weather and clear skies."
         }
       ],
-      "memTip": "Three cells per hemisphere: Hadley (hot equator), Ferrel (middle), Polar (cold poles) — H, F, P from equator to pole. Cover your notes and write each cell's location, the direction of surface winds, and one key effect (ITCZ, deserts at 30°, etc.).",
-      "tutor_note": "You don't need to recall every detail of circulation for most questions, but you do need to explain WHY deserts are at 30° (descending dry air from Hadley Cell) and WHY tropical storms form between 5–20° (warm ocean near ITCZ where Trade Winds converge). Linking the two ideas scores highly."
+      "memTip": "Air up: low and wet. Air down: high and dry.",
+      "tutor_note": "Say what the air does first, then the pressure, then the weather."
     },
     {
-      "heading": "Tropical storms: formation conditions and structure",
-      "content": "Tropical storms are known as <strong>hurricanes</strong> (Atlantic/Eastern Pacific), <strong>typhoons</strong> (Western Pacific), or <strong>cyclones</strong> (Indian Ocean/Australasia) — they are the same phenomenon. They form when four conditions are met: <strong>sea surface temperature above 27°C</strong> (to provide the heat energy and water vapour that fuels the storm); the location is between <strong>5° and 20° from the equator</strong> (closer to the equator lacks enough Coriolis effect; further away, sea surface temperatures drop); <strong>low wind shear</strong> (winds at different altitudes must be similar speed, otherwise the storm breaks apart); and the <strong>Coriolis effect</strong> (Earth's rotation deflects the rising air, causing the storm to spin). The structure has three key parts: the <strong>eye</strong> (calm centre, low pressure, clear skies, ~30–50 km wide), the <strong>eye wall</strong> (surrounds the eye; strongest winds, most intense rainfall, highest risk), and <strong>spiral rain bands</strong> (bands of cloud and rain spiralling outward from the eye wall). Storms weaken when they move over land (cut off from warm water energy source) or cooler seas.",
+      "heading": "Surface winds: from high to low",
+      "content": "Wind is moving air. Air moves from places with <strong>high pressure</strong> to places with <strong>low pressure</strong>. So the pressure belts decide where the main winds blow.\n\nAt about 30°, sinking air spreads out over the ground. Some of it blows back towards the Equator, where the pressure is low. These are the <strong>trade winds</strong>. Some of it blows the other way, towards 60°. The UK lies in the path of these winds. In the UK the wind often comes from the south-west. It has crossed the sea, so it often brings rain.\n\nWinds do not blow in a straight line. The Earth is spinning, so they bend. North of the Equator they bend to the right. South of it they bend to the left. This is why the trade winds blow from the east.\n\nThe Sun's heating is behind all of this. No heating, no wind.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Sea temp >27°C — warm water evaporates to fuel the storm with heat and moisture",
-        "5–20° from equator — enough Coriolis effect to spin the storm; sea is warm enough",
-        "Low wind shear — winds at different heights must be similar to keep the storm organised",
-        "Coriolis effect — Earth's rotation causes rising air to spin, forming the storm's rotation",
-        "Eye — calm, low pressure centre with clear skies; ~30–50 km wide",
-        "Eye wall — strongest winds and heaviest rain; most dangerous zone of the storm"
+        "Wind blows from high pressure to low pressure",
+        "Trade winds: from 30° back to the Equator, from the east",
+        "Winds bend because the Earth spins"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trade winds",
+          "def": "Winds that blow from about 30° north and south back towards the Equator. They come from the east."
+        },
+        {
+          "term": "Surface winds",
+          "def": "Winds that blow close to the ground, from high pressure to low pressure."
+        }
+      ],
+      "memTip": "High to low, the wind will go.",
+      "tutor_note": "If a question shows H and L on a map, draw the wind arrow from H to L."
+    },
+    {
+      "heading": "Where tropical storms form, and why there",
+      "content": "A <strong>tropical storm</strong> is a huge, spinning storm with very strong winds and heavy rain. It has different names in different places. It is a <strong>hurricane</strong> in the Atlantic. It is a <strong>typhoon</strong> in the north-west Pacific, near Japan and the Philippines. It is a <strong>cyclone</strong> in the Indian Ocean and near Australia.\n\nThey form over warm seas, mostly between about 5° and 30° north and south. There are two main reasons.\n\n<strong>A warm sea.</strong> The water must be at least about 27°C. Its heat gives the storm energy. That is why most form in late summer and autumn, when the sea is warmest.\n\n<strong>Enough spin.</strong> The Earth's spin makes winds bend and turn. Right on the Equator this effect is too weak. So storms do not form there.\n\nOnce a storm has formed, the trade winds push it west. That is why east coasts, such as the Philippines, are often hit.",
+      "examFlag": true,
+      "cardFlag": true,
+      "diagram": null,
+      "writeBullets": [
+        "Hurricane, typhoon and cyclone: the same storm, different places",
+        "Form over seas of about 27°C or more, between about 5° and 30°",
+        "Not on the Equator: too little spin; trade winds push them west"
       ],
       "keyTerms": [
         {
           "term": "Tropical storm",
-          "def": "A large rotating storm with winds over 120 km/h, forming over warm tropical oceans"
+          "def": "A huge, spinning storm with very strong winds and heavy rain that forms over warm seas. It is also called a hurricane, typhoon or cyclone."
         },
         {
-          "term": "Eye",
-          "def": "The calm, low-pressure centre of a tropical storm with clear skies"
+          "term": "Typhoon",
+          "def": "The name for a tropical storm in the north-west Pacific Ocean."
+        },
+        {
+          "term": "Hurricane",
+          "def": "The name for a tropical storm in the Atlantic Ocean."
+        },
+        {
+          "term": "Cyclone",
+          "def": "The name for a tropical storm in the Indian Ocean and near Australia."
+        }
+      ],
+      "memTip": "Warm water and a bit of spin.",
+      "tutor_note": "Say the SEA must be warm, not just the air or the weather."
+    },
+    {
+      "heading": "How a tropical storm forms, and what it looks like",
+      "content": "A tropical storm forms in steps.\n\n<strong>1.</strong> The warm sea heats the air above it. Water evaporates, so the air becomes warm and wet.\n<strong>2.</strong> The warm, wet air rises quickly. This leaves low pressure at the surface.\n<strong>3.</strong> More air rushes in to replace it. That air warms up and rises too.\n<strong>4.</strong> The rising air cools. Water vapour condenses into huge clouds. This gives out heat, which makes the air rise even faster.\n<strong>5.</strong> The Earth's spin makes the whole storm turn. It grows and moves across the sea.\n\nThe storm has three parts. In the middle is the <strong>eye</strong>. Air sinks there, so it is calm, with little cloud. Around it is the <strong>eye wall</strong>. This has the strongest winds and the heaviest rain. Outside that are long, curved <strong>bands of cloud and rain</strong>.\n\nA storm weakens when it reaches land or cooler sea. It has lost its supply of warm water.",
+      "examFlag": true,
+      "cardFlag": true,
+      "diagram": null,
+      "writeBullets": [
+        "Warm sea, wet air rises, low pressure, more air rushes in",
+        "Condensation gives out heat, so the air rises faster; the storm spins",
+        "Eye: calm. Eye wall: strongest winds. Dies over land or cool sea"
+      ],
+      "keyTerms": [
+        {
+          "term": "Eye of a storm",
+          "def": "The calm centre of a tropical storm, where air sinks and there is little cloud."
         },
         {
           "term": "Eye wall",
-          "def": "The ring of cloud surrounding the eye; contains the most intense winds and rainfall"
-        },
-        {
-          "term": "Coriolis effect",
-          "def": "The deflection of moving air caused by Earth's rotation; causes tropical storms to spin"
-        },
-        {
-          "term": "Wind shear",
-          "def": "Difference in wind speed or direction at different altitudes; high shear prevents storm formation"
+          "def": "The ring of tall cloud around the eye, with the strongest winds and heaviest rain."
         }
       ],
-      "memTip": "Formation conditions: 'SLCC' — Sea temp (>27°C), Location (5–20°), Coriolis effect, Calm wind shear. Cover your notes and explain each condition and what would happen if it wasn't met.",
-      "tutor_note": "A very common exam error is saying tropical storms form 'at the equator'. They don't — at the equator the Coriolis effect is zero and the storm can't spin. The 5–20° range is key. Also, many students describe the eye as the most dangerous part — it's actually calm. The eye wall is the most dangerous."
+      "memTip": "Warm, rise, rush, condense, spin.",
+      "tutor_note": "Number the steps in your head. Leaving out the warm sea loses the first link."
     },
     {
-      "heading": "Effects of tropical storms and how we respond",
-      "content": "Tropical storms produce devastating primary and secondary effects. <strong>Primary effects</strong> (immediate results of the storm): strong winds destroy buildings and uproot trees; <strong>storm surges</strong> — where sea level rises by several metres as low pressure sucks up the ocean — cause coastal flooding and are often the deadliest element; heavy rainfall causes flooding and <strong>landslides</strong>; infrastructure (roads, power lines) is destroyed. <strong>Secondary effects</strong> (consequences of the primary damage): disease spreads through contaminated flood water; people are made homeless; economies suffer from lost businesses and tourism; long-term psychological trauma. Responses include four strategies: <strong>monitoring</strong> (satellites track storm paths; hurricane hunter aircraft fly into storms to measure conditions); <strong>prediction</strong> (computer models forecast landfall 3–5 days ahead, giving time to prepare); <strong>preparation</strong> (evacuation plans, building design — e.g. shutters, reinforced roofs, raised buildings); and <strong>aid</strong> (international and local relief organisations providing food, water, shelter, and medical care after the event).",
+      "heading": "How climate change might affect tropical storms",
+      "content": "The world's seas are getting warmer. A warm sea gives a tropical storm its energy. So scientists ask how these storms may change. There are three questions.\n\n<strong>Will they be stronger?</strong> Probably. This is called <strong>intensity</strong>. A bigger share of storms are already very strong. Winds and rain are expected to get heavier as the world warms.\n\n<strong>Will there be more of them?</strong> Scientists are not sure. This is called <strong>frequency</strong>. So far there is no clear change in the total number.\n\n<strong>Will they reach new places?</strong> Some may. This is called <strong>distribution</strong>. If more of the sea is warm enough, storms could reach places further from the Equator. In the north-west Pacific, storms now reach their strongest point further north than before.\n\nA higher sea level also matters. It lets storm waves reach further inland, even if the storm is no stronger.",
       "examFlag": true,
       "cardFlag": true,
       "diagram": null,
       "writeBullets": [
-        "Storm surge — sea level rises several metres due to low pressure; major cause of death in coastal areas",
-        "Primary effects — strong winds, flooding, landslides, infrastructure damage, deaths",
-        "Secondary effects — disease, homelessness, economic losses, psychological impacts",
-        "Monitoring — satellites and hurricane hunters track storm position and intensity",
-        "Prediction — forecast models give 3–5 days warning; allows evacuation orders",
-        "Preparation — evacuation plans, reinforced buildings, emergency stockpiles reduce impact"
+        "Intensity (strength): likely to go up, as warmer seas give more energy",
+        "Frequency (number): scientists are not sure",
+        "Distribution (where): some may reach further from the Equator"
       ],
       "keyTerms": [
         {
-          "term": "Storm surge",
-          "def": "A temporary rise in sea level caused by a storm's low pressure and strong winds pushing water onshore"
+          "term": "Intensity of storms",
+          "def": "How strong storms are."
         },
         {
-          "term": "Primary effect",
-          "def": "An immediate impact of the storm itself (e.g. wind damage, flooding)"
+          "term": "Frequency of storms",
+          "def": "How often storms happen."
         },
         {
-          "term": "Secondary effect",
-          "def": "An impact that results from the primary effects (e.g. disease from contaminated water)"
-        },
-        {
-          "term": "Hurricane hunter",
-          "def": "Aircraft that flies into tropical storms to collect data on pressure, wind speed and structure"
+          "term": "Distribution of storms",
+          "def": "Where in the world storms happen."
         }
       ],
-      "memTip": "For responses, remember MPPA: Monitor, Predict, Prepare, Aid. Cover your notes and give one specific example of each response type and explain how it reduces the impact.",
-      "tutor_note": "In exam questions about responses, always distinguish between short-term (immediate) responses and long-term responses — they may use either phrasing. And remember: the 4 Ps (Monitor, Predict, Prepare, Aid) apply to all natural hazards, not just tropical storms."
-    },
-    {
-      "heading": "Case study: Typhoon Haiyan 2013 (Philippines) vs Hurricane Katrina 2005 (USA)",
-      "content": "You need a detailed tropical storm case study. <strong>Typhoon Haiyan (2013)</strong> struck the Philippines (a <strong>Lower Income Country / NEE</strong>) in November 2013. It was one of the most powerful tropical storms ever recorded, with wind speeds of 315 km/h. It killed over <strong>6,000 people</strong>, displaced 4 million, and destroyed 600,000 homes. The storm surge in Tacloban was over 5 metres. Challenges in responding included: remote islands difficult to reach; weak infrastructure collapsed; international aid was slow to arrive; political issues hindered coordination. Long-term recovery was slow and uneven. By contrast, <strong>Hurricane Katrina 2005</strong> struck the Gulf Coast of the <strong>USA (HIC)</strong>, causing around 1,800 deaths and $125 billion in damage. Although warning systems were in place, the New Orleans levee system failed — showing that even HICs can struggle. However, the USA's wealth allowed faster recovery, and the response highlighted inequality (poorer, predominantly Black communities suffered most). The comparison shows that <strong>wealth reduces vulnerability</strong> but does not eliminate risk entirely.",
-      "examFlag": true,
-      "cardFlag": true,
-      "diagram": null,
-      "writeBullets": [
-        "Typhoon Haiyan 2013 — Philippines (LIC/NEE); 315 km/h winds; 6,000+ deaths; 4 million displaced",
-        "Storm surge of 5m+ hit Tacloban city, causing catastrophic coastal flooding",
-        "Response challenges — remote islands, collapsed infrastructure, slow international aid",
-        "Hurricane Katrina 2005 — USA (HIC); ~1,800 deaths; $125 billion damage; levee failure",
-        "HIC advantage — faster recovery, more resources; but inequality visible in who suffered most",
-        "Key lesson — wealth reduces vulnerability, but preparation matters more than wealth alone"
-      ],
-      "keyTerms": [
-        {
-          "term": "NEE",
-          "def": "Newly Emerging Economy — a country transitioning from low to middle income (e.g. Philippines)"
-        },
-        {
-          "term": "Levee",
-          "def": "An embankment built to prevent river or coastal flooding; failed during Katrina in New Orleans"
-        },
-        {
-          "term": "Vulnerability",
-          "def": "How much harm a population will suffer from a hazard, shaped by wealth, governance, and preparation"
-        }
-      ],
-      "memTip": "Haiyan: H for Huge destruction (6,000+ dead), Philippines. Katrina: K for Katrina killed 1,800, USA — smaller death toll but massive economic cost.",
-      "tutor_note": "When comparing LIC and HIC case studies, don't just say 'HICs cope better' — that's too vague. Explain exactly why: early warning systems, building standards, evacuation routes, government capacity. And mention cases where HICs also struggled (Katrina levees) to show nuanced thinking."
-    },
-    {
-      "heading": "UK extreme weather: is it getting worse?",
-      "content": "The UK is not immune to extreme weather. Events such as the <strong>2013–14 winter floods</strong> — when the Somerset Levels were underwater for weeks — and the <strong>2022 heatwave</strong> (40.3°C recorded for the first time) suggest weather is becoming more extreme. The causes are linked to <strong>jet stream</strong> behaviour: the polar jet stream is a fast-moving ribbon of air high in the atmosphere that steers weather systems. When it weakens or becomes more 'wavy' (a looping path rather than a straight one), weather systems stall over one area for longer, producing prolonged rain or prolonged drought. Evidence links jet stream instability to <strong>Arctic warming</strong> (reducing the temperature difference that drives the jet stream). The <strong>social impacts</strong> of UK extreme weather include disruption to transport, school closures, and health impacts (hypothermia, heatstroke). <strong>Economic impacts</strong> include crop damage, flooded businesses, and insurance costs. <strong>Environmental impacts</strong> include soil erosion, flooding of habitats, and stress on wildlife. Future projections suggest wetter winters, hotter drier summers, and more frequent extreme events in the UK.",
-      "examFlag": true,
-      "cardFlag": false,
-      "diagram": null,
-      "writeBullets": [
-        "2013–14 winter floods — Somerset Levels flooded for weeks; widespread transport disruption",
-        "2022 heatwave — 40.3°C recorded in UK for first time; health and infrastructure stress",
-        "Jet stream — high-altitude wind belt that steers UK weather; when wavy, systems stall",
-        "Arctic warming — reduces temperature gradient that drives jet stream, causing instability",
-        "Social impacts — transport disruption, school closures, health risks",
-        "Future projections — wetter winters, hotter drier summers, more frequent extremes"
-      ],
-      "keyTerms": [
-        {
-          "term": "Jet stream",
-          "def": "A fast-moving ribbon of wind high in the atmosphere that steers weather systems across the UK"
-        },
-        {
-          "term": "Somerset Levels",
-          "def": "Low-lying wetland in southwest England; severely flooded in 2013–14 winter"
-        },
-        {
-          "term": "Extreme weather",
-          "def": "Weather that is significantly outside the normal range, causing disruption or damage"
-        }
-      ],
-      "memTip": "Remember SEE for impact categories: Social (people), Economic (money), Environmental (nature). Cover your notes and write two specific impacts in each category for UK extreme weather.",
-      "tutor_note": "For UK extreme weather questions, always link to climate change — examiners want you to show that you understand this isn't random bad luck, but part of a wider trend. Mentioning jet stream behaviour and Arctic warming will lift your answer above description into explanation."
-    }
-  ],
-  "tables": [
-    {
-      "title": "Tropical storm impacts and responses: LIC vs HIC comparison",
-      "examFlag": true,
-      "headers": [
-        "Aspect",
-        "LIC/NEE example: Typhoon Haiyan 2013 (Philippines)",
-        "HIC example: Hurricane Katrina 2005 (USA)"
-      ],
-      "rows": [
-        [
-          "Death toll",
-          "6,000+ killed",
-          "~1,800 killed"
-        ],
-        [
-          "People displaced",
-          "4 million displaced",
-          "~1 million evacuated (many did not return)"
-        ],
-        [
-          "Infrastructure damage",
-          "600,000+ homes destroyed; roads and ports collapsed",
-          "New Orleans levees failed; widespread flooding"
-        ],
-        [
-          "Warning systems",
-          "Some warning given; many could not evacuate in time due to poverty",
-          "5-day warning issued; evacuation ordered"
-        ],
-        [
-          "Immediate response",
-          "International aid slow to arrive; access blocked by damaged roads",
-          "FEMA and National Guard deployed; response criticised for delays"
-        ],
-        [
-          "Long-term recovery",
-          "Slow and uneven; some areas still recovering years later",
-          "Faster due to greater financial resources, though inequalities exposed"
-        ],
-        [
-          "Key lesson",
-          "Poverty increases vulnerability; remote geography worsened access",
-          "Wealth helps, but poor planning and inequality still cost lives"
-        ]
-      ]
+      "memTip": "Stronger: likely. More: not sure. Further: maybe.",
+      "tutor_note": "Use careful words, such as might or is likely to. The number of storms is the uncertain part."
     }
   ],
   "checkpoints": {
-    "1": {
-      "question": "Why do tropical storms form between 5° and 20° from the equator, rather than at the equator itself?",
+    "0": {
+      "question": "Why is there heavy rain near the Equator?",
       "options": [
-        "Sea temperatures are higher at 5–20° than at the equator",
-        "The equator has no Coriolis effect, so storms cannot spin and form there",
-        "There is too much rainfall at the equator to allow storms to develop",
-        "Trade Winds are absent at the equator so storms have no energy source"
+        "Hot air rises, cools, and its water vapour condenses",
+        "Cold air sinks there and squeezes the water out",
+        "The Equator is closer to the Sun, so clouds melt",
+        "High pressure pushes rain down on to the ground"
       ],
-      "correct": 1,
-      "correctFeedback": "Correct. At the equator, the Coriolis effect is zero — there is no force to start the rotation that a tropical storm needs. Between 5–20°, the Coriolis effect is strong enough to spin the rising air into a storm, while sea temperatures are still above 27°C.",
-      "wrongFeedback": "The key is the Coriolis effect. At the equator, Earth's rotation produces no deflecting force on moving air — so rising air just goes straight up and can't spin into a tropical storm. The 5–20° zone gives enough Coriolis effect to generate rotation while the sea is still warm enough (>27°C) to fuel the storm."
+      "correct": 0,
+      "correctFeedback": "Right. Rising air cools, so its water vapour turns into cloud and rain.",
+      "wrongFeedback": "Not quite. Air rises at the Equator, so pressure is low. As it cools, water vapour condenses into cloud and heavy rain."
+    },
+    "1": {
+      "question": "Which way does wind blow?",
+      "options": [
+        "From high pressure to low pressure",
+        "From low pressure to high pressure",
+        "From cold places to colder places",
+        "From the Equator to the nearest sea"
+      ],
+      "correct": 0,
+      "correctFeedback": "Right. Air moves from high pressure to low pressure.",
+      "wrongFeedback": "Not quite. Air moves from where pressure is high to where it is low."
+    },
+    "2": {
+      "question": "Why do tropical storms not form right on the Equator?",
+      "options": [
+        "The effect of the Earth's spin is too weak there",
+        "The sea there is always much too cold for them",
+        "The air there never rises, so no clouds can form",
+        "The land there is too high for storms to cross it"
+      ],
+      "correct": 0,
+      "correctFeedback": "Right. Without enough spin the storm cannot start to turn.",
+      "wrongFeedback": "Not quite. The sea is warm at the Equator and the air does rise. But the effect of the Earth's spin is too weak to turn the storm."
     },
     "3": {
-      "question": "Typhoon Haiyan (2013) killed over 6,000 people in the Philippines. Which factor MOST explains why the death toll was so high compared to similar storms hitting HICs?",
+      "question": "Where are the winds strongest in a tropical storm?",
       "options": [
-        "Haiyan was much larger than any storm that has hit a HIC",
-        "The Philippines had no warning systems at all",
-        "Poverty meant people could not evacuate, infrastructure was weak, and emergency response was limited",
-        "The storm hit at night when people were asleep"
+        "In the eye wall, around the calm centre",
+        "In the eye, right at the centre of it",
+        "In the outer bands, far from the centre",
+        "Over the land, once it has left the sea"
       ],
-      "correct": 2,
-      "correctFeedback": "Right. The Philippines had some warning, but poverty meant many could not leave, coastal communities had weak housing, and the government had limited emergency capacity. These socioeconomic factors explain the scale of the disaster far more than the storm's size.",
-      "wrongFeedback": "The Philippines did receive some warning, but poverty is the core explanation. People living in poverty cannot easily evacuate — they may have no transport, nowhere to go, and cannot afford to lose their property. Weak building standards mean homes collapse in storm surges. Limited government capacity slows emergency response. Poverty amplifies the physical hazard into a much greater disaster."
+      "correct": 0,
+      "correctFeedback": "Right. The eye wall has the strongest winds and the heaviest rain.",
+      "wrongFeedback": "Not quite. The eye is calm. The strongest winds are in the eye wall around it. A storm weakens over land."
+    },
+    "4": {
+      "question": "Which change are scientists least sure about?",
+      "options": [
+        "How many tropical storms there will be",
+        "Whether the strongest storms get stronger",
+        "Whether the world's seas are warming up",
+        "Whether warm seas give storms their energy"
+      ],
+      "correct": 0,
+      "correctFeedback": "Right. There is no clear change so far in the total number.",
+      "wrongFeedback": "Not quite. Warm seas do give storms energy, and stronger storms are likely. The number of storms is the uncertain part."
     }
   },
   "commonMistakes": [
-    "Saying tropical storms form 'at the equator' — they don't. The Coriolis effect is zero at the equator so storms can't spin; they form between 5° and 20° where Coriolis is present and sea temperatures are still above 27°C.",
-    "Describing the eye of a tropical storm as the most dangerous part — the eye is calm with low pressure and clear skies. The eye wall is the most dangerous zone, with the strongest winds and heaviest rain.",
-    "Confusing primary and secondary effects — primary effects are the direct results of the storm (wind damage, flooding). Secondary effects are consequences of those primary effects (disease, homelessness). Keep them clearly separated.",
-    "Giving vague case study answers — 'the Philippines is a poor country so more people died' earns limited marks without specific data. Use 6,000+ deaths, 315 km/h winds, 5m storm surge, 4 million displaced.",
-    "Forgetting that weather and climate are different — weather is short-term (day to day), climate is the long-term average pattern (30+ years). Extreme weather events are evidence for climate change but are not the same as climate."
+    "Saying the Equator is hotter because it is closer to the Sun. Its sunlight comes straight down.",
+    "Mixing up the pressures. Rising air is low pressure; sinking air is high.",
+    "Leaving the sea out. A tropical storm needs warm SEA water.",
+    "Saying that climate change will certainly bring more storms. Stronger is likely; more is uncertain."
   ],
   "examTips": [
-    "For tropical storm formation questions, always give all four conditions (sea temp >27°C, 5–20° location, Coriolis effect, low wind shear) and explain what each one contributes — don't just list them.",
-    "Case study answers must include specific named data — death tolls, storm intensity, named places, specific responses. 'A lot of people died' will not earn marks above Level 1.",
-    "When evaluating responses to tropical storms, use the four categories: Monitor, Predict, Prepare, Aid — this gives your answer a clear structure and shows you understand the full range of strategies.",
-    "For UK extreme weather questions, always link to climate change and the jet stream. Show that you understand this is part of a broader pattern, not just a one-off event.",
-    "In a 6-mark comparison question between LIC and HIC responses, aim for at least three clear points of comparison with evidence, and always end with a conclusion about the most important factor explaining the difference."
+    "For a chain question, make each step cause the next.",
+    "Give the number for the sea: about 27°C or more.",
+    "For climate change and storms, cover strength, number and place."
   ],
   "revisionCardBullets": [
-    "Three atmospheric cells per hemisphere: Hadley (0–30°), Ferrel (30–60°), Polar (60–90°)",
-    "ITCZ — rising air at equator creates low pressure, cloud, and heavy rain",
-    "Deserts at 30° — descending dry air from Hadley Cell creates high pressure",
-    "Tropical storm formation: sea temp >27°C, 5–20° latitude, Coriolis effect, low wind shear",
-    "Storm structure: eye (calm, low pressure), eye wall (strongest winds), spiral rain bands",
-    "Primary effects: wind damage, storm surge, flooding, landslides, deaths",
-    "Secondary effects: disease, homelessness, economic losses, infrastructure loss",
-    "Responses: Monitor (satellites), Predict (computer models), Prepare (evacuation), Aid (relief)",
-    "Typhoon Haiyan 2013 (Philippines/LIC): 315 km/h winds, 6,000+ deaths, 4 million displaced",
-    "Hurricane Katrina 2005 (USA/HIC): ~1,800 deaths, $125bn damage, levee failure",
-    "UK extreme weather: 2013–14 Somerset floods; 2022 heatwave (40.3°C record)",
-    "Jet stream instability — Arctic warming reduces temperature gradient, causing wavy jet stream and stalled weather"
+    "Equator: air rises, low pressure, heavy rain",
+    "30°: air sinks, high pressure, deserts",
+    "Wind blows from high to low pressure; trade winds blow back to the Equator",
+    "Tropical storms: sea about 27°C or more, between about 5° and 30°",
+    "Eye: calm. Eye wall: strongest winds. Bands of cloud outside",
+    "Storm loses energy over land or cooler sea",
+    "Climate change: stronger likely, number uncertain, places may shift"
   ],
-  "videos": [
-    {
-      "title": "Tropical Storms — GCSE Geography",
-      "url": "https://www.youtube.com/results?search_query=aqa+gcse+geography+tropical+storms+mrevansgeography",
-      "source": "MrEvansGeography",
-      "duration": "~9 mins"
-    },
-    {
-      "title": "Weather Hazards — GCSE Geography",
-      "url": "https://www.youtube.com/results?search_query=aqa+gcse+geography+weather+hazards+cognito",
-      "source": "Cognito",
-      "duration": "~8 mins"
-    }
-  ],
-  "videoLinks": [
-    {
-      "searchQuery": "aqa gcse geography weather hazards tropical storms",
-      "label": "Weather Hazards — MrEvansGeography",
-      "source": "MrEvansGeography",
-      "icon": "▶",
-      "url": "https://www.youtube.com/results?search_query=aqa+gcse+geography+weather+hazards+mrevansgeography"
-    },
-    {
-      "searchQuery": "tropical storms weather hazards gcse geography",
-      "label": "Weather Hazards — BBC Bitesize",
-      "source": "BBC Bitesize",
-      "icon": "▶",
-      "url": "https://www.bbc.co.uk/bitesize/search?q=weather+hazards+tropical+storms+geography"
-    },
-    {
-      "searchQuery": "aqa gcse geography weather hazards tropical storms",
-      "label": "Weather Hazards — Cognito",
-      "source": "Cognito",
-      "icon": "▶",
-      "url": "https://www.youtube.com/results?search_query=aqa+gcse+geography+weather+hazards+tropical+storms+cognito"
-    }
-  ]
+  "videos": [],
+  "videoLinks": []
 }

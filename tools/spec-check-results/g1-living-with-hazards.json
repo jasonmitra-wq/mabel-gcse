@@ -1,0 +1,70 @@
+{
+  "lesson": "g1-living-with-hazards",
+  "source_file": "lessons/geography/g1-living-with-hazards.json",
+  "lesson_md5": "87c859371191c59b205f0cc635f4e544",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:45:34.043Z",
+  "specRefs_sent": [
+    "3.1.1.2"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 7515,
+    "output_tokens": 2769
+  },
+  "cost_usd": 0.08544,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-living-with-hazards",
+    "missing_spec_content": [
+      {
+        "specRef": "3.1.1.2 Key idea 1",
+        "spec_text": "Plate tectonics theory.",
+        "why": "The lesson does not teach plate tectonics theory. It is listed in the specification sections supplied, but the lesson appears to be scoped only to the third key idea (\"Management can reduce the effects of a tectonic hazard\")."
+      },
+      {
+        "specRef": "3.1.1.2 Key idea 1",
+        "spec_text": "Global distribution of earthquakes and volcanic eruptions and their relationship to plate margins.",
+        "why": "The lesson does not cover global distribution or the link to plate margins. \"a plate margin\" is mentioned only in passing in keyPoints[0].content."
+      },
+      {
+        "specRef": "3.1.1.2 Key idea 1",
+        "spec_text": "Physical processes taking place at different types of plate margin (constructive, destructive and conservative) that lead to earthquakes and volcanic activity.",
+        "why": "Constructive, destructive and conservative margins, and the processes at them, are not taught."
+      },
+      {
+        "specRef": "3.1.1.2 Key idea 2",
+        "spec_text": "Primary and secondary effects of a tectonic hazard.",
+        "why": "The lesson does not teach the primary and secondary effects distinction. Effects are listed only generally (\"People can be killed or hurt. Homes, crops and roads can be destroyed.\") and are not classified."
+      },
+      {
+        "specRef": "3.1.1.2 Key idea 2",
+        "spec_text": "Immediate and long-term responses to a tectonic hazard.",
+        "why": "Immediate and long-term responses are not taught."
+      },
+      {
+        "specRef": "3.1.1.2 Key idea 2",
+        "spec_text": "Use named examples to show how the effects and responses to a tectonic hazard vary between two areas of contrasting levels of wealth.",
+        "why": "There are no two contrasting named examples of effects and responses. The only reference to wealth is \"poorer places often have less of it\" (keyPoints[3].content)."
+      }
+    ],
+    "above_gcse": [],
+    "factual_errors": [],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [
+      {
+        "checkpoint": "0",
+        "key_point": "keyPoints[0].content: \"Hot rock under the ground gives geothermal energy. In Iceland it gave about 90% of the heat for homes in 2020.\"",
+        "why": "The correct option says \"Hot rock under the ground gives cheap heat\". The key point never says geothermal heat is cheap, so the word \"cheap\" in the answer is not supported by the key point it sits with."
+      }
+    ],
+    "not_checked": [
+      "All diagram fields are null, so there were no diagrams or images to check.",
+      "The source URLs in \"sources\" were not opened. These figures were checked only against my own knowledge, not against the cited pages: \"about 90% of home heating\" (Iceland), \"at least 5,000 lives\" (Pinatubo 1991), Japan 2011 trains and tsunami warnings, and Japanese building rules made stricter in 1981.",
+      "The \"opened\" dates (\"2026-12-22\") on the sources could not be verified."
+    ]
+  }
+}

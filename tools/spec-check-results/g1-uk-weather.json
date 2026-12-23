@@ -1,0 +1,58 @@
+{
+  "lesson": "g1-uk-weather",
+  "source_file": "lessons/geography/g1-uk-weather.json",
+  "lesson_md5": "674ad5062d5a934efbe9cda8bf946832",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:47:06.988Z",
+  "specRefs_sent": [
+    "3.1.1.3"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 9098,
+    "output_tokens": 4941
+  },
+  "cost_usd": 0.135212,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-uk-weather",
+    "missing_spec_content": [
+      {
+        "specRef": "3.1.1.3 Key idea: Global atmospheric circulation helps to determine patterns of weather and climate",
+        "spec_text": "General atmospheric circulation model: pressure belts and surface winds.",
+        "why": "The lesson does not teach atmospheric circulation, pressure belts or surface winds. The title 'Extreme Weather in the UK' suggests this lesson covers only the UK part of 3.1.1.3, so this content may be in another lesson. That could not be confirmed from the material supplied."
+      },
+      {
+        "specRef": "3.1.1.3 Key idea: Tropical storms develop as a result of particular physical conditions",
+        "spec_text": "Global distribution of tropical storms (hurricanes, cyclones, typhoons). An understanding of the relationship between tropical storms and general atmospheric circulation. Causes of tropical storms and the sequence of their formation and development. The structure and features of a tropical storm. How climate change might affect the distribution, frequency and intensity of tropical storms.",
+        "why": "Tropical storms appear only as wrong answers or as contrasts. Examples are intro 'The UK does not get tropical storms like the Philippines' and checkpoints[0].wrongFeedback 'Typhoons and hurricanes form over warm tropical seas.' The lesson does not teach their distribution, causes, formation, structure or link to climate change. It may be covered elsewhere."
+      },
+      {
+        "specRef": "3.1.1.3 Key idea: Tropical storms have significant effects on people and the environment",
+        "spec_text": "Primary and secondary effects of tropical storms. Immediate and long-term responses to tropical storms. Use a named example of a tropical storm to show its effects and responses. How monitoring, prediction, protection and planning can reduce the effects of tropical storms.",
+        "why": "The lesson does not teach the effects of, responses to, or a named example of a tropical storm, nor monitoring, prediction, protection and planning. The only mention is the distractor in checkpoints[4].options[3], 'A typhoon in the Philippines killed about 6,300 people in 2013'. This may be covered in another lesson."
+      }
+    ],
+    "above_gcse": [],
+    "factual_errors": [],
+    "wrong_terms": [
+      {
+        "field": "keyPoints[3].heading",
+        "text": "Somerset Levels: cutting the risk",
+        "spec_term": "management strategies (\"how management strategies can reduce risk\")"
+      }
+    ],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "Claims dated after my knowledge could not be verified: keyPoints[4].content '2025 was the UK's warmest year since records began in 1884' and 'All four years from 2022 to 2025 are in the top five'; keyPoints[3].content 'It was not finished in 2026' and 'in early 2026 it flooded again'.",
+      "keyPoints[4].content 'In London, days over 30°C happen more than four times as often as in 1961 to 1990' and 'From 2015 to 2024 the winter half of the year was 16% wetter than in 1961 to 1990'. These rest on Met Office releases I could not check. The comparison period for the London figure (2016 to 2025, per the sources list) is not given in the content.",
+      "keyPoints[1].content 'South-west England and south Wales had their wettest winter since records began in 1836'. I could not confirm that the regional series starts in 1836 or that 2013-14 is the wettest winter in it.",
+      "Case-study figures could not be checked against the cited documents: keyPoints[2].content 'Around 175 homes were flooded', 'up to £147.5 million', 'Around 14,000 hectares were under water, mostly for three to four weeks', 'up to 12 weeks'; keyPoints[3].content 'About £80 million had been spent by 2024'.",
+      "keyPoints[2].content 'Muchelney and Thorney were cut off for months'. The duration could not be confirmed. Reports I know of suggest roughly two months or more, so 'for months' may overstate it.",
+      "None of the source URLs in the sources list were opened. All 'diagram' fields are null, so there were no images to check."
+    ]
+  }
+}

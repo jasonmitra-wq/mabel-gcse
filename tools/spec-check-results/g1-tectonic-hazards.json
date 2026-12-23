@@ -1,0 +1,69 @@
+{
+  "lesson": "g1-tectonic-hazards",
+  "source_file": "lessons/geography/g1-tectonic-hazards.json",
+  "lesson_md5": "6d808c48f200e57fdb02ca0486f2a42b",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:44:24.586Z",
+  "specRefs_sent": [
+    "3.1.1.2"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 7398,
+    "output_tokens": 3165
+  },
+  "cost_usd": 0.092892,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-tectonic-hazards",
+    "missing_spec_content": [
+      {
+        "specRef": "3.1.1.2",
+        "spec_text": "Primary and secondary effects of a tectonic hazard.",
+        "why": "The lesson does not teach the effects of earthquakes or volcanic eruptions. It does not separate primary effects from secondary effects."
+      },
+      {
+        "specRef": "3.1.1.2",
+        "spec_text": "Immediate and long-term responses to a tectonic hazard.",
+        "why": "No responses to a tectonic hazard are taught, whether immediate or long-term."
+      },
+      {
+        "specRef": "3.1.1.2",
+        "spec_text": "Use named examples to show how the effects and responses to a tectonic hazard vary between two areas of contrasting levels of wealth.",
+        "why": "There are no named hazard events, and there is no comparison between a richer area and a poorer area. Iceland, Japan and the San Andreas Fault appear only as locations of plate margins. They are not used as examples of effects or responses."
+      },
+      {
+        "specRef": "3.1.1.2",
+        "spec_text": "Reasons why people continue to live in areas at risk from a tectonic hazard.",
+        "why": "The lesson gives no reasons why people live in areas at risk, for example fertile soils, geothermal energy, tourism or family ties."
+      },
+      {
+        "specRef": "3.1.1.2",
+        "spec_text": "How monitoring, prediction, protection and planning can reduce the risks from a tectonic hazard.",
+        "why": "The lesson does not cover monitoring, prediction, protection or planning."
+      }
+    ],
+    "above_gcse": [
+      {
+        "field": "keyPoints[3].content",
+        "text": "The sinking plate lets out water. The water helps part of the mantle above to melt.",
+        "why": "This is flux melting. It is scientifically correct, but the specification only asks for the 'physical processes' at a destructive margin and does not require this mechanism. It may confuse a student who meets the simpler explanation that 'the sinking plate melts'. That simpler version is also listed as a wrong option in checkpoint 3 (about earthquakes), which adds to the possible confusion."
+      },
+      {
+        "field": "keyPoints[1].content",
+        "text": "It sits over a <strong>hot spot</strong>, where very hot rock rises under the middle of a plate.",
+        "why": "The specification links global distribution to plate margins and does not mention hot spots. This is a minor extension. It is useful as an exception to the pattern, but it is not required."
+      }
+    ],
+    "factual_errors": [],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "The source URLs in 'sources' could not be opened, so I could not confirm them against the pages. The figures used in the lesson are consistent with my own knowledge: 'About 81% of the world's largest earthquakes happen there' (keyPoints[1].content) and 'by about 5 cm a year' (keyPoints[4].content).",
+      "All 'diagram' fields are null. There were no images to check."
+    ]
+  }
+}

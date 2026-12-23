@@ -297,3 +297,11 @@ One line per real call: date | lesson | status | findings | tokens in/out | cost
 - 2026-12-15 | p8-solar-system | OK | missing_spec_content 3, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 0 | 4435/1508 | $0.0479
 - 2026-12-15 | p8-life-cycle-of-a-star | OK | missing_spec_content 2, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 0 | 5416/2135 | $0.0644
 - 2026-12-15 | p8-red-shift | OK | missing_spec_content 0, above_gcse 0, factual_errors 1, wrong_terms 0, checkpoint_mismatch 0, not_checked 1 | 4111/1507 | $0.0466
+- 2026-12-23 | g1-natural-hazards | OK | missing_spec_content 0, above_gcse 0, factual_errors 0, wrong_terms 0, checkpoint_mismatch 0, not_checked 2 | 4472/1570 | $0.0493
+- 2026-12-23 | g1-tectonic-hazards | OK | missing_spec_content 5, above_gcse 2, factual_errors 0, wrong_terms 0, checkpoint_mismatch 0, not_checked 2 | 7398/3165 | $0.0929
+- 2026-12-23 | g1-tectonic-effects | OK | missing_spec_content 5, above_gcse 0, factual_errors 3, wrong_terms 0, checkpoint_mismatch 0, not_checked 3 | 8804/4993 | $0.1351
+- 2026-12-23 | g1-living-with-hazards | OK | missing_spec_content 6, above_gcse 0, factual_errors 0, wrong_terms 0, checkpoint_mismatch 1, not_checked 3 | 7515/2769 | $0.0854
+- 2026-12-23 | g1-weather-hazards | OK | missing_spec_content 7, above_gcse 0, factual_errors 0, wrong_terms 0, checkpoint_mismatch 0, not_checked 3 | 7429/3203 | $0.0938
+- 2026-12-23 | g1-storm-effects | OK | missing_spec_content 9, above_gcse 2, factual_errors 2, wrong_terms 0, checkpoint_mismatch 0, not_checked 3 | 8216/4868 | $0.1302
+- 2026-12-23 | g1-uk-weather | OK | missing_spec_content 3, above_gcse 0, factual_errors 0, wrong_terms 1, checkpoint_mismatch 0, not_checked 6 | 9098/4941 | $0.1352
+- 2026-12-23 | g1-climate-change | OK | missing_spec_content 0, above_gcse 0, factual_errors 2, wrong_terms 9, checkpoint_mismatch 0, not_checked 2 | 9133/4051 | $0.1176

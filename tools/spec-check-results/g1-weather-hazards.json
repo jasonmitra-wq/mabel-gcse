@@ -1,0 +1,69 @@
+{
+  "lesson": "g1-weather-hazards",
+  "source_file": "lessons/geography/g1-weather-hazards.json",
+  "lesson_md5": "03bb513a0b9af521a448ee060efe2f4b",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:45:56.677Z",
+  "specRefs_sent": [
+    "3.1.1.3"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 7429,
+    "output_tokens": 3203
+  },
+  "cost_usd": 0.093776,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-weather-hazards",
+    "missing_spec_content": [
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Primary and secondary effects of tropical storms.",
+        "why": "The lesson does not teach the effects of tropical storms on people or the environment, either primary or secondary. The nearest it comes is one line on storm waves reaching further inland with higher sea level, in keyPoints[4].content."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Immediate and long-term responses to tropical storms.",
+        "why": "Responses to tropical storms are not covered anywhere in the lesson."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Use a named example of a tropical storm to show its effects and responses.",
+        "why": "No named tropical storm example is given."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "How monitoring, prediction, protection and planning can reduce the effects of tropical storms.",
+        "why": "The lesson does not teach monitoring, prediction, protection or planning."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "An overview of types of weather hazard experienced in the UK.",
+        "why": "UK weather hazards are not covered. The UK appears only in the remark on south-westerly winds bringing rain in keyPoints[1].content."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "An example of a recent extreme weather event in the UK to illustrate: • causes • social, economic and environmental impacts • how management strategies can reduce risk.",
+        "why": "No UK extreme weather event example is given, and the lesson does not cover its causes, impacts or management."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Evidence that weather is becoming more extreme in the UK.",
+        "why": "The lesson does not teach evidence that UK weather is becoming more extreme."
+      }
+    ],
+    "above_gcse": [],
+    "factual_errors": [],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "Could not open or verify the cited source URLs or the figures attributed to them in sources[].",
+      "Internal inconsistency, not judged an error: sources[2].figure says \"Tropical storms need sea water of at least 26.5 degrees Celsius\", while keyPoints[2].content says \"The water must be at least about 27°C\" and examTips[1] says \"Give the number for the sea: about 27°C or more.\" The lesson's own cited figure is 26.5°C. 'About 27°C' is commonly accepted at GCSE, but the lesson text does not match its source.",
+      "No diagrams are present (all keyPoints[].diagram are null), so there was nothing visual to check."
+    ]
+  }
+}

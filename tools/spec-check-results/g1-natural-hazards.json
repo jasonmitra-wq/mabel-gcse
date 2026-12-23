@@ -1,0 +1,32 @@
+{
+  "lesson": "g1-natural-hazards",
+  "source_file": "lessons/geography/g1-natural-hazards.json",
+  "lesson_md5": "d3c180f683c67fb710740866bb2928f1",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:44:09.660Z",
+  "specRefs_sent": [
+    "3.1.1.1"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 4472,
+    "output_tokens": 1570
+  },
+  "cost_usd": 0.049288,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-natural-hazards",
+    "missing_spec_content": [],
+    "above_gcse": [],
+    "factual_errors": [],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "sources[0]: the cited source ('US National Hurricane Center staff, Common Misperceptions (reprinted by WeatherNation)', url 'https://www.weathernationtv.com/news/hurricanes-common-misperceptions-heard-from-the-national-hurricane-center') could not be opened. I cannot confirm that it supports the figure 'After one storm or flood, another can follow soon: each year has its own chance', or the opened date '2026-12-22'.",
+      "keyPoints[0-2].diagram: all are null, so there were no diagrams or images to check."
+    ]
+  }
+}

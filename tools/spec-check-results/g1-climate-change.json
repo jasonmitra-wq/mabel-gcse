@@ -1,0 +1,91 @@
+{
+  "lesson": "g1-climate-change",
+  "source_file": "lessons/geography/g1-climate-change.json",
+  "lesson_md5": "6a06a4c7dbaf7a50271525f7ae77a607",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:47:51.740Z",
+  "specRefs_sent": [
+    "3.1.1.4"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 9133,
+    "output_tokens": 4051
+  },
+  "cost_usd": 0.117552,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-climate-change",
+    "missing_spec_content": [],
+    "above_gcse": [],
+    "factual_errors": [
+      {
+        "field": "keyPoints[2].content",
+        "text": "Some gases in the air trap heat. They are called <strong>greenhouse gases</strong>. The main ones are carbon dioxide and methane.",
+        "correction": "Water vapour is the biggest contributor to the natural greenhouse effect. Carbon dioxide and methane are the main greenhouse gases that people are adding to the air. The sentence should say this, for example: 'The main ones added by people are carbon dioxide and methane.'",
+        "basis": "own knowledge"
+      },
+      {
+        "field": "keyPoints[0].content",
+        "text": "<strong>Ice cores.</strong> These are long tubes of ice drilled from Antarctica.",
+        "correction": "Ice cores are drilled from ice sheets and glaciers, including Greenland and mountain glaciers, not only Antarctica. The lesson's own key-term definition says 'drilled from an ice sheet'. The content implies Antarctica is the only source. It is the source of the oldest cores.",
+        "basis": "own knowledge"
+      }
+    ],
+    "wrong_terms": [
+      {
+        "field": "keyPoints[2].content",
+        "text": "<strong>Farming.</strong> Cows give off methane, and so do flooded rice fields.",
+        "spec_term": "agriculture"
+      },
+      {
+        "field": "keyPoints[1].content",
+        "text": "<strong>Changes in the Sun.</strong> The Sun gives out slightly more heat at some times.",
+        "spec_term": "solar output"
+      },
+      {
+        "field": "keyPoints[1].content",
+        "text": "<strong>Volcanoes.</strong> A big eruption throws ash and gas high into the air.",
+        "spec_term": "volcanic activity"
+      },
+      {
+        "field": "keyPoints[2].content",
+        "text": "<strong>Burning fossil fuels.</strong> Coal, oil and gas are burned for electricity, transport and heating.",
+        "spec_term": "use of fossil fuels"
+      },
+      {
+        "field": "keyPoints[4].content",
+        "text": "<strong>Other ways to make energy.</strong> Wind, solar, water and nuclear power give off very little carbon dioxide.",
+        "spec_term": "alternative energy production"
+      },
+      {
+        "field": "revisionCardBullets[5]",
+        "text": "Mitigation: clean energy, carbon capture, trees, Paris Agreement 2015",
+        "spec_term": "alternative energy production"
+      },
+      {
+        "field": "keyPoints[5].content",
+        "text": "<strong>Farming.</strong> Farmers can grow crops that need less water.",
+        "spec_term": "change in agricultural systems"
+      },
+      {
+        "field": "keyPoints[5].content",
+        "text": "<strong>Water.</strong> Where water is short, people can store rain, mend leaks and use less.",
+        "spec_term": "managing water supply"
+      },
+      {
+        "field": "keyPoints[5].content",
+        "text": "<strong>Higher seas.</strong> Sea walls and barriers protect some places.",
+        "spec_term": "reducing risk from rising sea levels"
+      }
+    ],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "The cited source URLs were not opened. Sourced figures (Quaternary 2.58 million years, ice cores to 1.2 million years, 1.1°C and about 1.4°C warming, about 20 cm sea-level rise, Pinatubo cooling of about 0.5°C, Paris Agreement aims, Thames Barrier protecting about 1.4 million people) were checked only against own knowledge. The '15 times higher' deaths figure behind 'floods, droughts and storms killed far more people in the places least able to cope' could not be verified.",
+      "All keyPoints have \"diagram\": null, so there were no diagrams or images to check."
+    ]
+  }
+}

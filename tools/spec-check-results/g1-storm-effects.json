@@ -1,0 +1,103 @@
+{
+  "lesson": "g1-storm-effects",
+  "source_file": "lessons/geography/g1-storm-effects.json",
+  "lesson_md5": "2a0ea09880dfac9e9211f79efb5990e3",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-23T17:46:24.798Z",
+  "specRefs_sent": [
+    "3.1.1.3"
+  ],
+  "blocking_only": false,
+  "decided_file": null,
+  "model_returned": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 8216,
+    "output_tokens": 4868
+  },
+  "cost_usd": 0.130224,
+  "status": "OK",
+  "result": {
+    "lesson": "g1-storm-effects",
+    "missing_spec_content": [
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "General atmospheric circulation model: pressure belts and surface winds.",
+        "why": "The lesson does not teach pressure belts, surface winds or the atmospheric circulation model. The lesson is scoped to effects and responses, so this may be taught in another lesson, but that cannot be confirmed from what was supplied."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Global distribution of tropical storms (hurricanes, cyclones, typhoons).",
+        "why": "The lesson never says where tropical storms occur worldwide. It also never explains that hurricane, cyclone and typhoon are regional names for the same hazard. It uses 'typhoon' and 'cyclone' without explaining them."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "An understanding of the relationship between tropical storms and general atmospheric circulation.",
+        "why": "This is not covered."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Causes of tropical storms and the sequence of their formation and development.",
+        "why": "The lesson says only that a storm 'forms over warm seas' (basics[0].text). It does not teach the causes or the sequence of formation."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "The structure and features of a tropical storm.",
+        "why": "'the eye' is mentioned once in keyPoints[3].content, but the structure (eye, eyewall, spiral rain bands, etc.) is not taught."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "How climate change might affect the distribution, frequency and intensity of tropical storms.",
+        "why": "Climate change appears only in a tutor note. Its possible effect on tropical storms is not taught."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "An overview of types of weather hazard experienced in the UK.",
+        "why": "UK weather hazards are not covered."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "An example of a recent extreme weather event in the UK to illustrate: causes; social, economic and environmental impacts; how management strategies can reduce risk.",
+        "why": "No UK extreme weather example is given."
+      },
+      {
+        "specRef": "3.1.1.3",
+        "spec_text": "Evidence that weather is becoming more extreme in the UK.",
+        "why": "This is not covered."
+      }
+    ],
+    "above_gcse": [
+      {
+        "field": "keyPoints[1].content",
+        "text": "Winds reached about 315 km/h, averaged over one minute.",
+        "why": "The spec does not require the 'averaged over one minute' detail. Sources give different speeds depending on the averaging method (the sources list about 230 km/h over ten minutes). This could confuse a student who meets a different figure in a textbook."
+      },
+      {
+        "field": "keyPoints[3].content",
+        "text": "A forecast map often shows a <strong>cone</strong>. The cone shows where the centre of the storm may go.",
+        "why": "The forecast cone is not required by the spec. It is accurate and fairly simple, so the risk of confusion is low."
+      }
+    ],
+    "factual_errors": [
+      {
+        "field": "keyPoints[1].writeBullets[2]",
+        "text": "Secondary: 4.1 million left their homes; 30,000 boats lost or damaged; 33 million coconut trees hit",
+        "correction": "Boats lost or damaged and coconut trees damaged or destroyed are direct damage from the storm, so they are primary effects. The secondary effects are the consequences: fishers and farmers lost their income. keyPoints[1].content handles this better ('so fishers could not earn money'), and it puts the coconut trees under environmental effects, not secondary effects. The bullet as written teaches a misclassification.",
+        "basis": "own knowledge"
+      },
+      {
+        "field": "keyPoints[0].content",
+        "text": "Shops, farms and fishing boats are lost, so people have no work.",
+        "correction": "This sentence sits under 'Secondary effects'. The loss of shops, farms and boats is primary damage. Only the resulting loss of work is secondary. The sentence could lead students to call the destruction itself a secondary effect.",
+        "basis": "own knowledge"
+      }
+    ],
+    "wrong_terms": [],
+    "checkpoint_mismatch": [],
+    "not_checked": [
+      "The cited source URLs were not opened, so the figures (6,300 deaths, 4.1 million displaced, 1.1 million homes, 30,000 boats, 33 million coconut trees, 500,000 families, 40 m no-build zone) were checked only against own knowledge. They are broadly consistent with commonly cited figures.",
+      "Bangladesh 2007 death toll 'fewer than 3,500' (keyPoints[4].content): official and later estimates of Cyclone Sidr deaths vary between sources, some above 4,000. This could not be verified against the cited source.",
+      "No diagrams are included (all 'diagram' fields are null), so there was nothing to check."
+    ]
+  }
+}

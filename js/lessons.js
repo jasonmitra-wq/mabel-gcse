@@ -3,6 +3,11 @@
    One sub-topic at a time. Predict → learn → question → notes → next.
    ============================================================ */
 
+// 2026-12-23: she can move on from a notes page without ticking a box. true brings the tick back.
+const NOTES_TICK = false;
+// 2026-12-23: a teaching page shows a few sentences at a time, picture beside them; Next moves through the parts.
+// false shows the whole page at once, as before.
+const PAGE_PARTS = true, PART_WORDS = 45;
 const Lessons = (() => {
   let _current            = null;
   let _subtopicId         = '';
@@ -199,6 +204,7 @@ const Lessons = (() => {
 
     _steps   = _buildSteps(data);
     _stepIdx = 0;
+    _parts = null;
     _renderStep();
     // Silver (evidence layer, step 6): no popup at the start of a lesson. The
     // lesson's last step has a corner slot for it, at the natural break.
@@ -307,7 +313,7 @@ const Lessons = (() => {
     }
 
     // Nav footer
-    const needsGate = (step.type === 'kp-check' || step.type === 'kp-notes' || step.type === 'table') && !isLast;
+    const needsGate = (step.type === 'kp-check' || (NOTES_TICK && (step.type === 'kp-notes' || step.type === 'table'))) && !isLast;
     const nextBtnId = 'stepNextBtn';
     const gatedAttrs = needsGate ? `data-gated="true" title="${step.type === 'kp-check' ? 'Answer the question above first' : 'Tick the box above first'}"` : '';
 
@@ -343,6 +349,8 @@ const Lessons = (() => {
 
     // Wrap first occurrence of each glossary term in this step
     if (typeof Glossary !== 'undefined') Glossary.markupContainer(inner);
+
+    if (PAGE_PARTS && step.type === 'kp-read') _makeParts(inner);
 
     // Post-render hooks
     if (step.type === 'cards' && _current.revisionCardBullets?.length) {
@@ -641,7 +649,8 @@ const Lessons = (() => {
     if (preamble) {
       const rawText = preamble.replace(/<[^>]+>/g, '').trim();
       const clean = _splitPlainSentences(rawText).filter(s => !_EXAM_RE.test(s));
-      if (clean.length > 0) html += `<p class="kp-para">${clean.join(' ')}</p>`;
+      const by = PAGE_PARTS ? 2 : Math.max(clean.length, 1);
+      for (let k = 0; k < clean.length; k += by) html += `<p class="kp-para">${clean.slice(k, k + by).join(' ')}</p>`;
     }
     const listItems = items.map(({ term, definition }) =>
       `<li><span class="kp-list-bullet">•</span><strong>${term}</strong><span class="kp-list-sep"> — </span><span class="kp-list-def">${definition}</span></li>`
@@ -758,8 +767,8 @@ const Lessons = (() => {
     const vids = _watchable(_current.videoLinks);
     if (vids.length) {
       html += `<div class="kp-video-strip">
-        <span class="kp-video-strip-label">Watch to reinforce — search on YouTube or BBC Bitesize:</span>
-        <div class="kp-video-search-hint">🔍 <strong>${vids[0]?.searchQuery || ''}</strong></div>
+        <span class="kp-video-strip-label">${vids[0].searchQuery ? 'Watch to reinforce — search on YouTube or BBC Bitesize:' : 'Videos on this:'}</span>
+        ${vids[0].searchQuery ? `<div class="kp-video-search-hint">🔍 <strong>${vids[0].searchQuery}</strong></div>` : ''}
         <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem">
           ${vids.map(v => `<a class="kp-video-chip" href="${v.url}" target="_blank" rel="noopener">▶ ${v.source || v.label}</a>`).join('')}
         </div>
@@ -845,30 +854,25 @@ const Lessons = (() => {
     return `
       <div>
         <p style="font-size:13px;font-weight:600;color:var(--amber);margin-bottom:0.75rem;letter-spacing:0.08em;display:flex;align-items:center;gap:0.45rem">${Icons.inline('notes', 18)} Write these into your notes</p>
-        ${hasBullets ? `<ul style="list-style:none;padding:0;margin:0 0 0.85rem;display:flex;flex-direction:column;gap:0.6rem">
-          ${kp.writeBullets.map(b => {
-            const dash = b.indexOf(' — ');
-            if (dash !== -1) {
-              const term = b.slice(0, dash);
-              const def  = b.slice(dash + 3);
-              return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:700;font-size:18px;color:var(--k-ffffff, #fff)">${term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:17px;color:var(--k-ffffff-85, rgba(255,255,255,0.85))">${def}</span></li>`;
-            }
-            return `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--amber);font-weight:700;font-size:14px">•</span><span style="font-weight:400;font-size:17px;color:var(--k-ffffff-85, rgba(255,255,255,0.85))">${b}</span></li>`;
-          }).join('')}
-        </ul>` : ''}
-        ${hasTerms ? `
-          <p style="font-size:13px;font-weight:600;color:var(--teal);margin-bottom:0.5rem;letter-spacing:0.08em;display:flex;align-items:center;gap:0.45rem">${Icons.inline('key', 18)} Key terms</p>
-          <ul style="list-style:none;padding:0;margin:0 0 0.85rem;display:flex;flex-direction:column;gap:0.55rem">
-            ${kp.keyTerms.map(t => `<li style="line-height:1.65;padding-left:1.1rem;position:relative"><span style="position:absolute;left:0;color:var(--muted);font-weight:300;font-size:15px">→</span><span style="font-weight:700;font-size:16px;color:var(--teal)">${t.term}</span><span style="color:var(--muted);font-weight:400"> — </span><span style="font-weight:400;font-size:15px;color:var(--k-ffffff-80, rgba(255,255,255,0.80))">${_cleanKeyTermDef(t.term, t.def)}</span></li>`).join('')}
-          </ul>` : ''}
-        ${kp.memTip ? `<div class="mem-tip-box">💡 <strong>Memory tip:</strong> ${kp.memTip}</div>` : ''}
-        ${kp.tutor_note ? `<div style="border-left:3px solid var(--purple);background:var(--k-c77dff-08, rgba(199,125,255,0.08));border-radius:0 6px 6px 0;padding:12px 16px;margin-bottom:1rem;font-size:16px;color:var(--k-f0ead6, #F0EAD6);line-height:1.7">${kp.tutor_note}</div>` : ''}
-        <label class="done-check-label">
+        ${hasBullets ? `<dl class="note-rows">${kp.writeBullets.map(b => {
+          // "term — meaning" and "Term: meaning" line up in two columns; anything else runs the full width.
+          const m = b.match(/^(.{2,42}?)(?: — |: )(.+)$/s);
+          return m ? `<div><dt>${m[1]}</dt><dd>${m[2]}</dd></div>` : `<div class="note-wide"><dd>${b}</dd></div>`;
+        }).join('')}</dl>` : ''}
+        ${hasTerms ? `<details class="note-terms"${hasBullets ? '' : ' open'}><summary>Key words and what they mean (${kp.keyTerms.length})</summary>
+          <dl class="note-rows">${kp.keyTerms.map(t => `<div><dt>${t.term}</dt><dd>${_cleanKeyTermDef(t.term, t.def)}</dd></div>`).join('')}</dl>
+        </details>` : ''}
+        ${kp.memTip ? `<div class="mem-tip-box"><strong>Memory tip:</strong> ${kp.memTip}</div>` : ''}
+        ${_noteForHer(kp.tutor_note) ? `<div style="border-left:3px solid var(--purple);background:var(--k-c77dff-08, rgba(199,125,255,0.08));border-radius:0 6px 6px 0;padding:12px 16px;margin-bottom:1rem;font-size:16px;color:var(--k-f0ead6, #F0EAD6);line-height:1.7"><strong>Exam tip:</strong> ${kp.tutor_note}</div>` : ''}
+        ${NOTES_TICK ? `<label class="done-check-label">
           <input type="checkbox" id="stepDoneCheck" onchange="Lessons._tryUnlockNext()">
           <span>Done — I've written these into my notes</span>
-        </label>
+        </label>` : `<p class="note-nudge">Write these in your notes in your own words. It helps you remember them.</p>`}
       </div>`;
   }
+
+  // Some tutor notes were written to a teacher ("Ask the student..."). She never sees those.
+  function _noteForHer(n) { return !!n && !/\b(students?|pupils?|learners?|insist|emphasise)\b/i.test(n); }
 
   function _renderTableStep(step) {
     const t = step.table;
@@ -881,11 +885,11 @@ const Lessons = (() => {
           <tbody>${t.rows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody>
         </table>
       </div>
-      <p style="font-size:0.95rem;font-weight:700;color:var(--amber);margin-bottom:0.75rem;letter-spacing:0.03em">📋 COPY THIS TABLE INTO YOUR NOTES — every column, every row.</p>
-      <label class="done-check-label">
+      <p style="font-size:0.95rem;font-weight:700;color:var(--amber);margin-bottom:0.75rem;letter-spacing:0.03em">${NOTES_TICK ? '📋 COPY THIS TABLE INTO YOUR NOTES — every column, every row.' : 'Copy this table into your notes. It helps you remember it.'}</p>
+      ${NOTES_TICK ? `<label class="done-check-label">
         <input type="checkbox" id="stepDoneCheck" onchange="Lessons._tryUnlockNext()">
         <span>Done — I've copied the table</span>
-      </label>`;
+      </label>` : ''}`;
   }
 
   function _renderDiagramStep(step) {
@@ -1070,8 +1074,69 @@ const Lessons = (() => {
       </div>`;
   }
 
+  // ── One part of a page at a time ───────────────────────────
+  let _parts = null;   // { els, at } for the page on screen, or null
+  let _fromBack = false;
+  function _makeParts(inner) {
+    _parts = null;
+    const kp = inner.querySelector('.kp'); if (!kp) return;
+    const words = e => e.textContent.trim().split(/\s+/).length;
+    const rest = [...kp.children].filter(e => !e.classList.contains('kp-header'));
+    const pics = rest.filter(e => e.classList.contains('diag-plate')), strip = rest.filter(e => e.classList.contains('kp-video-strip'));
+    let blocks = [];
+    rest.filter(e => !pics.includes(e) && !strip.includes(e)).forEach(e => {
+      const li = e.tagName === 'UL' ? [...e.children] : [];
+      if (li.length > 1 && words(e) > 30) {
+        // A long list is shared out: up to four items, or about 30 words, at a time.
+        let u = null, w = 0;
+        li.forEach(x => {
+          const n = words(x);
+          if (!u || u.children.length > 3 || w + n > 30) { u = e.cloneNode(false); w = 0; blocks.push(u); }
+          u.appendChild(x); w += n;
+        });
+      } else blocks.push(e);
+    });
+    const groups = [];
+    let n = 0;
+    blocks.forEach((b, k) => {
+      const w = words(b), prev = blocks[k - 1], first = b.firstChild;
+      const topic = b.tagName === 'P' && first && first.nodeName === 'STRONG' && /[.:?]$/.test(first.textContent.trim());
+      const joined = prev && /:$/.test(prev.textContent.trim());   // "Common examples:" stays with its list
+      if (!groups.length || (!joined && (n + w > PART_WORDS || (topic && n > 18)))) { groups.push([]); n = 0; }
+      groups[groups.length - 1].push(b); n += w;
+    });
+    const size = g => g.reduce((a, b) => a + words(b), 0);
+    for (let k = groups.length - 1; k > 0; k--) if (size(groups[k]) < 12) { groups[k - 1].push(...groups[k]); groups.splice(k, 1); }
+    const grid = document.createElement('div'); grid.className = 'kp-grid' + (pics.length ? ' has-pic' : '');
+    const text = document.createElement('div'); text.className = 'kp-text'; grid.appendChild(text);
+    const els = groups.map(g => { const d = document.createElement('div'); d.className = 'kp-part'; g.forEach(b => d.appendChild(b)); text.appendChild(d); return d; });
+    if (pics.length) { const d = document.createElement('div'); d.className = 'kp-pics'; pics.forEach(x => d.appendChild(x)); grid.appendChild(d); }
+    kp.appendChild(grid); strip.forEach(x => kp.appendChild(x));
+    if (els.length < 2) return;
+    const foot = document.createElement('div'); foot.className = 'kp-part-foot';
+    foot.innerHTML = '<span class="kp-part-count"></span><button type="button" class="kp-part-all">Show it all</button>';
+    foot.querySelector('button').onclick = _showAllParts; text.appendChild(foot);
+    const btn = document.getElementById('stepNextBtn');
+    _parts = { els, at: _fromBack ? els.length - 1 : 0, label: btn ? btn.innerHTML : '' };
+    _showPart();
+  }
+  function _showPart() {
+    const { els, at, label } = _parts, btn = document.getElementById('stepNextBtn'), last = at === els.length - 1;
+    els.forEach((e, k) => { e.hidden = k !== at; });
+    document.querySelector('.kp-part-count').textContent = `Part ${at + 1} of ${els.length}`;
+    if (btn) btn.innerHTML = last ? label : 'Next part →';
+  }
+  function _showAllParts() {
+    if (!_parts) return;
+    const btn = document.getElementById('stepNextBtn');
+    _parts.els.forEach(e => { e.hidden = false; });
+    if (btn) btn.innerHTML = _parts.label;
+    document.querySelector('.kp-part-foot').remove(); _parts = null;
+  }
+
   // ── Navigation ─────────────────────────────────────────────
   function _nextStep() {
+    if (_parts && _parts.at < _parts.els.length - 1) { _parts.at++; _showPart(); return; }
     const nextBtn = document.getElementById('stepNextBtn');
     if (nextBtn?.dataset?.gated) {
       // Never a dead button: say what opens it.
@@ -1081,6 +1146,7 @@ const Lessons = (() => {
     }
     if (_stepIdx < _steps.length - 1) {
       _stepIdx++;
+      _parts = null;
       _renderStep();
       // Build feedback buttons on cards step
       const step = _steps[_stepIdx];
@@ -1091,9 +1157,12 @@ const Lessons = (() => {
   }
 
   function _prevStep() {
+    if (_parts && _parts.at > 0) { _parts.at--; _showPart(); return; }
     if (_stepIdx > 0) {
       _stepIdx--;
+      _parts = null; _fromBack = true;
       _renderStep();
+      _fromBack = false;
     }
   }
 
@@ -1234,7 +1303,7 @@ const Lessons = (() => {
         Diagram not yet available
       </div>
       ${cap ? `<p class="diag-plate-caption">${cap}</p>` : ''}
-      ${showExamTip ? `<p class="diag-plate-examtip">⚠️ Diagrams like this come up in questions — sketch this in your notes.</p>` : ''}
+      ${showExamTip ? `<p class="diag-plate-examtip">Diagrams like this come up in questions. Sketch it in your notes.</p>` : ''}
     </div>`;
   }
 

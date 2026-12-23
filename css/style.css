@@ -176,7 +176,7 @@ body::before {
   margin-bottom: 0.45rem;
 }
 .subtopic-card:hover { border-color: var(--teal); background: var(--k-4ecfaa-05, rgba(78,207,170,0.05)); transform: translateX(3px); }
-.subtopic-card.unavailable { opacity: 0.38; cursor: not-allowed; }
+.subtopic-card.unavailable { opacity: 0.75; cursor: not-allowed; }
 .subtopic-card.unavailable:hover { transform: none; border-color: var(--border2); background: var(--s1); }
 .subtopic-card.done .st-name { color: var(--teal); }
 .st-check { font-size: 0.85rem; flex-shrink: 0; color: var(--muted); width: 18px; }
@@ -1141,3 +1141,27 @@ dfn { font-style: normal; font-weight: 700; color: var(--teal); }
 .prereq-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
 .prereq-actions .btn { margin: 0; }
 .prereq-card ul.prereq-terms { max-height: 45vh; overflow-y: auto; margin: 0; padding-right: 0.25rem; }
+
+/* The notes page (2026-12-23): terms and meanings in two lined-up columns; the key words folded away until wanted. */
+.note-rows { margin: 0 0 1rem; }
+.note-rows > div { display: grid; grid-template-columns: minmax(8rem, 13rem) 1fr; gap: 0.2rem 1.25rem; padding: 0.55rem 0; border-top: 1px solid var(--border); }
+.note-rows > div:last-child { border-bottom: 1px solid var(--border); }
+.note-rows dt { font-weight: 700; color: var(--text); font-size: 1.06rem; line-height: 1.5; }
+.note-rows dd { margin: 0; color: var(--text); font-size: 1.06rem; line-height: 1.5; }
+.note-rows .note-wide { grid-template-columns: 1fr; }
+.note-terms { margin: 0 0 1rem; }
+.note-terms > summary { cursor: pointer; padding: 0.6rem 0; color: var(--text); font-weight: 600; font-size: 1.02rem; }
+@media (max-width: 560px) { .note-rows > div { grid-template-columns: 1fr; } }
+
+/* A teaching page, a part at a time (2026-12-23): few words, larger, with the picture beside them. */
+.kp-part[hidden] { display: none; }
+.kp-part { min-height: 9rem; }
+.kp-part .kp-para, .kp-part li { font-size: 1.22rem; line-height: 1.6; }
+.kp-part-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1rem; color: var(--muted); font-size: 0.95rem; }
+.kp-part-all { background: none; border: 0; padding: 0.4rem 0; font: inherit; color: var(--text); text-decoration: underline; cursor: pointer; }
+.kp-pics .diag-plate { margin-top: 0; }
+@media (max-width: 899px) { .kp-grid.has-pic { display: flex; flex-direction: column; gap: 1.25rem; } .kp-part { min-height: 0; } }
+@media (min-width: 900px) {
+  .lesson-inner:has(.kp-grid.has-pic) { max-width: 1080px; }
+  .kp-grid.has-pic { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+}

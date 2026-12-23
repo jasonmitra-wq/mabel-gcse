@@ -147,6 +147,36 @@ LESSON SHAPE (all subjects):
 - The additions in docs/briefs/2026-10-19-pilot-feedback-v3-1.md, step
   1, apply to every lesson in every subject.
 
+REVIEW CYCLE (Jason, 2026-12-23; every topic, every subject). One audit, one
+correction, one confirmation, then the text is frozen. It adds no paid
+call and no extra read: steps c and d below are the audit. Where this
+differs from an older rule or brief, this wins.
+1. AUDIT. Once per topic, when all its lessons are written and the free
+   checks are clean. By someone who did not write them: spec-check, and
+   the lesson-auditor subagent where the runbook calls for it. All
+   findings go into ONE list before anything is changed.
+2. GRADE. The planning chat marks every finding once:
+   MUST FIX  a wrong fact; something the specification requires that is
+             missing; a question whose right answer is wrong, unfair or
+             not taught; anything unsafe or that breaks a rule on what
+             Mabel may see (exam board, her name, a made-up link).
+   DROP      everything else: wording, extra detail, nicer sources,
+             "thin" points that are taught. One line of reason. Not kept
+             as a to-do list.
+3. CORRECT. All MUST FIX items in one go, in one commit. Nothing else in
+   the lessons is touched.
+4. CONFIRM. Check only the changed fields, against the finding and its
+   source, by someone other than whoever made the correction. Re-run the
+   free checks. Do not re-read whole lessons or re-run the paid check.
+   A correction that is wrong is redone once. If it is still disputed it
+   goes to docs/ESCALATIONS.md for Jason, with a recommended answer.
+5. FREEZE. STATE says "text frozen", with the commit, and three counts:
+   found, fixed, dropped. After that the lesson text changes only if
+   Mabel gets stuck on it, a fact proves wrong, or Jason asks. Adding a
+   diagram, a script or a glossary entry is not a text change.
+No prompt asks for an open-ended review outside step 1. A fault noticed
+later goes in the report as one line; it does not start a new round.
+
 FIXED SEQUENCE (once per lesson, no repeats):
 a. Rewrite the lesson in the shape above. Keep the existing file's other
    fields (id, topic, basics, diagrams, revisionCardBullets, etc.).

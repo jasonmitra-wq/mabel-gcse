@@ -30,7 +30,7 @@ const blank = d => `<path d="${d}" fill="${PAPER}"/>`;
 const face = (d, sets = [], w = 2.2, c = INK) => blank(d) + sets.map(o => hatch(d, o.box || box4(d), o)).join('') + (w ? pth(d, c, w) : '');
 const label = (x, y, s, o = {}) => t(x, y, s, { size: 15, ...o });
 const leader = (x1, y1, x2, y2, c = INK) => line(x1, y1, x2, y2, c, 1.3) + `<circle cx="${r1(x2)}" cy="${r1(y2)}" r="3" fill="${c}"/>`;
-const write = (fs, path, D, note) => { const OUT = path.join(__dirname, '..', 'diagrams', 'physics'), only = process.argv[2];
+const write = (fs, path, D, note, subject = 'physics') => { const OUT = path.join(__dirname, '..', 'diagrams', subject), only = process.argv[2];
   for (const [id, [h, f]] of Object.entries(D)) { if (only && only !== id) continue; resetIds('h'); fs.writeFileSync(path.join(OUT, id + '.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 ${h}" role="img"><rect width="480" height="${h}" fill="${PAPER}"/>\n${f()}\n</svg>\n`); }
   console.log(Object.keys(D).length, note); };
 module.exports = { INK, PAPER, MUTED, BRASS, BLUE, RED, GREY, r1, rad, esc, line, dash, pth, poly, head, arrow, both, ray, t, title, hatch, arc, resetIds, FAINT, circ, ell, box4, blank, face, label, leader, write };

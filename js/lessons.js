@@ -8,6 +8,8 @@ const NOTES_TICK = false;
 // 2026-12-23: a teaching page shows a few sentences at a time, picture beside them; Next moves through the parts.
 // false shows the whole page at once, as before.
 const PAGE_PARTS = true, PART_WORDS = 45;
+// 2026-12-23: the same for the other long pages (first page, notes, mistakes, exam tips, cards, newer Electricity pages).
+const ALL_PARTS = true;
 const Lessons = (() => {
   let _current            = null;
   let _subtopicId         = '';
@@ -324,7 +326,7 @@ const Lessons = (() => {
         <button class="btn" onclick="showHome()">🏠 Home</button>
       </div>` : `
       <div class="step-nav">
-        ${_stepIdx > 0 ? `<button class="btn" onclick="Lessons._prevStep()">← Back</button>` : '<div></div>'}
+        ${_stepIdx > 0 ? `<button class="btn" onclick="Lessons._prevStep()">← Back</button>` : '<button class="btn" id="partBack" hidden onclick="Lessons._prevStep()">← Back</button>'}
         <button class="btn pri" id="${nextBtnId}" ${gatedAttrs} onclick="Lessons._nextStep()">
           ${nextLabel ? `Next: ${nextLabel} →` : 'Next →'}
         </button>
@@ -350,12 +352,14 @@ const Lessons = (() => {
     // Wrap first occurrence of each glossary term in this step
     if (typeof Glossary !== 'undefined') Glossary.markupContainer(inner);
 
-    if (PAGE_PARTS && step.type === 'kp-read') _makeParts(inner);
+    if (PAGE_PARTS && step.type === 'kp-read') _makeParts(inner, step.kp);
+    if (PAGE_PARTS && ALL_PARTS && step.type !== 'cards' && step.type !== 'kp-read') _makeMoreParts(inner, step.type);
 
     // Post-render hooks
     if (step.type === 'cards' && _current.revisionCardBullets?.length) {
       _buildCardList(_current.revisionCardBullets);
       if (typeof Glossary !== 'undefined' && Glossary.joinUnits) Glossary.joinUnits(document.getElementById('cardList'));
+      if (PAGE_PARTS && ALL_PARTS) _makeMoreParts(inner, 'cards');
     }
 
     // Scroll to top of panel
@@ -1077,12 +1081,14 @@ const Lessons = (() => {
   // ── One part of a page at a time ───────────────────────────
   let _parts = null;   // { els, at } for the page on screen, or null
   let _fromBack = false;
-  function _makeParts(inner) {
+  function _makeParts(inner, data) {
     _parts = null;
     const kp = inner.querySelector('.kp'); if (!kp) return;
     const words = e => e.textContent.trim().split(/\s+/).length;
     const rest = [...kp.children].filter(e => !e.classList.contains('kp-header'));
     const pics = rest.filter(e => e.classList.contains('diag-plate')), strip = rest.filter(e => e.classList.contains('kp-video-strip'));
+    // The heading and any caption share the screen, so they come out of the allowance.
+    const limit = Math.max(24, Math.min(PART_WORDS, 78 - words(kp.querySelector('h3')) - Math.max(0, ...pics.map(words))));
     let blocks = [];
     rest.filter(e => !pics.includes(e) && !strip.includes(e)).forEach(e => {
       const li = e.tagName === 'UL' ? [...e.children] : [];
@@ -1093,7 +1099,7 @@ const Lessons = (() => {
           const n = words(x);
           if (!u || u.children.length > 3 || w + n > 30) { u = e.cloneNode(false); w = 0; blocks.push(u); }
           u.appendChild(x); w += n;
-        });
+        }); e.remove();
       } else blocks.push(e);
     });
     const groups = [];
@@ -1102,7 +1108,8 @@ const Lessons = (() => {
       const w = words(b), prev = blocks[k - 1], first = b.firstChild;
       const topic = b.tagName === 'P' && first && first.nodeName === 'STRONG' && /[.:?]$/.test(first.textContent.trim());
       const joined = prev && /:$/.test(prev.textContent.trim());   // "Common examples:" stays with its list
-      if (!groups.length || (!joined && (n + w > PART_WORDS || (topic && n > 18)))) { groups.push([]); n = 0; }
+      const w2 = /:$/.test(b.textContent.trim()) && blocks[k + 1] ? w + words(blocks[k + 1]) : w;   // a lead-in line needs room for its list
+      if (!groups.length || (!joined && (n + w2 > limit || (topic && n > 18)))) { groups.push([]); n = 0; }
       groups[groups.length - 1].push(b); n += w;
     });
     const size = g => g.reduce((a, b) => a + words(b), 0);
@@ -1112,31 +1119,111 @@ const Lessons = (() => {
     const els = groups.map(g => { const d = document.createElement('div'); d.className = 'kp-part'; g.forEach(b => d.appendChild(b)); text.appendChild(d); return d; });
     if (pics.length) { const d = document.createElement('div'); d.className = 'kp-pics'; pics.forEach(x => d.appendChild(x)); grid.appendChild(d); }
     kp.appendChild(grid); strip.forEach(x => kp.appendChild(x));
-    if (els.length < 2) return;
-    const foot = document.createElement('div'); foot.className = 'kp-part-foot';
-    foot.innerHTML = '<span class="kp-part-count"></span><button type="button" class="kp-part-all">Show it all</button>';
-    foot.querySelector('button').onclick = _showAllParts; text.appendChild(foot);
+    // Two pictures: one at a time, changing where the text first uses a word that only the next picture has.
+    const defs = data.pictures || [], from = pics.map((e, k) => {
+      if (!k) return 0;
+      const id = e.id.replace('diag_', ''), def = defs.find(d => d.diagram === id) || {}, before = defs.filter(d => d.diagram !== id).flatMap(d => d.labels || []);
+      const own = (def.labels || []).filter(l => !before.includes(l)).map(l => l.toLowerCase());
+      const at = groups.findIndex(g => own.some(l => g.some(b => b.textContent.toLowerCase().includes(l))));
+      return at > 0 ? at : Math.round(k * groups.length / pics.length);
+    });
+    const order = pics.map((e, k) => k).sort((a, b) => from[a] - from[b]);
+    const picFor = n => pics[order.filter(k => from[k] <= n).pop() ?? 0];
+    _startParts(els.map((e, n) => pics.length > 1 ? [e, picFor(n)] : [e]), text, 'Part', 'Next part');
+  }
+  // groups: what shows on each part. Everything else on the page stays put.
+  function _startParts(groups, footIn, noun, next) {
+    if (groups.length < 2) return;
     const btn = document.getElementById('stepNextBtn');
-    _parts = { els, at: _fromBack ? els.length - 1 : 0, label: btn ? btn.innerHTML : '' };
+    const foot = document.createElement('div'); foot.className = 'kp-part-foot';
+    // The last page of a lesson has no Next button, so its parts bring their own.
+    foot.innerHTML = '<span class="kp-part-count"></span>' + (btn ? '' : `<button type="button" class="btn kp-part-more">${next} →</button>`) + '<button type="button" class="kp-part-all">Show it all</button>';
+    foot.querySelector('.kp-part-all').onclick = _showAllParts;
+    if (!btn) foot.querySelector('.kp-part-more').onclick = _nextStep;
+    footIn.appendChild(foot);
+    _parts = { groups, at: _fromBack ? groups.length - 1 : 0, label: btn ? btn.innerHTML : '', noun, next };
     _showPart();
   }
+  // Shares items out: up to max items, or about PART_WORDS words, on each part.
+  function _shareOut(items, max, limit = PART_WORDS) {
+    const words = e => e.textContent.trim().split(/\s+/).length, out = [];
+    let n = 0;
+    items.forEach(e => {
+      const w = words(e);
+      if (!out.length || out[out.length - 1].length >= max || n + w > limit) { out.push([]); n = 0; }
+      out[out.length - 1].push(e); n += w;
+    });
+    return out;
+  }
+  function _makeMoreParts(inner, type) {
+    _parts = null;
+    const all = (q, el = inner) => [...el.querySelectorAll(q)];
+    if (type === 'intro') {
+      const box = inner.querySelector('.tips-box'); if (!box) return;
+      const wrap = box.parentElement, tips = _shareOut(all('li', box), 3, 65);
+      _startParts([..._shareOut([...wrap.children].filter(e => e.tagName === 'P' && e.textContent.trim()), 3, 65), ...tips.map(t => [box, ...t])], wrap, 'Part', 'Next');
+    } else if (type === 'mistakes' || type === 'examtips') {
+      const box = inner.querySelector('.mistakes-box, .tips-box'); if (!box) return;
+      box.classList.add('one-idea');
+      _startParts(all('li', box).map(e => [e]), box, type === 'mistakes' ? 'Mistake' : 'Tip', type === 'mistakes' ? 'Next mistake' : 'Next tip');
+    } else if (type === 'kp-notes') {
+      const wrap = inner.querySelector('.note-nudge')?.parentElement; if (!wrap) return;
+      const rows = wrap.querySelector(':scope > .note-rows'), terms = wrap.querySelector('.note-terms'), tips = [...wrap.children].filter(e => e.tagName === 'DIV');
+      const g = _shareOut(rows ? [...rows.children] : [], 5).map(x => [rows, ...x]);
+      // No bullets to write: the key words are the notes, so they are shared out instead.
+      if (terms && !rows) _shareOut(all('dl > div', terms), 5).forEach(x => g.push([terms, ...x]));
+      const t = _shareOut(tips, 2);
+      if (terms && rows) g[g.length - 1].push(terms);
+      t.forEach(x => g.push(x));
+      _startParts(g, wrap, 'Part', 'Next part');
+    } else if (type === 'cards') {
+      const list = document.getElementById('cardList'), fb = document.getElementById('feedbackBar')?.parentElement; if (!list) return;
+      const g = _shareOut([...list.children], 4, 34);
+      if (fb && g.length) g[g.length - 1].push(fb);
+      const end = inner.querySelector('.pl-card'); if (end && g.length) g[g.length - 1].push(end);
+      const say = list.parentElement.querySelector('p'); if (say && g.length > 1) g[0].push(say); const note = list.parentElement.querySelector('.write-note'); if (note && end) g.slice(0, -1).forEach(x => x.push(note));
+      _startParts(g, list.parentElement, 'Set', 'More cards');
+      const foot = list.parentElement.querySelector('.kp-part-foot'); if (foot) list.after(foot);
+    } else if (type === 'kp-v3') {
+      const kp = inner.querySelector('.kp-v3'); if (!kp) return;
+      const g = [];
+      let lead = [];   // a note above the first picture goes with it
+      [...kp.children].filter(e => !e.classList.contains('kp-header')).forEach(e => {
+        if (!e.textContent.trim() && !e.querySelector('img, svg, input, button')) return;
+        if (e.hasAttribute('data-lx-pics') || e.hasAttribute('data-lx-worked')) [...e.children].forEach(x => { g.push([...lead, e, x]); lead = []; });
+        else if (e.classList.contains('v3-exambox')) { _shareOut([...e.children].slice(1), 9, 50).forEach(x => { g.push([...lead, e, ...x]); lead = []; }); }
+        else if (e.classList.contains('diag-plate') || e.classList.contains('v3-worked') || e.hasAttribute('data-lx-widget') || e.classList.contains('v3-bullets')) { g.push([...lead, e]); lead = []; }
+        else if (e.classList.contains('v3-full') && g.length) g[g.length - 1].push(e);
+        else lead.push(e);
+      });
+      _startParts(g, kp, 'Part', 'Next part');
+    }
+  }
   function _showPart() {
-    const { els, at, label } = _parts, btn = document.getElementById('stepNextBtn'), last = at === els.length - 1;
-    els.forEach((e, k) => { e.hidden = k !== at; });
-    document.querySelector('.kp-part-count').textContent = `Part ${at + 1} of ${els.length}`;
-    if (btn) btn.innerHTML = last ? label : 'Next part →';
+    const { groups, at, label, noun, next } = _parts, btn = document.getElementById('stepNextBtn'), last = at === groups.length - 1;
+    const on = new Set(groups[at]);
+    groups.flat().forEach(e => { e.hidden = !on.has(e); });
+    document.querySelector('.kp-part-count').textContent = `${noun} ${at + 1} of ${groups.length}`;
+    if (btn) btn.innerHTML = last ? label : `${next} →`;
+    else document.querySelector('.kp-part-more').hidden = last;
+    const back = document.getElementById('partBack');   // the first page has no Back of its own
+    if (back) back.hidden = at === 0;
+    // The new words are at the top; on a phone the button is well below them.
+    const panel = document.getElementById('lessonPanel'); if (panel) panel.scrollTop = 0;
   }
   function _showAllParts() {
     if (!_parts) return;
     const btn = document.getElementById('stepNextBtn');
-    _parts.els.forEach(e => { e.hidden = false; });
+    _parts.groups.flat().forEach(e => { e.hidden = false; });
+    document.querySelector('.kp-text')?.classList.add('kp-whole');
     if (btn) btn.innerHTML = _parts.label;
     document.querySelector('.kp-part-foot').remove(); _parts = null;
+    const back = document.getElementById('partBack'); if (back) back.hidden = true;
   }
 
   // ── Navigation ─────────────────────────────────────────────
   function _nextStep() {
-    if (_parts && _parts.at < _parts.els.length - 1) { _parts.at++; _showPart(); return; }
+    if (_parts && _parts.at < _parts.groups.length - 1) { _parts.at++; _showPart(); return; }
     const nextBtn = document.getElementById('stepNextBtn');
     if (nextBtn?.dataset?.gated) {
       // Never a dead button: say what opens it.

@@ -14,7 +14,7 @@ G = "showHome();"
 def sub(s): return f"_activeSubject='{s}';showTopics();"
 def top(s, c): return f"await Ready.load();_activeSubject='{s}';_syllabus={{topics:Ready._topics['{s}']}};HS.topic('{c}',Ready._topics['{s}']['{c}']);"
 def les(i, c, s='physics'): return top(s, c) + f"await Lessons.open('{i}','{i}','{c}','{s}');"
-STEP = "for(let k=0;k<%d;k++){const n=document.getElementById('stepNextBtn');if(!n)break;n.removeAttribute('data-gated');Lessons._nextStep();}"
+STEP = "for(let k=0;k<%d;k++){const n=document.getElementById('stepNextBtn');if(!n)break;n.removeAttribute('data-gated');document.querySelector('.kp-part-all')?.click();Lessons._nextStep();}"
 KEY = "AI.hasKey=()=>true;"
 SCREENS = [('home', G), ('menu', G + "document.getElementById('hsMenuBtn').click();"), ('physics', sub('physics')), ('geography', sub('geography')), ('maths', "await Maths.open();"),
   ('topic P1', top('physics', 'P1')), ('topic P2', top('physics', 'P2')), ('topic G5', top('geography', 'G5')),

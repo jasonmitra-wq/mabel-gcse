@@ -1154,9 +1154,11 @@ dfn { font-style: normal; font-weight: 700; color: var(--teal); }
 @media (max-width: 560px) { .note-rows > div { grid-template-columns: 1fr; } }
 
 /* A teaching page, a part at a time (2026-12-23): few words, larger, with the picture beside them. */
-.kp-part[hidden] { display: none; }
+#lessonInner [hidden] { display: none !important; }
 .kp-part { min-height: 9rem; }
 .kp-part .kp-para, .kp-part li { font-size: 1.22rem; line-height: 1.6; }
+.kp-whole .kp-part { min-height: 0; }
+.kp-whole .kp-part + .kp-part { margin-top: 0.85rem; }
 .kp-part-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1rem; color: var(--muted); font-size: 0.95rem; }
 .kp-part-all { background: none; border: 0; padding: 0.4rem 0; font: inherit; color: var(--text); text-decoration: underline; cursor: pointer; }
 .kp-pics .diag-plate { margin-top: 0; }
@@ -1165,3 +1167,10 @@ dfn { font-style: normal; font-weight: 700; color: var(--teal); }
   .lesson-inner:has(.kp-grid.has-pic) { max-width: 1080px; }
   .kp-grid.has-pic { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
 }
+.one-idea ul { min-height: 7rem; }
+.one-idea li { font-size: 1.22rem !important; line-height: 1.6 !important; }
+.kp-part-more { margin: 0 auto; }
+.kp-part-count { white-space: nowrap; }
+#cardList + .kp-part-foot { flex-wrap: wrap; margin-bottom: 1rem; }
+#cardList + .kp-part-foot .kp-part-more { order: 3; width: 100%; }
+#cardList > div > div { font-size: 1.08rem !important; }

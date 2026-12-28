@@ -1194,3 +1194,4 @@ dfn { font-style: normal; font-weight: 700; color: var(--teal); }
   .kp .diag-plate, html.hs .kp .diag-plate { border: 0; background: none; padding: 0; margin-left: -1.05rem; margin-right: -1.05rem; }
   .kp .diag-plate-title, .kp .diag-plate-caption, .kp .diag-plate-examtip { padding: 0 1.05rem; }
 }
+@media (max-width: 699px) { .kp .lx-picture .diag-open { margin: 0 -1.05rem; width: calc(100% + 2.1rem); } }

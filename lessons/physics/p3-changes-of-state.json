@@ -45,7 +45,9 @@
       "content": "When you heat a substance, its temperature usually rises. But something interesting happens at its <strong>melting point</strong> or <strong>boiling point</strong>. The temperature stays constant, even though energy is still going in.\n\nYou can see this on a <strong>heating curve</strong>. This is a graph of temperature against time (or energy added):\n- Sloping sections: the temperature is rising, and the kinetic energy of the particles is increasing\n- <strong>Flat sections</strong>: the temperature is constant, because a change of state is happening\n\nAt a flat section:\n- The particles are taking in energy\n- This energy overcomes the forces of attraction between the particles\n- The energy supplied increases the <strong>internal energy</strong> (the energy stored), but not the temperature\n- The particles gain <strong>potential energy</strong> (not kinetic energy)\n- No increase in kinetic energy → no increase in temperature\n\nThis energy is called <strong>latent heat</strong>. 'Latent' means 'hidden'. The energy is there, but you can't see it on the thermometer.\n\nWhen the substance cools, you get a <strong>cooling curve</strong>. This is a graph of temperature against time as it cools.\n- Sloping sections: the temperature is falling\n- Flat sections: the substance is condensing or freezing. Latent heat is released, so the temperature stays constant\n\nThe flat sections appear at the same temperatures as on the heating curve.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p3-heating-curve",
+      "diagramCaption": "The two flat sections are changes of state.",
+      "pictures": [{"diagram": "p3-heating-curve", "caption": "The two flat sections are changes of state.", "labels": ["melting", "boiling"]}],
       "writeBullets": [
         "During a change of state, temperature stays CONSTANT, even while energy goes in or out",
         "Melting or boiling: energy supplied → overcomes forces between particles → increases potential energy",
@@ -78,7 +80,9 @@
       "content": "<strong>Specific latent heat (L)</strong> is the energy needed to change the state of 1 kg of a substance. The temperature does not change.\n\n<strong>Equation: E = mL</strong>\n\nWhere: E = energy (J), m = mass (kg), L = specific latent heat (J/kg)\n\nRearrangements: L = E/m &nbsp; m = E/L\n\n<strong>Two types:</strong>\n\n<strong>Specific latent heat of fusion (L_f)</strong>: the energy per kg to melt or freeze a substance. This is solid ↔ liquid\n- Water: L_f = 334,000 J/kg (334 kJ/kg)\n\n<strong>Specific latent heat of vaporisation (L_v)</strong>: the energy per kg to boil or condense a substance. This is liquid ↔ vapour\n- Water: L_v = 2,260,000 J/kg (2260 kJ/kg)\n\n<strong>Why is L_v so much bigger than L_f?</strong>\nMelting only partly overcomes the forces between particles. The particles still stay close. Vaporisation fully overcomes the forces between particles. The particles must be completely separated and moved far apart. This needs a much bigger increase in potential energy. So much more energy is needed.\n\n<strong>Do not mix this up with specific heat capacity.</strong>\n- Specific heat capacity is the energy needed to raise the temperature of 1 kg by 1 °C. The state does not change\n- Specific latent heat is the energy needed to change the state of 1 kg. The temperature does not change",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p3-latent-compare",
+      "diagramCaption": "Boiling water takes far more energy than melting ice.",
+      "pictures": [{"diagram": "p3-latent-compare", "caption": "Boiling water takes far more energy than melting ice.", "labels": ["fusion", "vaporisation"]}],
       "writeBullets": [
         "Specific latent heat (L) — the energy per kg to change state. Unit: J/kg",
         "E = mL (energy = mass × specific latent heat)",
@@ -110,7 +114,9 @@
       "content": "The equation <strong>E = mL</strong> is simple. But take care with units and rearrangements.\n\n<strong>Worked example 1 — melting ice</strong>\nHow much energy is needed to melt 2 kg of ice at 0°C?\nL_f (water) = 334,000 J/kg\nE = mL = 2 × 334,000 = <strong>668,000 J = 668 kJ</strong>\n\n<strong>Worked example 2 — condensing steam</strong>\nHow much energy is released when 0.5 kg of steam condenses to water at 100°C?\nL_v (water) = 2,260,000 J/kg\nE = mL = 0.5 × 2,260,000 = <strong>1,130,000 J = 1130 kJ</strong>\n(Released, because the steam condenses)\n\n<strong>Worked example 3 — finding specific latent heat</strong>\n500 g of a substance takes in 150,000 J while melting at constant temperature.\nL = E/m = 150,000 / 0.5 = <strong>300,000 J/kg</strong>\n\n<strong>Measuring the specific latent heat of fusion of ice:</strong> put crushed ice at 0 °C in a funnel with an electric heater in it. A joulemeter measures the energy supplied. Collect the water that melts in a beaker and find its mass on a balance. Then L = E ÷ m. Energy from the warm room also melts some ice, so do the same without the heater switched on and subtract that mass.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p3-latent-practical",
+      "diagramCaption": "Measuring the specific latent heat of fusion of ice.",
+      "pictures": [{"diagram": "p3-latent-practical", "caption": "Measuring the specific latent heat of fusion of ice.", "labels": ["crushed ice", "heater", "joulemeter", "funnel", "balance"]}],
       "writeBullets": [
         "E = mL. Put mass in kg and L in J/kg to get energy in J",
         "To melt 2 kg ice: E = 2 × 334,000 = 668,000 J",
@@ -127,7 +133,9 @@
       "content": "Latent heat explains things you see every day.\n\n<strong>Sweating and cooling:</strong> sweat is mainly water. Its specific latent heat of vaporisation is very high: over 2000 kJ/kg. Sweat evaporates from your skin. It carries an enormous amount of energy away from your body. This is why sweating cools you so well, in hot, dry weather.\n\n<strong>Steam burns:</strong> steam at 100°C causes far worse burns than boiling water at 100°C. Both are at the same temperature, so why? When steam condenses on skin, it releases latent heat onto the skin. That is 2260 kJ for every kilogram. This comes on top of the heat from cooling down from 100°C. This extra 2260 kJ/kg makes steam burns much more serious.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p3-sweat-steam",
+      "diagramCaption": "Sweat takes energy away. Steam gives it out.",
+      "pictures": [{"diagram": "p3-sweat-steam", "caption": "Sweat takes energy away. Steam gives it out.", "labels": ["evaporates", "condenses"]}],
       "writeBullets": [
         "Sweating — water has a high L_v. So evaporation carries huge amounts of energy away from the body",
         "Steam burns — condensing steam releases 2260 kJ/kg of latent heat onto skin. This is on top of the heat from cooling",

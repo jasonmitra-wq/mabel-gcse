@@ -363,10 +363,25 @@ const Lessons = (() => {
       if (typeof Glossary !== 'undefined' && Glossary.joinUnits) Glossary.joinUnits(document.getElementById('cardList'));
       if (PAGE_PARTS && ALL_PARTS) _makeMoreParts(inner, 'cards');
     }
+    _subscripts(inner);
 
     // Scroll to top of panel
     document.getElementById('lessonInner').scrollTop = 0;
     document.getElementById('lessonPanel').scrollTop = 0;
+  }
+
+  // "L_f" in lesson text shows as L with a small f.
+  function _subscripts(el) {
+    if (!/[A-Z]_[a-z]/.test(el.textContent)) return;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), hits = [];
+    while (w.nextNode()) if (/\b[A-Z]_[a-z]+\b/.test(w.currentNode.data)) hits.push(w.currentNode);
+    hits.forEach(n => {
+      const f = document.createDocumentFragment();
+      n.data.split(/\b([A-Z])_([a-z]+)\b/).forEach((x, k) => {
+        if (k % 3 === 2) { const b = document.createElement('sub'); b.textContent = x; f.append(b); } else f.append(x);
+      });
+      n.replaceWith(f);
+    });
   }
 
   // v3.1: the interactive pieces of a slide, mounted after it is drawn.
@@ -577,12 +592,19 @@ const Lessons = (() => {
         if (items.length) out += `<ul class="kp-def-list">${items.join('')}</ul>`;
         items = [];
       };
-      for (const line of sec.split(/\n/).filter(s => s.trim())) {
+      const lines = sec.split(/\n/).filter(s => s.trim());
+      for (let n = 0; n < lines.length; n++) {
+        const line = lines[n];
         if (line.startsWith('- ')) {
           items.push(`<li><span class="kp-list-bullet">•</span>${_applyEquationStyles(line.slice(2))}</li>`);
         } else {
           flush();
-          out += WORKED_LINES && /^(<strong>)?Worked (multi-step )?example/.test(line) ? _fmtWorked(line) : _fmtChunk(line);
+          if (WORKED_LINES && /^(<strong>)?Worked (multi-step )?example/.test(line)) {
+            // The lines under the title, up to the next blank line, are its steps.
+            const more = [];
+            while (n + 1 < lines.length && !lines[n + 1].startsWith('- ') && !/^(<strong>)?Worked /.test(lines[n + 1])) more.push(lines[++n]);
+            out += _fmtWorked(line, more);
+          } else out += _fmtChunk(line);
         }
       }
       flush();
@@ -590,11 +612,12 @@ const Lessons = (() => {
     }).join('');
   }
 
-  function _fmtWorked(line) {
+  function _fmtWorked(line, more = []) {
     const m = line.match(/^(?:<strong>)?(Worked (?:multi-step )?example[^:.<]*)(?:<\/strong>)?[:.]?(?:<\/strong>)?\s*/), rest = line.slice(m[0].length);
-    if (!rest) return `<p class="kp-para"><strong>${m[1]}:</strong></p>`;
-    const steps = _splitHtmlSentences(rest).flatMap(x => x.split(/ (?=→ )|(?<=\.) (?=Δ)/)).map(x => x.trim()).filter(Boolean);
-    return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${x.charAt(0).toUpperCase() + x.slice(1)}</p>`).join('')}</div>`;
+    if (!rest && !more.length) return `<p class="kp-para"><strong>${m[1]}</strong></p>`;
+    const steps = [rest, ...more].filter(Boolean).flatMap(_splitHtmlSentences).flatMap(x => x.split(/ (?=→ )|(?<=\.) (?=Δ)/)).map(x => x.trim()).filter(Boolean);
+    // A capital starts a sentence, never a symbol: "a = F/m" must not become "A = F/m".
+    return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${/^(?:an? [a-z]|[a-z]{2,}[ ,'’-](?!=))/.test(x) ? x.charAt(0).toUpperCase() + x.slice(1) : x}</p>`).join('')}</div>`;
   }
 
   // Process a single prose chunk: sentence-split → group → annotate
@@ -1301,6 +1324,7 @@ const Lessons = (() => {
         ? `<span style="display:flex;align-items:flex-start;gap:0.5rem">${Icons.inline('check', 22)} <span>${cpDef.correctFeedback || 'Correct!'}</span></span>`
         : `<span style="display:flex;align-items:flex-start;gap:0.5rem">${Icons.inline('cross', 22)} <span>${cpDef.wrongFeedback || `The answer is: ${cpDef.options[cpDef.correct]}`}</span></span>`;
       fb.className  = `cp-feedback show ${isCorrect ? 'correct' : 'wrong'}`;
+      _subscripts(fb);
     }
 
     const hintsUsed = _cpHintLevels[cpId] || 0;
@@ -1551,7 +1575,7 @@ const Lessons = (() => {
     Teach.open(_current, _subtopicId, _subtopicName, _current.subject || 'biology');
   }
 
-  return { open, close, checkpointClick, saveAllCards, _nextStep, _prevStep, _tryUnlockNext, _startPractice, sendAskMe: _sendAskMe, _cpHint, openSlideView: _openSlideView, backToTeach, _openPicture, _revealWorkedStep, _carryOn, currentId };
+  return { open, close, checkpointClick, saveAllCards, _nextStep, _prevStep, _tryUnlockNext, _startPractice, sendAskMe: _sendAskMe, _cpHint, openSlideView: _openSlideView, backToTeach, _openPicture, _data: () => _current, _revealWorkedStep, _carryOn, currentId };
 })();
 
 /* ============================================================

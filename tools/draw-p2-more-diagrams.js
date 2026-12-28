@@ -67,10 +67,10 @@ D['p2-meters-placement'] = [372, () => {
 D['p2-earthing'] = [404, () => {
   let s = title('How the earth wire keeps you safe');
   s += box(210, 84, 190, 168, INKH, { gap: 7, w: 3 }) + box(222, 96, 166, 144, null, { w: 1.6 }) + pth(poly([[262, 214], ...Array.from({ length: 11 }, (_, i) => [268 + i * 10, i % 2 ? 206 : 222]), [374, 214]]), INK, 2.4) + t(318, 190, 'heater', { mid: 1, size: 14 });
-  s += pth('M20 128 H250 Q268 128 268 112 V98', BRASS, 3.6) + pth('M20 214 H262', BLUE, 3.4) + dot(268, 97, 5.5, RED) + [-1, 0, 1].map(k => line(268 + k * 9, 80, 268 + k * 15, 66, RED, 2.4)).join('');
-  s += t(20, 118, 'live wire (230 V)', { bold: 1, c: BRASS, size: 15 }) + t(20, 204, 'neutral wire', { bold: 1, c: BLUE, size: 15 }) + leader(330, 62, 276, 92) + t(334, 60, 'fault: it touches', { size: 15 }) + t(334, 79, 'the metal', { size: 15 });
-  s += pth('M210 246 H140 V312', INK, 4) + arrow(156, 262, 156, 300, RED, 3) + t(168, 300, 'fault current', { size: 14, c: RED }) + [[34, 312], [22, 320], [10, 328]].map(([w, y]) => line(140 - w, y, 140 + w, y, INK, 2.8)).join('');
-  s += t(20, 262, 'earth wire', { bold: 1, size: 15 }) + t(20, 281, '(green, yellow)', { size: 14 }) + t(186, 326, 'earth, 0 V', { bold: 1, size: 15 }) + t(222, 276, 'metal casing', { size: 15 });
+  s += pth('M20 128 H250 Q268 128 268 112 V98', '#a8693a', 4) + pth('M20 214 H262', BLUE, 3.4) + dot(268, 97, 5.5, RED) + [-1, 0, 1].map(k => line(268 + k * 9, 80, 268 + k * 15, 66, RED, 2.4)).join('');
+  s += t(20, 118, 'live wire (230 V)', { bold: 1, c: '#a8693a', size: 15 }) + t(20, 204, 'neutral wire', { bold: 1, c: BLUE, size: 15 }) + leader(330, 62, 276, 92) + t(334, 60, 'fault: it touches', { size: 15 }) + t(334, 79, 'the metal', { size: 15 });
+  s += pth('M210 246 H140 V312', '#3fae5a', 7) + pth('M210 246 H140 V308', '#e8d040', 7, 'none', 'stroke-dasharray="11 11"') + arrow(156, 262, 156, 300, RED, 3) + t(168, 300, 'fault current', { size: 14, c: RED }) + [[34, 312], [22, 320], [10, 328]].map(([w, y]) => line(140 - w, y, 140 + w, y, INK, 2.8)).join('');
+  s += t(20, 262, 'earth wire', { bold: 1, size: 15 }) + t(20, 281, 'green and', { size: 14 }) + t(20, 299, 'yellow', { size: 14 }) + t(186, 326, 'earth, 0 V', { bold: 1, size: 15 }) + t(222, 276, 'metal casing', { size: 15 });
   return s + t(20, 366, 'The casing is joined to earth, so a fault') + t(20, 389, 'cannot leave the casing live.');
 }];
 

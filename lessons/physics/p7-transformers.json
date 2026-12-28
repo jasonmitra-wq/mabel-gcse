@@ -65,7 +65,9 @@
       "content": "The link between potential differences and turns in a transformer is: <strong>Vp/Vs = np/ns</strong>.\n- Vp = input potential difference, across the primary coil (V)\n- Vs = output potential difference, across the secondary coil (V)\n- np = number of turns on the primary coil\n- ns = number of turns on the secondary coil\n\nWhy the turns matter: the same changing magnetic field passes through every turn of the secondary coil. So each turn has the same potential difference induced across it, and more turns give a bigger total.\n\nRearrangements: <strong>Vs = Vp × (ns/np)</strong> or <strong>np/ns = Vp/Vs</strong>.\n\nWorked example 1: primary potential difference = 230 V, primary turns = 100, secondary turns = 1000 → Vs = 230 × (1000/100) = <strong>2300 V</strong> (step-up).\n\nWorked example 2: primary potential difference = 4000 V, primary turns = 500, secondary turns = 25 → Vs = 4000 × (25/500) = <strong>200 V</strong> (step-down).\n\nA transformer with more secondary turns than primary turns is a <strong>step-up</strong> transformer. Fewer secondary turns = <strong>step-down</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-transformer-turns",
+      "diagramCaption": "The two worked examples.",
+      "pictures": [{"diagram": "p7-transformer-turns", "caption": "The two worked examples.", "labels": ["primary coil", "secondary coil", "step-up", "step-down"]}],
       "writeBullets": [
         "Transformer equation: Vp/Vs = np/ns",
         "Step-up: ns > np → Vs > Vp (the output potential difference is higher than the input)",
@@ -96,7 +98,9 @@
       "content": "For a <strong>100% efficient transformer</strong>, power in equals power out: <strong>Vs × Is = Vp × Ip</strong>. Here Ip = primary current (A) and Is = secondary current (A). Vs × Is is the power output, and Vp × Ip is the power input, in watts (W).\n\nSo if a step-up transformer increases the potential difference, the current must decrease in proportion. If a step-down transformer decreases the potential difference, the current increases.\n\nExample 1: a transformer steps the potential difference up from 230 V to 11,500 V (a 50× increase). The primary current is 20 A. Secondary current = (230 × 20) ÷ 11,500 = 4600 ÷ 11,500 = <strong>0.4 A</strong>. The current fell by a factor of 50 as the potential difference rose by 50.\n\nExample 2: finding the <strong>current drawn from the supply</strong>. A transformer is connected to the 230 V mains. It supplies 23 V to a heater, with a current of 20 A. Power output = Vs × Is = 23 × 20 = 460 W. Power input = power output, so Ip = (Vs × Is) ÷ Vp = 460 ÷ 230 = <strong>2 A</strong>.\n\nReal transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-transformer-power",
+      "diagramCaption": "Two rectangles with the same area: the same power.",
+      "pictures": [{"diagram": "p7-transformer-power", "caption": "Two rectangles with the same area: the same power.", "labels": ["primary", "secondary", "power"]}],
       "writeBullets": [
         "Power equation (100% efficient transformer): Vs × Is = Vp × Ip",
         "Step-up potential difference → the current decreases in proportion",
@@ -118,7 +122,9 @@
       "content": "You met the <strong>National Grid</strong> in the lesson 'Energy resources and the National Grid'. Here, transformers explain why it works the way it does.\n\nPower is sent through the cables at a very <strong>high potential difference</strong>, and so at a low <strong>current</strong>. For the same power, P = V × I, so a higher potential difference means a smaller current. The power lost as heat in the cables is given by <strong>P = I²R</strong>. The current is squared. So cutting the current a lot cuts the power lost as heat by far more. For a cable with resistance R, halving the current cuts the power loss by a factor of 4.\n\n- <strong>Step-up transformers</strong> raise the potential difference from the power station to a very high value for the cables.\n- <strong>Step-down transformers</strong> lower it to a much lower value for use, such as 230 V for homes.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p7-high-pd",
+      "diagramCaption": "From the power station to homes, and the heat lost on the way.",
+      "pictures": [{"diagram": "p7-high-pd", "caption": "From the power station to homes, and the heat lost on the way.", "labels": ["step-up", "step-down", "cables", "heat lost"]}],
       "writeBullets": [
         "Power is sent at a very high potential difference, so at a low current",
         "For the same power (P = V × I), a higher potential difference means a smaller current",

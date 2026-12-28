@@ -61,7 +61,9 @@
       "content": "<strong>Newton's Second Law</strong>: the resultant force on an object equals its mass times its acceleration. <strong>F = ma</strong>. Unit of force: newton (N). 1N is the force needed to give a mass of 1kg an acceleration of 1 m/s².\n\nThe acceleration of an object is proportional to the resultant force on it, and inversely proportional to its mass. Inversely proportional means that doubling the mass halves the acceleration.\n\nRearrangements: a = F/m (more force → more acceleration; more mass → less acceleration). m = F/a.\n\nWorked example 1: a 1200kg car accelerates at 3 m/s². Resultant force = 1200 × 3 = <strong>3600N</strong>.\n\nWorked example 2: a resultant force of 150N acts on a 50kg object. a = F/m = 150 ÷ 50 = <strong>3 m/s²</strong>.\n\nWorked example 3: a force of 20N produces an acceleration of 4 m/s². Mass = F/a = 20 ÷ 4 = <strong>5kg</strong>.\n\nYou can estimate forces for road transport. A car of about 1200 kg accelerating at about 3 m/s² needs a resultant force of about 1200 × 3 ≈ 3600 N. The symbol ~ means \"approximately\", so this force is ~ 3600 N.\n\n<strong>Inertial mass</strong> is a measure of how difficult it is to change the velocity of an object. It is defined as the ratio of force over acceleration: m = F ÷ a.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-force-mass-acceleration",
+      "diagramCaption": "Change the force, or change the mass.",
+      "pictures": [{"diagram": "p5-force-mass-acceleration", "caption": "Change the force, or change the mass.", "labels": ["force", "acceleration", "mass"]}],
       "writeBullets": [
         "F = ma: resultant force (N) = mass (kg) × acceleration (m/s²)",
         "1 newton = force to accelerate 1kg by 1 m/s²",
@@ -88,7 +90,9 @@
       "content": "<strong>Newton's Third Law</strong>: say object A exerts a force on object B. Then object B exerts an equal and opposite force on object A.\n\nThese are called a <strong>Newton's Third Law pair</strong> (or action-reaction pair). Key properties: equal in size, opposite in direction, the same type of force, and acting on DIFFERENT objects.\n\nThe forces act on different objects, so they CANNOT cancel each other out. Forces only cancel when they act on the SAME object.\n\nExample 1: you push against a wall. You exert a force on the wall (you → wall, pushing right). The wall exerts an equal force back on you (wall → you, pushing left). That is why you don't fall forward. The reaction force acts on you.\n\nExample 2: a rocket expels gas downward at high speed. The engine exerts a force on the gas (downward). By Newton's Third Law, the gas exerts an equal force on the engine (upward). This is the thrust that pushes the rocket along.\n\nExample 3: the Earth pulls you downward (gravity). You pull the Earth upward with exactly the same force. But the Earth is 6 × 10²⁴ kg, so your pull hardly accelerates it at all.\n\nIn equilibrium, as for a book resting on a table, the forces on the book balance. The book's weight and the table's push up are NOT a Third Law pair. They act on the same object, and they are different types of force. The book's weight pairs with the book's pull on the Earth.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-third-law",
+      "diagramCaption": "Each pair of forces acts on two different objects.",
+      "pictures": [{"diagram": "p5-third-law", "caption": "Each pair of forces acts on two different objects.", "labels": ["you push the wall", "the wall pushes you"]}],
       "writeBullets": [
         "Newton's Third Law — every action has an equal and opposite reaction on the OTHER object",
         "Action-reaction pair: equal magnitude, opposite direction, same force type, different objects",

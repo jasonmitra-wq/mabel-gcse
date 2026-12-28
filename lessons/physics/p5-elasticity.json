@@ -20,7 +20,9 @@
       "content": "Forces can change the shape of an object. There are three ways to do this.\n- <strong>Stretching</strong>: two forces pull the ends apart. Example: pulling both ends of a spring.\n- <strong>Bending</strong>: forces push on a beam in different places. Example: a diving board bending under a diver.\n- <strong>Compressing</strong>: two forces push the ends together. Example: squashing a spring between your hands.\n\nFor a still object, <strong>more than one force</strong> must act to change its shape. With only one force, the object would not stay still. It would move off in the direction of the force. Example: a spring hanging from a clamp. The masses hanging on it pull down, and the clamp pulls up. The two forces together stretch it.\n\n<strong>Elastic deformation</strong>: the object goes back to its first shape and length when the forces are removed. A spring that is not stretched too far does this.\n\n<strong>Inelastic deformation</strong>: the object does not go back to its first shape when the forces are removed. A spring stretched too far stays longer.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-shape-change",
+      "diagramCaption": "Stretching, compressing and bending.",
+      "pictures": [{"diagram": "p5-shape-change", "caption": "Stretching, compressing and bending.", "labels": ["stretch", "compress", "bend", "elastic", "inelastic"]}],
       "writeBullets": [
         "Forces can stretch, bend or compress an object",
         "A still object needs more than one force to change shape",
@@ -46,7 +48,9 @@
       "content": "The <strong>extension</strong> of an elastic object, such as a spring, is how much longer it gets. Extension = stretched length − first length.\n\nThe extension is <strong>directly proportional</strong> to the force applied. This is true as long as the <strong>limit of proportionality</strong> is not exceeded. Double the force, and the extension doubles.\n\nThe equation is <strong>F = ke</strong>.\n- F is the force, in newtons (N).\n- k is the <strong>spring constant</strong>, in newtons per metre (N/m).\n- e is the extension, in metres (m).\n\nA stiff spring has a large spring constant. You need a big force to stretch it a little.\n\nThe same equation works for <strong>compression</strong>. Then e is how much shorter the object gets.\n\nWorked example: a force of 4 N stretches a spring by 0.08 m. k = F ÷ e = 4 ÷ 0.08 = <strong>50 N/m</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-force-extension-springs",
+      "diagramCaption": "The same spring with no force, 2 N and 4 N.",
+      "pictures": [{"diagram": "p5-force-extension-springs", "caption": "The same spring with no force, 2 N and 4 N.", "labels": ["extension", "force"]}],
       "writeBullets": [
         "Extension = stretched length − first length",
         "Extension is directly proportional to force, up to the limit of proportionality",
@@ -118,7 +122,9 @@
       "content": "A force that stretches or compresses a spring does <strong>work</strong>. The energy is stored in the spring as <strong>elastic potential energy</strong>.\n\nIf the spring is not inelastically deformed, the work done on it equals the elastic potential energy stored.\n\nUp to the limit of proportionality, you can work out the energy stored with this equation. You are given it in the exam.\n\n<strong>Ee = ½ke²</strong>\n- Ee is the elastic potential energy, in joules (J).\n- k is the spring constant, in N/m.\n- e is the extension, in m.\n\nWorked example: a spring has k = 50 N/m. It is stretched by 0.08 m. Ee = 0.5 × 50 × 0.08² = 0.5 × 50 × 0.0064 = <strong>0.16 J</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-spring-energy",
+      "diagramCaption": "Twice the extension stores four times the energy.",
+      "pictures": [{"diagram": "p5-spring-energy", "caption": "Twice the extension stores four times the energy.", "labels": ["extension", "energy"]}],
       "writeBullets": [
         "Stretching or compressing a spring does work on it",
         "The energy is stored as elastic potential energy",

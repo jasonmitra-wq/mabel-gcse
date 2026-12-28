@@ -134,7 +134,9 @@
       "content": "For uniform acceleration, one equation links velocity, acceleration and distance:\n\n<strong>v² − u² = 2 a s</strong>\n- v is the final velocity, in m/s\n- u is the initial velocity, in m/s\n- a is the acceleration, in m/s²\n- s is the distance, in m\n\nIt needs no time. You can also rearrange a = (v − u) / t to give v = u + at.\n\nWorked example 1: a ball rolls from rest (u = 0) with an acceleration of 2 m/s² over 25 m. Find its final velocity.\nv² − u² = 2as → v² − 0 = 2 × 2 × 25 = 100 → v = √100 = <strong>10 m/s</strong>.\n\nWorked example 2: a car brakes from 20 m/s to rest over 40 m. Find its deceleration.\nv² − u² = 2as → 0 − 400 = 2 × a × 40 → 80a = −400 → a = <strong>−5 m/s²</strong> (decelerating at 5 m/s²).",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-suvat",
+      "diagramCaption": "The two worked examples: speeding up and braking.",
+      "pictures": [{"diagram": "p5-suvat", "caption": "The two worked examples: speeding up and braking.", "labels": ["initial velocity", "final velocity", "acceleration", "distance"]}],
       "writeBullets": [
         "v² − u² = 2as: v final velocity (m/s), u initial velocity (m/s), a acceleration (m/s²), s distance (m)",
         "v = u + at is a = (v − u)/t rearranged",
@@ -188,7 +190,9 @@
       "content": "A <strong>force</strong> is a push or a pull on an object. It comes from the object's interaction with another object.\n\nEvery force between objects is one of two kinds.\n- <strong>Contact forces</strong>: the objects are physically touching. Examples: friction, air resistance, tension and normal contact force.\n- <strong>Non-contact forces</strong>: the objects are physically separated. Examples: gravitational force, electrostatic force and magnetic force.\n\nAn interaction between a pair of objects produces a force on <strong>each</strong> object. Example: a book rests on a table. The book pushes down on the table. The table pushes up on the book with a normal contact force. Another example: the Earth pulls you down, and you pull the Earth up. Both are gravitational forces.\n\nForce is a <strong>vector</strong> quantity. You can show a force as an arrow. The length of the arrow shows the size of the force. The arrow points in the direction of the force.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p5-contact-forces",
+      "diagramCaption": "Four contact forces and three non-contact forces.",
+      "pictures": [{"diagram": "p5-contact-forces", "caption": "Four contact forces and three non-contact forces.", "labels": ["friction", "air resistance", "tension", "normal contact force", "gravitational", "electrostatic", "magnetic"]}],
       "writeBullets": [
         "Force: a push or pull from an interaction with another object",
         "Contact forces (objects touching): friction, air resistance, tension, normal contact force",

@@ -615,9 +615,9 @@ const Lessons = (() => {
   function _fmtWorked(line, more = []) {
     const m = line.match(/^(?:<strong>)?(Worked (?:multi-step )?example[^:.<]*)(?:<\/strong>)?[:.]?(?:<\/strong>)?\s*/), rest = line.slice(m[0].length);
     if (!rest && !more.length) return `<p class="kp-para"><strong>${m[1]}</strong></p>`;
-    const steps = [rest, ...more].filter(Boolean).flatMap(_splitHtmlSentences).flatMap(x => x.split(/ (?=→ )|(?<=\.) (?=Δ)/)).map(x => x.trim()).filter(Boolean);
+    const steps = [rest, ...more].filter(Boolean).flatMap(_splitHtmlSentences).flatMap(x => x.split(/ (?=→ )|(?<=[.?]) (?=Δ|[a-zρ]{1,2} = )/)).map(x => x.trim()).filter(Boolean);
     // A capital starts a sentence, never a symbol: "a = F/m" must not become "A = F/m".
-    return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${/^(?:an? [a-z]|[a-z]{2,}[ ,'’-](?!=))/.test(x) ? x.charAt(0).toUpperCase() + x.slice(1) : x}</p>`).join('')}</div>`;
+    return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${/^(?:an? [a-z0-9]|[a-z]{2,}[ ,'’-](?!=))/.test(x) ? x.charAt(0).toUpperCase() + x.slice(1) : x}</p>`).join('')}</div>`;
   }
 
   // Process a single prose chunk: sentence-split → group → annotate

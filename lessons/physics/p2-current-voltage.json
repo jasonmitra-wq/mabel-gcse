@@ -1385,7 +1385,9 @@
       "content": "A cell does more than push charge round a circuit. It gives energy to the charge, and the charge hands that energy over in the components: lighting a lamp, warming a heater, turning a motor.\n\nWhen charge flows through a component, <dfn>work is done</dfn>: energy is transferred from the charge to the component. Energy is measured in <dfn>joules</dfn> (J).\n\nThe potential difference across a component tells you how much energy each coulomb transfers there. A potential difference of 1 volt means 1 joule is transferred for each coulomb that passes. So 12 V means 12 joules for every coulomb.\n\nTo find the total <dfn>energy transferred</dfn>, multiply the charge flow by the potential difference. If you are given a current and a time instead of a charge, find the charge first with Q = I t.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-energy-per-coulomb",
+      "diagramCaption": "Each coulomb hands 12 joules to the lamp.",
+      "pictures": [{"diagram": "p2-energy-per-coulomb", "caption": "Each coulomb hands 12 joules to the lamp.", "labels": ["cell", "lamp", "coulomb", "joules"]}],
       "analogies": [],
       "writeBullets": [
         "When charge flows, work is done: energy is transferred",

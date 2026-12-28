@@ -177,7 +177,9 @@
       "content": "Series and parallel help explain everyday electrical systems.\n\nOld-style <strong>Christmas tree lights</strong> were wired in series. When one bulb blew, the circuit broke and the whole string went out. Lights wired in parallel keep working if one bulb fails. Each bulb has its own branch.\n\n<strong>Household mains wiring</strong> is always parallel. Each socket and appliance is on a separate branch, connected directly to the 230 V supply. This gives three benefits:\n- every device gets the full supply potential difference (needed for devices designed for 230 V)\n- each can be switched on and off on its own\n- a fault in one appliance doesn't cut power to everything else\n\nIf household circuits were in series, switching off your phone charger would turn off everything else too. That would clearly not work.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-lights-wiring",
+      "diagramCaption": "The same lights, wired in series and in parallel.",
+      "pictures": [{"diagram": "p2-lights-wiring", "caption": "The same lights, wired in series and in parallel.", "labels": ["series", "parallel", "branch"]}],
       "writeBullets": [
         "Christmas lights (series) — one bulb blows → the circuit breaks → they all go out",
         "Lights in parallel — one bulb fails → the other branches keep working",
@@ -200,7 +202,9 @@
       "content": "Many questions ask you to find the current or potential difference in a series circuit. Use the idea of <strong>equivalent resistance</strong>. This is one resistance that has the same effect as the whole combination.\n\n<strong>Step 1:</strong> Add the series resistors to find the total resistance: R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub>.\n<strong>Step 2:</strong> Use the supply potential difference to find the current: I = V ÷ R<sub>total</sub>.\n<strong>Step 3:</strong> Use V = IR for each resistor to find the potential difference across it.\n<strong>Step 4:</strong> Check that these add up to the supply potential difference.\n\nWorked example: R<sub>1</sub> = 4 Ω and R<sub>2</sub> = 2 Ω are in series. Supply = 12 V.\nStep 1: R<sub>total</sub> = 4 + 2 = <strong>6 Ω</strong>.\nStep 2: I = 12 ÷ 6 = <strong>2 A</strong>.\nStep 3: V across R<sub>1</sub> = 2 A × 4 Ω = 8 V. V across R<sub>2</sub> = 2 A × 2 Ω = 4 V.\nStep 4: 8 + 4 = 12 V.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-series-worked",
+      "diagramCaption": "The worked example, with every value in its place.",
+      "pictures": [{"diagram": "p2-series-worked", "caption": "The worked example, with every value in its place.", "labels": ["current", "potential difference", "resistance"]}],
       "writeBullets": [
         "Step 1 — add the series resistors to get the total (equivalent) resistance",
         "Step 2 — use I = V ÷ Rtotal to find the current from the supply",
@@ -221,7 +225,9 @@
       "content": "To measure current, use an <strong>ammeter connected in series</strong> with the component. Then all the current you want to measure flows through the meter.\n\nTo measure potential difference, use a <strong>voltmeter connected in parallel</strong> across the component. This puts it between the same two points as the component, so it measures the same p.d.\n\nA dc series circuit is useful for measuring and testing. For example, put a <strong>variable resistor</strong> in series with a component. Changing its resistance changes the current through the component. The ammeter and voltmeter then measure I and V for each setting.\n\nCommon circuit diagram mistakes:\n- drawing the ammeter in parallel\n- drawing the voltmeter in series\n- putting meters in the wrong branch of a parallel circuit",
       "examFlag": true,
       "cardFlag": false,
-      "diagram": null,
+      "diagram": "p2-meters-placement",
+      "diagramCaption": "The ammeter is in series. The voltmeter is in parallel.",
+      "pictures": [{"diagram": "p2-meters-placement", "caption": "The ammeter is in series. The voltmeter is in parallel.", "labels": ["cell", "variable resistor", "ammeter", "voltmeter", "component"]}],
       "writeBullets": [
         "Ammeter — in series with the component. Measures the current through it",
         "Voltmeter — in parallel with the component. Measures the p.d. across it",

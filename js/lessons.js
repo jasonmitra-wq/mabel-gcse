@@ -582,7 +582,7 @@ const Lessons = (() => {
           items.push(`<li><span class="kp-list-bullet">•</span>${_applyEquationStyles(line.slice(2))}</li>`);
         } else {
           flush();
-          out += WORKED_LINES && /^(<strong>)?Worked example/.test(line) ? _fmtWorked(line) : _fmtChunk(line);
+          out += WORKED_LINES && /^(<strong>)?Worked (multi-step )?example/.test(line) ? _fmtWorked(line) : _fmtChunk(line);
         }
       }
       flush();
@@ -591,7 +591,7 @@ const Lessons = (() => {
   }
 
   function _fmtWorked(line) {
-    const m = line.match(/^(?:<strong>)?(Worked example[^:.<]*)(?:<\/strong>)?[:.]?(?:<\/strong>)?\s*/), rest = line.slice(m[0].length);
+    const m = line.match(/^(?:<strong>)?(Worked (?:multi-step )?example[^:.<]*)(?:<\/strong>)?[:.]?(?:<\/strong>)?\s*/), rest = line.slice(m[0].length);
     if (!rest) return `<p class="kp-para"><strong>${m[1]}:</strong></p>`;
     const steps = _splitHtmlSentences(rest).flatMap(x => x.split(/ (?=→ )|(?<=\.) (?=Δ)/)).map(x => x.trim()).filter(Boolean);
     return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${x.charAt(0).toUpperCase() + x.slice(1)}</p>`).join('')}</div>`;

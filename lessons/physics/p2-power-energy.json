@@ -49,7 +49,9 @@
       "content": "<strong>Power</strong> is the rate at which energy is transferred. It is how many joules are transferred per second. The unit of power is the <strong>watt (W)</strong>, where 1 W = 1 J/s.\n\nThe key equations are:\n- <strong>P = IV</strong> (power = potential difference × current)\n- <strong>P = I²R</strong> (put V = IR into P = IV)\n\nWorked example 1: a kettle with I = 10 A and V = 230 V → P = 10 × 230 = <strong>2300 W = 2.3 kW</strong>.\n\nWorked example 2: a phone charger with I = 1 A, V = 5 V → P = 1 × 5 = <strong>5 W</strong>.\n\nWorked example 3: a resistor with R = 20 Ω and I = 3 A → P = 3² × 20 = 9 × 20 = <strong>180 W</strong>.\n\n1 kW = 1000 W.\n\nThe power rating tells you how much energy an appliance transfers each second. A higher power kettle transfers more energy to the water each second. So the water's thermal energy store fills faster. In the same way, a higher power electric motor transfers more energy to its kinetic energy store each second.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-power-compare",
+      "diagramCaption": "The three worked examples, side by side.",
+      "pictures": [{"diagram": "p2-power-compare", "caption": "The three worked examples, side by side.", "labels": ["power"]}],
       "writeBullets": [
         "Power — the rate of energy transfer. Measured in watts (W). 1 W = 1 J/s",
         "P = IV (the main equation: power = potential difference × current)",
@@ -147,7 +149,9 @@
       "content": "<strong>Energy transferred = power × time</strong>: E = Pt. The units are joules (J) when P is in watts (W) and t is in seconds (s). Putting in P = IV gives <strong>E = IVt</strong>.\n\nEveryday electrical appliances are designed to bring about energy transfers. They transfer energy from batteries or the ac mains. In an electric motor, the energy goes to a kinetic energy store. In a heating device, it goes to a thermal energy store. The energy transferred depends on the power of the appliance and how long it is on.\n\nWorked example 1: a 2 kW kettle running for 3 minutes → E = 2000 × (3 × 60) = 2000 × 180 = <strong>360,000 J = 360 kJ</strong>.\n\nWorked example 2: a 60 W bulb left on for 1 hour → E = 60 × 3600 = <strong>216,000 J = 216 kJ</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-power-time",
+      "diagramCaption": "The two worked examples: a kettle and a bulb.",
+      "pictures": [{"diagram": "p2-power-time", "caption": "The two worked examples: a kettle and a bulb.", "labels": ["power", "time"]}],
       "writeBullets": [
         "E = Pt (energy = power × time). Joules when P is in W and t in seconds",
         "E = IVt (substitute P = IV)",
@@ -168,7 +172,9 @@
       "content": "Work is done when charge flows in a circuit. In a multi-step calculation, you need to choose and combine equations. Here is how they all link together:\n- <strong>V = IR</strong> (potential difference = current × resistance)\n- <strong>P = IV</strong> (power). Substituting gives <strong>P = I²R</strong>\n- <strong>E = Pt</strong> (energy = power × time). Substituting gives <strong>E = IVt</strong>\n- <strong>Q = It</strong> (charge flow = current × time; Q in coulombs, C)\n- <strong>E = QV</strong> (energy transferred = charge flow × potential difference). This is the energy transferred by electrical work\n\nWorked example: a charge flow of 4 C moves through a potential difference of 6 V. E = QV = 4 × 6 = <strong>24 J</strong>.\n\nMulti-step strategy:\n(1) write down all the values you know\n(2) find what the question asks for\n(3) choose the equation that links what you know to what you need\n(4) substitute values\n(5) rearrange if needed\n(6) check units\n\nWorked multi-step example: a resistor has R = 50 Ω and V = 10 V. Find the energy transferred in 2 minutes. Step 1: I = V/R = 10/50 = 0.2 A. Step 2: P = IV = 0.2 × 10 = 2 W. Step 3: E = Pt = 2 × 120 = <strong>240 J</strong>.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p2-equation-chain",
+      "diagramCaption": "The multi-step example as a chain.",
+      "pictures": [{"diagram": "p2-equation-chain", "caption": "The multi-step example as a chain.", "labels": ["current", "power", "energy"]}],
       "writeBullets": [
         "V = IR — links potential difference, current and resistance",
         "P = IV — power. Leads to P = I²R by substitution",

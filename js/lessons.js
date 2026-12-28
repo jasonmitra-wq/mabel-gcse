@@ -1097,7 +1097,7 @@ const Lessons = (() => {
     const rest = [...kp.children].filter(e => !e.classList.contains('kp-header'));
     const pics = rest.filter(e => e.classList.contains('diag-plate')), strip = rest.filter(e => e.classList.contains('kp-video-strip'));
     // The heading and any caption share the screen, so they come out of the allowance.
-    const limit = Math.max(24, Math.min(PART_WORDS, 78 - words(kp.querySelector('h3')) - Math.max(0, ...pics.map(words))));
+    const limit = Math.max(24, Math.min(PART_WORDS, (pics.length ? 83 : 78) - words(kp.querySelector('h3')) - Math.max(0, ...pics.map(words))));
     let blocks = [];
     rest.filter(e => !pics.includes(e) && !strip.includes(e)).forEach(e => {
       if (e.classList.contains('kp-worked') && words(e) > limit) {
@@ -1388,6 +1388,19 @@ const Lessons = (() => {
 
   // ── Diagram renderer ───────────────────────────────────────
   // caption and showExamTip come from the kp JSON fields diagramCaption / diagramExamTip
+  // The picture on its own, big enough to read every label. On a phone it is wider than the screen and slides sideways.
+  function _openPicture(btn) {
+    const img = btn.querySelector('img'), box = document.createElement('dialog');
+    box.className = 'pic-big'; box.setAttribute('aria-label', img.alt);
+    box.innerHTML = '<div class="pic-big-bar"><span class="pic-big-hint">Slide the picture to see all of it</span><button type="button" class="btn">Close</button></div><div class="pic-big-view" tabindex="0"></div>';
+    const big = new Image(); big.src = img.getAttribute('src'); big.alt = img.alt;
+    box.querySelector('.pic-big-view').appendChild(big);
+    box.querySelector('button').onclick = () => box.close();
+    box.onclick = e => { if (e.target === box) box.close(); };
+    box.onclose = () => { box.remove(); btn.focus({ preventScroll: true }); };
+    document.body.appendChild(box); box.showModal();
+  }
+
   function _renderInlineDiagram(diagramId, data, caption, showExamTip) {
     const diagDef = data.diagrams?.find(d => d.id === diagramId) ||
                     data.allDiagrams?.find(d => d.id === diagramId);
@@ -1398,9 +1411,9 @@ const Lessons = (() => {
     const cap     = diagDef?.caption && diagDef.caption !== title ? diagDef.caption : '';
     return `<div id="diag_${diagramId}" class="diag-plate">
       ${title ? `<div class="diag-plate-title">${title}</div>` : ''}
-      <img src="diagrams/${subject}/${diagramId}.svg" alt="${(title || 'Diagram').replace(/"/g, '&quot;')}"
-        onerror="this.style.display='none';document.getElementById('diagFallback_${diagramId}').style.display='block'"
-        style="width:100%;height:auto;display:block;border-radius:6px">
+      <button type="button" class="diag-open" onclick="Lessons._openPicture(this)"><img src="diagrams/${subject}/${diagramId}.svg" alt="${(title || 'Diagram').replace(/"/g, '&quot;')}"
+        onerror="this.parentElement.style.display='none';document.getElementById('diagFallback_${diagramId}').style.display='block'"
+        style="width:100%;height:auto;display:block;border-radius:6px"><span class="diag-open-hint">Tap to see it bigger</span></button>
       <div id="diagFallback_${diagramId}" style="display:none;color:var(--muted);font-size:0.83rem;font-style:italic;padding:0.5rem;text-align:center">
         Diagram not yet available
       </div>
@@ -1538,7 +1551,7 @@ const Lessons = (() => {
     Teach.open(_current, _subtopicId, _subtopicName, _current.subject || 'biology');
   }
 
-  return { open, close, checkpointClick, saveAllCards, _nextStep, _prevStep, _tryUnlockNext, _startPractice, sendAskMe: _sendAskMe, _cpHint, openSlideView: _openSlideView, backToTeach, _revealWorkedStep, _carryOn, currentId };
+  return { open, close, checkpointClick, saveAllCards, _nextStep, _prevStep, _tryUnlockNext, _startPractice, sendAskMe: _sendAskMe, _cpHint, openSlideView: _openSlideView, backToTeach, _openPicture, _revealWorkedStep, _carryOn, currentId };
 })();
 
 /* ============================================================

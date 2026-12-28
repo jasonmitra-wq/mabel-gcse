@@ -1177,3 +1177,20 @@ dfn { font-style: normal; font-weight: 700; color: var(--teal); }
 .kp-worked { border-left: 3px solid var(--amber); padding: 0.2rem 0 0.2rem 1rem; margin: 0 0 1rem; }
 .kp-worked-title { font-weight: 700; margin-bottom: 0.35rem; }
 .kp-worked p { font-size: 1.22rem; line-height: 1.5; margin: 0 0 0.45rem; color: var(--text); }
+
+/* Pictures in lessons open big (2026-12-28). */
+.diag-open { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: zoom-in; }
+.diag-open-hint { display: block; padding: 0.55rem 0 0.2rem; font-size: 0.95rem; text-decoration: underline; color: var(--text); text-align: center; }
+.pic-big { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--bg); color: var(--text); }
+.pic-big[open] { display: flex; flex-direction: column; }
+.pic-big-bar { display: flex; justify-content: flex-end; align-items: center; gap: 1rem; padding: 0.6rem 1rem; border-bottom: 1px solid var(--border2); }
+.pic-big-hint { display: none; margin-right: auto; font-size: 0.95rem; }
+.pic-big-view { flex: 1; min-height: 0; overflow: auto; display: flex; }
+.pic-big-view img { display: block; margin: auto; width: min(96vw, 1100px); max-height: 100%; object-fit: contain; }
+@media (max-width: 699px) {
+  .pic-big-hint { display: block; }
+  .pic-big-view img { width: 720px; max-width: none; max-height: none; flex: none; }
+  /* The picture uses the whole width of the card, so its labels start larger. */
+  .kp .diag-plate, html.hs .kp .diag-plate { border: 0; background: none; padding: 0; margin-left: -1.05rem; margin-right: -1.05rem; }
+  .kp .diag-plate-title, .kp .diag-plate-caption, .kp .diag-plate-examtip { padding: 0 1.05rem; }
+}

@@ -64,6 +64,11 @@ const LessonExtras = (() => {
         onerror="this.closest('figure').style.display='none'">
       ${pic.caption ? `<figcaption style="font-size:0.85rem;color:var(--muted);font-style:italic;margin:0.35rem 0.2rem 0">${esc(pic.caption)}</figcaption>` : ''}</figure>`);
     if (enlarge) fig.querySelector('img').onclick = () => enlarge(pic);
+    else if (typeof Lessons !== 'undefined' && Lessons._openPicture) {
+      const img = fig.querySelector('img'), b = _el('<button type="button" class="diag-open"></button>');
+      img.before(b); b.append(img, _el('<span class="diag-open-hint">Tap to see it bigger</span>'));
+      b.onclick = () => Lessons._openPicture(b);
+    }
     if ((pic.labels || []).length) fig.appendChild(labelChips(pic.labels));
     return fig;
   }

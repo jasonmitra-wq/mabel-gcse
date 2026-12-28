@@ -10,6 +10,8 @@ const NOTES_TICK = false;
 const PAGE_PARTS = true, PART_WORDS = 45;
 // 2026-12-23: the same for the other long pages (first page, notes, mistakes, exam tips, cards, newer Electricity pages).
 const ALL_PARTS = true;
+// 2026-12-24: a paragraph that starts "Worked example" is set out one step to a line. false: as ordinary text.
+const WORKED_LINES = true;
 const Lessons = (() => {
   let _current            = null;
   let _subtopicId         = '';
@@ -580,12 +582,19 @@ const Lessons = (() => {
           items.push(`<li><span class="kp-list-bullet">•</span>${_applyEquationStyles(line.slice(2))}</li>`);
         } else {
           flush();
-          out += _fmtChunk(line);
+          out += WORKED_LINES && /^(<strong>)?Worked example/.test(line) ? _fmtWorked(line) : _fmtChunk(line);
         }
       }
       flush();
       return out;
     }).join('');
+  }
+
+  function _fmtWorked(line) {
+    const m = line.match(/^(?:<strong>)?(Worked example[^:.<]*)(?:<\/strong>)?[:.]?(?:<\/strong>)?\s*/), rest = line.slice(m[0].length);
+    if (!rest) return `<p class="kp-para"><strong>${m[1]}:</strong></p>`;
+    const steps = _splitHtmlSentences(rest).flatMap(x => x.split(/ (?=→ )|(?<=\.) (?=Δ)/)).map(x => x.trim()).filter(Boolean);
+    return `<div class="kp-worked"><div class="kp-worked-title">${m[1]}</div>${steps.map(x => `<p>${x.charAt(0).toUpperCase() + x.slice(1)}</p>`).join('')}</div>`;
   }
 
   // Process a single prose chunk: sentence-split → group → annotate
@@ -749,7 +758,7 @@ const Lessons = (() => {
     // Left side: 1–3 word chars. Right side: up to 35 chars of equation characters.
     // Only matches when inside <strong> — keeps term highlights untouched.
     return html.replace(
-      /<strong>(\w{1,4}\s*=\s*[\w\s÷×/|.+\-()^²³⁻¹·°ΔλσρμεΩ]{1,35})<\/strong>/g,
+      /<strong>(\w{1,4}\s*=\s*[\w\s÷×/|.+\-()^²³⁻¹·°ΔλσρμεΩ]{1,35})<\/strong>\.?/g,
       (_, eq) => `<span class="kp-eq-block">${eq}</span>`
     );
   }
@@ -1091,6 +1100,12 @@ const Lessons = (() => {
     const limit = Math.max(24, Math.min(PART_WORDS, 78 - words(kp.querySelector('h3')) - Math.max(0, ...pics.map(words))));
     let blocks = [];
     rest.filter(e => !pics.includes(e) && !strip.includes(e)).forEach(e => {
+      if (e.classList.contains('kp-worked') && words(e) > limit) {
+        // A long worked example carries on over the next part.
+        const [name, ...steps] = [...e.children];
+        _shareOut(steps, 9, limit).forEach((g, k) => { const u = e.cloneNode(false), h = name.cloneNode(true); if (k) h.textContent += ' (continued)'; u.append(h, ...g); blocks.push(u); });
+        e.remove(); return;
+      }
       const li = e.tagName === 'UL' ? [...e.children] : [];
       if (li.length > 1 && words(e) > 30) {
         // A long list is shared out: up to four items, or about 30 words, at a time.

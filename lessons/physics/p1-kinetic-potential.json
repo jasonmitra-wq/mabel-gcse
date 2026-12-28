@@ -50,7 +50,9 @@
       "content": "Anything that moves has <strong>kinetic energy (KE)</strong>. The equation is: <strong>Ek = ½mv²</strong>. Here m is mass in kg and v is speed in m/s. The answer comes out in joules (J). The key thing to notice is that v is <em>squared</em>. So if you double the speed, you quadruple the kinetic energy. A car doing 60 mph doesn't have twice the KE of a car doing 30 mph. It has four times as much. Exams often test whether you understand this. It is also why motorway crashes are so much more dangerous than town crashes.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-ke-speed",
+      "diagramCaption": "At twice the speed, a car has four times the kinetic energy.",
+      "pictures": [{"diagram": "p1-ke-speed", "caption": "At twice the speed, a car has four times the kinetic energy.", "labels": ["kinetic energy"]}],
       "writeBullets": [
         "Kinetic energy equation: Ek = ½mv²",
         "m = mass in kg; v = speed in m/s; Ek in joules (J)",
@@ -74,7 +76,9 @@
       "content": "When you lift something up, you give it <strong>gravitational potential energy (GPE)</strong>. The equation is: <strong>Ep = mgh</strong>.\n- m is mass in kg\n- g is gravitational field strength in N/kg. It is about 9.8 N/kg on Earth. Always use the value of g given in the question\n- h is height in metres\n\nThe answer is in joules. GPE goes up in step with height and mass. Double the height, and you double the GPE. That is simpler than kinetic energy, because nothing is squared.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-gpe-height",
+      "diagramCaption": "At twice the height, the box has twice the energy.",
+      "pictures": [{"diagram": "p1-gpe-height", "caption": "At twice the height, the box has twice the energy.", "labels": ["gravitational potential energy", "m", "h"]}],
       "writeBullets": [
         "GPE equation: Ep = mgh",
         "m = mass (kg), g = gravitational field strength (N/kg), h = height (m). Use the value of g given in the question",
@@ -98,7 +102,9 @@
       "content": "Energy can't be created or destroyed. It can only be transferred between stores. Picture an object falling, ignoring air resistance. <strong>All the energy in the gravitational potential store at the top is transferred to the kinetic store at the bottom</strong>. Halfway down, half of this energy has been transferred to the kinetic store. So you can set the two equations equal to find the speed at the bottom: <strong>mgh = ½mv²</strong>. The mass cancels from both sides, leaving <strong>gh = ½v²</strong>. So <strong>v = √(2gh)</strong>. This is a classic calculation. It looks scary, but it is just substituting, then rearranging.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-gpe-to-ke",
+      "diagramCaption": "The gravitational potential store empties as the kinetic store fills.",
+      "pictures": [{"diagram": "p1-gpe-to-ke", "caption": "The gravitational potential store empties as the kinetic store fills.", "labels": ["gravitational potential", "kinetic"]}],
       "writeBullets": [
         "Conservation of energy: energy is never created or destroyed. It is only transferred",
         "Falling object (no air resistance): energy is transferred from the gravitational potential store to the kinetic store",
@@ -122,7 +128,9 @@
       "content": "When you stretch or squash a spring, energy is stored in it as <strong>elastic potential energy</strong>. The same is true for a rubber band, or anything elastic. The equation is: <strong>Ee = ½ke²</strong>. It only works if the limit of proportionality has not been exceeded.\n- k is the spring constant in N/m. It measures how stiff the spring is\n- e is the extension in metres\n\nNote that e is the extension, not the total length. It is how far the spring has stretched beyond its natural length. As with kinetic energy, e is squared. So doubling the extension quadruples the elastic PE.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-spring-extension",
+      "diagramCaption": "The extension is the extra length, not the whole length.",
+      "pictures": [{"diagram": "p1-spring-extension", "caption": "The extension is the extra length, not the whole length.", "labels": ["natural length", "extension"]}],
       "writeBullets": [
         "Elastic PE equation: Ee = ½ke². Only if the limit of proportionality has not been exceeded",
         "k = spring constant (N/m); e = extension in metres (not total length)",

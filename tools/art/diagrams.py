@@ -45,6 +45,7 @@ def _m(**kw):
     return out
 # Where the plain table would give two things one colour, or a colour the wrong job.
 PER = {
+    **{'p1-' + k: _m(t='green') for k in ('useful-wasted', 'efficiency-bar', 'efficiency-three', 'motor-compare')},   # useful energy
     'p1-torch-energy': _m(t='green'), 'p1-sankey-lamp': _m(t='green'),        # useful energy
     'p2-field-lines': _m(t='ink'),                                             # + red, − blue, the lines ink
     'p3-state-changes': _m(a='red', t='blue'),                                 # heating, cooling

@@ -107,7 +107,7 @@ D['p6-wave-fronts'] = [430, () => {
   s += `<clipPath id="wa"><path d="${poly(A)} Z"/></clipPath><clipPath id="wg"><path d="${poly(G)} Z"/></clipPath><g clip-path="url(#wa)">${pth(a.trim(), BLUE, 2.8)}</g><g clip-path="url(#wg)">${pth(b.trim(), RED, 2.8)}</g>`;
   const c = (x0 + x1) / 2; s += arrow(c - 150 * d1[0], y - 150 * d1[1], c - 6 * d1[0], y - 6 * d1[1], INK, 3, 10) + arrow(c, y, c + 128 * d2[0], y + 128 * d2[1], INK, 3, 10);
   s += t(456, y - 78, 'air: the light', { end: 1, c: BLUE }) + t(456, y - 58, 'is faster', { end: 1, c: BLUE }) + t(30, y + 62, 'glass: the light', { c: RED, halo: 1 }) + t(30, y + 82, 'is slower', { c: RED, halo: 1 });
-  s += t(456, y + 62, 'fronts closer', { end: 1, c: RED, halo: 1 }) + t(456, y + 82, 'together', { end: 1, c: RED, halo: 1 });
+  s += t(464, y + 62, 'closer', { end: 1, c: RED, halo: 1 }) + t(464, y + 82, 'together', { end: 1, c: RED, halo: 1 });
   return s + t(20, 366, 'One end of each front reaches the glass first') + t(20, 388, 'and slows down first. So the front turns,') + t(20, 410, 'and the light changes direction.');
 }];
 

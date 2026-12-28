@@ -41,7 +41,9 @@
       "content": "<strong>Efficiency</strong> is the proportion of <strong>input energy</strong> that is <strong>usefully transferred</strong>. Most devices waste some energy, usually as thermal energy (heat) or sound. An electric heater is close to 100% efficient. This is because heating is its useful output.\n\nThe equation is: <strong>efficiency = useful output energy transfer ÷ total input energy transfer</strong>.\n\nYou can also give it as a percentage: <strong>efficiency = (useful output energy transfer ÷ total input energy transfer) × 100%</strong>.\n\nEfficiency has <strong>no units</strong>. It is a pure ratio (or percentage). The highest possible efficiency is 1.0 (or 100%). That would be a machine that wastes nothing. A machine with efficiency 0.75 transfers 75% of its input energy usefully. The other 25% is wasted. It is dissipated to the thermal store of the surroundings.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-efficiency-bar",
+      "diagramCaption": "Efficiency 0.75 means 75% of the input is useful.",
+      "pictures": [{"diagram": "p1-efficiency-bar", "caption": "Efficiency 0.75 means 75% of the input is useful.", "labels": ["total input energy", "useful output", "wasted"]}],
       "writeBullets": [
         "Efficiency — the fraction of input energy that is usefully transferred. No units, between 0 and 1",
         "Useful output energy transfer — the energy transferred in the way we want",
@@ -71,7 +73,9 @@
       "content": "The efficiency equation works with both <strong>energy</strong> (in joules) and <strong>power</strong> (in watts):\n- <strong>efficiency = useful output energy transfer (J) ÷ total input energy transfer (J)</strong>\n- <strong>efficiency = useful power output (W) ÷ total power input (W)</strong>\n\nWorked example 1: a motor gets 500 J of electrical energy. It does 375 J of useful work → efficiency = 375 ÷ 500 = <strong>0.75 (75%)</strong>.\n\nWorked example 2: a lamp has a total power input of 10 W. Its useful power output is 9 W → efficiency = 9 ÷ 10 = <strong>0.9 (90%)</strong>.\n\nWorked example 3: a petrol car engine has a total power input of 100 kW. It has a useful power output of 25 kW → efficiency = 25 ÷ 100 = <strong>0.25 (25%)</strong>. The other 75 kW is wasted as thermal energy and sound.\n\nYou can also rearrange it:\n- useful output energy transfer = efficiency × total input energy transfer\n- total input energy transfer = useful output energy transfer ÷ efficiency",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-efficiency-three",
+      "diagramCaption": "The three worked examples, side by side.",
+      "pictures": [{"diagram": "p1-efficiency-three", "caption": "The three worked examples, side by side.", "labels": ["useful", "wasted"]}],
       "writeBullets": [
         "Efficiency = useful output energy transfer (J) ÷ total input energy transfer (J). Works with joules",
         "Efficiency = useful power output (W) ÷ total power input (W). Works with watts too",
@@ -97,7 +101,9 @@
       "content": "You may be asked to compare devices. The question gives you the values you need. Work out the efficiency of each device, then compare them. The device with the higher efficiency wastes less of its input energy.\n- <strong>LED bulbs</strong> are more efficient than <strong>incandescent (filament) bulbs</strong>. For the same total power input, an LED bulb gives out more useful light.\n- <strong>Electric motors</strong> are usually more efficient than <strong>petrol car engines</strong>. Most of the energy from the fuel is wasted as heat in the engine and exhaust.\n\nWorked example: motor A has a total power input of 200 W. Its useful power output is 150 W. Motor B has a total power input of 500 W. Its useful power output is 300 W. A = 150 ÷ 200 = 0.75. B = 300 ÷ 500 = 0.60. So motor A is more efficient.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-motor-compare",
+      "diagramCaption": "Motor A wastes a smaller share of its input.",
+      "pictures": [{"diagram": "p1-motor-compare", "caption": "Motor A wastes a smaller share of its input.", "labels": ["useful", "wasted"]}],
       "writeBullets": [
         "Compare devices using the values given in the question",
         "Work out the efficiency of each device first, then compare",

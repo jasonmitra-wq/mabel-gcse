@@ -43,7 +43,42 @@
       "cardFlag": true,
       "diagram": "p3-density-scale",
       "diagramCaption": "The key densities, drawn to scale.",
-      "pictures": [{"diagram": "p3-density-scale", "caption": "The key densities, drawn to scale.", "labels": ["air", "water", "aluminium", "iron", "gold"]}],
+      "pictures": [
+        {
+          "diagram": "p3-density-scale",
+          "caption": "The key densities, drawn to scale.",
+          "labels": [
+            "air",
+            "water",
+            "aluminium",
+            "iron",
+            "gold"
+          ],
+          "showAt": [
+            "Some key densities"
+          ]
+        },
+        {
+          "diagram": "p3-cubic-centimetre",
+          "caption": "A cube 1 cm along each side.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-flour-and-popcorn",
+          "caption": "Two bags of the same size.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-density-letters",
+          "caption": "The equation, its letters and its units.",
+          "labels": [],
+          "showAt": [
+            "Density measures"
+          ]
+        }
+      ],
       "writeBullets": [
         "Density (ρ) = mass (m) ÷ volume (V). Unit: kg/m³ or g/cm³",
         "High density — particles are heavier, more closely packed, or both",
@@ -70,7 +105,33 @@
       "cardFlag": true,
       "diagram": "p3-density-float",
       "diagramCaption": "Pine is less dense than water. Aluminium is denser.",
-      "pictures": [{"diagram": "p3-density-float", "caption": "Pine is less dense than water. Aluminium is denser.", "labels": ["pine wood", "aluminium", "water"]}],
+      "pictures": [
+        {
+          "diagram": "p3-density-float",
+          "caption": "Pine is less dense than water. Aluminium is denser.",
+          "labels": [
+            "pine wood",
+            "aluminium",
+            "water"
+          ]
+        },
+        {
+          "diagram": "p3-million-cubes",
+          "caption": "Where the 1000 comes from.",
+          "labels": [],
+          "showAt": [
+            "Unit conversion rule"
+          ]
+        },
+        {
+          "diagram": "p3-melting-density",
+          "caption": "Same mass, bigger volume, lower density.",
+          "labels": [],
+          "showAt": [
+            "When a substance changes state"
+          ]
+        }
+      ],
       "writeBullets": [
         "ρ = m/V. It rearranges to m = ρV and V = m/ρ",
         "Always check units. Use the same units all through a calculation",
@@ -95,7 +156,52 @@
       "cardFlag": true,
       "diagram": "p3-density-practical",
       "diagramCaption": "The three set-ups for the required practical.",
-      "pictures": [{"diagram": "p3-density-practical", "caption": "The three set-ups for the required practical.", "labels": ["eureka can", "measuring cylinder", "balance", "ruler"]}],
+      "pictures": [
+        {
+          "diagram": "p3-density-practical",
+          "caption": "The three set-ups for the required practical.",
+          "labels": [
+            "eureka can",
+            "measuring cylinder",
+            "balance",
+            "ruler"
+          ],
+          "showAt": [
+            "There are three set-ups",
+            "3. Liquids"
+          ]
+        },
+        {
+          "diagram": "p3-balance-zero",
+          "caption": "A balance that does not start at zero.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-regular-volumes",
+          "caption": "The volume of a cuboid and of a cylinder.",
+          "labels": [],
+          "showAt": [
+            "Work out the volume with a formula"
+          ]
+        },
+        {
+          "diagram": "p3-displacement",
+          "caption": "The level goes up by the volume of the stone.",
+          "labels": [],
+          "showAt": [
+            "Or use a measuring cylinder"
+          ]
+        },
+        {
+          "diagram": "p3-eye-level",
+          "caption": "Reading a measuring cylinder.",
+          "labels": [],
+          "showAt": [
+            "Sources of error"
+          ]
+        }
+      ],
       "writeBullets": [
         "Regular solid — measure its size with a ruler, micrometer or Vernier callipers. Use a formula for the volume. Use a balance for mass",
         "Irregular solid — find the volume by displacement, with a eureka can or measuring cylinder",
@@ -124,7 +230,26 @@
       "cardFlag": true,
       "diagram": "p3-density-states",
       "diagramCaption": "The same volume as a solid, a liquid and a gas.",
-      "pictures": [{"diagram": "p3-density-states", "caption": "The same volume as a solid, a liquid and a gas.", "labels": ["solid", "liquid", "gas"]}],
+      "pictures": [
+        {
+          "diagram": "p3-density-states",
+          "caption": "The same volume as a solid, a liquid and a gas.",
+          "labels": [
+            "solid",
+            "liquid",
+            "gas"
+          ]
+        },
+        {
+          "diagram": "p3-air-and-water",
+          "caption": "The mass of one cubic metre of air and of water.",
+          "labels": [],
+          "showAt": [
+            "For example, air",
+            "The density of a liquid compared"
+          ]
+        }
+      ],
       "writeBullets": [
         "Gases are far less dense than solids and liquids. They are mostly empty space between particles",
         "Liquid particles are close together, but not in a regular pattern. So liquid and solid densities are similar",

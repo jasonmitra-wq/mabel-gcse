@@ -47,7 +47,35 @@
       "cardFlag": true,
       "diagram": "p3-heating-curve",
       "diagramCaption": "The two flat sections are changes of state.",
-      "pictures": [{"diagram": "p3-heating-curve", "caption": "The two flat sections are changes of state.", "labels": ["melting", "boiling"]}],
+      "pictures": [
+        {
+          "diagram": "p3-heating-curve",
+          "caption": "The two flat sections are changes of state.",
+          "labels": [
+            "melting",
+            "boiling"
+          ],
+          "showAt": [
+            "When you heat a substance"
+          ]
+        },
+        {
+          "diagram": "p3-hidden-heat",
+          "caption": "While ice melts, energy goes in but it stays at 0 °C.",
+          "labels": [],
+          "showAt": [
+            "This energy is called latent heat"
+          ]
+        },
+        {
+          "diagram": "p3-cooling-curve",
+          "caption": "A cooling curve: the heating curve in reverse.",
+          "labels": [],
+          "showAt": [
+            "you get a cooling curve"
+          ]
+        }
+      ],
       "writeBullets": [
         "During a change of state, temperature stays CONSTANT, even while energy goes in or out",
         "Melting or boiling: energy supplied → overcomes forces between particles → increases potential energy",
@@ -82,7 +110,44 @@
       "cardFlag": true,
       "diagram": "p3-latent-compare",
       "diagramCaption": "Boiling water takes far more energy than melting ice.",
-      "pictures": [{"diagram": "p3-latent-compare", "caption": "Boiling water takes far more energy than melting ice.", "labels": ["fusion", "vaporisation"]}],
+      "pictures": [
+        {
+          "diagram": "p3-latent-compare",
+          "caption": "Boiling water takes far more energy than melting ice.",
+          "labels": [
+            "fusion",
+            "vaporisation"
+          ],
+          "showAt": [
+            "Specific latent heat of vaporisation",
+            "Why is L"
+          ]
+        },
+        {
+          "diagram": "p3-fusion",
+          "caption": "Melting and freezing 1 kg of water.",
+          "labels": [],
+          "showAt": [
+            "Specific latent heat of fusion"
+          ]
+        },
+        {
+          "diagram": "p3-latent-letters",
+          "caption": "The equation, its letters and its units.",
+          "labels": [],
+          "showAt": [
+            "Equation: E = mL"
+          ]
+        },
+        {
+          "diagram": "p3-two-specifics",
+          "caption": "Do not mix these two up.",
+          "labels": [],
+          "showAt": [
+            "Do not mix this up"
+          ]
+        }
+      ],
       "writeBullets": [
         "Specific latent heat (L) — the energy per kg to change state. Unit: J/kg",
         "E = mL (energy = mass × specific latent heat)",
@@ -116,7 +181,42 @@
       "cardFlag": true,
       "diagram": "p3-latent-practical",
       "diagramCaption": "Measuring the specific latent heat of fusion of ice.",
-      "pictures": [{"diagram": "p3-latent-practical", "caption": "Measuring the specific latent heat of fusion of ice.", "labels": ["crushed ice", "heater", "joulemeter", "funnel", "balance"]}],
+      "pictures": [
+        {
+          "diagram": "p3-latent-practical",
+          "caption": "Measuring the specific latent heat of fusion of ice.",
+          "labels": [
+            "crushed ice",
+            "heater",
+            "joulemeter",
+            "funnel",
+            "balance"
+          ],
+          "showAt": [
+            "Measuring the specific latent heat"
+          ]
+        },
+        {
+          "diagram": "p3-grams-to-kilograms",
+          "caption": "Change grams into kilograms first.",
+          "labels": [],
+          "showAt": [
+            "500 g of a substance"
+          ]
+        },
+        {
+          "diagram": "p3-mass-changed",
+          "caption": "Use only the mass that changed state.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-heater-off",
+          "caption": "Two funnels: one with the heater on, one with it off.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "E = mL. Put mass in kg and L in J/kg to get energy in J",
         "To melt 2 kg ice: E = 2 × 334,000 = 668,000 J",
@@ -135,7 +235,28 @@
       "cardFlag": true,
       "diagram": "p3-sweat-steam",
       "diagramCaption": "Sweat takes energy away. Steam gives it out.",
-      "pictures": [{"diagram": "p3-sweat-steam", "caption": "Sweat takes energy away. Steam gives it out.", "labels": ["evaporates", "condenses"]}],
+      "pictures": [
+        {
+          "diagram": "p3-sweat-steam",
+          "caption": "Sweat takes energy away. Steam gives it out.",
+          "labels": [
+            "evaporates",
+            "condenses"
+          ]
+        },
+        {
+          "diagram": "p3-evaporation",
+          "caption": "The fastest particles escape from the surface.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-dry-and-humid",
+          "caption": "Sweat dries faster in dry air.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Sweating — water has a high L_v. So evaporation carries huge amounts of energy away from the body",
         "Steam burns — condensing steam releases 2260 kJ/kg of latent heat onto skin. This is on top of the heat from cooling",

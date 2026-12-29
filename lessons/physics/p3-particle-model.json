@@ -76,6 +76,34 @@
             "Gas",
             "Far apart",
             "Fast, any direction"
+          ],
+          "showAt": [
+            "Everything around you",
+            "A change of state changes"
+          ]
+        },
+        {
+          "diagram": "p3-solid-lattice",
+          "caption": "Particles in a solid.",
+          "labels": [],
+          "showAt": [
+            "Solid: particles are packed"
+          ]
+        },
+        {
+          "diagram": "p3-liquid-flows",
+          "caption": "A liquid changes shape, not volume.",
+          "labels": [],
+          "showAt": [
+            "Liquid: particles are close"
+          ]
+        },
+        {
+          "diagram": "p3-gas-fills",
+          "caption": "A gas spreads out into all the space.",
+          "labels": [],
+          "showAt": [
+            "Gas: particles are far apart"
           ]
         }
       ]
@@ -87,7 +115,36 @@
       "cardFlag": true,
       "diagram": "p3-internal-energy",
       "diagramCaption": "Heating raises the kinetic energy or the potential energy of the particles.",
-      "pictures": [{"diagram": "p3-internal-energy", "caption": "Heating raises the kinetic energy or the potential energy of the particles.", "labels": ["kinetic energy", "potential energy", "temperature"]}],
+      "pictures": [
+        {
+          "diagram": "p3-internal-energy",
+          "caption": "Heating raises the kinetic energy or the potential energy of the particles.",
+          "labels": [
+            "kinetic energy",
+            "potential energy",
+            "temperature"
+          ],
+          "showAt": [
+            "When you heat a substance"
+          ]
+        },
+        {
+          "diagram": "p3-two-energies",
+          "caption": "Kinetic energy and potential energy.",
+          "labels": [],
+          "showAt": [
+            "The internal energy of a system"
+          ]
+        },
+        {
+          "diagram": "p3-expansion",
+          "caption": "Why most things expand when heated.",
+          "labels": [],
+          "showAt": [
+            "This model explains three things"
+          ]
+        }
+      ],
       "writeBullets": [
         "Internal energy — the total kinetic and potential energy of ALL the particles in a system",
         "Heating increases internal energy. It either raises temperature OR causes a change of state",
@@ -158,7 +215,41 @@
             "Sublimation",
             "Energy in",
             "Energy out"
+          ],
+          "showAt": [
+            "A change of state is when",
+            "Condensation (gas"
           ]
+        },
+        {
+          "diagram": "p3-melt-and-freeze",
+          "caption": "Water melts and freezes at the same temperature.",
+          "labels": [],
+          "showAt": [
+            "Melting (solid"
+          ]
+        },
+        {
+          "diagram": "p3-boil-or-evaporate",
+          "caption": "Boiling and evaporation compared.",
+          "labels": [],
+          "showAt": [
+            "Evaporation (liquid"
+          ]
+        },
+        {
+          "diagram": "p3-mass-stays",
+          "caption": "Ice melting in a sealed bag.",
+          "labels": [],
+          "showAt": [
+            "Mass is conserved"
+          ]
+        },
+        {
+          "diagram": "p3-which-state",
+          "caption": "Compare the temperature with the melting and boiling points.",
+          "labels": [],
+          "aiOnly": true
         }
       ]
     },
@@ -169,7 +260,34 @@
       "cardFlag": true,
       "diagram": "p3-model-limits",
       "diagramCaption": "The drawing is useful, but a real gas is far emptier.",
-      "pictures": [{"diagram": "p3-model-limits", "caption": "The drawing is useful, but a real gas is far emptier.", "labels": ["particles", "gas"]}],
+      "pictures": [
+        {
+          "diagram": "p3-model-limits",
+          "caption": "The drawing is useful, but a real gas is far emptier.",
+          "labels": [
+            "particles",
+            "gas"
+          ],
+          "showAt": [
+            "The simple particle model",
+            "Where the model is limited"
+          ]
+        },
+        {
+          "diagram": "p3-model-explains",
+          "caption": "Three things the particle model explains.",
+          "labels": [],
+          "showAt": [
+            "What the model gets right"
+          ]
+        },
+        {
+          "diagram": "p3-diffusion",
+          "caption": "Particles spreading out at random.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "The particle model treats particles as identical solid spheres. This is a useful simplification",
         "The model explains density, gas pressure, diffusion, expansion and changes of state",

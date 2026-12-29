@@ -44,7 +44,30 @@
       "cardFlag": true,
       "diagram": "p3-gas-pressure",
       "diagramCaption": "The force is at right angles to each wall.",
-      "pictures": [{"diagram": "p3-gas-pressure", "caption": "The force is at right angles to each wall.", "labels": ["molecules", "force on the wall"]}],
+      "pictures": [
+        {
+          "diagram": "p3-gas-pressure",
+          "caption": "The force is at right angles to each wall.",
+          "labels": [
+            "molecules",
+            "force on the wall"
+          ]
+        },
+        {
+          "diagram": "p3-fast-and-slow",
+          "caption": "Gas particles move at different speeds.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-pressure-letters",
+          "caption": "The equation, its letters and its units.",
+          "labels": [],
+          "showAt": [
+            "Pressure = force ÷ area"
+          ]
+        }
+      ],
       "writeBullets": [
         "Gas molecules are in constant random motion",
         "Gas pressure — caused by gas molecules colliding with the container walls",
@@ -72,7 +95,34 @@
       "cardFlag": true,
       "diagram": "p3-pressure-temperature",
       "diagramCaption": "The same gas in the same box, cooler and hotter.",
-      "pictures": [{"diagram": "p3-pressure-temperature", "caption": "The same gas in the same box, cooler and hotter.", "labels": ["cooler", "hotter"]}],
+      "pictures": [
+        {
+          "diagram": "p3-pressure-temperature",
+          "caption": "The same gas in the same box, cooler and hotter.",
+          "labels": [
+            "cooler",
+            "hotter"
+          ],
+          "showAt": [
+            "The temperature of a gas",
+            "Heat the gas"
+          ]
+        },
+        {
+          "diagram": "p3-constant-volume",
+          "caption": "A rigid can and a balloon.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-cooler-slower",
+          "caption": "Cooling a gas at constant volume.",
+          "labels": [],
+          "showAt": [
+            "Cool the gas"
+          ]
+        }
+      ],
       "writeBullets": [
         "The temperature of a gas is related to the average kinetic energy of its molecules",
         "Fixed volume, higher temperature → faster molecules → harder, more frequent collisions → higher pressure",
@@ -99,7 +149,34 @@
       "cardFlag": true,
       "diagram": "p3-pressure-volume",
       "diagramCaption": "The worked example: halve the volume, double the pressure.",
-      "pictures": [{"diagram": "p3-pressure-volume", "caption": "The worked example: halve the volume, double the pressure.", "labels": ["pressure", "volume"]}],
+      "pictures": [
+        {
+          "diagram": "p3-pressure-volume",
+          "caption": "The worked example: halve the volume, double the pressure.",
+          "labels": [
+            "pressure",
+            "volume"
+          ],
+          "showAt": [
+            "Particle explanation",
+            "Worked example"
+          ]
+        },
+        {
+          "diagram": "p3-compress-expand",
+          "caption": "Compressing a gas, and letting it expand.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-inverse",
+          "caption": "Inversely proportional.",
+          "labels": [],
+          "showAt": [
+            "inversely proportional"
+          ]
+        }
+      ],
       "writeBullets": [
         "pV = constant for a fixed mass of gas at constant temperature. So p₁V₁ = p₂V₂",
         "Pressure and volume are inversely proportional. When one doubles, the other halves",
@@ -128,7 +205,32 @@
       "cardFlag": true,
       "diagram": "p3-pump",
       "diagramCaption": "Before and after you push the handle in.",
-      "pictures": [{"diagram": "p3-pump", "caption": "Before and after you push the handle in.", "labels": ["work is done"]}],
+      "pictures": [
+        {
+          "diagram": "p3-pump",
+          "caption": "Before and after you push the handle in.",
+          "labels": [
+            "work is done"
+          ],
+          "showAt": [
+            "Example: a bicycle pump"
+          ]
+        },
+        {
+          "diagram": "p3-work-lifting",
+          "caption": "A force does work when it moves something.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p3-piston",
+          "caption": "Pushing a piston does work on the gas.",
+          "labels": [],
+          "showAt": [
+            "Push a piston into a gas"
+          ]
+        }
+      ],
       "writeBullets": [
         "Work is the transfer of energy by a force",
         "Doing work on a gas increases its internal energy",

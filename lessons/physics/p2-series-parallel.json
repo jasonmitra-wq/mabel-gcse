@@ -69,6 +69,22 @@
             "supply",
             "resistor"
           ]
+        },
+        {
+          "diagram": "p2-share-the-push",
+          "caption": "How the potential difference is shared.",
+          "labels": [],
+          "showAt": [
+            "the total potential difference of the supply"
+          ]
+        },
+        {
+          "diagram": "p2-series-adds",
+          "caption": "Two resistors in series.",
+          "labels": [],
+          "showAt": [
+            "the total resistance is the sum"
+          ]
         }
       ],
       "widget": {
@@ -169,6 +185,22 @@
             "branch 1",
             "branch 2"
           ]
+        },
+        {
+          "diagram": "p2-current-splits",
+          "caption": "The branch currents add up to the total.",
+          "labels": [],
+          "showAt": [
+            "the current splits between"
+          ]
+        },
+        {
+          "diagram": "p2-more-routes",
+          "caption": "Why a second branch lowers the total resistance.",
+          "labels": [],
+          "showAt": [
+            "Adding branches gives"
+          ]
         }
       ]
     },
@@ -179,7 +211,34 @@
       "cardFlag": true,
       "diagram": "p2-lights-wiring",
       "diagramCaption": "The same lights, wired in series and in parallel.",
-      "pictures": [{"diagram": "p2-lights-wiring", "caption": "The same lights, wired in series and in parallel.", "labels": ["series", "parallel", "branch"]}],
+      "pictures": [
+        {
+          "diagram": "p2-lights-wiring",
+          "caption": "The same lights, wired in series and in parallel.",
+          "labels": [
+            "series",
+            "parallel",
+            "branch"
+          ],
+          "showAt": [
+            "Lights wired in parallel"
+          ]
+        },
+        {
+          "diagram": "p2-old-lights",
+          "caption": "One broken bulb in a series string.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p2-home-wiring",
+          "caption": "Each appliance has its own branch.",
+          "labels": [],
+          "showAt": [
+            "Household mains wiring"
+          ]
+        }
+      ],
       "writeBullets": [
         "Christmas lights (series) — one bulb blows → the circuit breaks → they all go out",
         "Lights in parallel — one bulb fails → the other branches keep working",
@@ -204,7 +263,28 @@
       "cardFlag": true,
       "diagram": "p2-series-worked",
       "diagramCaption": "The worked example, with every value in its place.",
-      "pictures": [{"diagram": "p2-series-worked", "caption": "The worked example, with every value in its place.", "labels": ["current", "potential difference", "resistance"]}],
+      "pictures": [
+        {
+          "diagram": "p2-series-worked",
+          "caption": "The worked example, with every value in its place.",
+          "labels": [
+            "current",
+            "potential difference",
+            "resistance"
+          ],
+          "showAt": [
+            "Step 1: Add"
+          ]
+        },
+        {
+          "diagram": "p2-equivalent",
+          "caption": "What equivalent resistance means.",
+          "labels": [],
+          "showAt": [
+            "Many questions"
+          ]
+        }
+      ],
       "writeBullets": [
         "Step 1 — add the series resistors to get the total (equivalent) resistance",
         "Step 2 — use I = V ÷ Rtotal to find the current from the supply",
@@ -227,7 +307,39 @@
       "cardFlag": false,
       "diagram": "p2-meters-placement",
       "diagramCaption": "The ammeter is in series. The voltmeter is in parallel.",
-      "pictures": [{"diagram": "p2-meters-placement", "caption": "The ammeter is in series. The voltmeter is in parallel.", "labels": ["cell", "variable resistor", "ammeter", "voltmeter", "component"]}],
+      "pictures": [
+        {
+          "diagram": "p2-meters-placement",
+          "caption": "The ammeter is in series. The voltmeter is in parallel.",
+          "labels": [
+            "cell",
+            "variable resistor",
+            "ammeter",
+            "voltmeter",
+            "component"
+          ],
+          "showAt": [
+            "To measure potential difference",
+            "Common circuit"
+          ]
+        },
+        {
+          "diagram": "p2-ammeter-in-loop",
+          "caption": "Where the ammeter goes.",
+          "labels": [],
+          "showAt": [
+            "To measure current"
+          ]
+        },
+        {
+          "diagram": "p2-variable-resistor",
+          "caption": "A resistor you can change.",
+          "labels": [],
+          "showAt": [
+            "A dc series circuit"
+          ]
+        }
+      ],
       "writeBullets": [
         "Ammeter — in series with the component. Measures the current through it",
         "Voltmeter — in parallel with the component. Measures the p.d. across it",

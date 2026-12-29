@@ -232,6 +232,11 @@
           ]
         },
         {
+          "diagram": "p2-one-ampere",
+          "caption": "One ampere is one coulomb each second.",
+          "labels": []
+        },
+        {
           "diagram": "p2-cv-ammeter",
           "after": "with an ammeter",
           "caption": "The same loop with an ammeter in it, measuring the current.",
@@ -242,6 +247,11 @@
             "ammeter",
             "current"
           ]
+        },
+        {
+          "diagram": "p2-charge-letters",
+          "caption": "The equation, its letters and its units.",
+          "labels": []
         }
       ],
       "ownWords": {
@@ -569,6 +579,11 @@
       "memTip": "V = I R. To find I, divide V by R. To find R, divide V by I.",
       "pictures": [
         {
+          "diagram": "p2-two-cells",
+          "caption": "One cell and two cells.",
+          "labels": []
+        },
+        {
           "diagram": "p2-cv-resistor",
           "after": "connected across the part you are testing",
           "caption": "The same loop with a resistor added, and a voltmeter connected across the lamp.",
@@ -580,6 +595,16 @@
             "resistor",
             "voltmeter"
           ]
+        },
+        {
+          "diagram": "p2-current-depends",
+          "caption": "Two things change the current.",
+          "labels": []
+        },
+        {
+          "diagram": "p2-vir-letters",
+          "caption": "The equation, its letters and its units.",
+          "labels": []
         }
       ],
       "diagramCaption": "The same loop with a resistor added, and a voltmeter connected across the lamp.",
@@ -882,6 +907,11 @@
             "voltmeter",
             "in parallel"
           ]
+        },
+        {
+          "diagram": "p2-wire-graph",
+          "caption": "Resistance against length for a wire.",
+          "labels": []
         }
       ],
       "ownWords": {
@@ -960,6 +990,11 @@
             "potential difference",
             "origin"
           ]
+        },
+        {
+          "diagram": "p2-proportional",
+          "caption": "Directly proportional: both double together.",
+          "labels": []
         }
       ],
       "ownWords": {
@@ -1037,6 +1072,11 @@
       "memTip": "Three shapes: straight line through the origin = resistor. Bending over = lamp (it gets hot). Flat one side, steep the other = diode (one way only).",
       "pictures": [
         {
+          "diagram": "p2-filament",
+          "caption": "The filament inside an old-style bulb.",
+          "labels": []
+        },
+        {
           "diagram": "p2-iv-lamp-beginner",
           "after": "The graph bends over and gets flatter",
           "graph": "beginner",
@@ -1046,6 +1086,11 @@
             "current",
             "potential difference"
           ]
+        },
+        {
+          "diagram": "p2-diode-direction",
+          "caption": "A diode connected each way round.",
+          "labels": []
         },
         {
           "diagram": "p2-iv-lamp-diode",
@@ -1343,6 +1388,16 @@
             "variable resistor",
             "component"
           ]
+        },
+        {
+          "diagram": "p2-iv-steps",
+          "caption": "How to take the readings.",
+          "labels": []
+        },
+        {
+          "diagram": "p2-turn-round",
+          "caption": "Turning the component round gives the other half.",
+          "labels": []
         }
       ],
       "ownWords": {
@@ -1387,7 +1442,28 @@
       "cardFlag": true,
       "diagram": "p2-energy-per-coulomb",
       "diagramCaption": "Each coulomb hands 12 joules to the lamp.",
-      "pictures": [{"diagram": "p2-energy-per-coulomb", "caption": "Each coulomb hands 12 joules to the lamp.", "labels": ["cell", "lamp", "coulomb", "joules"]}],
+      "pictures": [
+        {
+          "diagram": "p2-cell-gives",
+          "caption": "The cell gives energy; the lamp takes it.",
+          "labels": []
+        },
+        {
+          "diagram": "p2-one-volt",
+          "caption": "One volt is one joule for each coulomb.",
+          "labels": []
+        },
+        {
+          "diagram": "p2-energy-per-coulomb",
+          "caption": "Each coulomb hands 12 joules to the lamp.",
+          "labels": [
+            "cell",
+            "lamp",
+            "coulomb",
+            "joules"
+          ]
+        }
+      ],
       "analogies": [],
       "writeBullets": [
         "When charge flows, work is done: energy is transferred",

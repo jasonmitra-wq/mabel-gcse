@@ -71,6 +71,20 @@
             "time",
             "potential difference"
           ]
+        },
+        {
+          "diagram": "p2-hertz",
+          "caption": "What frequency means.",
+          "labels": [],
+          "showAt": [
+            "Alternating current (ac)"
+          ]
+        },
+        {
+          "diagram": "p2-mains-and-cell",
+          "caption": "The mains and a torch cell, drawn to scale.",
+          "labels": [],
+          "aiOnly": true
         }
       ]
     },
@@ -115,6 +129,22 @@
             "blue",
             "green and yellow"
           ]
+        },
+        {
+          "diagram": "p2-volts-to-earth",
+          "caption": "The potential difference between live and earth.",
+          "labels": [],
+          "showAt": [
+            "The potential difference between the live"
+          ]
+        },
+        {
+          "diagram": "p2-three-jobs",
+          "caption": "What each wire does.",
+          "labels": [],
+          "showAt": [
+            "The earth wire"
+          ]
         }
       ]
     },
@@ -125,7 +155,42 @@
       "cardFlag": true,
       "diagram": "p2-earthing",
       "diagramCaption": "The earth wire joins the metal casing to earth.",
-      "pictures": [{"diagram": "p2-earthing", "caption": "The earth wire joins the metal casing to earth.", "labels": ["live wire", "neutral wire", "earth wire", "metal casing"]}],
+      "pictures": [
+        {
+          "diagram": "p2-earthing",
+          "caption": "The earth wire joins the metal casing to earth.",
+          "labels": [
+            "live wire",
+            "neutral wire",
+            "earth wire",
+            "metal casing"
+          ]
+        },
+        {
+          "diagram": "p2-no-earth",
+          "caption": "What a fault does with no earth wire.",
+          "labels": [],
+          "showAt": [
+            "Say there is a fault"
+          ]
+        },
+        {
+          "diagram": "p2-switch-in-live",
+          "caption": "Where the switch goes in a lamp circuit.",
+          "labels": [],
+          "showAt": [
+            "even when a switch"
+          ]
+        },
+        {
+          "diagram": "p2-home-safety",
+          "caption": "Three ways to stay safe.",
+          "labels": [],
+          "showAt": [
+            "Electrical safety rules"
+          ]
+        }
+      ],
       "writeBullets": [
         "Earthing — connects the metal casing to earth through the green and yellow wire. Protects against electric shock",
         "Earth wire — a safety wire that stops the appliance becoming live",

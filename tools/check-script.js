@@ -115,6 +115,19 @@ script.keyPoints.forEach((kp, k) => {
   });
 });
 
+// F18 (Jason, 2026-12-28): every picture of the lesson file comes up in the AI lesson, once each at least, and none is added in the quiz.
+if (TS.planPictures && TS.AUTO_PICTURES) {
+  const plan = TS.planPictures(lesson, script), shown = new Set(plan.flat().map(x => x.diagram));
+  let have = 0, none = 0;
+  script.keyPoints.forEach((kp, k) => {
+    const L = lesson.keyPoints[kp.kp] || {}, pics = (L.pictures || []).length ? L.pictures.map(p => p.diagram) : L.diagram ? [L.diagram] : [];
+    have += pics.length; if (!plan[k].length) none++;
+    pics.forEach(d => { if (!shown.has(d)) bad(`key point ${k + 1}`, `picture ${d} never comes up (F18)`); });
+    plan[k].filter(x => x.auto && kp.steps[x.i].quiz).forEach(x => bad(kp.steps[x.i].id, `picture ${x.diagram} added in the quiz (F18)`));
+  });
+  console.log(`info  pictures: ${have} in the lesson file, all shown; key points with none: ${none}`);
+}
+
 // ── 2. Walk ──
 // The stub model: her own-words line says which points it makes ("OWN:all", "OWN:some", "OWN:none").
 function stub(sys, user) {

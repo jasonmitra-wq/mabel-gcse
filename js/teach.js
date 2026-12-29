@@ -35,6 +35,14 @@ const Teach = (() => {
   // opens it full screen. The side-column thumbnail stays. false: the
   // thumbnail only, and the tutor is not told a diagram is showing.
   const TEACH_INLINE_DIAGRAMS = true;
+  // Flag MARGIN_PICTURES (Jason, 2026-12-28, brief docs/briefs/2026-12-28-margin-pictures.md), on: in a scripted lesson on a
+  // wide screen the pictures stand in the borders, like a textbook. Left: the first picture of the part she is on; it stays.
+  // Right: the newest other one. They are not repeated in the chat. The quiz hides both. Narrower screens keep the pictures
+  // in the chat. false: the old two columns.
+  const MARGIN_PICTURES = true;
+  const _wide = typeof matchMedia === 'function' ? matchMedia('(min-width: 1180px)') : { matches: false };
+  const _margins = () => MARGIN_PICTURES && typeof TeachScript !== 'undefined' && TeachScript.uses(_subtopicId);
+  if (_wide.addEventListener) _wide.addEventListener('change', () => { if (_state && document.getElementById('teachLeft')) { _updateDiagramSlot(); _positionTerms(); } });
   const _core = TeachCore.create({ call: (sys, user, tokens) => AI.call(sys, user, tokens, TeachCore.tutorParams()), inlineDiagrams: TEACH_INLINE_DIAGRAMS, studentName: Store.getChildName(),
     // KP_SHORT: the small model that sorts her messages when the code is not sure.
     classify: (sys, user, tokens) => AI.call(sys, user, tokens, TeachCore.classifierParams()) });
@@ -150,6 +158,30 @@ const Teach = (() => {
       .teach-jump-btn:disabled { opacity:0.5; cursor:default; }
       .teach-jump-mark { flex-shrink:0; width:1.1em; font-size:0.85em; }
 
+      /* MARGIN_PICTURES: the borders of a scripted lesson on a wide screen. */
+      .teach-left, .teach-jump-num, .teach-jump-now { display:none; }
+      @media (min-width: 1180px) {
+        .lesson-inner:has(.teach-layout.margins) { max-width:1720px; }
+        .teach-layout.margins { display:grid; grid-template-columns:minmax(0, clamp(250px, 24vw, 430px)) minmax(0, 1fr) minmax(0, clamp(250px, 24vw, 430px)); gap:clamp(1rem, 1.8vw, 2.4rem); align-items:start; }
+        .margins .teach-left { display:block; position:sticky; align-self:start; }
+        .margins .teach-side { width:auto; overflow:visible; }
+        .margins #teachDiagramSlot { order:1; } .margins .teach-side > nav { order:2; } .margins .teach-side > .teach-terms { order:3; }
+        .teach-fig { margin:0; }
+        .teach-plate { width:min(100%, 300px, calc(100vh - 26rem)); min-width:170px; aspect-ratio:1; margin:0 auto; background:center / contain no-repeat; }
+        .margins .teach-side .teach-plate { width:min(78%, 230px, calc(100vh - 30rem)); min-width:140px; }
+        .teach-fig-btn { display:block; width:100%; padding:0; background:none; border:none; cursor:zoom-in; }
+        .teach-fig-btn img { display:block; width:100%; height:auto; max-height:calc(100vh - 17rem); object-fit:contain; object-position:top; }
+        .margins .teach-left .teach-diagram-cap, .teach-fig .teach-diagram-cap { display:block; font-style:normal; margin:0.3rem 0.2rem 0; }
+        .margins .askme-thread .teach-inline-diagram { display:none; }
+        .margins .askme-thread .askme-a-bubble { max-width:100%; }
+        .margins .teach-side > nav.teach-panel { background:none; border:none; padding:0 0.2rem; }
+        .margins .teach-side .teach-jump-list { flex-direction:row; flex-wrap:wrap; gap:0.4rem; margin-top:0.5rem; }
+        .margins .teach-side .teach-jump-btn { width:2.75rem; height:2.75rem; padding:0; justify-content:center; border-radius:50%; font-size:0.95rem; }
+        .margins .teach-jump-btn > span { display:none; } .margins .teach-jump-btn > .teach-jump-num { display:inline; }
+        .margins .teach-jump-now { display:block; margin:0.5rem 0 0; font-size:0.92rem; font-weight:600; line-height:1.4; }
+        .margins .teach-terms:has(.teach-terms-empty) { display:none; }
+      }
+
       .teach-terms-caret { display:none; }
       .teach-terms-body { margin-top:0.7rem; }
       .teach-terms-point { font-size:0.78rem; color:var(--amber); font-weight:700; letter-spacing:0.04em;
@@ -248,6 +280,7 @@ const Teach = (() => {
         lesson: _data, script,
         misconceptions: typeof PilotMisconceptions !== 'undefined' ? PilotMisconceptions : [],
       });
+      if (_state && document.getElementById('teachLeft')) _updateDiagramSlot();   // a lesson she comes back to: its pictures
     }).catch(e => { _logError('lesson script', e); _scr = null; });
     return _scrLoad;
   }
@@ -322,13 +355,14 @@ const Teach = (() => {
       const isCur = i === cur;
       const cls = 'teach-jump-btn' + (covered ? ' covered' : '') + (isCur ? ' current' : '');
       const mark = covered ? '✓' : (isCur ? '▸' : '');
-      return `<button class="${cls}" onclick="Teach.jumpTo(${i})" title="${_esc(p.heading)}"${isCur ? ' aria-current="step"' : ''}>
-        <span class="teach-jump-mark">${mark}</span><span title="${_esc(_shortHeading(p.heading))}">${_esc(_shortHeading(p.heading))}</span>
+      return `<button class="${cls}" onclick="Teach.jumpTo(${i})" title="${_esc(p.heading)}"${_margins() ? ` aria-label="Part ${i + 1}: ${_esc(_shortHeading(p.heading))}${covered ? ', done' : ''}"` : ''}${isCur ? ' aria-current="step"' : ''}>
+        ${_margins() ? `<span class="teach-jump-num">${i + 1}</span>` : ''}<span class="teach-jump-mark">${mark}</span><span title="${_esc(_shortHeading(p.heading))}">${_esc(_shortHeading(p.heading))}</span>
       </button>`;
     }).join('');
     return `<nav class="teach-panel" aria-label="Jump to a key point">
       <div class="teach-panel-head"><span>Jump to</span></div>
       <div class="teach-jump-list">${btns}</div>
+      ${_margins() && _points[cur] ? `<p class="teach-jump-now">${_esc(_shortHeading(_points[cur].heading))}</p>` : ''}
     </nav>`;
   }
 
@@ -396,6 +430,8 @@ const Teach = (() => {
     if (!inner) return;
     _markNewTerms();
     const coveredCount = _state.coverage.filter(c => c === true).length;
+    // MARGIN_PICTURES: this lesson's border pictures are kept as they are, not loaded again for every message.
+    const kept = ['teachLeft', 'teachDiagramSlot'].map(id => document.getElementById(id)).filter(el => el && el.dataset.pic !== undefined && el.dataset.lesson === _subtopicId);
 
     inner.innerHTML = `
       <div id="teachHeader" style="position:sticky;top:0;z-index:10;background:var(--bg);padding:0.75rem 0 0">
@@ -412,7 +448,8 @@ const Teach = (() => {
         </div>
         <div id="teachResetWrap" style="margin-bottom:0.6rem">${_resetTriggerHtml()}</div>
       </div>
-      <div class="teach-layout">
+      <div class="teach-layout${_margins() ? ' margins' : ''}">
+        ${_margins() ? '<aside class="teach-left" id="teachLeft" aria-label="Picture for this part"></aside>' : ''}
         <div class="teach-main">
           <div class="askme-wrap" style="padding-top:0.75rem;padding-bottom:1rem">
             <div class="askme-thread" id="teachThread"></div>
@@ -439,6 +476,7 @@ const Teach = (() => {
         </aside>
       </div>`;
 
+    if (_margins()) kept.forEach(el => document.getElementById(el.id)?.replaceWith(el));
     document.getElementById('lessonInner').scrollTop = 0;
     document.getElementById('lessonPanel').scrollTop = 0;
     _updateDiagramSlot();
@@ -463,6 +501,8 @@ const Teach = (() => {
     if (!header || !side) return;
     const top = header.offsetHeight + 8;
     side.style.top = top + 'px';
+    const left = document.getElementById('teachLeft');
+    if (left) left.style.top = top + 'px';
     side.style.maxHeight = `calc(100vh - ${top + 72}px)`;
     // UI_FIXES (js/app.js): the header grows after this runs (e.g. the "Start
     // this topic over" line), which left the top of the jump list under it.
@@ -619,9 +659,36 @@ const Teach = (() => {
     window.removeEventListener('resize', _fitDiagram);
   }
 
+  // MARGIN_PICTURES: the borders, from the script's place (js/teach-script.js shownPictures): only pictures already shown in
+  // the part she is on. Rebuilt only when a picture changes, so nothing flickers between messages.
+  function _figHtml(pic) {
+    return pic ? `<figure class="teach-diagram teach-fig" id="diag_${_esc(pic.diagram)}"><button class="teach-fig-btn" onclick="Teach.expandDiagram('${_esc(pic.diagram)}')" title="Tap to see it bigger" aria-label="See this picture bigger">
+        <img src="diagrams/${_subject}/${_esc(pic.diagram)}.svg" alt="${_esc(pic.caption || pic.diagram)}" onerror="this.closest('figure').style.display='none'">
+      </button>${pic.caption ? `<figcaption class="teach-diagram-cap">${_esc(pic.caption)}</figcaption>` : ''}</figure>` : '';
+  }
+  function _updateMargins(slot, left) {
+    const { quiz, busy, guess, list } = _scr ? _scr.shownPictures(_state.script) : { list: [] };
+    const first = quiz ? null : list[0] || null, last = list.slice(1).pop(), other = quiz || busy || !last || last.old ? null : last;
+    // A border with no picture of the teaching to show has the topic's engraving: the left before a part's first picture and
+    // in the quiz, the right whenever the left has a picture. Never a picture from another part (F13).
+    const plate = typeof HS !== 'undefined' && HS.plate ? HS.plate(_data.topic, _subject) : '';
+    [[left, first], [slot, other]].forEach(([el, pic]) => {
+      const wait = !pic && guess && el === left;   // an added picture steps aside while she guesses
+      const engraving = !pic && plate && (el === left || first);
+      const key = pic ? pic.diagram : `${engraving ? 'plate' : ''}${wait ? ' guess' : ''}`;
+      if (el.dataset.pic === key && (key ? el.firstElementChild : !el.firstElementChild)) return;
+      el.dataset.pic = key; el.dataset.lesson = _subtopicId;
+      el.innerHTML = pic ? _figHtml(pic) : `${engraving ? plate : ''}${wait ? '<p class="teach-diagram-cap">Have a guess first. The picture comes back after your answer.</p>' : ''}`;
+      el.querySelectorAll('.teach-plate').forEach(HS.paint);
+    });
+  }
+
   function _updateDiagramSlot() {
     const slot = document.getElementById('teachDiagramSlot');
     if (!slot) return;
+    const left = document.getElementById('teachLeft');
+    if (left && _wide.matches) { _updateMargins(slot, left); return; }
+    delete slot.dataset.pic;
     const point = !_state.complete ? _points[_state.currentPointIndex] : null;
     // COVER_FIX (h): the picture of the current step, or nothing: once a widget or worked example is the newest
     // thing shown, or the step has moved to another point, the old picture goes (F13).

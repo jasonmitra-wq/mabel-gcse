@@ -83,3 +83,9 @@ so each example below is the brief's own description.
 | Id | Fault | Real example | Checked by |
 |---|---|---|---|
 | M1 | Bored without the interactive AI lesson | 2026-10-17: "bored until she has the interactive AI lesson" | reviewer (would she stay?) |
+
+## Jason, 2026-12-28 (g5-development, AI lesson, wide screen; brief docs/briefs/2026-12-28-margin-pictures.md)
+
+| Id | Fault | Real example | Check |
+|---|---|---|---|
+| F18 | The AI lesson is all text | The HDI screen: seven messages and no picture; 77 pictures in 2,736 messages over 44 lessons | tools/check-script.js: every picture the lesson file has comes up in the AI lesson, and none in the quiz |

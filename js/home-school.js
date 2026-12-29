@@ -28,7 +28,7 @@ const HS = (() => {
     root.dataset.tone = tone();
     const b = document.getElementById('hsTone');
     if (b) b.innerHTML = tone() === 'evening' ? 'Daytime<span> look</span>' : 'Evening<span> look</span>';
-    document.querySelectorAll('.hs-pic[data-art]').forEach(_paint);
+    document.querySelectorAll('.hs-pic[data-art], .teach-plate[data-art]').forEach(_paint);
     _swapDiagrams(document);
   }
   // The diagrams in this look (stage 2): tools/art/diagrams.py draws a day and an evening copy of each
@@ -159,7 +159,7 @@ const HS = (() => {
       <div id="upcomingSection"></div>
       <nav class="hs-more" aria-label="Everything else">${more.map(([l, fn]) => `<button type="button" class="hs-link" ${on(fn)}>${_esc(l)}</button>`).join('')}</nav></div>`;
     main.querySelectorAll('[data-hs]').forEach(el => el.addEventListener('click', () => act[+el.dataset.hs]()));
-    main.querySelectorAll('.hs-pic[data-art]').forEach(_paint);
+    main.querySelectorAll('.hs-pic[data-art], .teach-plate[data-art]').forEach(_paint);
     _renderUpcomingTests();
   }
 
@@ -201,7 +201,7 @@ const HS = (() => {
     const main = document.getElementById('main');
     main.innerHTML = `<div class="hs-page">${html}</div>`;
     main.querySelectorAll('[data-hs]').forEach(el => el.addEventListener('click', () => acts[+el.dataset.hs]()));
-    main.querySelectorAll('.hs-pic[data-art]').forEach(_paint);
+    main.querySelectorAll('.hs-pic[data-art], .teach-plate[data-art]').forEach(_paint);
     window.scrollTo(0, 0);
   }
   const _on = (acts, fn) => `data-hs="${acts.push(fn) - 1}"`;
@@ -341,5 +341,7 @@ const HS = (() => {
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.getElementById('hsMenu')) _closeMenu(true); });
   }
 
-  return { on: HOME_SCHOOL, simple: SIMPLE, NAME: 'Home School', home, tone, toggleTone, topics, topic, lessonOpened: _lessonMark, lessonClosed, mathsTopics, mathsTopic };
+  // The topic's engraving, for the borders of an AI lesson (js/teach.js MARGIN_PICTURES); '' when the look is off.
+  const plate = (code, subject) => (HOME_SCHOOL ? `<div class="teach-plate" data-art="${ART[code] || SUBJECT_ART[subject] || 'house'}" aria-hidden="true"></div>` : '');
+  return { plate, paint: _paint, on: HOME_SCHOOL, simple: SIMPLE, NAME: 'Home School', home, tone, toggleTone, topics, topic, lessonOpened: _lessonMark, lessonClosed, mathsTopics, mathsTopic };
 })();

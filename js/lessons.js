@@ -421,7 +421,7 @@ const Lessons = (() => {
     if (step.type === 'kp-v3') {
       const kp = step.kp;
       const pics = document.querySelector('[data-lx-pics]');
-      if (pics) (kp.pictures || []).forEach(p => pics.appendChild(X.pictureEl(subject, p)));
+      if (pics) (kp.pictures || []).filter(p => !p.aiOnly).forEach(p => pics.appendChild(X.pictureEl(subject, p)));
       const worked = document.querySelector('[data-lx-worked]');
       if (worked) (kp.workedExamples || []).forEach(x => worked.appendChild(X.workedEl(x)));
       const w = document.querySelector('[data-lx-widget]');
@@ -799,7 +799,7 @@ const Lessons = (() => {
         ${kp.list ? _renderKpList(kp.content, kp.list) : _formatKpContent(kp.content)}`;
     if (kp.diagram) html += _renderInlineDiagram(kp.diagram, _current, kp.diagramCaption, kp.diagramExamTip);
     // A key point with two pictures (2026-12-22): the others follow the first.
-    (kp.pictures || []).filter(p => p.diagram && p.diagram !== kp.diagram).forEach(p => { html += _renderInlineDiagram(p.diagram, _current, p.caption); });
+    (kp.pictures || []).filter(p => p.diagram && p.diagram !== kp.diagram && !p.aiOnly).forEach(p => { html += _renderInlineDiagram(p.diagram, _current, p.caption); });
     const vids = _watchable(_current.videoLinks);
     if (vids.length) {
       html += `<div class="kp-video-strip">
@@ -1165,14 +1165,17 @@ const Lessons = (() => {
       const at = groups.findIndex(g => own.some(l => g.some(b => b.textContent.toLowerCase().includes(l))));
       return at > 0 ? at : Math.round(k * groups.length / pics.length);
     });
+    // aiOnly: a picture for words that only the AI lesson has; the slides leave it out.
     // showAt: the words a picture belongs with, when the lesson file says. A picture can come back later (2026-12-29).
     const starts = pics.flatMap((e, k) => {
       const say = (defs.find(d => d.diagram === e.id.replace('diag_', '')) || {}).showAt || [];
-      const at = say.map(t => groups.findIndex(g => g.some(b => b.textContent.includes(t)))).filter(n => n >= 0);
+      const at = say.map(t => groups.findIndex(g => g.some(b => b.textContent.replace(/\s+/g, ' ').includes(t)))).filter(n => n >= 0);
       return (at.length ? at : [from[k]]).map(n => ({ n, k }));
     }).sort((a, b) => a.n - b.n);
     const picFor = n => pics[(starts.filter(x => x.n <= n).pop() || starts[0]).k];
-    _startParts(els.map((e, n) => pics.length > 1 ? [e, picFor(n)] : [e]), text, 'Part', 'Next part');
+    // Two pictures that start on the same part both show there, so none is left out or left standing.
+    const used = new Set(groups.map((g, n) => picFor(n)));
+    _startParts(els.map((e, n) => pics.length > 1 ? [e, picFor(n), ...starts.filter(x => x.n === n && !used.has(pics[x.k])).map(x => pics[x.k])] : [e]), text, 'Part', 'Next part');
   }
   // groups: what shows on each part. Everything else on the page stays put.
   function _startParts(groups, footIn, noun, next) {

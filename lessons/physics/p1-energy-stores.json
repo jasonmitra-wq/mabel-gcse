@@ -52,7 +52,33 @@
       "cardFlag": true,
       "diagram": "p1-eight-stores",
       "diagramCaption": "The eight energy stores, with an example of each.",
-      "pictures": [{"diagram": "p1-eight-stores", "caption": "The eight energy stores, with an example of each.", "labels": ["kinetic", "gravitational potential", "elastic potential", "thermal", "chemical", "nuclear", "electrostatic", "magnetic"]}],
+      "pictures": [
+        {
+          "diagram": "p1-eight-stores",
+          "caption": "The eight energy stores, with an example of each.",
+          "labels": [
+            "kinetic",
+            "gravitational potential",
+            "elastic potential",
+            "thermal",
+            "chemical",
+            "nuclear",
+            "electrostatic",
+            "magnetic"
+          ]
+        },
+        {
+          "diagram": "p1-one-joule",
+          "caption": "How big is a joule?",
+          "aiOnly": true,
+          "labels": []
+        },
+        {
+          "diagram": "p1-atom-nucleus",
+          "caption": "Where the nuclear store is.",
+          "labels": []
+        }
+      ],
       "writeBullets": [
         "Kinetic — any moving object",
         "Gravitational potential — any object at height",
@@ -86,8 +112,8 @@
     {
       "heading": "The four ways energy is transferred",
       "content": "Energy does not just jump between stores. It is always transferred by a particular pathway. There are four main pathways:\n- <strong>Mechanically</strong>: by work done by forces, like pushing, pulling or kicking a ball.\n- <strong>Electrically</strong>: by work done when a current flows in a circuit.\n- <strong>By heating</strong>: energy passes from a hotter object to a cooler one, by conduction, convection or infrared radiation.\n- <strong>By radiation</strong>: by electromagnetic waves, such as light and infrared. Energy can also be carried by sound waves.\n\nThe key wording is: 'energy is transferred [pathway] from the [store] store to the [store] store'. Practise that sentence.",
-      "diagram": "p1-torch-energy",
-      "diagramCaption": "A torch: energy goes from the battery's chemical store to the thermal store of the surroundings.",
+      "diagram": "p1-four-pathways",
+      "diagramCaption": "The four pathways.",
       "diagramExamTip": true,
       "examFlag": true,
       "cardFlag": true,
@@ -115,7 +141,22 @@
           "def": "Energy transferred by electromagnetic waves, such as light and infrared"
         }
       ],
-      "memTip": "Energy is transferred by work done by forces, by work done when a current flows, by heating or by radiation. Practise the sentence: 'Energy is transferred [pathway] from the [store] store to the [store] store.'"
+      "memTip": "Energy is transferred by work done by forces, by work done when a current flows, by heating or by radiation. Practise the sentence: 'Energy is transferred [pathway] from the [store] store to the [store] store.'",
+      "pictures": [
+        {
+          "diagram": "p1-four-pathways",
+          "caption": "The four pathways.",
+          "labels": []
+        },
+        {
+          "diagram": "p1-braking",
+          "caption": "One transfer, described in full.",
+          "labels": [],
+          "showAt": [
+            "The key wording"
+          ]
+        }
+      ]
     },
     {
       "heading": "Conservation of energy — the rule that never breaks",
@@ -124,7 +165,25 @@
       "cardFlag": true,
       "diagram": "p1-falling-book",
       "diagramCaption": "The bars stay the same length: the total energy never changes.",
-      "pictures": [{"diagram": "p1-falling-book", "caption": "The bars stay the same length: the total energy never changes.", "labels": ["gravitational potential", "kinetic", "thermal"]}],
+      "pictures": [
+        {
+          "diagram": "p1-falling-book",
+          "caption": "The bars stay the same length: the total energy never changes.",
+          "labels": [
+            "gravitational potential",
+            "kinetic",
+            "thermal"
+          ]
+        },
+        {
+          "diagram": "p1-ball-wall",
+          "caption": "A moving ball hits a wall.",
+          "labels": [],
+          "showAt": [
+            "a moving object hitting"
+          ]
+        }
+      ],
       "writeBullets": [
         "Energy cannot be created or destroyed. It can be transferred usefully, stored or dissipated",
         "System — an object or group of objects",
@@ -149,7 +208,7 @@
       "content": "In any real energy transfer, some energy ends up in a store that is no use. This is called <strong>dissipation</strong>. The most common dissipated form is <strong>thermal energy transferred to the surroundings</strong>. In other words, it is heat that warms the air around a machine. A car engine changes chemical energy in petrol into kinetic energy, which is useful. But some is transferred by sound waves (engine noise). This ends up in the thermal store of the surroundings. Some heats the exhaust and engine block. That energy is wasted. You are often asked to name the wasted energy store and explain why it is less useful. <strong>Wasted energy is dissipated to the thermal store of the surroundings, so it is stored in less useful ways</strong>. It becomes so spread out that it is harder to use. That spreading out is called dissipation.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-car-engine",
       "writeBullets": [
         "Dissipation = energy spreading out into the surroundings, so it is stored in less useful ways",
         "Most common wasted form = thermal energy transferred to the surroundings",
@@ -170,6 +229,11 @@
       "memTip": "Dissipation = energy spreading out and becoming less useful. Examiners may ask 'why is this energy less useful?'. Answer: it is transferred to the thermal store of the surroundings and cannot easily be recovered.",
       "pictures": [
         {
+          "diagram": "p1-car-engine",
+          "caption": "Useful and wasted energy from a car engine.",
+          "labels": []
+        },
+        {
           "diagram": "p1-torch-energy",
           "caption": "A torch: energy goes from the battery's chemical store to the thermal store of the surroundings.",
           "labels": [
@@ -182,7 +246,8 @@
             "thermal energy store"
           ]
         }
-      ]
+      ],
+      "diagramCaption": "Useful and wasted energy from a car engine."
     },
     {
       "heading": "Sankey diagrams and efficiency",
@@ -218,6 +283,17 @@
             "100 J in",
             "15 J useful",
             "85 J wasted"
+          ],
+          "showAt": [
+            "100 J electrically"
+          ]
+        },
+        {
+          "diagram": "p1-sankey-parts",
+          "caption": "The parts of a Sankey diagram.",
+          "labels": [],
+          "showAt": [
+            "A Sankey diagram is"
           ]
         }
       ]

@@ -43,7 +43,24 @@
       "cardFlag": true,
       "diagram": "p1-crane-power",
       "diagramCaption": "The same work in a quarter of the time needs four times the power.",
-      "pictures": [{"diagram": "p1-crane-power", "caption": "The same work in a quarter of the time needs four times the power.", "labels": ["5 seconds", "20 seconds"]}],
+      "pictures": [
+        {
+          "diagram": "p1-crane-power",
+          "caption": "The same work in a quarter of the time needs four times the power.",
+          "labels": [
+            "5 seconds",
+            "20 seconds"
+          ]
+        },
+        {
+          "diagram": "p1-two-kettles",
+          "caption": "The same energy in different times.",
+          "labels": [],
+          "showAt": [
+            "The unit of power"
+          ]
+        }
+      ],
       "writeBullets": [
         "Power — the rate at which energy is transferred, or the rate at which work is done",
         "P = E/t — power (W) = energy (J) ÷ time (s)",
@@ -73,7 +90,7 @@
       "content": "The main equation is <strong>P = E/t</strong>. Rearrangements: <strong>E = Pt</strong> (energy = power × time) and <strong>t = E/P</strong> (time = energy ÷ power).\n\nWorked example 1: a light bulb transfers 100 J in 10 s → P = 100 ÷ 10 = <strong>10 W</strong>. Over 3 minutes (= 180 s) it transfers 1800 J. P = 1800 ÷ 180 = <strong>10 W</strong> again.\n\nWorked example 2: a runner does 12,000 J of work in 60 s → P = 12,000 ÷ 60 = <strong>200 W</strong>.\n\nWorked example 3: how long does a 2 kW (2000 W) heater take to transfer 36,000 J? t = E/P = 36,000 ÷ 2000 = <strong>18 s</strong>.\n\nUnit conversions you must know: <strong>1 kW = 1000 W</strong>. <strong>1 MW = 1,000,000 W</strong>. Always convert to standard units (W and s) before calculating.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-convert-first",
       "writeBullets": [
         "P = E/t — power (W) = energy transferred (J) ÷ time (s)",
         "E = Pt — energy (J) = power (W) × time (s)",
@@ -96,7 +113,23 @@
         }
       ],
       "memTip": "Triangle trick: put E at the top, and P and t at the bottom. Cover what you want to find: P = E/t, E = Pt, t = E/P.",
-      "tutor_note": "It is easy to forget to convert minutes to seconds, or kW to W. Make a unit check a habit."
+      "tutor_note": "It is easy to forget to convert minutes to seconds, or kW to W. Make a unit check a habit.",
+      "diagramCaption": "Change the units before you calculate.",
+      "pictures": [
+        {
+          "diagram": "p1-convert-first",
+          "caption": "Change the units before you calculate.",
+          "labels": []
+        },
+        {
+          "diagram": "p1-watt-units",
+          "caption": "Watts, kilowatts and megawatts.",
+          "labels": [],
+          "showAt": [
+            "Unit conversions"
+          ]
+        }
+      ]
     },
     {
       "heading": "Power in everyday contexts",
@@ -105,7 +138,18 @@
       "cardFlag": true,
       "diagram": "p1-power-scale",
       "diagramCaption": "From a hairdryer to a power station.",
-      "pictures": [{"diagram": "p1-power-scale", "caption": "From a hairdryer to a power station.", "labels": ["hairdryer", "electric kettle", "electric car motor", "large power station"]}],
+      "pictures": [
+        {
+          "diagram": "p1-power-scale",
+          "caption": "From a hairdryer to a power station.",
+          "labels": [
+            "hairdryer",
+            "electric kettle",
+            "electric car motor",
+            "large power station"
+          ]
+        }
+      ],
       "writeBullets": [
         "Hairdryer or kettle — ~2 kW. High power to heat air or water quickly",
         "Electric car motor — 100–300 kW. Very powerful and very efficient",
@@ -126,7 +170,32 @@
       "cardFlag": true,
       "diagram": "p1-work-done",
       "diagramCaption": "A force of 3000 N moves the car 20 m.",
-      "pictures": [{"diagram": "p1-work-done", "caption": "A force of 3000 N moves the car 20 m.", "labels": ["force", "distance moved"]}],
+      "pictures": [
+        {
+          "diagram": "p1-work-done",
+          "caption": "A force of 3000 N moves the car 20 m.",
+          "labels": [
+            "force",
+            "distance moved"
+          ]
+        },
+        {
+          "diagram": "p1-joule-work",
+          "caption": "One newton, one metre, one joule.",
+          "labels": [],
+          "showAt": [
+            "One joule of work"
+          ]
+        },
+        {
+          "diagram": "p1-lift-box",
+          "caption": "Work done lifting a box.",
+          "labels": [],
+          "showAt": [
+            "lifting an object"
+          ]
+        }
+      ],
       "writeBullets": [
         "Work done W = Fs. Force (N) × distance moved along the line of action of the force (m) = joules (J)",
         "Energy is transferred when a force moves an object",

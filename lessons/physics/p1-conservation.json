@@ -43,7 +43,23 @@
       "cardFlag": true,
       "diagram": "p1-bouncing-ball",
       "diagramCaption": "Each bounce is lower because some energy is dissipated.",
-      "pictures": [{"diagram": "p1-bouncing-ball", "caption": "Each bounce is lower because some energy is dissipated.", "labels": ["dissipated"]}],
+      "pictures": [
+        {
+          "diagram": "p1-bouncing-ball",
+          "caption": "Each bounce is lower because some energy is dissipated.",
+          "labels": [
+            "dissipated"
+          ]
+        },
+        {
+          "diagram": "p1-closed-system",
+          "caption": "A closed system: no energy in, no energy out.",
+          "labels": [],
+          "showAt": [
+            "But the total energy"
+          ]
+        }
+      ],
       "writeBullets": [
         "Conservation of energy — energy cannot be created or destroyed. It can only be transferred between stores",
         "Closed system — a system where no energy enters or leaves from outside",
@@ -75,7 +91,24 @@
       "cardFlag": true,
       "diagram": "p1-useful-wasted",
       "diagramCaption": "Some energy does what we want. The rest is wasted.",
-      "pictures": [{"diagram": "p1-useful-wasted", "caption": "Some energy does what we want. The rest is wasted.", "labels": ["useful", "wasted"]}],
+      "pictures": [
+        {
+          "diagram": "p1-useful-wasted",
+          "caption": "Some energy does what we want. The rest is wasted.",
+          "labels": [
+            "useful",
+            "wasted"
+          ]
+        },
+        {
+          "diagram": "p1-lubrication",
+          "caption": "How oil cuts friction.",
+          "labels": [],
+          "showAt": [
+            "We can reduce wasted energy"
+          ]
+        }
+      ],
       "writeBullets": [
         "Useful energy transfer — energy that goes to the output store we want",
         "Wasted energy — energy dissipated, so it is stored in less useful ways",
@@ -111,7 +144,24 @@
       "cardFlag": true,
       "diagram": "p1-dissipation",
       "diagramCaption": "Brakes turn kinetic energy into thermal energy, which spreads out.",
-      "pictures": [{"diagram": "p1-dissipation", "caption": "Brakes turn kinetic energy into thermal energy, which spreads out.", "labels": ["kinetic store", "surroundings"]}],
+      "pictures": [
+        {
+          "diagram": "p1-dissipation",
+          "caption": "Brakes turn kinetic energy into thermal energy, which spreads out.",
+          "labels": [
+            "kinetic store",
+            "surroundings"
+          ]
+        },
+        {
+          "diagram": "p1-dissipation-three",
+          "caption": "Friction, current and sound all spread energy out.",
+          "labels": [],
+          "showAt": [
+            "friction between surfaces"
+          ]
+        }
+      ],
       "writeBullets": [
         "Dissipation — energy spreading out into the surroundings as thermal energy. This makes it hard to reuse",
         "Friction — a force between surfaces that changes kinetic energy into thermal energy",
@@ -134,7 +184,41 @@
       "cardFlag": true,
       "diagram": "p1-house-insulation",
       "diagramCaption": "Three ways to insulate a house.",
-      "pictures": [{"diagram": "p1-house-insulation", "caption": "Three ways to insulate a house.", "labels": ["loft insulation", "cavity wall", "double glazing"]}],
+      "pictures": [
+        {
+          "diagram": "p1-house-insulation",
+          "caption": "Three ways to insulate a house.",
+          "labels": [
+            "loft insulation",
+            "cavity wall",
+            "double glazing"
+          ]
+        },
+        {
+          "diagram": "p1-conduction",
+          "caption": "Energy passes along the spoon by conduction.",
+          "labels": [],
+          "showAt": [
+            "Thermal conductivity"
+          ]
+        },
+        {
+          "diagram": "p1-insulator-test",
+          "caption": "Comparing insulating materials.",
+          "labels": [],
+          "showAt": [
+            "Testing insulators"
+          ]
+        },
+        {
+          "diagram": "p1-streamlining",
+          "caption": "Air flows smoothly round a streamlined shape.",
+          "labels": [],
+          "showAt": [
+            "Streamlining"
+          ]
+        }
+      ],
       "writeBullets": [
         "Lubrication — oil between moving parts reduces friction and cuts wasted thermal energy",
         "Thermal conductivity — the higher it is, the higher the rate of energy transfer by conduction",

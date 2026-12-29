@@ -52,7 +52,26 @@
       "cardFlag": true,
       "diagram": "p1-ke-speed",
       "diagramCaption": "At twice the speed, a car has four times the kinetic energy.",
-      "pictures": [{"diagram": "p1-ke-speed", "caption": "At twice the speed, a car has four times the kinetic energy.", "labels": ["kinetic energy"]}],
+      "pictures": [
+        {
+          "diagram": "p1-ke-speed",
+          "caption": "At twice the speed, a car has four times the kinetic energy.",
+          "labels": [
+            "kinetic energy"
+          ],
+          "showAt": [
+            "The key thing to notice"
+          ]
+        },
+        {
+          "diagram": "p1-ke-equation",
+          "caption": "The equation, its letters and its units.",
+          "labels": [],
+          "showAt": [
+            "Anything that moves"
+          ]
+        }
+      ],
       "writeBullets": [
         "Kinetic energy equation: Ek = ½mv²",
         "m = mass in kg; v = speed in m/s; Ek in joules (J)",
@@ -78,7 +97,25 @@
       "cardFlag": true,
       "diagram": "p1-gpe-height",
       "diagramCaption": "At twice the height, the box has twice the energy.",
-      "pictures": [{"diagram": "p1-gpe-height", "caption": "At twice the height, the box has twice the energy.", "labels": ["gravitational potential energy", "m", "h"]}],
+      "pictures": [
+        {
+          "diagram": "p1-gpe-height",
+          "caption": "At twice the height, the box has twice the energy.",
+          "labels": [
+            "gravitational potential energy",
+            "m",
+            "h"
+          ]
+        },
+        {
+          "diagram": "p1-gravity-pull",
+          "caption": "Gravitational field strength.",
+          "labels": [],
+          "showAt": [
+            "gravitational field strength"
+          ]
+        }
+      ],
       "writeBullets": [
         "GPE equation: Ep = mgh",
         "m = mass (kg), g = gravitational field strength (N/kg), h = height (m). Use the value of g given in the question",
@@ -104,7 +141,28 @@
       "cardFlag": true,
       "diagram": "p1-gpe-to-ke",
       "diagramCaption": "The gravitational potential store empties as the kinetic store fills.",
-      "pictures": [{"diagram": "p1-gpe-to-ke", "caption": "The gravitational potential store empties as the kinetic store fills.", "labels": ["gravitational potential", "kinetic"]}],
+      "pictures": [
+        {
+          "diagram": "p1-gpe-to-ke",
+          "caption": "The gravitational potential store empties as the kinetic store fills.",
+          "labels": [
+            "gravitational potential",
+            "kinetic"
+          ],
+          "showAt": [
+            "only be transferred between",
+            "So you can set"
+          ]
+        },
+        {
+          "diagram": "p1-air-resistance",
+          "caption": "The two forces on a falling ball.",
+          "labels": [],
+          "showAt": [
+            "ignoring air resistance"
+          ]
+        }
+      ],
       "writeBullets": [
         "Conservation of energy: energy is never created or destroyed. It is only transferred",
         "Falling object (no air resistance): energy is transferred from the gravitational potential store to the kinetic store",
@@ -130,7 +188,29 @@
       "cardFlag": true,
       "diagram": "p1-spring-extension",
       "diagramCaption": "The extension is the extra length, not the whole length.",
-      "pictures": [{"diagram": "p1-spring-extension", "caption": "The extension is the extra length, not the whole length.", "labels": ["natural length", "extension"]}],
+      "pictures": [
+        {
+          "diagram": "p1-spring-extension",
+          "caption": "The extension is the extra length, not the whole length.",
+          "labels": [
+            "natural length",
+            "extension"
+          ]
+        },
+        {
+          "diagram": "p1-spring-stiffness",
+          "caption": "A small and a big spring constant.",
+          "labels": [],
+          "showAt": [
+            "is the spring constant"
+          ]
+        },
+        {
+          "diagram": "p1-spring-squash",
+          "caption": "For a squashed spring, e is how much shorter it is.",
+          "labels": []
+        }
+      ],
       "writeBullets": [
         "Elastic PE equation: Ee = ½ke². Only if the limit of proportionality has not been exceeded",
         "k = spring constant (N/m); e = extension in metres (not total length)",

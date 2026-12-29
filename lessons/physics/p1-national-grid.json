@@ -66,14 +66,32 @@
         }
       ],
       "memTip": "High V → low I → low I²R loss. The grid uses a high potential difference because cutting the current cuts cable losses by its square.",
-      "tutor_note": "The I²R equation is the key to explaining WHY a high potential difference is used. Go beyond 'less energy is wasted'. Show why a lower current reduces heating losses. Try it without a calculator: 2 × 2 = 4, but 1 × 1 = 1. So halving the current cuts the heating loss to a quarter."
+      "tutor_note": "The I²R equation is the key to explaining WHY a high potential difference is used. Go beyond 'less energy is wasted'. Show why a lower current reduces heating losses. Try it without a calculator: 2 × 2 = 4, but 1 × 1 = 1. So halving the current cuts the heating loss to a quarter.",
+      "pictures": [
+        {
+          "diagram": "p1-national-grid",
+          "caption": "From the power station to homes.",
+          "labels": [],
+          "showAt": [
+            "is a system of cables"
+          ]
+        },
+        {
+          "diagram": "p1-low-current",
+          "caption": "The same power at a low and a high potential difference.",
+          "labels": [],
+          "showAt": [
+            "Why use such a high"
+          ]
+        }
+      ]
     },
     {
       "heading": "Step-up and step-down transformers",
       "content": "Transformers change the potential difference in the National Grid.\n- A <strong>step-up transformer</strong> increases the potential difference. It is used between the power station and the transmission cables.\n- A <strong>step-down transformer</strong> decreases the potential difference. It is used between the transmission cables and homes.\n\nThe high potential difference in the cables means a low current. So less energy is wasted by heating the cables.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-transformers",
       "writeBullets": [
         "Step-up transformer — increases the potential difference",
         "Step-down transformer — decreases the potential difference",
@@ -93,6 +111,11 @@
       "tutor_note": "Use the words 'potential difference', not 'voltage'. Say which transformer increases it and which decreases it.",
       "pictures": [
         {
+          "diagram": "p1-transformers",
+          "caption": "Step-up and step-down transformers.",
+          "labels": []
+        },
+        {
           "diagram": "p1-national-grid",
           "caption": "The National Grid: power station, step-up transformer, transmission cables, step-down transformer, homes.",
           "labels": [
@@ -103,7 +126,8 @@
             "homes"
           ]
         }
-      ]
+      ],
+      "diagramCaption": "Step-up and step-down transformers."
     },
     {
       "heading": "Energy resources and the environment",
@@ -112,7 +136,68 @@
       "cardFlag": true,
       "diagram": "p1-energy-resources",
       "diagramCaption": "Energy resources, sorted by how reliable they are.",
-      "pictures": [{"diagram": "p1-energy-resources", "caption": "Energy resources, sorted by how reliable they are.", "labels": ["non-renewable", "renewable"]}],
+      "pictures": [
+        {
+          "diagram": "p1-energy-resources",
+          "caption": "Energy resources, sorted by how reliable they are.",
+          "labels": [
+            "non-renewable",
+            "renewable"
+          ],
+          "showAt": [
+            "A renewable resource is one",
+            "Reliability: some"
+          ]
+        },
+        {
+          "diagram": "p1-energy-uses",
+          "caption": "Three main uses of energy.",
+          "labels": [],
+          "showAt": [
+            "We use energy resources"
+          ]
+        },
+        {
+          "diagram": "p1-dam",
+          "caption": "Water behind a dam.",
+          "labels": [],
+          "showAt": [
+            "hydro-electricity: reliable"
+          ]
+        },
+        {
+          "diagram": "p1-geothermal",
+          "caption": "Energy from hot rocks underground.",
+          "labels": [],
+          "showAt": [
+            "geothermal: uses"
+          ]
+        },
+        {
+          "diagram": "p1-fuel-gases",
+          "caption": "What burning coal and oil gives out.",
+          "labels": [],
+          "showAt": [
+            "Coal: releases"
+          ]
+        },
+        {
+          "diagram": "p1-weather-dependent",
+          "caption": "Two intermittent resources.",
+          "labels": [],
+          "showAt": [
+            "the Sun (solar cells)"
+          ]
+        },
+        {
+          "diagram": "p1-uk-trend",
+          "caption": "Coal use is falling; renewables are rising.",
+          "labels": [],
+          "showAt": [
+            "Trends:"
+          ]
+        }
+      ],
       "writeBullets": [
         "Uses of energy resources — transport, electricity generation and heating",
         "Renewable — being (or able to be) replenished as it is used. Non-renewable — will run out",

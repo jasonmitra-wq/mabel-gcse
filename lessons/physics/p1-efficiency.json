@@ -43,7 +43,28 @@
       "cardFlag": true,
       "diagram": "p1-efficiency-bar",
       "diagramCaption": "Efficiency 0.75 means 75% of the input is useful.",
-      "pictures": [{"diagram": "p1-efficiency-bar", "caption": "Efficiency 0.75 means 75% of the input is useful.", "labels": ["total input energy", "useful output", "wasted"]}],
+      "pictures": [
+        {
+          "diagram": "p1-efficiency-bar",
+          "caption": "Efficiency 0.75 means 75% of the input is useful.",
+          "labels": [
+            "total input energy",
+            "useful output",
+            "wasted"
+          ],
+          "showAt": [
+            "The equation is"
+          ]
+        },
+        {
+          "diagram": "p1-heater-efficient",
+          "caption": "Almost all of a heater’s input is useful.",
+          "labels": [],
+          "showAt": [
+            "close to 100% efficient"
+          ]
+        }
+      ],
       "writeBullets": [
         "Efficiency — the fraction of input energy that is usefully transferred. No units, between 0 and 1",
         "Useful output energy transfer — the energy transferred in the way we want",
@@ -75,7 +96,26 @@
       "cardFlag": true,
       "diagram": "p1-efficiency-three",
       "diagramCaption": "The three worked examples, side by side.",
-      "pictures": [{"diagram": "p1-efficiency-three", "caption": "The three worked examples, side by side.", "labels": ["useful", "wasted"]}],
+      "pictures": [
+        {
+          "diagram": "p1-efficiency-three",
+          "caption": "The three worked examples, side by side.",
+          "labels": [
+            "useful",
+            "wasted"
+          ]
+        },
+        {
+          "diagram": "p1-one-watt",
+          "caption": "Power is measured in watts.",
+          "labels": []
+        },
+        {
+          "diagram": "p1-percent",
+          "caption": "Changing a percentage into a decimal.",
+          "labels": []
+        }
+      ],
       "writeBullets": [
         "Efficiency = useful output energy transfer (J) ÷ total input energy transfer (J). Works with joules",
         "Efficiency = useful power output (W) ÷ total power input (W). Works with watts too",
@@ -103,7 +143,24 @@
       "cardFlag": true,
       "diagram": "p1-motor-compare",
       "diagramCaption": "Motor A wastes a smaller share of its input.",
-      "pictures": [{"diagram": "p1-motor-compare", "caption": "Motor A wastes a smaller share of its input.", "labels": ["useful", "wasted"]}],
+      "pictures": [
+        {
+          "diagram": "p1-motor-compare",
+          "caption": "Motor A wastes a smaller share of its input.",
+          "labels": [
+            "useful",
+            "wasted"
+          ]
+        },
+        {
+          "diagram": "p1-two-bulbs",
+          "caption": "An incandescent bulb and an LED.",
+          "labels": [],
+          "showAt": [
+            "LED bulbs are more efficient"
+          ]
+        }
+      ],
       "writeBullets": [
         "Compare devices using the values given in the question",
         "Work out the efficiency of each device first, then compare",
@@ -130,7 +187,7 @@
       "content": "We can improve efficiency in several ways:\n- <strong>Reducing friction</strong>: oil between moving parts → less kinetic energy wasted as thermal energy.\n- <strong>Better insulation</strong>: less energy is dissipated from hot surfaces to the surroundings. Insulating a boiler is one example.\n- <strong>More efficient components</strong>: LEDs instead of filament bulbs, and electric motors instead of petrol engines.\n\nA more efficient device needs less input energy for the same useful output.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "p1-improve-efficiency",
       "writeBullets": [
         "Lubrication — reduces friction between moving parts, cutting wasted thermal energy",
         "Insulation — slows thermal energy loss from hot surfaces to the surroundings",
@@ -143,7 +200,26 @@
         }
       ],
       "memTip": "To improve efficiency, cut the wasted energy: reduce friction, insulate, use better parts.",
-      "tutor_note": "When asked how to improve efficiency, name the method. Then say which wasted energy transfer it reduces."
+      "tutor_note": "When asked how to improve efficiency, name the method. Then say which wasted energy transfer it reduces.",
+      "diagramCaption": "Three ways to improve efficiency.",
+      "pictures": [
+        {
+          "diagram": "p1-improve-efficiency",
+          "caption": "Three ways to improve efficiency.",
+          "labels": [],
+          "showAt": [
+            "More efficient components"
+          ]
+        },
+        {
+          "diagram": "p1-boiler-jacket",
+          "caption": "Insulating a boiler.",
+          "labels": [],
+          "showAt": [
+            "Better insulation"
+          ]
+        }
+      ]
     }
   ],
   "tables": [

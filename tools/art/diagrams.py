@@ -106,19 +106,20 @@ FONTS = {('t', 0): 'besley-latin-400-normal', ('t', 1): 'besley-latin-600-normal
 SIGNS = set('+=×÷−≈')
 BIGGER = set('→⁷₃')   # small in the font they come from
 EXTRA = os.path.join(ROOT, 'fonts', 'greek-and-small-figures.woff2')   # in neither of our fonts
+EXTRA2 = os.path.join(ROOT, 'fonts', 'greek-delta-theta.woff2')   # Δ and θ, from the same font (Liberation Serif), apart so that older drawings do not change
 _c = {}
 def font(path):
     if path not in _c:
         f = TTFont(path); _c[path] = (f, f.getBestCmap(), f['hmtx'], f['head'].unitsPerEm)
     return _c[path]
-FONTS_X = {'x': EXTRA}
+FONTS_X = {'x': EXTRA, 'y': EXTRA2}
 def ours(k): return FONTS_X.get(k) or os.path.join(ROOT, 'fonts', FONTS[k] + '.woff2')
 def width(s, size, path, signs=None):
     w = 0
     for ch in s:
         p, mul = path, 1
         if signs and ch in SIGNS: p, mul = signs, 1.22
-        if ord(ch) not in font(p)[1]: p, mul = EXTRA, 1.4 if ch in BIGGER else 1
+        if ord(ch) not in font(p)[1]: p, mul = EXTRA2 if ch in 'Δθ' else EXTRA, 1.4 if ch in BIGGER else 1
         f, cm, hm, u = font(p)
         w += (hm[cm[ord(ch)]][0] if ord(ch) in cm else u * 0.6) / u * size * mul
     return w
@@ -169,10 +170,10 @@ def convert(src, did, n):
     css = face(('t', 0), 'HT', used[('t', 0)], 400) + face(('t', 1), 'HT', used[('t', 1)], 600)
     css += face(('d', 0), 'HT', signs0, 400, 'size-adjust:122%;') + face(('d', 1), 'HT', signs1, 600, 'size-adjust:122%;')
     lost = {c for k, u in used.items() for c in u if ord(c) not in font(ours(k))[1] and c != ' '}
-    if any(ord(c) not in font(EXTRA)[1] for c in lost): raise SystemExit(f'{did}: no font for {lost}')
+    if any(ord(c) not in font(EXTRA)[1] and c not in 'Δθ' for c in lost): raise SystemExit(f'{did}: no font for {lost}')
     for b, w in ((0, 400), (1, 600)):   # the weights must match the faces above exactly, or a browser drops those
         for some, adj in ((lost & used[('t', b)] - BIGGER, ' '), (lost & used[('t', b)] & BIGGER, 'size-adjust:140%;')):
-            if some: css += face('x', 'HT', some, w, adj)
+            for x in ('x', 'y'): css += face(x, 'HT', some, w, adj)
     css += face(('d', 0), 'HD', used[('d', 0)], 400)
     return re.sub(r'(<svg\b[^>]*>)', lambda m: m[1] + f'<style>{css}</style>', s, count=1)
 

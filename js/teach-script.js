@@ -54,7 +54,7 @@
   const picsOf = L => (L && L.pictures && L.pictures.length ? L.pictures : L && L.diagram ? [{ diagram: L.diagram, caption: L.diagramCaption || '', labels: [] }] : []);
   const stemsOf = t => new Set(String(t || '').toLowerCase().replace(/<[^>]+>/g, ' ').split(/[^a-z]+/).filter(w => w.length > 3 && !/^(this|that|with|from|same|each|than|more|they|them|when|what|which|there|your|into|have|picture|shows?)$/.test(w)).map(w => w.replace(/(?:es|s)$/, '')));
   const isQuiz = s => !!s.quiz || s.type === 'score' || (s.type === 'say' && /\bquiz\b/i.test(s.text || ''));
-  const isGuess = s => s.type === 'ask' && /\bdo you think\b/i.test(s.question || '');   // asked before it is taught
+  const isGuess = s => s.type === 'ask' && /^predict\b|\bdo you think\b/i.test(s.question || '');   // asked before it is taught
   // For each key point: [{ i: step index, diagram, auto }], in step order. The first picture the script never shows opens the
   // part (its first teaching message, after any questions from earlier lessons, and after a guess question in its first few
   // steps, so the picture never gives a guess away); each other one goes with the message that
@@ -168,12 +168,13 @@
     const plan = planPictures(L, S);
     // A picture the script does not name: no word chips under it, because its words may not be explained yet.
     const autoPic = st => { const x = (plan[st.kp] || []).find(q => q.auto && q.i === st.i); return x ? { pictures: pictureOf(kps[st.kp].kp, x.diagram).map(p => ({ ...p, labels: [] })) } : {}; };
+    // quiz: in the quiz, and when she says a point in her own words from memory, no picture gives her the answer (2026-12-29).
     // The pictures of the part she is on that have been shown so far, in order (js/teach.js puts them in the borders).
     function shownPictures(st) {
       if (!st || st.kp === undefined) return { quiz: false, list: [] };
       if (st.kp >= kps.length) st = { kp: kps.length - 1, i: 1e6 };   // the lesson is over: its last part's pictures
       const s = step(st) || {}, own = kps[st.kp].steps.map((x, i) => (x.type === 'widget' || x.type === 'worked' ? i : -1)).filter(i => i <= st.i).pop();
-      return { quiz: isQuiz(s), busy: s.type === 'widget' || s.type === 'worked', guess: isGuess(s) && (plan[st.kp] || []).some(x => x.auto && x.i <= st.i),
+      return { quiz: isQuiz(s) || s.type === 'own', busy: s.type === 'widget' || s.type === 'worked', guess: isGuess(s) && (plan[st.kp] || []).some(x => x.auto && x.i <= st.i),
         list: (plan[st.kp] || []).filter(x => x.i <= st.i && !(x.auto && isGuess(s))).map(x => ({ ...pictureOf(kps[st.kp].kp, x.diagram)[0], old: own !== undefined && x.i <= own })).filter(x => x.diagram) };   // old: a widget or worked example has come since
     }
     const entry = (st, text, extra = {}) => ({ role: 'assistant', text, pt: st.kp < kps.length ? st.kp : undefined, scripted: st.kp < kps.length ? kps[st.kp].steps[st.i] && kps[st.kp].steps[st.i].id : 'end', ...extra });
@@ -511,5 +512,5 @@
     return { start, reply, calls, show, shown, shownPictures, points: kps.length, _marking: { mark, matchOption, ownPoints } };
   }
 
-  return { create, uses, planPictures, AUTO_PICTURES, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, MARK_ROUTE_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 23 };
+  return { create, uses, planPictures, AUTO_PICTURES, SCRIPTED, SCRIPTED_LESSONS, SCRIPT_POLISH, SHARED_FB_FIX, MARK_ROUTE_FIX, order, IDK, ownFeedback, summaryLines, plainAnswer, idkOpener, VERSION: 24 };
 });

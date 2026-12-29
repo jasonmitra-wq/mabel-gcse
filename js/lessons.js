@@ -1165,8 +1165,13 @@ const Lessons = (() => {
       const at = groups.findIndex(g => own.some(l => g.some(b => b.textContent.toLowerCase().includes(l))));
       return at > 0 ? at : Math.round(k * groups.length / pics.length);
     });
-    const order = pics.map((e, k) => k).sort((a, b) => from[a] - from[b]);
-    const picFor = n => pics[order.filter(k => from[k] <= n).pop() ?? 0];
+    // showAt: the words a picture belongs with, when the lesson file says. A picture can come back later (2026-12-29).
+    const starts = pics.flatMap((e, k) => {
+      const say = (defs.find(d => d.diagram === e.id.replace('diag_', '')) || {}).showAt || [];
+      const at = say.map(t => groups.findIndex(g => g.some(b => b.textContent.includes(t)))).filter(n => n >= 0);
+      return (at.length ? at : [from[k]]).map(n => ({ n, k }));
+    }).sort((a, b) => a.n - b.n);
+    const picFor = n => pics[(starts.filter(x => x.n <= n).pop() || starts[0]).k];
     _startParts(els.map((e, n) => pics.length > 1 ? [e, picFor(n)] : [e]), text, 'Part', 'Next part');
   }
   // groups: what shows on each part. Everything else on the page stays put.

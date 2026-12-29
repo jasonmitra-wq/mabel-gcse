@@ -93,7 +93,7 @@
       "content": "<strong>Development</strong> means people's quality of life getting better: richer, healthier and better educated. To compare countries, geographers use measures.\n\n<strong>Economic measures</strong> are about money. The main one is <strong>GNI per head</strong> (gross national income per head). It is all the income a country earns in a year, divided by its number of people. In 2025 it was about $88,810 in the USA, $54,550 in the UK, $1,360 in Nigeria and $750 in Niger.\n\n<strong>Social measures</strong> are about people's lives. <strong>Life expectancy</strong> is how long a baby born now can expect to live: about 84 years in Japan and 55 in Nigeria. The <strong>infant mortality rate</strong> is how many babies in every 1,000 born alive die before their first birthday. Others are birth and death rates, people per doctor and access to safe water. The literacy rate is the share of adults who can read and write.\n\nBirth, death and infant mortality <strong>rates</strong> are always \"per 1,000\" each year: per 1,000 people, or per 1,000 babies born alive. The literacy rate is different: it is a percentage.\n\nThe <strong>HDI</strong> (Human Development Index) combines three things into one score between 0 and 1: income, life expectancy and education.\n\nEvery measure has <strong>limitations</strong>: reasons it can mislead. GNI per head is an average, so it hides how unequally money is shared. Birth rates are affected by religion and culture, not only by development. Data from poorer countries can be out of date or guessed. One measure on its own never gives the whole picture.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "g5-dev-meaning",
       "writeBullets": [
         "Development: quality of life getting better, in money and in people's lives",
         "Economic measure: GNI per head, a country's yearly income divided by its population",
@@ -125,16 +125,55 @@
         }
       ],
       "memTip": "GNI counts the cash; HDI adds health and learning.",
-      "tutor_note": "A limitation answer must say why the measure can mislead, not just what it leaves out."
+      "tutor_note": "A limitation answer must say why the measure can mislead, not just what it leaves out.",
+      "diagramCaption": "What development means.",
+      "pictures": [
+        {
+          "diagram": "g5-dev-meaning",
+          "caption": "What development means.",
+          "labels": []
+        },
+        {
+          "diagram": "g5-dev-income",
+          "caption": "The UK and Nigeria, drawn to scale.",
+          "labels": [],
+          "showAt": [
+            "divided by its number of people"
+          ]
+        },
+        {
+          "diagram": "g5-dev-babies",
+          "caption": "Infant mortality in Japan and Nigeria.",
+          "labels": [],
+          "showAt": [
+            "infant mortality rate is"
+          ]
+        },
+        {
+          "diagram": "g5-dev-social",
+          "caption": "Three social measures.",
+          "labels": [],
+          "showAt": [
+            "people per doctor"
+          ]
+        },
+        {
+          "diagram": "g5-dev-hdi",
+          "caption": "What goes into the HDI.",
+          "labels": [],
+          "showAt": [
+            "Human Development Index"
+          ]
+        }
+      ]
     },
     {
       "heading": "Ways of classifying countries",
       "content": "Countries can be grouped by their level of development.\n\nThe <strong>World Bank</strong> is an international organisation that lends money for development. It groups countries by GNI per head. <strong>HICs</strong> (high income countries) include the UK and Japan. <strong>LICs</strong> (low income countries) include Niger and Malawi. In between are middle income countries, split into upper-middle and lower-middle. Kenya is lower-middle income: still a poorer country, with a GNI per head of $2,200 in 2025.\n\n<strong>NEEs</strong> (newly emerging economies) are countries whose economies have started to grow fast as they build up industry. Examples are China, India, Brazil and Nigeria.\n\nAn older way of dividing the world is the <strong>Brandt Line</strong>. It is drawn on a map to separate a richer \"North\" from a poorer \"South\". It fits today's world badly. Some countries in the \"South\", such as China, now have some of the world's largest economies.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": "g5-brandt-line",
-      "diagramCaption": "The Brandt Line: a rough split between a richer North and a poorer South.",
-      "diagramExamTip": true,
+      "diagram": "g5-dev-groups",
+      "diagramCaption": "Three groups of countries, by income and growth.",
       "writeBullets": [
         "World Bank groups by GNI per head: HICs, upper-middle and lower-middle income countries, LICs; Kenya is lower-middle income",
         "NEEs: economies growing fast as industry builds up (China, India, Brazil, Nigeria)",
@@ -166,24 +205,24 @@
       "tutor_note": "Saying why the Brandt Line is out of date earns evaluation marks.",
       "pictures": [
         {
-          "diagram": "g5-brandt-line",
-          "caption": "The Brandt Line: a rough split between a richer North and a poorer South.",
-          "labels": [
-            "NORTH — richer",
-            "SOUTH — poorer",
-            "Japan",
-            "Australia",
-            "NZ"
-          ]
+          "diagram": "g5-dev-groups",
+          "caption": "Three groups of countries, by income and growth.",
+          "labels": []
+        },
+        {
+          "diagram": "g5-map-brandt",
+          "caption": "The Brandt Line on a world map.",
+          "labels": []
         }
-      ]
+      ],
+      "diagramExamTip": true
     },
     {
       "heading": "Population and development: the Demographic Transition Model",
       "content": "As a country develops, its births and deaths change in a pattern. The <strong>Demographic Transition Model</strong> (DTM) shows this pattern in five stages. It compares the <strong>birth rate</strong> with the <strong>death rate</strong>. The birth rate is births for every 1,000 people each year; the death rate is deaths for every 1,000 people each year.\n\n<strong>Stage 1</strong>: both rates are high, so the population stays small. Few places are like this today.\n<strong>Stage 2</strong>: the death rate falls fast as clean water, food and health care improve, but the birth rate stays high. The population grows fast. Many LICs are here.\n<strong>Stage 3</strong>: the birth rate falls too, as fewer babies die and more girls go to school. More women go out to work. Growth slows. Many NEEs are here.\n<strong>Stage 4</strong>: both rates are low and the population is steady. Most HICs, such as the UK, are here.\n<strong>Stage 5</strong>: the birth rate falls below the death rate and the population shrinks slowly, as in Japan.\n\nSo a country's stage in the DTM gives a clue to its level of development. Moving into stage 3 can help the economy: with fewer children to look after, more women can work.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "g5-dev-rates",
       "writeBullets": [
         "DTM: birth and death rates change in five stages as a country develops",
         "Stage 2: death rate falls, birth rate high, fast growth: many LICs",
@@ -207,16 +246,31 @@
         }
       ],
       "memTip": "Deaths drop first, births follow: that is the transition.",
-      "tutor_note": "Link each stage to a level of development with one example."
+      "tutor_note": "Link each stage to a level of development with one example.",
+      "diagramCaption": "The two rates in the model.",
+      "pictures": [
+        {
+          "diagram": "g5-dev-rates",
+          "caption": "The two rates in the model.",
+          "labels": []
+        },
+        {
+          "diagram": "g5-dev-dtm",
+          "caption": "How the two rates change as a country develops.",
+          "labels": [],
+          "showAt": [
+            "Stage 1"
+          ]
+        }
+      ]
     },
     {
       "heading": "Uneven development: causes and consequences",
       "content": "Development is <strong>uneven</strong>: some countries are much further ahead than others. The difference between the richest and poorest countries is called the <strong>development gap</strong>. Its causes come in three groups.\n\n<strong>Physical causes</strong> come from nature. A <strong>landlocked</strong> country, with no coastline, pays more to trade. Poor soils, drought and natural hazards such as floods or earthquakes damage farming and buildings. Diseases such as malaria keep people from working.\n\n<strong>Economic causes</strong> come from trade and money. Many poorer countries sell raw materials such as coffee or copper, called <strong>primary products</strong>. These earn little, and their prices change a lot. They buy costly manufactured goods. Paying back debts leaves less money for schools and hospitals.\n\n<strong>Historical causes</strong> come from the past. Under <strong>colonialism</strong>, European countries ruled much of Africa and Asia, taking raw materials and drawing borders that split peoples.\n\nUneven development has consequences. There are big <strong>disparities</strong> (differences) in wealth and in health. It also causes <strong>international migration</strong>: people move from poorer countries to richer ones for work, higher pay and safety. Many send money home to their families.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": "g5-development-gap-causes",
-      "diagramCaption": "Causes of the development gap, each feeding the others.",
-      "diagramExamTip": true,
+      "diagram": "g5-dev-causes",
+      "diagramCaption": "Physical, economic and historical causes.",
       "writeBullets": [
         "Physical causes: landlocked, poor soils, drought, natural hazards, disease",
         "Economic causes: selling cheap primary products, buying costly goods, debt",
@@ -243,14 +297,30 @@
         }
       ],
       "memTip": "Physical, economic, historical: nature, money, the past.",
-      "tutor_note": "For a physical cause, name something natural: landlocked, drought, hazards, disease."
+      "tutor_note": "For a physical cause, name something natural: landlocked, drought, hazards, disease.",
+      "pictures": [
+        {
+          "diagram": "g5-dev-causes",
+          "caption": "Physical, economic and historical causes.",
+          "labels": []
+        },
+        {
+          "diagram": "g5-dev-migration",
+          "caption": "People move one way. Money moves the other.",
+          "labels": [],
+          "showAt": [
+            "international migration"
+          ]
+        }
+      ],
+      "diagramExamTip": true
     },
     {
       "heading": "Strategies to reduce the development gap",
       "content": "Several strategies try to close the gap.\n\n<strong>Investment</strong>: companies or other countries put money into businesses, roads and factories. <strong>Industrial development</strong> creates jobs and taxes.\n\n<strong>Aid</strong> is help from one country or charity to another. It can be money, goods or skills, given or lent on very easy terms. Emergency aid helps after a disaster; long-term aid pays for schools or wells. It can be wasted or make a country depend on it.\n\n<strong>Intermediate technology</strong> is simple equipment local people can make, use and mend, such as a hand water pump.\n\n<strong>Fairtrade</strong> pays farmers a fair minimum price, plus extra money for their community.\n\n<strong>Debt relief</strong> cancels some of a poor country's debt. Money that was paid out as interest can then go on health and schools instead. Under one international scheme, most of the 39 poor countries that qualified have had much of their debt cancelled.\n\n<strong>Microfinance</strong> means very small loans to people too poor to use an ordinary bank, to start a business. Grameen Bank in Bangladesh lends mostly to women.\n\n<strong>Tourism</strong> brings money and jobs. In <strong>Kenya</strong>, a poorer country that is growing fast, tourism has grown. About 1.2 million international tourists came in 2015 and about 2 million in 2019, for safaris and beaches. In 2019 tourism earned $1.76 billion, about 15% of what Kenya earns from selling abroad. That money pays wages, taxes and new roads. But much of it can go to foreign hotel companies, and visitor numbers fall after terrorism or a pandemic.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "g5-dev-strategies",
       "writeBullets": [
         "Investment and industrial development: jobs and taxes",
         "Aid: emergency or long-term; can be wasted or create dependence",
@@ -283,14 +353,50 @@
         }
       ],
       "memTip": "Aid gives, debt relief forgives, microfinance lends.",
-      "tutor_note": "Debt relief is not a loan: it cancels what is owed. Microfinance is a loan."
+      "tutor_note": "Debt relief is not a loan: it cancels what is owed. Microfinance is a loan.",
+      "diagramCaption": "Seven ways to close the gap.",
+      "pictures": [
+        {
+          "diagram": "g5-dev-strategies",
+          "caption": "Seven ways to close the gap.",
+          "labels": [],
+          "showAt": [
+            "Several strategies",
+            "Debt relief cancels"
+          ]
+        },
+        {
+          "diagram": "g5-dev-microfinance",
+          "caption": "How a very small loan can grow.",
+          "labels": [],
+          "showAt": [
+            "very small loans"
+          ]
+        },
+        {
+          "diagram": "g5-dev-pump",
+          "caption": "A hand water pump.",
+          "labels": [],
+          "showAt": [
+            "hand water pump"
+          ]
+        },
+        {
+          "diagram": "g5-dev-kenya",
+          "caption": "International tourists in 2015 and 2019.",
+          "labels": [],
+          "showAt": [
+            "for safaris and beaches"
+          ]
+        }
+      ]
     },
     {
       "heading": "Is the development gap closing?",
       "content": "The picture is mixed. Some NEEs, especially China and India, have grown fast, and hundreds of millions of their people now have higher incomes. <strong>Extreme poverty</strong> means living on less than $3 a day (in 2021 prices). Across the world, the share of people in extreme poverty fell from about 43% in 1990 to about 10% in 2024.\n\nBut progress is uneven. Many of the poorest countries, especially in Africa south of the Sahara, are falling further behind. The United Nations has set <strong>Sustainable Development Goals</strong>. These are targets for every country to end poverty and hunger and improve health and schooling.",
       "examFlag": true,
       "cardFlag": true,
-      "diagram": null,
+      "diagram": "g5-dev-poverty",
       "writeBullets": [
         "Some NEEs (China, India) closing the gap fast",
         "Extreme poverty (under $3 a day): about 43% of people in 1990, about 10% in 2024",
@@ -313,7 +419,15 @@
         }
       ],
       "memTip": "Closing for the fast growers, widening for many of the poorest.",
-      "tutor_note": "A judgement needs evidence for both sides."
+      "tutor_note": "A judgement needs evidence for both sides.",
+      "diagramCaption": "Each figure is one person in every 100.",
+      "pictures": [
+        {
+          "diagram": "g5-dev-poverty",
+          "caption": "Each figure is one person in every 100.",
+          "labels": []
+        }
+      ]
     }
   ],
   "checkpoints": {

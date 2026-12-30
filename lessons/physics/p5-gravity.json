@@ -22,7 +22,42 @@
       "cardFlag": true,
       "diagram": "p5-mass-weight",
       "diagramCaption": "A 10 kg mass in three places.",
-      "pictures": [{"diagram": "p5-mass-weight", "caption": "A 10 kg mass in three places.", "labels": ["Earth", "the Moon", "deep space"]}],
+      "pictures": [
+        {
+          "diagram": "p5-mass-or-weight",
+          "caption": "Mass is an amount of matter. Weight is a force.",
+          "labels": [],
+          "showAt": [
+            "is a measure of the amount of matter"
+          ]
+        },
+        {
+          "diagram": "p5-g-values",
+          "caption": "Gravity pulls harder on each kilogram on Earth than on the Moon.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-weight-letters",
+          "caption": "The weight equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "The relationship is"
+          ]
+        },
+        {
+          "diagram": "p5-mass-weight",
+          "caption": "A 10 kg mass in three places.",
+          "labels": [
+            "Earth",
+            "the Moon",
+            "deep space"
+          ],
+          "showAt": [
+            "In deep space"
+          ]
+        }
+      ],
       "writeBullets": [
         "Mass: amount of matter; measured in kg; same everywhere",
         "Weight: gravitational force on an object; measured in N; varies with location",
@@ -58,7 +93,33 @@
       "cardFlag": true,
       "diagram": "p5-gravity-field",
       "diagramCaption": "The field is stronger where the lines are closer.",
-      "pictures": [{"diagram": "p5-gravity-field", "caption": "The field is stronger where the lines are closer.", "labels": ["Earth", "field lines"]}],
+      "pictures": [
+        {
+          "diagram": "p5-two-masses",
+          "caption": "Every object with mass pulls on every other one.",
+          "labels": [],
+          "showAt": [
+            "is a region of space"
+          ]
+        },
+        {
+          "diagram": "p5-each-kilogram",
+          "caption": "The pull on each kilogram is the field strength.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-gravity-field",
+          "caption": "The field is stronger where the lines are closer.",
+          "labels": [
+            "Earth",
+            "field lines"
+          ],
+          "showAt": [
+            "As you move further from Earth"
+          ]
+        }
+      ],
       "writeBullets": [
         "Gravitational field: region where a mass experiences a gravitational force",
         "All objects with mass create a gravitational field — strength decreases with distance",
@@ -81,7 +142,58 @@
       "cardFlag": true,
       "diagram": "p5-orbit",
       "diagramCaption": "The velocity points along the path. Gravity points to the centre.",
-      "pictures": [{"diagram": "p5-orbit", "caption": "The velocity points along the path. Gravity points to the centre.", "labels": ["velocity", "gravity", "Earth"]}],
+      "pictures": [
+        {
+          "diagram": "p5-orbit-paths",
+          "caption": "The path of the Moon round the Earth, and of the Earth round the Sun.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-satellites",
+          "caption": "The Moon is a natural satellite. Machines in orbit are artificial ones.",
+          "labels": [],
+          "showAt": [
+            "Artificial satellites are machines"
+          ]
+        },
+        {
+          "diagram": "p5-falling-round",
+          "caption": "Fast enough sideways, a falling object keeps missing the Earth.",
+          "labels": [],
+          "showAt": [
+            "An object in orbit around a planet"
+          ]
+        },
+        {
+          "diagram": "p5-towards-the-centre",
+          "caption": "Moving in a circle needs a pull towards the centre.",
+          "labels": [],
+          "showAt": [
+            "Gravity provides the centripetal force"
+          ]
+        },
+        {
+          "diagram": "p5-further-out",
+          "caption": "A satellite further out moves more slowly.",
+          "labels": [],
+          "showAt": [
+            "Higher orbits"
+          ]
+        },
+        {
+          "diagram": "p5-orbit",
+          "caption": "The velocity points along the path. Gravity points to the centre.",
+          "labels": [
+            "velocity",
+            "gravity",
+            "Earth"
+          ],
+          "showAt": [
+            "can change the velocity without changing the speed"
+          ]
+        }
+      ],
       "writeBullets": [
         "Orbiting object is in continuous free fall — gravity pulls it towards Earth",
         "High tangential velocity means it keeps missing Earth → circular orbit",

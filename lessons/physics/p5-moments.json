@@ -24,6 +24,28 @@
       "diagramCaption": "Pushing a door with 20 N, 0.8 m from the hinge, gives a moment of 16 Nm.",
       "pictures": [
         {
+          "diagram": "p5-turning-things",
+          "caption": "A door, a spanner and a see-saw each turn about a pivot.",
+          "labels": [],
+          "showAt": [
+            "A force, or a system of forces"
+          ]
+        },
+        {
+          "diagram": "p5-moment-letters",
+          "caption": "The moment equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "The equation is"
+          ]
+        },
+        {
+          "diagram": "p5-slanted-push",
+          "caption": "Pushing at a slant makes the perpendicular distance shorter.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p5-moment",
           "caption": "Pushing a door with 20 N, 0.8 m from the hinge, gives a moment of 16 Nm.",
           "labels": [
@@ -31,6 +53,17 @@
             "20 N",
             "d = 0.8 m",
             "M = F × d = 16 Nm"
+          ],
+          "showAt": [
+            "This is why a long spanner"
+          ]
+        },
+        {
+          "diagram": "p5-bigger-moment",
+          "caption": "The same force, twice as far from the pivot, gives twice the moment.",
+          "labels": [],
+          "showAt": [
+            "A bigger force gives a bigger moment"
           ]
         }
       ],
@@ -63,6 +96,20 @@
       "diagramCaption": "The see-saw balances: 400 N × 1.5 m anticlockwise equals 600 N × 1.0 m clockwise.",
       "pictures": [
         {
+          "diagram": "p5-clockwise",
+          "caption": "A moment turns an object one of two ways.",
+          "labels": [],
+          "showAt": [
+            "A moment can turn an object"
+          ]
+        },
+        {
+          "diagram": "p5-adding-moments",
+          "caption": "Two forces on one side: add their moments.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p5-balanced-seesaw",
           "caption": "The see-saw balances: 400 N × 1.5 m anticlockwise equals 600 N × 1.0 m clockwise.",
           "labels": [
@@ -73,6 +120,9 @@
             "pivot",
             "anticlockwise 600 Nm",
             "clockwise 600 Nm"
+          ],
+          "showAt": [
+            "see-saw is balanced"
           ]
         }
       ],
@@ -100,6 +150,34 @@
       "diagramCaption": "Lever: a small force becomes a large one. A small gear turns a larger gear the other way, more slowly.",
       "pictures": [
         {
+          "diagram": "p5-wheelbarrow",
+          "caption": "The wheel is the pivot, and your hands are far from it.",
+          "labels": [],
+          "showAt": [
+            "a lever is a bar that turns"
+          ]
+        },
+        {
+          "diagram": "p5-lever-forces",
+          "caption": "The moment is the same on both sides of a lever, but the forces are not.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-gears-turn",
+          "caption": "Each gear turns the next one the opposite way.",
+          "labels": [],
+          "showAt": [
+            "gears are wheels with teeth"
+          ]
+        },
+        {
+          "diagram": "p5-gear-moment",
+          "caption": "The same force at the teeth gives a bigger gear a bigger moment.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p5-lever-gears",
           "caption": "Lever: a small force becomes a large one. A small gear turns a larger gear the other way, more slowly.",
           "labels": [
@@ -108,6 +186,9 @@
             "large force on the load",
             "small gear",
             "larger gear"
+          ],
+          "showAt": [
+            "A large gear driving a smaller gear"
           ]
         }
       ],

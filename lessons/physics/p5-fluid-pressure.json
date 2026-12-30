@@ -22,7 +22,42 @@
       "cardFlag": true,
       "diagram": "p5-pressure-area",
       "diagramCaption": "The same 600 N on a small area and a large one.",
-      "pictures": [{"diagram": "p5-pressure-area", "caption": "The same 600 N on a small area and a large one.", "labels": ["force", "area", "pressure"]}],
+      "pictures": [
+        {
+          "diagram": "p5-fluid-particles",
+          "caption": "The particles of a fluid hit every surface they touch.",
+          "labels": [],
+          "showAt": [
+            "can be either a liquid or a gas"
+          ]
+        },
+        {
+          "diagram": "p5-normal-to-surface",
+          "caption": "A fluid pushes on each surface at right angles to it.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-pressure-letters",
+          "caption": "The pressure equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "is the force normal to the surface"
+          ]
+        },
+        {
+          "diagram": "p5-pressure-area",
+          "caption": "The same 600 N on a small area and a large one.",
+          "labels": [
+            "force",
+            "area",
+            "pressure"
+          ],
+          "showAt": [
+            "acts on an area of"
+          ]
+        }
+      ],
       "writeBullets": [
         "Fluid = a liquid or a gas",
         "Pressure in a fluid causes a force normal (at right angles) to any surface",
@@ -63,8 +98,27 @@
             "2 m",
             "5 m",
             "19 600 Pa",
-            "49 000 Pa",
+            "more pressure",
             "p = hρg"
+          ],
+          "showAt": [
+            "Pressure at a point in a liquid"
+          ]
+        },
+        {
+          "diagram": "p5-denser-liquid",
+          "caption": "The same depth of a denser liquid has more mass, so more weight.",
+          "labels": [],
+          "showAt": [
+            "A denser liquid has more mass"
+          ]
+        },
+        {
+          "diagram": "p5-depth-letters",
+          "caption": "The equation for pressure in a liquid, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "due to a column of liquid is given by"
           ]
         }
       ],
@@ -99,7 +153,32 @@
             "smaller push down on the top",
             "greater push up on the bottom",
             "upthrust"
+          ],
+          "showAt": [
+            "partly or fully under the surface"
           ]
+        },
+        {
+          "diagram": "p5-pushing-under",
+          "caption": "More of the block under water means more upthrust.",
+          "labels": [],
+          "showAt": [
+            "Upthrust grows with the volume"
+          ]
+        },
+        {
+          "diagram": "p5-float-or-sink",
+          "caption": "A floating object: upthrust equals weight. A sinking one: weight is bigger.",
+          "labels": [],
+          "showAt": [
+            "Whether an object floats or sinks"
+          ]
+        },
+        {
+          "diagram": "p5-density-floats",
+          "caption": "An object less dense than water floats.",
+          "labels": [],
+          "aiOnly": true
         }
       ],
       "writeBullets": [
@@ -124,7 +203,33 @@
       "cardFlag": true,
       "diagram": "p5-atmosphere",
       "diagramCaption": "There is less air above a mountain top than above the sea.",
-      "pictures": [{"diagram": "p5-atmosphere", "caption": "There is less air above a mountain top than above the sea.", "labels": ["sea level", "mountain top"]}],
+      "pictures": [
+        {
+          "diagram": "p5-thin-atmosphere",
+          "caption": "The atmosphere is a very thin layer round the Earth.",
+          "labels": [],
+          "showAt": [
+            "is a thin layer of air"
+          ]
+        },
+        {
+          "diagram": "p5-air-hits",
+          "caption": "Air molecules hit every surface, and their hits make a pressure.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-atmosphere",
+          "caption": "There is less air above a mountain top than above the sea.",
+          "labels": [
+            "sea level",
+            "mountain top"
+          ],
+          "showAt": [
+            "As a surface gets higher"
+          ]
+        }
+      ],
       "writeBullets": [
         "Atmosphere: a thin layer of air round the Earth",
         "It gets less dense as altitude increases",

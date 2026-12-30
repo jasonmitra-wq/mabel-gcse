@@ -22,7 +22,38 @@
       "cardFlag": true,
       "diagram": "p5-shape-change",
       "diagramCaption": "Stretching, compressing and bending.",
-      "pictures": [{"diagram": "p5-shape-change", "caption": "Stretching, compressing and bending.", "labels": ["stretch", "compress", "bend", "elastic", "inelastic"]}],
+      "pictures": [
+        {
+          "diagram": "p5-shape-change",
+          "caption": "Stretching, compressing and bending.",
+          "labels": [
+            "stretch",
+            "compress",
+            "bend",
+            "elastic",
+            "inelastic"
+          ],
+          "showAt": [
+            "There are three ways to do this"
+          ]
+        },
+        {
+          "diagram": "p5-one-force",
+          "caption": "One force moves a spring. Two forces stretch it.",
+          "labels": [],
+          "showAt": [
+            "With only one force"
+          ]
+        },
+        {
+          "diagram": "p5-elastic-or-not",
+          "caption": "After you let go: back to the first length, or not.",
+          "labels": [],
+          "showAt": [
+            "Elastic deformation"
+          ]
+        }
+      ],
       "writeBullets": [
         "Forces can stretch, bend or compress an object",
         "A still object needs more than one force to change shape",
@@ -50,7 +81,47 @@
       "cardFlag": true,
       "diagram": "p5-force-extension-springs",
       "diagramCaption": "The same spring with no force, 2 N and 4 N.",
-      "pictures": [{"diagram": "p5-force-extension-springs", "caption": "The same spring with no force, 2 N and 4 N.", "labels": ["extension", "force"]}],
+      "pictures": [
+        {
+          "diagram": "p5-extension",
+          "caption": "The extension is how much longer the spring gets.",
+          "labels": [],
+          "showAt": [
+            "is how much longer it gets"
+          ]
+        },
+        {
+          "diagram": "p5-force-extension-springs",
+          "caption": "The same spring with no force, 2 N and 4 N.",
+          "labels": [
+            "extension",
+            "force"
+          ],
+          "showAt": [
+            "Double the force, and the extension"
+          ]
+        },
+        {
+          "diagram": "p5-stiff-spring",
+          "caption": "The same force stretches a stiff spring less.",
+          "labels": [],
+          "showAt": [
+            "has a large spring constant"
+          ]
+        },
+        {
+          "diagram": "p5-spring-letters",
+          "caption": "The spring equation, with the unit for each letter.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-compression",
+          "caption": "When a spring is squashed, e is how much shorter it gets.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Extension = stretched length − first length",
         "Extension is directly proportional to force, up to the limit of proportionality",
@@ -84,6 +155,28 @@
       "diagramCaption": "Straight through the origin, then curved past the limit of proportionality. The straight part's gradient is the spring constant.",
       "pictures": [
         {
+          "diagram": "p5-spring-practical",
+          "caption": "The spring hangs from a clamp, with a ruler beside it.",
+          "labels": [],
+          "showAt": [
+            "Hang the spring from a clamp"
+          ]
+        },
+        {
+          "diagram": "p5-plotting-results",
+          "caption": "Each pair of results is one cross on the graph.",
+          "labels": [],
+          "showAt": [
+            "Plot a graph of force against extension"
+          ]
+        },
+        {
+          "diagram": "p5-linear-or-not",
+          "caption": "A linear relationship gives a straight line. A non-linear one gives a curve.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p5-force-extension",
           "caption": "Straight through the origin, then curved past the limit of proportionality. The straight part's gradient is the spring constant.",
           "labels": [
@@ -93,6 +186,9 @@
             "non-linear",
             "limit of proportionality",
             "gradient = spring constant"
+          ],
+          "showAt": [
+            "On the straight part"
           ]
         }
       ],
@@ -124,7 +220,35 @@
       "cardFlag": true,
       "diagram": "p5-spring-energy",
       "diagramCaption": "Twice the extension stores four times the energy.",
-      "pictures": [{"diagram": "p5-spring-energy", "caption": "Twice the extension stores four times the energy.", "labels": ["extension", "energy"]}],
+      "pictures": [
+        {
+          "diagram": "p5-work-on-spring",
+          "caption": "Your force moves through a distance, so it does work on the spring.",
+          "labels": [],
+          "showAt": [
+            "A force that stretches or compresses"
+          ]
+        },
+        {
+          "diagram": "p5-spring-energy",
+          "caption": "Twice the extension stores four times the energy.",
+          "labels": [
+            "extension",
+            "energy"
+          ],
+          "showAt": [
+            "spring has k"
+          ]
+        },
+        {
+          "diagram": "p5-spring-energy-letters",
+          "caption": "The energy equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "Up to the limit of proportionality"
+          ]
+        }
+      ],
       "writeBullets": [
         "Stretching or compressing a spring does work on it",
         "The energy is stored as elastic potential energy",

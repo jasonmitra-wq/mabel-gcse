@@ -327,10 +327,10 @@ D['p5-liquid-pressure'] = () => {
     line(218, top + 2 * k, 270, top + 2 * k, { stroke: C.muted, w: 1.5, dash: '4 4' }),
     line(218, top + 5 * k, 270, top + 5 * k, { stroke: C.muted, w: 1.5, dash: '4 4' }),
     text(276, top + 2 * k + 6, '19 600 Pa', { size: 17, fill: C.amber, weight: 600 }),
-    text(276, top + 5 * k + 6, '49 000 Pa', { size: 17, fill: C.amber, weight: 600 }),
+    text(276, top + 5 * k + 6, 'more pressure', { size: 17, fill: C.amber, weight: 600 }),
     text(20, 408, 'Deeper: a taller column of water above,', { size: 17 }),
     text(20, 432, 'so more weight and more pressure. p = hρg', { size: 17 }),
-  ], 'Water in a tank: the pressure 2 m deep is 19 600 Pa and 5 m deep is 49 000 Pa; deeper means a taller column above and more pressure');
+  ], 'Water in a tank: the pressure 2 m deep is 19 600 Pa, and it is more at 5 m deep; deeper means a taller column above and more pressure');
 };
 
 // must show (Higher): an object under the surface; the pressure on its bottom (deeper) is greater

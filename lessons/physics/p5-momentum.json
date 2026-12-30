@@ -23,7 +23,40 @@
       "cardFlag": true,
       "diagram": "p5-momentum",
       "diagramCaption": "The same car, going each way.",
-      "pictures": [{"diagram": "p5-momentum", "caption": "The same car, going each way.", "labels": ["mass", "velocity", "momentum"]}],
+      "pictures": [
+        {
+          "diagram": "p5-lorry-and-car",
+          "caption": "A slow, heavy lorry and a fast, light car can have the same momentum.",
+          "labels": [],
+          "showAt": [
+            "the product of an object"
+          ]
+        },
+        {
+          "diagram": "p5-momentum-letters",
+          "caption": "The momentum equation, with the unit for each letter.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-momentum",
+          "caption": "The same car, going each way.",
+          "labels": [
+            "mass",
+            "velocity",
+            "momentum"
+          ],
+          "showAt": [
+            "when two objects move in opposite directions"
+          ]
+        },
+        {
+          "diagram": "p5-adding-momentum",
+          "caption": "To find the total, add the momenta and keep their signs.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Momentum: p = mv (mass × velocity)",
         "Units: kg m/s",
@@ -51,7 +84,43 @@
       "cardFlag": true,
       "diagram": "p5-momentum-conserved",
       "diagramCaption": "Momentum before and after a collision and an explosion.",
-      "pictures": [{"diagram": "p5-momentum-conserved", "caption": "Momentum before and after a collision and an explosion.", "labels": ["before", "after", "collision", "explosion"]}],
+      "pictures": [
+        {
+          "diagram": "p5-closed-system",
+          "caption": "Nothing outside pushes on the two trolleys.",
+          "labels": [],
+          "showAt": [
+            "applies to a closed system"
+          ]
+        },
+        {
+          "diagram": "p5-sticking-together",
+          "caption": "The total momentum before the collision equals the total after it.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-cannon",
+          "caption": "The ball goes forwards and the cannon rolls back.",
+          "labels": [],
+          "showAt": [
+            "For an explosion"
+          ]
+        },
+        {
+          "diagram": "p5-momentum-conserved",
+          "caption": "Momentum before and after a collision and an explosion.",
+          "labels": [
+            "before",
+            "after",
+            "collision",
+            "explosion"
+          ],
+          "showAt": [
+            "equal in size and opposite in sign"
+          ]
+        }
+      ],
       "writeBullets": [
         "Conservation of momentum: total momentum before = total momentum after (closed system)",
         "Applies to: collisions and explosions",
@@ -79,7 +148,43 @@
       "cardFlag": true,
       "diagram": "p5-impact-time",
       "diagramCaption": "Two ways to lose the same momentum.",
-      "pictures": [{"diagram": "p5-impact-time", "caption": "Two ways to lose the same momentum.", "labels": ["force", "time"]}],
+      "pictures": [
+        {
+          "diagram": "p5-change-in-momentum",
+          "caption": "Momentum after minus momentum before.",
+          "labels": [],
+          "showAt": [
+            "changes its momentum"
+          ]
+        },
+        {
+          "diagram": "p5-force-momentum",
+          "caption": "Force is the change in momentum divided by the time taken.",
+          "labels": [],
+          "showAt": [
+            "combine to give"
+          ]
+        },
+        {
+          "diagram": "p5-catching-a-ball",
+          "caption": "The same change in momentum: a longer stop needs a smaller force.",
+          "labels": [],
+          "showAt": [
+            "Compare a large force for a short time"
+          ]
+        },
+        {
+          "diagram": "p5-impact-time",
+          "caption": "Two ways to lose the same momentum.",
+          "labels": [
+            "force",
+            "time"
+          ],
+          "showAt": [
+            "This explains safety features"
+          ]
+        }
+      ],
       "writeBullets": [
         "F = Δp / Δt (force = change in momentum ÷ time)",
         "FΔt = Δp (force × time = change in momentum)",

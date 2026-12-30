@@ -45,7 +45,52 @@
       "cardFlag": true,
       "diagram": "p4-half-life-squares",
       "diagramCaption": "Starting with 64 nuclei: three half-lives.",
-      "pictures": [{"diagram": "p4-half-life-squares", "caption": "Starting with 64 nuclei: three half-lives.", "labels": ["half-life", "decayed"]}],
+      "pictures": [
+        {
+          "diagram": "p4-half-life-squares",
+          "caption": "Starting with 64 nuclei: three half-lives.",
+          "labels": [
+            "half-life",
+            "decayed"
+          ],
+          "showAt": [
+            "Half-life is the time",
+            "The number of undecayed nuclei"
+          ]
+        },
+        {
+          "diagram": "p4-coin-toss",
+          "caption": "One coin and many coins.",
+          "labels": [],
+          "showAt": [
+            "Radioactive decay is random"
+          ]
+        },
+        {
+          "diagram": "p4-geiger",
+          "caption": "A Geiger-Muller tube and a counter.",
+          "labels": [],
+          "showAt": [
+            "Activity (measured in becquerels"
+          ]
+        },
+        {
+          "diagram": "p4-what-is-left",
+          "caption": "What is left after each half-life.",
+          "labels": [],
+          "showAt": [
+            "After 1 half-life"
+          ]
+        },
+        {
+          "diagram": "p4-net-decline",
+          "caption": "What is left, and what has gone.",
+          "labels": [],
+          "showAt": [
+            "You can also give the fall"
+          ]
+        }
+      ],
       "writeBullets": [
         "Half-life — the time for the undecayed nuclei to halve, or for the count rate (or activity) to fall to half",
         "Activity is measured in becquerels (Bq) = number of decays per second",
@@ -110,6 +155,25 @@
             "time (hours)",
             "800 Bq → 400 Bq takes 2 hours",
             "half-life = 2 hours"
+          ],
+          "showAt": [
+            "To find the half-life"
+          ]
+        },
+        {
+          "diagram": "p4-decay-shape",
+          "caption": "The shape is called exponential decay.",
+          "labels": [],
+          "showAt": [
+            "A radioactive decay graph shows"
+          ]
+        },
+        {
+          "diagram": "p4-plot-decay",
+          "caption": "Points at each half-life, joined by a smooth curve.",
+          "labels": [],
+          "showAt": [
+            "To draw a decay graph"
           ]
         }
       ]
@@ -121,7 +185,44 @@
       "cardFlag": true,
       "diagram": "p4-medical-uses",
       "diagramCaption": "A tracer for seeing inside, and radiotherapy for treating.",
-      "pictures": [{"diagram": "p4-medical-uses", "caption": "A tracer for seeing inside, and radiotherapy for treating.", "labels": ["tracer", "camera", "tumour"]}],
+      "pictures": [
+        {
+          "diagram": "p4-medical-uses",
+          "caption": "A tracer for seeing inside, and radiotherapy for treating.",
+          "labels": [
+            "tracer",
+            "camera",
+            "tumour"
+          ],
+          "showAt": [
+            "Different radioactive isotopes"
+          ]
+        },
+        {
+          "diagram": "p4-tracer",
+          "caption": "A tracer and a camera.",
+          "labels": [],
+          "showAt": [
+            "Exploring internal organs"
+          ]
+        },
+        {
+          "diagram": "p4-radiotherapy",
+          "caption": "Radiotherapy from outside and from inside.",
+          "labels": [],
+          "showAt": [
+            "Controlling or destroying"
+          ]
+        },
+        {
+          "diagram": "p4-weigh-the-risk",
+          "caption": "Compare patients with and without the treatment.",
+          "labels": [],
+          "showAt": [
+            "Weighing up the risks"
+          ]
+        }
+      ],
       "writeBullets": [
         "Medical uses: exploring internal organs, and controlling or destroying unwanted tissue",
         "Tracer — gamma emitter with a short half-life. Injected or swallowed, then detected outside the body",
@@ -148,7 +249,68 @@
       "cardFlag": true,
       "diagram": "p4-irradiation-contamination",
       "diagramCaption": "The source is outside you, or on you.",
-      "pictures": [{"diagram": "p4-irradiation-contamination", "caption": "The source is outside you, or on you.", "labels": ["irradiation", "contamination", "source"]}],
+      "pictures": [
+        {
+          "diagram": "p4-irradiation-contamination",
+          "caption": "The source is outside you, or on you.",
+          "labels": [
+            "irradiation",
+            "contamination",
+            "source"
+          ],
+          "showAt": [
+            "Irradiation: exposing",
+            "Contamination is much harder"
+          ]
+        },
+        {
+          "diagram": "p4-contaminated",
+          "caption": "Radioactive atoms on the skin and inside the body.",
+          "labels": [],
+          "showAt": [
+            "Contamination: the unwanted"
+          ]
+        },
+        {
+          "diagram": "p4-dna-damage",
+          "caption": "Radiation can damage DNA.",
+          "labels": [],
+          "showAt": [
+            "Why radiation is dangerous"
+          ]
+        },
+        {
+          "diagram": "p4-alpha-inside",
+          "caption": "Why alpha is worst inside the body.",
+          "labels": [],
+          "showAt": [
+            "It is very dangerous if it is an alpha",
+            "Alpha is the most ionising, so"
+          ]
+        },
+        {
+          "diagram": "p4-half-life-hazard",
+          "caption": "A short and a long half-life.",
+          "labels": [],
+          "showAt": [
+            "Half-life and hazard"
+          ]
+        },
+        {
+          "diagram": "p4-stay-safe",
+          "caption": "Distance, shielding and time.",
+          "labels": [],
+          "showAt": [
+            "Protection: distance"
+          ]
+        },
+        {
+          "diagram": "p4-peer-review",
+          "caption": "How findings are checked.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Irradiation — exposing an object to nuclear radiation. The object does not become radioactive. An outside source can be removed or shielded",
         "Contamination — unwanted radioactive atoms on or in other materials. The hazard comes from their decay",

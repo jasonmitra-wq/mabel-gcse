@@ -76,6 +76,26 @@
             "U-235",
             "smaller nucleus",
             "2 or 3 neutrons"
+          ],
+          "showAt": [
+            "In nuclear fission",
+            "As it splits"
+          ]
+        },
+        {
+          "diagram": "p4-uranium-235",
+          "caption": "A large, unstable nucleus.",
+          "labels": [],
+          "showAt": [
+            "The most common fuels"
+          ]
+        },
+        {
+          "diagram": "p4-absorb-neutron",
+          "caption": "The nucleus takes in a neutron, then splits.",
+          "labels": [],
+          "showAt": [
+            "A nucleus can split on its own"
           ]
         }
       ]
@@ -111,6 +131,28 @@
             "Uncontrolled",
             "Controlled"
           ]
+        },
+        {
+          "diagram": "p4-chain-idea",
+          "caption": "Each fission can cause the next.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p4-uncontrolled",
+          "caption": "An uncontrolled chain reaction.",
+          "labels": [],
+          "showAt": [
+            "Uncontrolled chain reaction"
+          ]
+        },
+        {
+          "diagram": "p4-absorb-in-reactor",
+          "caption": "A controlled chain reaction in a reactor.",
+          "labels": [],
+          "showAt": [
+            "Controlled chain reaction"
+          ]
         }
       ]
     },
@@ -143,6 +185,29 @@
             "light nucleus",
             "heavier nucleus",
             "energy released"
+          ],
+          "showAt": [
+            "In nuclear fusion"
+          ]
+        },
+        {
+          "diagram": "p4-light-and-heavy",
+          "caption": "A light nucleus and a heavy one.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p4-mass-to-energy",
+          "caption": "A little mass becomes energy.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p4-sun-fusion",
+          "caption": "The Sun runs on fusion.",
+          "labels": [],
+          "showAt": [
+            "Scientists are trying"
           ]
         }
       ]
@@ -154,7 +219,17 @@
       "cardFlag": true,
       "diagram": "p4-fission-fusion",
       "diagramCaption": "Opposite directions, and both release energy.",
-      "pictures": [{"diagram": "p4-fission-fusion", "caption": "Opposite directions, and both release energy.", "labels": ["fission", "fusion", "neutron"]}],
+      "pictures": [
+        {
+          "diagram": "p4-fission-fusion",
+          "caption": "Opposite directions, and both release energy.",
+          "labels": [
+            "fission",
+            "fusion",
+            "neutron"
+          ]
+        }
+      ],
       "writeBullets": [
         "Fission splits a large nucleus. Fusion joins two light nuclei",
         "Both release a large amount of energy",

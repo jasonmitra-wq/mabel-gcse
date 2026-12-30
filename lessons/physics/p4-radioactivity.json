@@ -53,7 +53,66 @@
       "cardFlag": true,
       "diagram": "p4-alpha-decay",
       "diagramCaption": "Radium-226 gives out an alpha particle and becomes radon-222.",
-      "pictures": [{"diagram": "p4-alpha-decay", "caption": "Radium-226 gives out an alpha particle and becomes radon-222.", "labels": ["alpha particle", "radium", "radon"]}],
+      "pictures": [
+        {
+          "diagram": "p4-alpha-decay",
+          "caption": "Radium-226 gives out an alpha particle and becomes radon-222.",
+          "labels": [
+            "alpha particle",
+            "radium",
+            "radon"
+          ],
+          "showAt": [
+            "When a nucleus gives out an alpha"
+          ]
+        },
+        {
+          "diagram": "p4-unstable-nucleus",
+          "caption": "An unstable nucleus decays.",
+          "labels": [],
+          "showAt": [
+            "Some atomic nuclei"
+          ]
+        },
+        {
+          "diagram": "p4-one-becquerel",
+          "caption": "1 Bq is one decay each second.",
+          "labels": [],
+          "showAt": [
+            "The activity of a source"
+          ]
+        },
+        {
+          "diagram": "p4-geiger",
+          "caption": "A Geiger-Muller tube and a counter.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p4-alpha-particle",
+          "caption": "What an alpha particle is made of.",
+          "labels": [],
+          "showAt": [
+            "The radiation given out"
+          ]
+        },
+        {
+          "diagram": "p4-ionising",
+          "caption": "How radiation makes an ion.",
+          "labels": [],
+          "showAt": [
+            "Danger: it is very dangerous"
+          ]
+        },
+        {
+          "diagram": "p4-alpha-range",
+          "caption": "What stops alpha.",
+          "labels": [],
+          "showAt": [
+            "short range in air"
+          ]
+        }
+      ],
       "writeBullets": [
         "Unstable nucleus → gives out radiation to become more stable. This is random",
         "Activity — the rate of decay, in becquerels (Bq). Count rate — decays recorded each second by a detector",
@@ -92,7 +151,36 @@
       "cardFlag": true,
       "diagram": "p4-beta-decay",
       "diagramCaption": "Carbon-14 gives out a beta particle and becomes nitrogen-14.",
-      "pictures": [{"diagram": "p4-beta-decay", "caption": "Carbon-14 gives out a beta particle and becomes nitrogen-14.", "labels": ["beta particle", "proton", "neutron"]}],
+      "pictures": [
+        {
+          "diagram": "p4-beta-decay",
+          "caption": "Carbon-14 gives out a beta particle and becomes nitrogen-14.",
+          "labels": [
+            "beta particle",
+            "proton",
+            "neutron"
+          ],
+          "showAt": [
+            "The mass number stays the same"
+          ]
+        },
+        {
+          "diagram": "p4-beta-particle",
+          "caption": "A neutron turns into a proton and an electron.",
+          "labels": [],
+          "showAt": [
+            "Beta (β) radiation is"
+          ]
+        },
+        {
+          "diagram": "p4-beta-range",
+          "caption": "How far beta goes.",
+          "labels": [],
+          "showAt": [
+            "Properties"
+          ]
+        }
+      ],
       "writeBullets": [
         "Beta particle — a fast electron from the nucleus. Neutron → proton + electron",
         "After beta emission, the mass number stays the same and the atomic number goes up by 1",
@@ -152,6 +240,33 @@
             "alpha (α)",
             "beta (β)",
             "gamma (γ)"
+          ],
+          "showAt": [
+            "Properties"
+          ]
+        },
+        {
+          "diagram": "p4-gamma-wave",
+          "caption": "A gamma ray comes from a nucleus.",
+          "labels": [],
+          "showAt": [
+            "Gamma (γ) radiation is"
+          ]
+        },
+        {
+          "diagram": "p4-compare-three",
+          "caption": "The three kinds side by side.",
+          "labels": [],
+          "showAt": [
+            "weakly ionising: it travels"
+          ]
+        },
+        {
+          "diagram": "p4-out-of-the-body",
+          "caption": "Why a tracer gives out gamma.",
+          "labels": [],
+          "showAt": [
+            "Alpha and beta would be absorbed"
           ]
         }
       ]
@@ -163,7 +278,50 @@
       "cardFlag": true,
       "diagram": "p4-background-radiation",
       "diagramCaption": "Natural and man-made sources.",
-      "pictures": [{"diagram": "p4-background-radiation", "caption": "Natural and man-made sources.", "labels": ["radon gas", "cosmic rays", "medical X-rays"]}],
+      "pictures": [
+        {
+          "diagram": "p4-background-radiation",
+          "caption": "Natural and man-made sources.",
+          "labels": [
+            "radon gas",
+            "cosmic rays",
+            "medical X-rays"
+          ],
+          "showAt": [
+            "Background radiation is"
+          ]
+        },
+        {
+          "diagram": "p4-radon",
+          "caption": "Radon seeps out of some rocks.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p4-sieverts",
+          "caption": "Millisieverts and sieverts.",
+          "labels": [],
+          "showAt": [
+            "The radiation dose you receive"
+          ]
+        },
+        {
+          "diagram": "p4-alpha-equation",
+          "caption": "Radium-226 becomes radon-222.",
+          "labels": [],
+          "showAt": [
+            "Alpha emission example"
+          ]
+        },
+        {
+          "diagram": "p4-beta-equation",
+          "caption": "Carbon-14 becomes nitrogen-14.",
+          "labels": [],
+          "showAt": [
+            "Steps: (1)"
+          ]
+        }
+      ],
       "writeBullets": [
         "Background radiation — always present. Natural: radon gas (the largest source), cosmic rays, food and drink. Man-made: fallout, nuclear accidents, medical X-rays",
         "Nuclear equations: mass numbers must balance, and atomic numbers must balance",

@@ -25,6 +25,14 @@
       "diagramCaption": "Walk 300 m east then 400 m north: you travel 700 m, but end up 500 m from the start.",
       "pictures": [
         {
+          "diagram": "p5-scalar-or-vector",
+          "caption": "A scalar has a size only. A vector has a size and a direction.",
+          "labels": [],
+          "showAt": [
+            "split into two types"
+          ]
+        },
+        {
           "diagram": "p5-displacement",
           "caption": "Walk 300 m east then 400 m north: you travel 700 m, but end up 500 m from the start.",
           "labels": [
@@ -34,6 +42,17 @@
             "400 m north",
             "displacement 500 m",
             "distance 700 m"
+          ],
+          "showAt": [
+            "how far an object has moved along its path"
+          ]
+        },
+        {
+          "diagram": "p5-speed-or-velocity",
+          "caption": "A speed has no direction. A velocity does.",
+          "labels": [],
+          "showAt": [
+            "Speed and velocity can have the same number"
           ]
         }
       ],
@@ -63,6 +82,22 @@
       "diagramCaption": "On a distance-time graph, the gradient is the speed: flat means stopped, steeper means faster.",
       "pictures": [
         {
+          "diagram": "p5-speed-letters",
+          "caption": "The speed equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "Average speed"
+          ]
+        },
+        {
+          "diagram": "p5-typical-speeds",
+          "caption": "Everyday speeds, with the bars drawn to scale.",
+          "labels": [],
+          "showAt": [
+            "Typical speeds to remember"
+          ]
+        },
+        {
           "diagram": "p5-distance-time",
           "caption": "On a distance-time graph, the gradient is the speed: flat means stopped, steeper means faster.",
           "labels": [
@@ -73,6 +108,25 @@
             "faster: steeper",
             "slowing down",
             "gradient = speed"
+          ],
+          "showAt": [
+            "equals the speed"
+          ]
+        },
+        {
+          "diagram": "p5-gradient-speed",
+          "caption": "How far the line rises, divided by how far it runs along.",
+          "labels": [],
+          "showAt": [
+            "A steeper gradient on a d-t graph"
+          ]
+        },
+        {
+          "diagram": "p5-tangent",
+          "caption": "A tangent just touches the curve. Its gradient is the speed at that moment.",
+          "labels": [],
+          "showAt": [
+            "draw a tangent to the curve"
           ]
         }
       ],
@@ -101,6 +155,22 @@
       "diagramCaption": "On a velocity-time graph, the gradient is the acceleration and the area under the line is the distance.",
       "pictures": [
         {
+          "diagram": "p5-acceleration-letters",
+          "caption": "The acceleration equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "is the rate of change of velocity"
+          ]
+        },
+        {
+          "diagram": "p5-each-second",
+          "caption": "An acceleration of 3 m/s²: 3 m/s faster every second.",
+          "labels": [],
+          "showAt": [
+            "Everyday accelerations"
+          ]
+        },
+        {
           "diagram": "p5-velocity-time",
           "caption": "On a velocity-time graph, the gradient is the acceleration and the area under the line is the distance.",
           "labels": [
@@ -111,6 +181,25 @@
             "decelerating",
             "area under the line = distance travelled",
             "gradient = acceleration"
+          ],
+          "showAt": [
+            "equals acceleration"
+          ]
+        },
+        {
+          "diagram": "p5-area-under-graph",
+          "caption": "The area under a velocity-time graph is the distance travelled.",
+          "labels": [],
+          "showAt": [
+            "For a triangle on a v-t graph"
+          ]
+        },
+        {
+          "diagram": "p5-count-the-squares",
+          "caption": "Under a curved line, count the squares.",
+          "labels": [],
+          "showAt": [
+            "counting the squares under it"
           ]
         }
       ],
@@ -136,7 +225,29 @@
       "cardFlag": true,
       "diagram": "p5-suvat",
       "diagramCaption": "The two worked examples: speeding up and braking.",
-      "pictures": [{"diagram": "p5-suvat", "caption": "The two worked examples: speeding up and braking.", "labels": ["initial velocity", "final velocity", "acceleration", "distance"]}],
+      "pictures": [
+        {
+          "diagram": "p5-suvat-letters",
+          "caption": "The equation to use when you do not know the time.",
+          "labels": [],
+          "showAt": [
+            "one equation links velocity"
+          ]
+        },
+        {
+          "diagram": "p5-suvat",
+          "caption": "The two worked examples: speeding up and braking.",
+          "labels": [
+            "initial velocity",
+            "final velocity",
+            "acceleration",
+            "distance"
+          ],
+          "showAt": [
+            "Find its final velocity"
+          ]
+        }
+      ],
       "writeBullets": [
         "v² − u² = 2as: v final velocity (m/s), u initial velocity (m/s), a acceleration (m/s²), s distance (m)",
         "v = u + at is a = (v − u)/t rearranged",
@@ -159,6 +270,30 @@
       "diagramCaption": "A skydiver speeds up to terminal velocity, slows when the parachute opens, then falls at a lower terminal velocity.",
       "pictures": [
         {
+          "diagram": "p5-uniform-or-not",
+          "caption": "A straight line is a steady acceleration. A curve is a changing one.",
+          "labels": [],
+          "showAt": [
+            "Uniform acceleration"
+          ]
+        },
+        {
+          "diagram": "p5-free-fall",
+          "caption": "In free fall, the velocity goes up by about 9.8 m/s every second.",
+          "labels": [],
+          "showAt": [
+            "ignore air resistance"
+          ]
+        },
+        {
+          "diagram": "p5-falling-forces",
+          "caption": "The faster you fall, the bigger the air resistance. The weight stays the same.",
+          "labels": [],
+          "showAt": [
+            "as an object falls, air resistance increases"
+          ]
+        },
+        {
           "diagram": "p5-terminal-velocity",
           "caption": "A skydiver speeds up to terminal velocity, slows when the parachute opens, then falls at a lower terminal velocity.",
           "labels": [
@@ -167,6 +302,17 @@
             "terminal velocity, about 55 m/s",
             "parachute opens",
             "lower terminal velocity, about 5 m/s"
+          ],
+          "showAt": [
+            "fall shows a curve that levels off"
+          ]
+        },
+        {
+          "diagram": "p5-parachute-opens",
+          "caption": "An open parachute makes the air resistance bigger than the weight.",
+          "labels": [],
+          "showAt": [
+            "Parachute opens"
           ]
         }
       ],
@@ -192,7 +338,46 @@
       "cardFlag": true,
       "diagram": "p5-contact-forces",
       "diagramCaption": "Four contact forces and three non-contact forces.",
-      "pictures": [{"diagram": "p5-contact-forces", "caption": "Four contact forces and three non-contact forces.", "labels": ["friction", "air resistance", "tension", "normal contact force", "gravitational", "electrostatic", "magnetic"]}],
+      "pictures": [
+        {
+          "diagram": "p5-friction",
+          "caption": "Friction acts against the sliding.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-normal-contact",
+          "caption": "A surface pushes back on whatever rests on it.",
+          "labels": [],
+          "showAt": [
+            "The table pushes up on the book"
+          ]
+        },
+        {
+          "diagram": "p5-contact-forces",
+          "caption": "Four contact forces and three non-contact forces.",
+          "labels": [
+            "friction",
+            "air resistance",
+            "tension",
+            "normal contact force",
+            "gravitational",
+            "electrostatic",
+            "magnetic"
+          ],
+          "showAt": [
+            "one of two kinds"
+          ]
+        },
+        {
+          "diagram": "p5-force-arrows",
+          "caption": "A longer arrow means a bigger force.",
+          "labels": [],
+          "showAt": [
+            "show a force as an arrow"
+          ]
+        }
+      ],
       "writeBullets": [
         "Force: a push or pull from an interaction with another object",
         "Contact forces (objects touching): friction, air resistance, tension, normal contact force",

@@ -26,6 +26,22 @@
       "diagramCaption": "Stopping distance grows faster than speed: for a car, about 23 m at 30 mph, 96 m at 70 mph.",
       "pictures": [
         {
+          "diagram": "p5-stopping-parts",
+          "caption": "Thinking distance first, then braking distance.",
+          "labels": [],
+          "showAt": [
+            "the total distance a vehicle travels"
+          ]
+        },
+        {
+          "diagram": "p5-thinking-distance",
+          "caption": "Thinking distance is speed times reaction time.",
+          "labels": [],
+          "showAt": [
+            "Thinking distance = speed"
+          ]
+        },
+        {
           "diagram": "p5-stopping-graph",
           "caption": "Stopping distance grows faster than speed: for a car, about 23 m at 30 mph, 96 m at 70 mph.",
           "labels": [
@@ -35,6 +51,9 @@
             "another vehicle",
             "23 m at 30 mph",
             "96 m at 70 mph"
+          ],
+          "showAt": [
+            "Graphs of stopping distance"
           ]
         }
       ],
@@ -75,7 +94,41 @@
       "cardFlag": true,
       "diagram": "p5-reaction-time",
       "diagramCaption": "Thinking distance at 20 m/s, and the ruler-drop test.",
-      "pictures": [{"diagram": "p5-reaction-time", "caption": "Thinking distance at 20 m/s, and the ruler-drop test.", "labels": ["reaction time", "ruler"]}],
+      "pictures": [
+        {
+          "diagram": "p5-reaction-time",
+          "caption": "Thinking distance at 20 m/s, and the ruler-drop test.",
+          "labels": [
+            "reaction time",
+            "ruler"
+          ],
+          "showAt": [
+            "then judge a factor"
+          ]
+        },
+        {
+          "diagram": "p5-ruler-drop",
+          "caption": "The ruler-drop test: catch the ruler as fast as you can.",
+          "labels": [],
+          "showAt": [
+            "In the ruler-drop test"
+          ]
+        },
+        {
+          "diagram": "p5-ruler-chart",
+          "caption": "A longer fall means a longer reaction time.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p5-finding-the-mean",
+          "caption": "Add up the results, then divide by how many there are.",
+          "labels": [],
+          "showAt": [
+            "Repeat the test several times"
+          ]
+        }
+      ],
       "writeBullets": [
         "Typical reaction time: 0.2–0.9 seconds (alert, sober driver)",
         "Alcohol: slows brain processing → longer reaction time → greater thinking distance",
@@ -99,7 +152,42 @@
       "cardFlag": true,
       "diagram": "p5-braking-distance",
       "diagramCaption": "Braking distances, drawn to scale.",
-      "pictures": [{"diagram": "p5-braking-distance", "caption": "Braking distances, drawn to scale.", "labels": ["30 mph", "60 mph", "70 mph"]}],
+      "pictures": [
+        {
+          "diagram": "p5-tyre-grip",
+          "caption": "The brakes slow the wheel, and the road’s friction on the tyre slows the car.",
+          "labels": [],
+          "showAt": [
+            "Road surface condition"
+          ]
+        },
+        {
+          "diagram": "p5-braking-distance",
+          "caption": "Braking distances, drawn to scale.",
+          "labels": [
+            "30 mph",
+            "60 mph",
+            "70 mph"
+          ],
+          "showAt": [
+            "Speed (most important)"
+          ]
+        },
+        {
+          "diagram": "p5-tyre-tread",
+          "caption": "Worn tyres have shallow grooves, so they grip the road less.",
+          "labels": [],
+          "showAt": [
+            "Tyre condition"
+          ]
+        },
+        {
+          "diagram": "p5-same-distance",
+          "caption": "A faster car needs a bigger braking force to stop in the same distance.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Speed: braking distance ∝ v². Double the speed → four times the braking distance",
         "Wet or icy roads: less friction between tyres and road → less braking force → longer braking distance",
@@ -128,7 +216,28 @@
       "cardFlag": true,
       "diagram": "p5-braking-energy",
       "diagramCaption": "Kinetic energy becomes thermal energy in the brakes.",
-      "pictures": [{"diagram": "p5-braking-energy", "caption": "Kinetic energy becomes thermal energy in the brakes.", "labels": ["kinetic energy", "thermal energy", "brakes"]}],
+      "pictures": [
+        {
+          "diagram": "p5-braking-energy",
+          "caption": "Kinetic energy becomes thermal energy in the brakes.",
+          "labels": [
+            "kinetic energy",
+            "thermal energy",
+            "brakes"
+          ],
+          "showAt": [
+            "does work"
+          ]
+        },
+        {
+          "diagram": "p5-longer-stop",
+          "caption": "Seat belts and crumple zones make the stop take a little longer.",
+          "labels": [],
+          "showAt": [
+            "seatbelts are essential"
+          ]
+        }
+      ],
       "writeBullets": [
         "Braking transfers kinetic energy to thermal energy in the brakes",
         "KE = ½mv². Doubling the speed quadruples the KE, and so the braking distance (at constant braking force)",

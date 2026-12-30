@@ -24,6 +24,12 @@
       "diagramCaption": "A book on a table: weight and normal reaction are equal and opposite, so the resultant force is zero.",
       "pictures": [
         {
+          "diagram": "p5-adding-forces",
+          "caption": "Forces along one line: take away the ones that act the opposite way.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p5-balanced-forces",
           "caption": "A book on a table: weight and normal reaction are equal and opposite, so the resultant force is zero.",
           "labels": [
@@ -31,6 +37,25 @@
             "normal reaction (the table pushing up)",
             "weight (gravity pulling down)",
             "resultant force = 0"
+          ],
+          "showAt": [
+            "NOT the same as saying"
+          ]
+        },
+        {
+          "diagram": "p5-first-law",
+          "caption": "With no resultant force, nothing about the motion changes.",
+          "labels": [],
+          "showAt": [
+            "an object stays at rest"
+          ]
+        },
+        {
+          "diagram": "p5-inertia",
+          "caption": "A lorry has more mass than a bicycle, so it has more inertia.",
+          "labels": [],
+          "showAt": [
+            "is the tendency of objects"
           ]
         }
       ],
@@ -63,7 +88,36 @@
       "cardFlag": true,
       "diagram": "p5-force-mass-acceleration",
       "diagramCaption": "Change the force, or change the mass.",
-      "pictures": [{"diagram": "p5-force-mass-acceleration", "caption": "Change the force, or change the mass.", "labels": ["force", "acceleration", "mass"]}],
+      "pictures": [
+        {
+          "diagram": "p5-one-newton",
+          "caption": "One newton speeds up a 1 kg mass by 1 m/s every second.",
+          "labels": [],
+          "showAt": [
+            "is the force needed to give a mass"
+          ]
+        },
+        {
+          "diagram": "p5-force-mass-acceleration",
+          "caption": "Change the force, or change the mass.",
+          "labels": [
+            "force",
+            "acceleration",
+            "mass"
+          ],
+          "showAt": [
+            "Inversely proportional means"
+          ]
+        },
+        {
+          "diagram": "p5-fma-letters",
+          "caption": "The equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "Rearrangements"
+          ]
+        }
+      ],
       "writeBullets": [
         "F = ma: resultant force (N) = mass (kg) × acceleration (m/s²)",
         "1 newton = force to accelerate 1kg by 1 m/s²",
@@ -92,7 +146,36 @@
       "cardFlag": true,
       "diagram": "p5-third-law",
       "diagramCaption": "Each pair of forces acts on two different objects.",
-      "pictures": [{"diagram": "p5-third-law", "caption": "Each pair of forces acts on two different objects.", "labels": ["you push the wall", "the wall pushes you"]}],
+      "pictures": [
+        {
+          "diagram": "p5-pushing-apart",
+          "caption": "A pushes on B, and B pushes back on A with a force of the same size.",
+          "labels": [],
+          "showAt": [
+            "say object A exerts a force"
+          ]
+        },
+        {
+          "diagram": "p5-can-they-cancel",
+          "caption": "Forces cancel only when they act on the same object.",
+          "labels": [],
+          "showAt": [
+            "Forces only cancel when",
+            "In equilibrium, as for a book"
+          ]
+        },
+        {
+          "diagram": "p5-third-law",
+          "caption": "Each pair of forces acts on two different objects.",
+          "labels": [
+            "you push the wall",
+            "the wall pushes you"
+          ],
+          "showAt": [
+            "The wall exerts an equal force back"
+          ]
+        }
+      ],
       "writeBullets": [
         "Newton's Third Law — every action has an equal and opposite reaction on the OTHER object",
         "Action-reaction pair: equal magnitude, opposite direction, same force type, different objects",
@@ -120,6 +203,38 @@
       "diagramCaption": "Draw two forces to scale, tip to tail. The resultant joins the first one's start to the second one's end.",
       "pictures": [
         {
+          "diagram": "p5-weight-letters",
+          "caption": "The weight equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "is the force of gravity acting on an object"
+          ]
+        },
+        {
+          "diagram": "p5-newtonmeter",
+          "caption": "A newtonmeter measures weight.",
+          "labels": [],
+          "showAt": [
+            "a calibrated spring-balance"
+          ]
+        },
+        {
+          "diagram": "p5-centre-of-mass",
+          "caption": "A ruler balances when your finger is under its centre of mass.",
+          "labels": [],
+          "showAt": [
+            "considered to act at a single point"
+          ]
+        },
+        {
+          "diagram": "p5-free-body",
+          "caption": "A book resting on a table: two forces of the same size.",
+          "labels": [],
+          "showAt": [
+            "show all the forces acting on a single object"
+          ]
+        },
+        {
           "diagram": "p5-scale-resultant",
           "caption": "Draw two forces to scale, tip to tail. The resultant joins the first one's start to the second one's end.",
           "labels": [
@@ -128,6 +243,17 @@
             "resultant",
             "angle",
             "tip to tail, to scale"
+          ],
+          "showAt": [
+            "use a scale drawing"
+          ]
+        },
+        {
+          "diagram": "p5-components",
+          "caption": "One force, split into two parts at right angles.",
+          "labels": [],
+          "showAt": [
+            "can be resolved into two components"
           ]
         }
       ],
@@ -165,12 +291,39 @@
       "diagramCaption": "With the total mass kept the same, acceleration against force is a straight line through the origin.",
       "pictures": [
         {
+          "diagram": "p5-trolley-set-up",
+          "caption": "The hanging masses pull the trolley. Light gates time it.",
+          "labels": [],
+          "showAt": [
+            "a trolley on a bench"
+          ]
+        },
+        {
+          "diagram": "p5-moving-masses",
+          "caption": "Move a mass from the trolley to the hanger to make the pull bigger.",
+          "labels": [],
+          "showAt": [
+            "move masses one at a time"
+          ]
+        },
+        {
+          "diagram": "p5-variables",
+          "caption": "The three kinds of variable, in the first part of the practical.",
+          "labels": [],
+          "showAt": [
+            "is the independent variable"
+          ]
+        },
+        {
           "diagram": "p5-acceleration-force",
           "caption": "With the total mass kept the same, acceleration against force is a straight line through the origin.",
           "labels": [
             "acceleration",
             "force",
             "straight line through the origin"
+          ],
+          "showAt": [
+            "a graph of acceleration against force"
           ]
         }
       ],

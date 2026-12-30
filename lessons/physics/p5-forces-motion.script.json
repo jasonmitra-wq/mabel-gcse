@@ -89,7 +89,8 @@
     {
      "id": "1.4",
      "type": "say",
-     "text": "Other quantities also need a direction. Walking 10 m to the left does not take you to the same place as walking 10 m to the right. A quantity with a size and a direction is called a vector."
+     "text": "Other quantities also need a direction. Walking 10 m to the left does not take you to the same place as walking 10 m to the right. A quantity with a size and a direction is called a vector.",
+     "picture": "p5-scalar-or-vector"
     },
     {
      "id": "1.4b",
@@ -184,7 +185,8 @@
     {
      "id": "1.10",
      "type": "say",
-     "text": "Velocity is speed in a given direction, so velocity is a vector. 20 m/s is a speed. 20 m/s due north is a velocity."
+     "text": "Velocity is speed in a given direction, so velocity is a vector. 20 m/s is a speed. 20 m/s due north is a velocity.",
+     "picture": "p5-speed-or-velocity"
     },
     {
      "id": "1.11",
@@ -242,7 +244,8 @@
     {
      "id": "2.2",
      "type": "say",
-     "text": "The equation is v = s ÷ t: speed = distance ÷ time. Here v is the speed in m/s, s is the distance in metres (m) and t is the time in seconds. Careful: the unit symbol for seconds is also s."
+     "text": "The equation is v = s ÷ t: speed = distance ÷ time. Here v is the speed in m/s, s is the distance in metres (m) and t is the time in seconds. Careful: the unit symbol for seconds is also s.",
+     "picture": "p5-speed-letters"
     },
     {
      "id": "2.3",
@@ -333,7 +336,8 @@
     {
      "id": "2.7",
      "type": "say",
-     "text": "Some everyday speeds are worth knowing. Walking is about 1.5 m/s, running about 3 m/s and cycling about 6 m/s. Sound travels through air at about 330 m/s."
+     "text": "Some everyday speeds are worth knowing. Walking is about 1.5 m/s, running about 3 m/s and cycling about 6 m/s. Sound travels through air at about 330 m/s.",
+     "picture": "p5-typical-speeds"
     },
     {
      "id": "2.8",
@@ -382,7 +386,8 @@
     {
      "id": "2.11",
      "type": "say",
-     "text": "The steepness of a line is called the gradient. To find it, divide how far the line rises by how far it runs along. On a distance-time graph, the gradient is the speed."
+     "text": "The steepness of a line is called the gradient. To find it, divide how far the line rises by how far it runs along. On a distance-time graph, the gradient is the speed.",
+     "picture": "p5-gradient-speed"
     },
     {
      "id": "2.12",
@@ -457,7 +462,8 @@
     {
      "id": "2.15",
      "type": "say",
-     "text": "To find the speed at one moment on a curve, draw a straight line that just touches the curve there. That line is a tangent, and its gradient is the speed at that moment."
+     "text": "To find the speed at one moment on a curve, draw a straight line that just touches the curve there. That line is a tangent, and its gradient is the speed at that moment.",
+     "picture": "p5-tangent"
     },
     {
      "id": "2.16",
@@ -482,12 +488,14 @@
     {
      "id": "3.2",
      "type": "say",
-     "text": "The equation is a = Δv ÷ t: acceleration = change in velocity ÷ time taken. Here a is the acceleration in metres per second squared (m/s²), Δv is the change in velocity in m/s and t is the time in seconds (s)."
+     "text": "The equation is a = Δv ÷ t: acceleration = change in velocity ÷ time taken. Here a is the acceleration in metres per second squared (m/s²), Δv is the change in velocity in m/s and t is the time in seconds (s).",
+     "picture": "p5-acceleration-letters"
     },
     {
      "id": "3.2b",
      "type": "say",
-     "text": "An acceleration of 3 m/s² means the velocity goes up by 3 m/s every second."
+     "text": "An acceleration of 3 m/s² means the velocity goes up by 3 m/s every second.",
+     "picture": "p5-each-second"
     },
     {
      "id": "3.3",
@@ -642,7 +650,8 @@
     {
      "id": "3.10",
      "type": "say",
-     "text": "Distance = speed × time. A flat line at 10 m/s for 5 s marks out a rectangle under it: 10 × 5 = 50, the distance in metres. So the area under a velocity-time graph is the distance travelled."
+     "text": "Distance = speed × time. A flat line at 10 m/s for 5 s marks out a rectangle under it: 10 × 5 = 50, the distance in metres. So the area under a velocity-time graph is the distance travelled.",
+     "picture": "p5-area-under-graph"
     },
     {
      "id": "3.10b",
@@ -652,7 +661,8 @@
     {
      "id": "3.10c",
      "type": "say",
-     "text": "If the line is curved, count the squares under it instead. Multiply the number of squares by the distance one square stands for."
+     "text": "If the line is curved, count the squares under it instead. Multiply the number of squares by the distance one square stands for.",
+     "picture": "p5-count-the-squares"
     },
     {
      "id": "3.10d",
@@ -743,12 +753,14 @@
     {
      "id": "4.2",
      "type": "say",
-     "text": "The equation is v² − u² = 2 a s. v is the final velocity and u the starting velocity, both in m/s; a is the acceleration in m/s² and s is the distance in metres (m)."
+     "text": "The equation is v² − u² = 2 a s. v is the final velocity and u the starting velocity, both in m/s; a is the acceleration in m/s² and s is the distance in metres (m).",
+     "picture": "p5-suvat-letters"
     },
     {
      "id": "4.2b",
      "type": "say",
-     "text": "Starting \"from rest\" means starting still, at 0 m/s, so then u = 0."
+     "text": "Starting \"from rest\" means starting still, at 0 m/s, so then u = 0.",
+     "picture": "p5-suvat"
     },
     {
      "id": "4.3",
@@ -871,7 +883,8 @@
     {
      "id": "5.1",
      "type": "say",
-     "text": "Acceleration that stays the same is called uniform: the velocity changes by the same amount every second. On a velocity-time graph, uniform acceleration is a straight sloping line."
+     "text": "Acceleration that stays the same is called uniform: the velocity changes by the same amount every second. On a velocity-time graph, uniform acceleration is a straight sloping line.",
+     "picture": "p5-uniform-or-not"
     },
     {
      "id": "5.2",
@@ -891,7 +904,8 @@
     {
      "id": "5.4",
      "type": "say",
-     "text": "Near the Earth's surface, anything in free fall accelerates at about 9.8 m/s²."
+     "text": "Near the Earth's surface, anything in free fall accelerates at about 9.8 m/s².",
+     "picture": "p5-free-fall"
     },
     {
      "id": "5.5",
@@ -928,7 +942,8 @@
     {
      "id": "5.6",
      "type": "say",
-     "text": "In air it is different. Air resistance pushes up while the weight pulls down. As a falling object gets faster, the air resistance gets bigger, so the overall force down, and the acceleration, get smaller."
+     "text": "In air it is different. Air resistance pushes up while the weight pulls down. As a falling object gets faster, the air resistance gets bigger, so the overall force down, and the acceleration, get smaller.",
+     "picture": "p5-falling-forces"
     },
     {
      "id": "5.7",
@@ -971,7 +986,8 @@
     {
      "id": "5.9",
      "type": "say",
-     "text": "When a skydiver opens a parachute, the air resistance jumps up, becomes bigger than the weight, and the skydiver slows down. As the speed falls, so does the air resistance, until it equals the weight again: a new, lower terminal velocity."
+     "text": "When a skydiver opens a parachute, the air resistance jumps up, becomes bigger than the weight, and the skydiver slows down. As the speed falls, so does the air resistance, until it equals the weight again: a new, lower terminal velocity.",
+     "picture": "p5-parachute-opens"
     },
     {
      "id": "5.11",
@@ -1001,7 +1017,8 @@
     {
      "id": "6.2b",
      "type": "say",
-     "text": "Friction is one: the force that resists one surface sliding over another. Air resistance is another."
+     "text": "Friction is one: the force that resists one surface sliding over another. Air resistance is another.",
+     "picture": "p5-friction"
     },
     {
      "id": "6.2c",
@@ -1011,7 +1028,8 @@
     {
      "id": "6.3",
      "type": "say",
-     "text": "The push up from a surface on whatever rests on it, such as a floor on your feet, is the normal contact force."
+     "text": "The push up from a surface on whatever rests on it, such as a floor on your feet, is the normal contact force.",
+     "picture": "p5-normal-contact"
     },
     {
      "id": "6.4",
@@ -1058,12 +1076,14 @@
     {
      "id": "6.6",
      "type": "say",
-     "text": "Forces come in pairs. A book on a table pushes down on the table, and the table pushes up on the book. Each object in the pair has a force on it."
+     "text": "Forces come in pairs. A book on a table pushes down on the table, and the table pushes up on the book. Each object in the pair has a force on it.",
+     "picture": "p5-contact-forces"
     },
     {
      "id": "6.7",
      "type": "say",
-     "text": "Force is a vector, so it has a size and a direction. Draw a force as an arrow: its length shows the size, and it points the way the force acts."
+     "text": "Force is a vector, so it has a size and a direction. Draw a force as an arrow: its length shows the size, and it points the way the force acts.",
+     "picture": "p5-force-arrows"
     },
     {
      "id": "6.8",

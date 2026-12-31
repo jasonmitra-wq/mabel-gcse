@@ -19,7 +19,53 @@
       "cardFlag": true,
       "diagram": "p6-em-waves",
       "diagramCaption": "From a source to an absorber, all at the same speed.",
-      "pictures": [{"diagram": "p6-em-waves", "caption": "From a source to an absorber, all at the same speed.", "labels": ["source", "absorber", "frequency", "wavelength"]}],
+      "pictures": [
+        {
+          "diagram": "p6-heater-to-you",
+          "caption": "Infrared carries energy from a heater to your skin.",
+          "labels": [],
+          "showAt": [
+            "the Sun is a source"
+          ]
+        },
+        {
+          "diagram": "p6-em-waves",
+          "caption": "From a source to an absorber, all at the same speed.",
+          "labels": [
+            "source",
+            "absorber",
+            "frequency",
+            "wavelength"
+          ],
+          "showAt": [
+            "All types travel at the same"
+          ]
+        },
+        {
+          "diagram": "p6-em-letters",
+          "caption": "The wave equation for EM waves, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "applies to all EM waves"
+          ]
+        },
+        {
+          "diagram": "p6-from-the-atom",
+          "caption": "Changes in atoms and in their nuclei make EM waves.",
+          "labels": [],
+          "showAt": [
+            "Where EM waves come from"
+          ]
+        },
+        {
+          "diagram": "p6-four-things",
+          "caption": "A substance can absorb, transmit, reflect or refract EM waves.",
+          "labels": [],
+          "showAt": [
+            "Different substances, different wavelengths"
+          ]
+        }
+      ],
       "writeBullets": [
         "EM waves transfer energy from a source to an absorber (the Sun to your skin)",
         "All EM waves are transverse. They travel through a vacuum or air at the same velocity, 3 × 10⁸ m/s",
@@ -56,11 +102,30 @@
       "diagramCaption": "From radio waves to gamma rays, the frequency goes up and the wavelength gets shorter.",
       "pictures": [
         {
+          "diagram": "p6-long-or-short",
+          "caption": "A longer wavelength goes with a lower frequency.",
+          "labels": [],
+          "showAt": [
+            "As you move from radio towards gamma"
+          ]
+        },
+        {
+          "diagram": "p6-visible-colours",
+          "caption": "The colours of visible light, from the longest wavelength to the shortest.",
+          "labels": [],
+          "showAt": [
+            "is a narrow band in the middle"
+          ]
+        },
+        {
           "diagram": "p6-em-spectrum",
           "caption": "From radio waves to gamma rays, the frequency goes up and the wavelength gets shorter.",
           "labels": [
             "wavelength",
             "frequency"
+          ],
+          "showAt": [
+            "A useful mnemonic"
           ]
         }
       ],
@@ -95,7 +160,70 @@
       "cardFlag": true,
       "diagram": "p6-em-uses",
       "diagramCaption": "One or two uses of each type of wave.",
-      "pictures": [{"diagram": "p6-em-uses", "caption": "One or two uses of each type of wave.", "labels": ["radio waves", "microwaves", "infrared", "visible light", "ultraviolet", "X-rays", "gamma rays"]}],
+      "pictures": [
+        {
+          "diagram": "p6-microwaves-in-food",
+          "caption": "Water in the food absorbs the microwaves.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-optical-fibre",
+          "caption": "Visible light travels along a thin glass fibre.",
+          "labels": [],
+          "showAt": [
+            "travels along thin glass fibres"
+          ]
+        },
+        {
+          "diagram": "p6-xray-shadow",
+          "caption": "Bone absorbs X-rays, so it shows up as a shadow.",
+          "labels": [],
+          "showAt": [
+            "bones absorb X-rays strongly"
+          ]
+        },
+        {
+          "diagram": "p6-making-radio-waves",
+          "caption": "A current that goes back and forth in an aerial makes radio waves.",
+          "labels": [],
+          "showAt": [
+            "Making and receiving radio waves"
+          ]
+        },
+        {
+          "diagram": "p6-catching-radio-waves",
+          "caption": "Radio waves make a current go back and forth in an aerial.",
+          "labels": [],
+          "showAt": [
+            "When an aerial absorbs"
+          ]
+        },
+        {
+          "diagram": "p6-up-to-a-satellite",
+          "caption": "Microwaves go up through the atmosphere to a satellite, and back down.",
+          "labels": [],
+          "showAt": [
+            "pass through the atmosphere to satellites"
+          ]
+        },
+        {
+          "diagram": "p6-em-uses",
+          "caption": "One or two uses of each type of wave.",
+          "labels": [
+            "radio waves",
+            "microwaves",
+            "infrared",
+            "visible light",
+            "ultraviolet",
+            "X-rays",
+            "gamma rays"
+          ],
+          "showAt": [
+            "Uses of each type"
+          ]
+        }
+      ],
       "writeBullets": [
         "Radio — television and radio, long-range communication",
         "Microwave — satellite communications, cooking (absorbed by water)",
@@ -124,7 +252,60 @@
       "cardFlag": true,
       "diagram": "p6-em-hazards",
       "diagramCaption": "What the harmful waves can do, and two X-ray doses compared.",
-      "pictures": [{"diagram": "p6-em-hazards", "caption": "What the harmful waves can do, and two X-ray doses compared.", "labels": ["infrared", "ultraviolet", "X-rays and gamma rays", "ionising", "radiation dose"]}],
+      "pictures": [
+        {
+          "diagram": "p6-more-harm",
+          "caption": "Higher-frequency waves can do more harm to the body.",
+          "labels": [],
+          "showAt": [
+            "Not all EM waves are harmless"
+          ]
+        },
+        {
+          "diagram": "p6-sun-on-skin",
+          "caption": "Too much ultraviolet harms skin and eyes.",
+          "labels": [],
+          "showAt": [
+            "makes skin age early"
+          ]
+        },
+        {
+          "diagram": "p6-knocking-electrons",
+          "caption": "Ionising radiation can remove an electron from an atom.",
+          "labels": [],
+          "showAt": [
+            "enough energy to remove electrons"
+          ]
+        },
+        {
+          "diagram": "p6-changed-gene",
+          "caption": "X-rays and gamma rays can change genes.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-sieverts",
+          "caption": "1 sievert is 1000 millisieverts.",
+          "labels": [],
+          "showAt": [
+            "is a measure of the risk of harm"
+          ]
+        },
+        {
+          "diagram": "p6-em-hazards",
+          "caption": "What the harmful waves can do, and two X-ray doses compared.",
+          "labels": [
+            "infrared",
+            "ultraviolet",
+            "X-rays and gamma rays",
+            "ionising",
+            "radiation dose"
+          ],
+          "showAt": [
+            "Using data about risk"
+          ]
+        }
+      ],
       "writeBullets": [
         "Infrared — burns skin if there is too much",
         "UV — skin ages early, and the risk of skin cancer rises",

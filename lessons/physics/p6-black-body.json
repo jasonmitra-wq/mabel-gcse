@@ -17,7 +17,43 @@
       "cardFlag": true,
       "diagram": "p6-hotter-body",
       "diagramCaption": "Hotter things emit more infrared, at shorter wavelengths.",
-      "pictures": [{"diagram": "p6-hotter-body", "caption": "Hotter things emit more infrared, at shorter wavelengths.", "labels": ["intensity", "wavelength", "hotter", "cooler"]}],
+      "pictures": [
+        {
+          "diagram": "p6-fire-and-skin",
+          "caption": "A fire emits infrared, and your skin absorbs it.",
+          "labels": [],
+          "showAt": [
+            "This is true whatever their temperature"
+          ]
+        },
+        {
+          "diagram": "p6-intensity",
+          "caption": "A higher intensity means more energy from each square metre each second.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-hotter-body",
+          "caption": "Hotter things emit more infrared, at shorter wavelengths.",
+          "labels": [
+            "intensity",
+            "wavelength",
+            "hotter",
+            "cooler"
+          ],
+          "showAt": [
+            "A hotter body emits radiation with"
+          ]
+        },
+        {
+          "diagram": "p6-glowing-metal",
+          "caption": "Hot metal glows red, then yellow-white as it gets hotter still.",
+          "labels": [],
+          "showAt": [
+            "This is why a piece of metal"
+          ]
+        }
+      ],
       "writeBullets": [
         "All bodies emit and absorb infrared radiation, whatever their temperature",
         "Hotter body → more infrared radiation radiated in a given time",
@@ -44,7 +80,33 @@
       "cardFlag": true,
       "diagram": "p6-perfect-black-body",
       "diagramCaption": "It absorbs all the radiation that hits it, and emits the most.",
-      "pictures": [{"diagram": "p6-perfect-black-body", "caption": "It absorbs all the radiation that hits it, and emits the most.", "labels": ["absorbs", "emits"]}],
+      "pictures": [
+        {
+          "diagram": "p6-incident",
+          "caption": "Incident radiation can be absorbed, reflected or transmitted.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-in-and-out",
+          "caption": "A surface that absorbs a lot also emits a lot.",
+          "labels": [],
+          "showAt": [
+            "A good absorber is also"
+          ]
+        },
+        {
+          "diagram": "p6-perfect-black-body",
+          "caption": "It absorbs all the radiation that hits it, and emits the most.",
+          "labels": [
+            "absorbs",
+            "emits"
+          ],
+          "showAt": [
+            "A black body does not reflect"
+          ]
+        }
+      ],
       "writeBullets": [
         "Perfect black body: absorbs all the radiation incident on it",
         "Does not reflect or transmit any radiation",
@@ -70,12 +132,40 @@
       "diagramCaption": "Radiation arrives from the Sun. Some is reflected, the rest is absorbed, and the Earth emits infrared.",
       "pictures": [
         {
+          "diagram": "p6-steady-temperature",
+          "caption": "Radiation in and radiation out at the same rate: a steady temperature.",
+          "labels": [],
+          "showAt": [
+            "absorbs radiation at the same rate as"
+          ]
+        },
+        {
+          "diagram": "p6-hot-drink",
+          "caption": "A hot drink gives out radiation faster than it takes it in.",
+          "labels": [],
+          "showAt": [
+            "a hot drink in a room"
+          ]
+        },
+        {
           "diagram": "p6-earth-radiation",
           "caption": "Radiation arrives from the Sun. Some is reflected, the rest is absorbed, and the Earth emits infrared.",
           "labels": [
             "absorbed",
             "reflected",
             "emitted"
+          ],
+          "showAt": [
+            "the temperature of the Earth depends",
+            "Reading a diagram"
+          ]
+        },
+        {
+          "diagram": "p6-less-escapes",
+          "caption": "If less infrared escapes into space, the Earth warms up.",
+          "labels": [],
+          "showAt": [
+            "If the atmosphere stops more"
           ]
         }
       ],
@@ -104,7 +194,45 @@
       "cardFlag": true,
       "diagram": "p6-infrared-cube",
       "diagramCaption": "One cube of hot water, with different surfaces.",
-      "pictures": [{"diagram": "p6-infrared-cube", "caption": "One cube of hot water, with different surfaces.", "labels": ["matt black", "shiny silver", "white", "detector"]}],
+      "pictures": [
+        {
+          "diagram": "p6-cube",
+          "caption": "A hollow metal cube, filled with hot water.",
+          "labels": [],
+          "showAt": [
+            "Use a hollow metal cube"
+          ]
+        },
+        {
+          "diagram": "p6-fair-test",
+          "caption": "What to change, what to measure and what to keep the same.",
+          "labels": [],
+          "showAt": [
+            "The independent variable is"
+          ]
+        },
+        {
+          "diagram": "p6-infrared-cube",
+          "caption": "One cube of hot water, with different surfaces.",
+          "labels": [
+            "matt black",
+            "shiny silver",
+            "white",
+            "detector"
+          ],
+          "showAt": [
+            "The matt black face emits"
+          ]
+        },
+        {
+          "diagram": "p6-absorbing-test",
+          "caption": "Two containers, the same distance from a heater.",
+          "labels": [],
+          "showAt": [
+            "put containers with different surfaces"
+          ]
+        }
+      ],
       "writeBullets": [
         "A hollow cube of hot water has faces with different surfaces",
         "Measure each face with an infrared detector, at the same distance",

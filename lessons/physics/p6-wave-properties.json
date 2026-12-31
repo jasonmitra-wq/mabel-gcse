@@ -21,6 +21,20 @@
       "diagramCaption": "In a transverse wave, points move at right angles to the travel. In a longitudinal wave, they move along it.",
       "pictures": [
         {
+          "diagram": "p6-rope-wave",
+          "caption": "The energy moves along the rope. The rope does not.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-at-right-angles",
+          "caption": "In a transverse wave, the oscillation is at right angles to the travel.",
+          "labels": [],
+          "showAt": [
+            "Transverse waves"
+          ]
+        },
+        {
           "diagram": "p6-two-kinds-of-wave",
           "caption": "In a transverse wave, points move at right angles to the travel. In a longitudinal wave, they move along it.",
           "labels": [
@@ -28,6 +42,17 @@
             "longitudinal",
             "compression",
             "rarefaction"
+          ],
+          "showAt": [
+            "Longitudinal waves"
+          ]
+        },
+        {
+          "diagram": "p6-sound-in-air",
+          "caption": "The air moves back and forth in one place, while the sound travels on.",
+          "labels": [],
+          "showAt": [
+            "the air in front of a loudspeaker"
           ]
         }
       ],
@@ -69,6 +94,12 @@
       "diagramCaption": "Amplitude goes from the middle line up to a crest. Wavelength goes from one crest to the next.",
       "pictures": [
         {
+          "diagram": "p6-crest-and-trough",
+          "caption": "The top of each hill is a crest. The bottom of each valley is a trough.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p6-wave-labels",
           "caption": "Amplitude goes from the middle line up to a crest. Wavelength goes from one crest to the next.",
           "labels": [
@@ -77,6 +108,41 @@
             "crest",
             "trough",
             "undisturbed position"
+          ],
+          "showAt": [
+            "Reading a wave diagram"
+          ]
+        },
+        {
+          "diagram": "p6-bigger-amplitude",
+          "caption": "The wave with the bigger amplitude carries more energy.",
+          "labels": [],
+          "showAt": [
+            "A bigger amplitude = more energy"
+          ]
+        },
+        {
+          "diagram": "p6-one-wavelength",
+          "caption": "Crest to crest and trough to trough are the same distance.",
+          "labels": [],
+          "showAt": [
+            "the distance from a point on one wave"
+          ]
+        },
+        {
+          "diagram": "p6-waves-each-second",
+          "caption": "The frequency is how many waves pass in one second.",
+          "labels": [],
+          "showAt": [
+            "the number of complete waves"
+          ]
+        },
+        {
+          "diagram": "p6-period-letters",
+          "caption": "The equation for the period, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "Period and frequency are"
           ]
         }
       ],
@@ -115,7 +181,42 @@
       "cardFlag": true,
       "diagram": "p6-wave-equation",
       "diagramCaption": "Four waves a second, each 2 m long. Then a way to time sound.",
-      "pictures": [{"diagram": "p6-wave-equation", "caption": "Four waves a second, each 2 m long. Then a way to time sound.", "labels": ["frequency", "wavelength", "distance"]}],
+      "pictures": [
+        {
+          "diagram": "p6-wave-letters",
+          "caption": "The wave equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "links the speed, frequency and wavelength"
+          ]
+        },
+        {
+          "diagram": "p6-equation-turned",
+          "caption": "The same equation, turned round to find each part.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-wave-equation",
+          "caption": "Four waves a second, each 2 m long. Then a way to time sound.",
+          "labels": [
+            "frequency",
+            "wavelength",
+            "distance"
+          ],
+          "showAt": [
+            "Measuring the speed of sound in air"
+          ]
+        },
+        {
+          "diagram": "p6-timing-a-ripple",
+          "caption": "Time one ripple across a measured distance.",
+          "labels": [],
+          "showAt": [
+            "Measuring the speed of ripples"
+          ]
+        }
+      ],
       "writeBullets": [
         "Wave equation: v = fλ (speed = frequency × wavelength)",
         "Rearrangement: f = v ÷ λ (frequency = speed ÷ wavelength)",
@@ -145,7 +246,42 @@
       "cardFlag": true,
       "diagram": "p6-boundary",
       "diagramCaption": "Reflection, absorption and transmission.",
-      "pictures": [{"diagram": "p6-boundary", "caption": "Reflection, absorption and transmission.", "labels": ["reflection", "absorption", "transmission"]}],
+      "pictures": [
+        {
+          "diagram": "p6-angles-at-a-wall",
+          "caption": "Both angles are measured from the normal.",
+          "labels": [],
+          "showAt": [
+            "the wave bounces back off"
+          ]
+        },
+        {
+          "diagram": "p6-angle-to-the-surface",
+          "caption": "If you are given the angle to the surface, take it away from 90°.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-energy-taken-in",
+          "caption": "In absorption, the material takes in the energy.",
+          "labels": [],
+          "showAt": [
+            "takes in the wave"
+          ]
+        },
+        {
+          "diagram": "p6-boundary",
+          "caption": "Reflection, absorption and transmission.",
+          "labels": [
+            "reflection",
+            "absorption",
+            "transmission"
+          ],
+          "showAt": [
+            "What happens depends on the wave"
+          ]
+        }
+      ],
       "writeBullets": [
         "Boundary — where two different materials meet",
         "Reflection — the wave bounces back. Angle of incidence = angle of reflection (from the normal)",
@@ -181,7 +317,52 @@
       "cardFlag": true,
       "diagram": "p6-measuring-waves",
       "diagramCaption": "A ripple tank from the side, and a stretched string.",
-      "pictures": [{"diagram": "p6-measuring-waves", "caption": "A ripple tank from the side, and a stretched string.", "labels": ["ripple tank", "paddle", "vibration generator", "pulley", "mass"]}],
+      "pictures": [
+        {
+          "diagram": "p6-ripple-tank",
+          "caption": "A lamp above the water makes shadows of the ripples on paper.",
+          "labels": [],
+          "showAt": [
+            "is a shallow tray of water"
+          ]
+        },
+        {
+          "diagram": "p6-strobe",
+          "caption": "Each flash catches the ripples in the same place.",
+          "labels": [],
+          "showAt": [
+            "A strobe light makes them"
+          ]
+        },
+        {
+          "diagram": "p6-many-waves",
+          "caption": "Measure several waves, then divide by the number of waves.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-string-set-up",
+          "caption": "A string shaken at one end and kept tight by a mass.",
+          "labels": [],
+          "showAt": [
+            "A string runs over a pulley"
+          ]
+        },
+        {
+          "diagram": "p6-measuring-waves",
+          "caption": "A ripple tank from the side, and a stretched string.",
+          "labels": [
+            "ripple tank",
+            "paddle",
+            "vibration generator",
+            "pulley",
+            "mass"
+          ],
+          "showAt": [
+            "Each piece of apparatus suits"
+          ]
+        }
+      ],
       "writeBullets": [
         "Ripple tank: a strobe light or a photo freezes the waves so you can measure λ",
         "Measure across several waves, then divide, for a more accurate wavelength",

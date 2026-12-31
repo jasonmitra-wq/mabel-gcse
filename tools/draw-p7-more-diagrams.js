@@ -31,13 +31,13 @@ D['p7-permanent-induced'] = [462, () => {
 // MUST SHOW: reverse the current OR the field and the force reverses; reverse both and it does not; along the field: none.
 D['p7-motor-effect'] = [470, () => {
   let s = title('A force on the wire');
-  const pan = (x, y, cap, I, B) => { const F = xp([0, 0, I], [B, 0, 0])[1], cy = y + 62; must(Math.abs(F) === 1, 'force at right angles');
+  const pan = (x, y, cap, I, B, ask) => { const F = xp([0, 0, I], [B, 0, 0])[1], cy = y + 62; must(Math.abs(F) === 1, 'force at right angles');
     let q = t(x, y + 6, cap, { bold: 1, size: 15 }) + pole(x, cy - 30, 34, 60, B > 0 ? 'N' : 'S') + pole(x + 172, cy - 30, 34, 60, B > 0 ? 'S' : 'N');
     q += [-20, 20].map(o => dash(x + 38, cy + o, x + 168, cy + o, BLUE, 1.8) + head(x + (B > 0 ? 74 : 58), cy + o, B > 0 ? 0 : Math.PI, BLUE, 8)).join('');
-    q += arrow(x + 103, cy - 15 * F, x + 103, cy - 46 * F, BRASS, 4.6, 13) + t(x + 114, cy - 36 * F + 5, 'force', { size: 14, c: BRASS, bold: 1, halo: 1 });
+    q += ask ? t(x + 126, cy + 8, '?', { size: 24, c: BRASS, bold: 1, halo: 1 }) : arrow(x + 103, cy - 15 * F, x + 103, cy - 46 * F, BRASS, 4.6, 13) + t(x + 114, cy - 36 * F + 5, 'force', { size: 14, c: BRASS, bold: 1, halo: 1 });
     q += blank(circ(x + 103, cy, 12)) + pth(circ(x + 103, cy, 12), RED, 2.8) + (I > 0 ? dot(x + 103, cy, 4, RED) : line(x + 97, cy - 6, x + 109, cy + 6, RED, 2.6) + line(x + 97, cy + 6, x + 109, cy - 6, RED, 2.6)); return q; };
   must(xp([0, 0, 1], [1, 0, 0])[1] === 1, 'current towards you, field to the right: force up');
-  s += pan(20, 60, 'To start with', 1, 1) + pan(254, 60, 'Current reversed', -1, 1) + pan(20, 196, 'Field reversed', 1, -1) + pan(254, 196, 'Both reversed', -1, -1);
+  s += pan(20, 60, 'To start with', 1, 1) + pan(254, 60, 'Current reversed', -1, 1) + pan(20, 196, 'Field reversed', 1, -1) + pan(254, 196, 'Both reversed: which way?', -1, -1, 1);   // a question in the lesson, so its answer is not drawn
   s += pth(circ(29, 336, 9), RED, 2.4) + dot(29, 336, 3, RED) + t(46, 341, 'current towards you', { size: 15 }) + pth(circ(263, 336, 9), RED, 2.4) + line(258, 331, 268, 341, RED, 2.2) + line(258, 341, 268, 331, RED, 2.2) + t(280, 341, 'current away from you', { size: 15 });
   s += dash(20, 358, 460, 358, FNT, 1.4) + t(20, 384, 'Current along the field: no force', { bold: 1, size: 15 }) + pole(300, 366, 28, 34, 'N', 15) + pole(432, 366, 28, 34, 'S', 15) + line(334, 383, 426, 383, RED, 4) + head(386, 383, 0, RED, 10);
   return s + t(20, 424, 'The force is at right angles to both the current') + t(20, 446, 'and the field.');
@@ -73,10 +73,10 @@ const trans = (x, y, a, b) => { const O = rect(x, y, 150, 104), I = rect(x + 32,
 
 // MUST SHOW: 100 : 1000 with 230 V gives 2300 V; 500 : 25 with 4000 V gives 200 V; the same p.d. on every turn.
 D['p7-transformer-turns'] = [458, () => {
-  must(230 / 100 === 2300 / 1000 && 4000 / 500 === 200 / 25, 'turns ratio');
+  must(230 / 100 === 2300 / 1000 && 230 / 1000 === 23 / 100, 'turns ratio');
   let s = title('More turns, more potential difference');
   const row = (y, a, n1, n2, v1, v2, d1, d2, each) => t(20, y, a, { bold: 1 }) + trans(165, y + 14, d1, d2) + t(20, y + 60, `${n1} turns`, { size: 15, c: RED }) + t(20, y + 82, v1, { bold: 1, c: RED, size: 18 }) + t(460, y + 60, `${n2} turns`, { size: 15, c: BLUE, end: 1 }) + t(460, y + 82, v2, { bold: 1, c: BLUE, size: 18, end: 1 }) + t(240, y + 140, each, { mid: 1, size: 15, c: BRASS, bold: 1 });
-  s += row(68, 'Step-up: more turns on the secondary', 100, 1000, '230 V', '2300 V', 2, 11, '2.3 V on every turn, both sides') + dash(20, 224, 460, 224, FNT, 1.4) + row(252, 'Step-down: fewer turns on the secondary', 500, 25, '4000 V', '200 V', 11, 2, '8 V on every turn, both sides');
+  s += row(68, 'Step-up: more turns on the secondary', 100, 1000, '230 V', '2300 V', 2, 11, '2.3 V on every turn, both sides') + dash(20, 224, 460, 224, FNT, 1.4) + row(252, 'Step-down: fewer turns on the secondary', 1000, 100, '230 V', '23 V', 11, 2, '0.23 V on every turn, both sides');
   return s + t(20, 420, 'Red: the primary coil. Blue: the secondary coil.', { size: 15 }) + t(20, 442, 'Not every turn is drawn.', { size: 14, c: MUTED });
 }];
 

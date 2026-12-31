@@ -22,12 +22,37 @@
       "diagramCaption": "The changing field in the iron core links the primary coil to the secondary coil.",
       "pictures": [
         {
+          "diagram": "p7-what-a-transformer-does",
+          "caption": "A transformer changes the size of an alternating potential difference.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-iron-ring",
+          "caption": "Two coils, wound on one ring of iron.",
+          "labels": [],
+          "showAt": [
+            "The core is made of iron"
+          ]
+        },
+        {
           "diagram": "p7-transformer",
           "caption": "The changing field in the iron core links the primary coil to the secondary coil.",
           "labels": [
             "primary coil",
             "secondary coil",
             "iron core"
+          ],
+          "showAt": [
+            "has two coils of wire"
+          ]
+        },
+        {
+          "diagram": "p7-ac-or-dc",
+          "caption": "AC keeps reversing. DC goes one way only.",
+          "labels": [],
+          "showAt": [
+            "makes a constant magnetic field"
           ]
         }
       ],
@@ -66,8 +91,44 @@
       "examFlag": true,
       "cardFlag": true,
       "diagram": "p7-transformer-turns",
-      "diagramCaption": "The two worked examples.",
-      "pictures": [{"diagram": "p7-transformer-turns", "caption": "The two worked examples.", "labels": ["primary coil", "secondary coil", "step-up", "step-down"]}],
+      "diagramCaption": "More turns on the secondary: a higher potential difference. Fewer turns: a lower one.",
+      "pictures": [
+        {
+          "diagram": "p7-counting-turns",
+          "caption": "One turn is one loop of wire round the core.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-same-share-each-turn",
+          "caption": "Every turn, on either coil, has the same potential difference.",
+          "labels": [],
+          "showAt": [
+            "Why the turns matter"
+          ]
+        },
+        {
+          "diagram": "p7-transformer-turns",
+          "caption": "More turns on the secondary: a higher potential difference. Fewer turns: a lower one.",
+          "labels": [
+            "primary coil",
+            "secondary coil",
+            "step-up",
+            "step-down"
+          ],
+          "showAt": [
+            "Rearrangements"
+          ]
+        },
+        {
+          "diagram": "p7-transformer-letters",
+          "caption": "The transformer equation, letter by letter.",
+          "labels": [],
+          "showAt": [
+            "The link between potential differences"
+          ]
+        }
+      ],
       "writeBullets": [
         "Transformer equation: Vp/Vs = np/ns",
         "Step-up: ns > np → Vs > Vp (the output potential difference is higher than the input)",
@@ -100,7 +161,50 @@
       "cardFlag": true,
       "diagram": "p7-transformer-power",
       "diagramCaption": "Two rectangles with the same area: the same power.",
-      "pictures": [{"diagram": "p7-transformer-power", "caption": "Two rectangles with the same area: the same power.", "labels": ["primary", "secondary", "power"]}],
+      "pictures": [
+        {
+          "diagram": "p7-no-energy-wasted",
+          "caption": "With no energy wasted, power out equals power in.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-power-letters",
+          "caption": "The power equation, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "power in equals power out"
+          ]
+        },
+        {
+          "diagram": "p7-one-up-one-down",
+          "caption": "The same power: twice the potential difference, half the current.",
+          "labels": [],
+          "showAt": [
+            "the current must decrease in proportion"
+          ]
+        },
+        {
+          "diagram": "p7-current-from-the-supply",
+          "caption": "Find the power first, then divide by the supply’s potential difference.",
+          "labels": [],
+          "showAt": [
+            "finding the current drawn from the supply"
+          ]
+        },
+        {
+          "diagram": "p7-transformer-power",
+          "caption": "Two rectangles with the same area: the same power.",
+          "labels": [
+            "primary",
+            "secondary",
+            "power"
+          ],
+          "showAt": [
+            "a transformer steps the potential difference up"
+          ]
+        }
+      ],
       "writeBullets": [
         "Power equation (100% efficient transformer): Vs × Is = Vp × Ip",
         "Step-up potential difference → the current decreases in proportion",
@@ -124,7 +228,37 @@
       "cardFlag": true,
       "diagram": "p7-high-pd",
       "diagramCaption": "From the power station to homes, and the heat lost on the way.",
-      "pictures": [{"diagram": "p7-high-pd", "caption": "From the power station to homes, and the heat lost on the way.", "labels": ["step-up", "step-down", "cables", "heat lost"]}],
+      "pictures": [
+        {
+          "diagram": "p7-cables-get-warm",
+          "caption": "A current in a cable heats it.",
+          "labels": [],
+          "showAt": [
+            "The power lost as heat in the cables"
+          ]
+        },
+        {
+          "diagram": "p7-same-power-two-ways",
+          "caption": "A high potential difference sends the same power with a small current.",
+          "labels": [],
+          "showAt": [
+            "Power is sent through the cables"
+          ]
+        },
+        {
+          "diagram": "p7-high-pd",
+          "caption": "From the power station to homes, and the heat lost on the way.",
+          "labels": [
+            "step-up",
+            "step-down",
+            "cables",
+            "heat lost"
+          ],
+          "showAt": [
+            "raise the potential difference from the power station"
+          ]
+        }
+      ],
       "writeBullets": [
         "Power is sent at a very high potential difference, so at a low current",
         "For the same power (P = V × I), a higher potential difference means a smaller current",

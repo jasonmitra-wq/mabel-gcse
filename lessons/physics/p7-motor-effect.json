@@ -20,7 +20,42 @@
       "cardFlag": true,
       "diagram": "p7-motor-effect",
       "diagramCaption": "The same wire, seen end on, four times.",
-      "pictures": [{"diagram": "p7-motor-effect", "caption": "The same wire, seen end on, four times.", "labels": ["force", "current", "field"]}],
+      "pictures": [
+        {
+          "diagram": "p7-wire-across-field",
+          "caption": "A wire carrying a current, between the poles of a magnet.",
+          "labels": [],
+          "showAt": [
+            "conductor inside a magnetic field"
+          ]
+        },
+        {
+          "diagram": "p7-all-at-right-angles",
+          "caption": "The force, the field and the current are at right angles.",
+          "labels": [],
+          "showAt": [
+            "acts perpendicular to both"
+          ]
+        },
+        {
+          "diagram": "p7-along-or-across",
+          "caption": "The force is biggest when the wire goes straight across the field.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-motor-effect",
+          "caption": "The same wire, seen end on, four times.",
+          "labels": [
+            "force",
+            "current",
+            "field"
+          ],
+          "showAt": [
+            "The direction of the force reverses if"
+          ]
+        }
+      ],
       "writeBullets": [
         "Motor effect — a current-carrying conductor in a magnetic field feels a force",
         "The magnet and the conductor exert a force on each other",
@@ -52,12 +87,37 @@
       "diagramCaption": "Left hand: thumb for force, first finger for field, second finger for current.",
       "pictures": [
         {
+          "diagram": "p7-field-n-to-s",
+          "caption": "The field goes from the north pole to the south pole.",
+          "labels": [],
+          "showAt": [
+            "point your index finger"
+          ]
+        },
+        {
+          "diagram": "p7-towards-or-away",
+          "caption": "A dot: the current comes towards you. A cross: it goes away.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-fbi",
+          "caption": "F for force, B for field and I for current.",
+          "labels": [],
+          "showAt": [
+            "Memory aid"
+          ]
+        },
+        {
           "diagram": "p7-left-hand-rule",
           "caption": "Left hand: thumb for force, first finger for field, second finger for current.",
           "labels": [
             "force",
             "field",
             "current"
+          ],
+          "showAt": [
+            "All three fingers must be"
           ]
         }
       ],
@@ -89,7 +149,43 @@
       "cardFlag": true,
       "diagram": "p7-force-bil",
       "diagramCaption": "The worked example: a 0.5 m wire at right angles to the field.",
-      "pictures": [{"diagram": "p7-force-bil", "caption": "The worked example: a 0.5 m wire at right angles to the field.", "labels": ["force", "current", "field", "length"]}],
+      "pictures": [
+        {
+          "diagram": "p7-length-in-the-field",
+          "caption": "Only the part of the wire in the field counts.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-flux-density",
+          "caption": "A stronger field has a bigger magnetic flux density.",
+          "labels": [],
+          "showAt": [
+            "This is how strong the magnetic field is"
+          ]
+        },
+        {
+          "diagram": "p7-bil-letters",
+          "caption": "The equation for the force, with the unit for each letter.",
+          "labels": [],
+          "showAt": [
+            "For a conductor at right angles"
+          ]
+        },
+        {
+          "diagram": "p7-force-bil",
+          "caption": "The worked example: a 0.5 m wire at right angles to the field.",
+          "labels": [
+            "force",
+            "current",
+            "field",
+            "length"
+          ],
+          "showAt": [
+            "The force increases if you"
+          ]
+        }
+      ],
       "writeBullets": [
         "F = B I l: Force (N) = magnetic flux density (T) × current (A) × length (m)",
         "Larger B (stronger magnet) → larger force",
@@ -120,6 +216,14 @@
       "diagramCaption": "One side of the coil is pushed up and the other is pushed down, so the coil turns.",
       "pictures": [
         {
+          "diagram": "p7-two-sides-of-the-coil",
+          "caption": "The current goes opposite ways along the two long sides.",
+          "labels": [],
+          "showAt": [
+            "A coil of wire sits in a magnetic field"
+          ]
+        },
+        {
           "diagram": "p7-motor",
           "caption": "One side of the coil is pushed up and the other is pushed down, so the coil turns.",
           "labels": [
@@ -128,6 +232,25 @@
             "brush",
             "force",
             "current"
+          ],
+          "showAt": [
+            "The split-ring commutator solves this"
+          ]
+        },
+        {
+          "diagram": "p7-more-turning-effect",
+          "caption": "Four ways to make the turning effect bigger.",
+          "labels": [],
+          "showAt": [
+            "To make the turning effect bigger"
+          ]
+        },
+        {
+          "diagram": "p7-cone-and-coil",
+          "caption": "The coil is fixed to the cone. The magnet does not move.",
+          "labels": [],
+          "showAt": [
+            "A coil of wire is fixed to a cone"
           ]
         },
         {
@@ -138,7 +261,16 @@
             "coil",
             "cone",
             "varying current"
+          ],
+          "showAt": [
+            "The force reverses each time"
           ]
+        },
+        {
+          "diagram": "p7-headphones",
+          "caption": "Headphones have a tiny loudspeaker for each ear.",
+          "labels": [],
+          "aiOnly": true
         }
       ],
       "writeBullets": [

@@ -17,7 +17,60 @@
       "cardFlag": true,
       "diagram": "p7-permanent-induced",
       "diagramCaption": "Magnets attract or repel. Iron is only ever attracted.",
-      "pictures": [{"diagram": "p7-permanent-induced", "caption": "Magnets attract or repel. Iron is only ever attracted.", "labels": ["attract", "repel", "induced magnet", "iron", "steel"]}],
+      "pictures": [
+        {
+          "diagram": "p7-two-poles",
+          "caption": "The forces are strongest at the two poles.",
+          "labels": [],
+          "showAt": [
+            "Every permanent magnet has a north pole"
+          ]
+        },
+        {
+          "diagram": "p7-like-and-unlike",
+          "caption": "Like poles repel. Unlike poles attract.",
+          "labels": [],
+          "showAt": [
+            "The basic rule is"
+          ]
+        },
+        {
+          "diagram": "p7-magnetic-or-not",
+          "caption": "Iron, steel, cobalt and nickel are magnetic. Most other materials are not.",
+          "labels": [],
+          "showAt": [
+            "Materials like aluminium"
+          ]
+        },
+        {
+          "diagram": "p7-nail-near-magnet",
+          "caption": "Near a magnet, an iron nail becomes a magnet too.",
+          "labels": [],
+          "showAt": [
+            "becomes magnetised when placed"
+          ]
+        },
+        {
+          "diagram": "p7-permanent-induced",
+          "caption": "Magnets attract or repel. Iron is only ever attracted.",
+          "labels": [
+            "attract",
+            "repel",
+            "induced magnet",
+            "iron",
+            "steel"
+          ],
+          "showAt": [
+            "always causes a force of attraction"
+          ]
+        },
+        {
+          "diagram": "p7-iron-or-steel",
+          "caption": "Iron soon loses its magnetism. Steel keeps it.",
+          "labels": [],
+          "aiOnly": true
+        }
+      ],
       "writeBullets": [
         "Permanent magnets — always magnetic. Often made of steel, or alloys of cobalt, nickel or neodymium",
         "Unlike poles attract and like poles repel. It is a non-contact force acting through the field",
@@ -52,6 +105,22 @@
       "diagramCaption": "The lines loop from the north pole to the south pole. They are closest together at the poles.",
       "pictures": [
         {
+          "diagram": "p7-field-region",
+          "caption": "Inside the field, a magnetic material feels a force.",
+          "labels": [],
+          "showAt": [
+            "is the region around a magnet"
+          ]
+        },
+        {
+          "diagram": "p7-close-or-spread",
+          "caption": "Lines close together show a stronger field.",
+          "labels": [],
+          "showAt": [
+            "Where field lines are"
+          ]
+        },
+        {
           "diagram": "p7-bar-magnet-field",
           "caption": "The lines loop from the north pole to the south pole. They are closest together at the poles.",
           "labels": [
@@ -59,6 +128,39 @@
             "north pole",
             "south pole",
             "compass"
+          ],
+          "showAt": [
+            "shows the direction of the force on a north pole"
+          ]
+        },
+        {
+          "diagram": "p7-never-cross",
+          "caption": "If two lines crossed, one point would have two directions.",
+          "labels": [],
+          "showAt": [
+            "Field lines never cross"
+          ]
+        },
+        {
+          "diagram": "p7-plotting-compass",
+          "caption": "Use a small compass to plot a field line, dot by dot.",
+          "labels": [],
+          "showAt": [
+            "use a small plotting compass"
+          ]
+        },
+        {
+          "diagram": "p7-compass-anywhere",
+          "caption": "A compass points north wherever you are.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-earths-field",
+          "caption": "The Earth has a magnetic field, like a giant bar magnet.",
+          "labels": [],
+          "showAt": [
+            "Earth acts like a giant bar magnet"
           ]
         }
       ],
@@ -93,12 +195,43 @@
       "diagramCaption": "The field makes circles around the wire. Further from the wire, the circles are more spread out.",
       "pictures": [
         {
+          "diagram": "p7-current-off",
+          "caption": "With no current in the wire, every compass points north.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-conventional-current",
+          "caption": "Conventional current goes from the + end round to the − end.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-right-hand-grip",
+          "caption": "Right hand: thumb along the current, fingers curl along the field.",
+          "labels": [],
+          "showAt": [
+            "Wrap your right hand"
+          ]
+        },
+        {
           "diagram": "p7-straight-wire-field",
           "caption": "The field makes circles around the wire. Further from the wire, the circles are more spread out.",
           "labels": [
             "current",
             "magnetic field",
             "compass"
+          ],
+          "showAt": [
+            "a magnetic field is produced around the wire"
+          ]
+        },
+        {
+          "diagram": "p7-turns-add-up",
+          "caption": "The fields of all the turns add together.",
+          "labels": [],
+          "showAt": [
+            "Shaping a wire into"
           ]
         },
         {
@@ -109,6 +242,17 @@
             "current",
             "north pole",
             "south pole"
+          ],
+          "showAt": [
+            "The overall field pattern"
+          ]
+        },
+        {
+          "diagram": "p7-add-an-iron-core",
+          "caption": "An iron core makes the field much stronger.",
+          "labels": [],
+          "showAt": [
+            "because iron concentrates the field lines"
           ]
         }
       ],
@@ -148,6 +292,28 @@
       "diagramCaption": "The small current in the coil closes the contacts, so a large current flows in the other circuit.",
       "pictures": [
         {
+          "diagram": "p7-scrapyard-crane",
+          "caption": "Switch the current off, and the crane drops the scrap.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-stronger-electromagnet",
+          "caption": "More turns or more current makes an electromagnet stronger.",
+          "labels": [],
+          "showAt": [
+            "What affects the strength of an electromagnet"
+          ]
+        },
+        {
+          "diagram": "p7-two-circuits",
+          "caption": "The coil in one circuit works the switch in the other.",
+          "labels": [],
+          "showAt": [
+            "switches controlled electrically"
+          ]
+        },
+        {
           "diagram": "p7-relay",
           "caption": "The small current in the coil closes the contacts, so a large current flows in the other circuit.",
           "labels": [
@@ -157,6 +323,25 @@
             "contacts",
             "small current",
             "large current"
+          ],
+          "showAt": [
+            "How a relay works"
+          ]
+        },
+        {
+          "diagram": "p7-electric-bell",
+          "caption": "The striker breaks its own circuit each time it moves.",
+          "labels": [],
+          "showAt": [
+            "Electric bells"
+          ]
+        },
+        {
+          "diagram": "p7-circuit-breaker",
+          "caption": "A current that is too big pulls the switch open.",
+          "labels": [],
+          "showAt": [
+            "a fault current creates"
           ]
         }
       ],

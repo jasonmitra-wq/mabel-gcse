@@ -79,7 +79,8 @@
     {
      "id": "1.2",
      "type": "say",
-     "text": "Now this lesson. A transformer is a device that changes the size of an alternating potential difference: one that keeps reversing direction, like AC."
+     "text": "Now this lesson. A transformer is a device that changes the size of an alternating potential difference: one that keeps reversing direction, like AC.",
+     "picture": "p7-what-a-transformer-does"
     },
     {
      "id": "1.3",
@@ -94,7 +95,8 @@
     {
      "id": "1.5",
      "type": "say",
-     "text": "Both coils are wound round the same iron core: a ring of iron that links the two coils. The core carries the changing magnetic field from one coil to the other. Iron is used because it is easily magnetised: it becomes a strong magnet as soon as a field acts on it."
+     "text": "Both coils are wound round the same iron core: a ring of iron that links the two coils. The core carries the changing magnetic field from one coil to the other. Iron is used because it is easily magnetised: it becomes a strong magnet as soon as a field acts on it.",
+     "picture": "p7-iron-ring"
     },
     {
      "id": "1.6",
@@ -142,7 +144,8 @@
     {
      "id": "1.2b",
      "type": "say",
-     "text": "A current that flows one way only, like the current from a cell, is called direct current (DC)."
+     "text": "A current that flows one way only, like the current from a cell, is called direct current (DC).",
+     "picture": "p7-ac-or-dc"
     },
     {
      "id": "1.9",
@@ -195,12 +198,14 @@
     {
      "id": "2.1",
      "type": "say",
-     "text": "Each loop of wire in a coil is called a turn. The two coils can have different numbers of turns, and this sets the size of the output potential difference."
+     "text": "Each loop of wire in a coil is called a turn. The two coils can have different numbers of turns, and this sets the size of the output potential difference.",
+     "picture": "p7-counting-turns"
     },
     {
      "id": "2.2",
      "type": "say",
-     "text": "Here is why. The same changing field passes through every turn of both coils, so each turn, on either coil, has the same share of potential difference."
+     "text": "Here is why. The same changing field passes through every turn of both coils, so each turn, on either coil, has the same share of potential difference.",
+     "picture": "p7-same-share-each-turn"
     },
     {
      "id": "2.2b",
@@ -247,7 +252,8 @@
     {
      "id": "2.5",
      "type": "say",
-     "text": "With fewer secondary turns than primary turns, the potential difference goes down instead: a step-down transformer."
+     "text": "With fewer secondary turns than primary turns, the potential difference goes down instead: a step-down transformer.",
+     "picture": "p7-transformer-turns"
     },
     {
      "id": "2.6",
@@ -257,7 +263,8 @@
     {
      "id": "2.6b",
      "type": "say",
-     "text": "Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary."
+     "text": "Vp is the input potential difference and Vs the output one, both in volts (V). np and ns are the numbers of turns: p for primary, s for secondary.",
+     "picture": "p7-transformer-letters"
     },
     {
      "id": "2.7",
@@ -354,7 +361,8 @@
     {
      "id": "3.1",
      "type": "say",
-     "text": "Now power. A 100% efficient transformer wastes no energy, so its power output equals its power input."
+     "text": "Now power. A 100% efficient transformer wastes no energy, so its power output equals its power input.",
+     "picture": "p7-no-energy-wasted"
     },
     {
      "id": "3.2",
@@ -364,7 +372,8 @@
     {
      "id": "3.2b",
      "type": "say",
-     "text": "For a 100% efficient transformer this gives Vs × Is = Vp × Ip. Ip is the primary (input) current and Is the secondary (output) current, in amperes (A)."
+     "text": "For a 100% efficient transformer this gives Vs × Is = Vp × Ip. Ip is the primary (input) current and Is the secondary (output) current, in amperes (A).",
+     "picture": "p7-power-letters"
     },
     {
      "id": "3.3",
@@ -416,12 +425,14 @@
     {
      "id": "3.5",
      "type": "say",
-     "text": "The power is the same on both sides. So where the potential difference is higher, on the secondary of a step-up transformer, the current is lower."
+     "text": "The power is the same on both sides. So where the potential difference is higher, on the secondary of a step-up transformer, the current is lower.",
+     "picture": "p7-one-up-one-down"
     },
     {
      "id": "3.5b",
      "type": "say",
-     "text": "To find the current drawn from the supply, the primary current Ip, divide the power by the supply's potential difference: Ip = (Vs × Is) ÷ Vp."
+     "text": "To find the current drawn from the supply, the primary current Ip, divide the power by the supply's potential difference: Ip = (Vs × Is) ÷ Vp.",
+     "picture": "p7-current-from-the-supply"
     },
     {
      "id": "3.6",
@@ -454,7 +465,8 @@
     {
      "id": "3.7",
      "type": "say",
-     "text": "Real transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise."
+     "text": "Real transformers are not 100% efficient. In calculations, we assume they are, unless you are told otherwise.",
+     "picture": "p7-transformer-power"
     },
     {
      "id": "3.8",
@@ -480,7 +492,8 @@
     {
      "id": "4.2",
      "type": "say",
-     "text": "The cables have resistance, so a current heats them. The power lost as heat is P = I²R. P is the power in watts (W), I the current in amperes (A), and R the resistance in ohms (Ω)."
+     "text": "The cables have resistance, so a current heats them. The power lost as heat is P = I²R. P is the power in watts (W), I the current in amperes (A), and R the resistance in ohms (Ω).",
+     "picture": "p7-cables-get-warm"
     },
     {
      "id": "4.3",
@@ -517,7 +530,8 @@
     {
      "id": "4.4",
      "type": "say",
-     "text": "The same power can be sent with a very high potential difference and a small current, or a low potential difference and a large current."
+     "text": "The same power can be sent with a very high potential difference and a small current, or a low potential difference and a large current.",
+     "picture": "p7-same-power-two-ways"
     },
     {
      "id": "4.5",
@@ -554,7 +568,8 @@
     {
      "id": "4.6",
      "type": "say",
-     "text": "Step-up transformers at the power station raise the potential difference for the cables. Step-down transformers lower it again for homes."
+     "text": "Step-up transformers at the power station raise the potential difference for the cables. Step-down transformers lower it again for homes.",
+     "picture": "p7-high-pd"
     },
     {
      "id": "4.7",

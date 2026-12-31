@@ -22,12 +22,45 @@
       "diagramCaption": "The needle moves only while the magnet moves. With the magnet still, there is no current.",
       "pictures": [
         {
+          "diagram": "p7-coil-and-ammeter",
+          "caption": "A coil joined to a sensitive ammeter, with no cell.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p7-magnet-into-coil",
           "caption": "The needle moves only while the magnet moves. With the magnet still, there is no current.",
           "labels": [
             "coil",
             "magnet",
             "ammeter"
+          ],
+          "showAt": [
+            "If a conductor moves relative"
+          ]
+        },
+        {
+          "diagram": "p7-cutting-field-lines",
+          "caption": "A moving wire cuts through the field lines.",
+          "labels": [],
+          "showAt": [
+            "through magnetic field lines"
+          ]
+        },
+        {
+          "diagram": "p7-one-coil-to-another",
+          "caption": "A changing field from one coil induces a potential difference in the other.",
+          "labels": [],
+          "showAt": [
+            "Or changing the current in a nearby coil"
+          ]
+        },
+        {
+          "diagram": "p7-complete-circuit",
+          "caption": "A current flows only if the circuit is complete.",
+          "labels": [],
+          "showAt": [
+            "the induced potential difference drives"
           ]
         }
       ],
@@ -59,7 +92,44 @@
       "cardFlag": true,
       "diagram": "p7-induced-pd",
       "diagramCaption": "A magnet going into a coil, and three ways to get more.",
-      "pictures": [{"diagram": "p7-induced-pd", "caption": "A magnet going into a coil, and three ways to get more.", "labels": ["magnet", "coil", "potential difference"]}],
+      "pictures": [
+        {
+          "diagram": "p7-more-turns-cut",
+          "caption": "More turns give a bigger potential difference.",
+          "labels": [],
+          "showAt": [
+            "more conductor cuts through field lines"
+          ]
+        },
+        {
+          "diagram": "p7-in-and-out",
+          "caption": "Pull the magnet out, and the current reverses.",
+          "labels": [],
+          "showAt": [
+            "Two things set the direction"
+          ]
+        },
+        {
+          "diagram": "p7-coil-becomes-a-magnet",
+          "caption": "An induced current gives the coil a north pole and a south pole.",
+          "labels": [],
+          "showAt": [
+            "This field opposes the original change"
+          ]
+        },
+        {
+          "diagram": "p7-induced-pd",
+          "caption": "A magnet going into a coil, and three ways to get more.",
+          "labels": [
+            "magnet",
+            "coil",
+            "potential difference"
+          ],
+          "showAt": [
+            "depends on three things"
+          ]
+        }
+      ],
       "writeBullets": [
         "Faster movement → larger induced potential difference",
         "Stronger magnetic field → larger induced potential difference",
@@ -87,6 +157,28 @@
       "diagramCaption": "The output goes above and below zero, because it reverses every half turn.",
       "pictures": [
         {
+          "diagram": "p7-turning-in-a-field",
+          "caption": "A coil turning between the poles of a magnet, seen end on.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p7-slip-rings",
+          "caption": "The rings turn with the coil. The brushes stay still.",
+          "labels": [],
+          "showAt": [
+            "The coil connects to the outside circuit"
+          ]
+        },
+        {
+          "diagram": "p7-ac-graph",
+          "caption": "One turn of the coil gives one cycle.",
+          "labels": [],
+          "showAt": [
+            "So a graph of potential difference"
+          ]
+        },
+        {
           "diagram": "p7-alternator",
           "caption": "The output goes above and below zero, because it reverses every half turn.",
           "labels": [
@@ -95,7 +187,24 @@
             "brush",
             "potential difference",
             "time"
+          ],
+          "showAt": [
+            "to make alternating current"
           ]
+        },
+        {
+          "diagram": "p7-greatest-and-zero",
+          "caption": "Greatest when the face lies along the field lines, zero when it is across them.",
+          "labels": [],
+          "showAt": [
+            "when the plane of the coil is parallel"
+          ]
+        },
+        {
+          "diagram": "p7-split-ring",
+          "caption": "Every half turn, the two halves swap brushes.",
+          "labels": [],
+          "aiOnly": true
         },
         {
           "diagram": "p7-dynamo",
@@ -106,6 +215,9 @@
             "brush",
             "potential difference",
             "time"
+          ],
+          "showAt": [
+            "is a series of humps"
           ]
         }
       ],
@@ -148,6 +260,20 @@
       "diagramCaption": "Sound moves the diaphragm and coil in the magnetic field, so a varying current is induced.",
       "pictures": [
         {
+          "diagram": "p7-diaphragm",
+          "caption": "Sound waves make the diaphragm move back and forth.",
+          "labels": [],
+          "showAt": [
+            "The pressure variations of a sound wave"
+          ]
+        },
+        {
+          "diagram": "p7-coil-on-the-diaphragm",
+          "caption": "The coil moves with the diaphragm, in the field of a magnet.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p7-microphone",
           "caption": "Sound moves the diaphragm and coil in the magnetic field, so a varying current is induced.",
           "labels": [
@@ -155,6 +281,9 @@
             "coil",
             "permanent magnet",
             "varying current"
+          ],
+          "showAt": [
+            "This induces a varying"
           ]
         }
       ],

@@ -19,7 +19,44 @@
       "cardFlag": true,
       "diagram": "p6-sound-wave",
       "diagramCaption": "A speaker cone pushes the air. With no air, there is no sound.",
-      "pictures": [{"diagram": "p6-sound-wave", "caption": "A speaker cone pushes the air. With no air, there is no sound.", "labels": ["compressions", "rarefactions", "vacuum"]}],
+      "pictures": [
+        {
+          "diagram": "p6-vibrating-things",
+          "caption": "A speaker cone, a drum skin and a string all make sound by vibrating.",
+          "labels": [],
+          "showAt": [
+            "It is made by vibrating"
+          ]
+        },
+        {
+          "diagram": "p6-air-back-and-forth",
+          "caption": "The particles move back and forth along the line the sound travels.",
+          "labels": [],
+          "showAt": [
+            "The particles oscillate"
+          ]
+        },
+        {
+          "diagram": "p6-high-and-low-pressure",
+          "caption": "Compressions are at high pressure. Rarefactions are at low pressure.",
+          "labels": [],
+          "showAt": [
+            "are regions of high pressure"
+          ]
+        },
+        {
+          "diagram": "p6-sound-wave",
+          "caption": "A speaker cone pushes the air. With no air, there is no sound.",
+          "labels": [
+            "compressions",
+            "rarefactions",
+            "vacuum"
+          ],
+          "showAt": [
+            "This is why there is no sound in space"
+          ]
+        }
+      ],
       "writeBullets": [
         "Sound is a mechanical longitudinal wave. Particles oscillate parallel to the direction of travel",
         "Made by vibrating objects: a speaker cone, vocal cords, a drum skin",
@@ -55,7 +92,42 @@
       "cardFlag": true,
       "diagram": "p6-speed-of-sound",
       "diagramCaption": "The closer the particles, the faster the sound.",
-      "pictures": [{"diagram": "p6-speed-of-sound", "caption": "The closer the particles, the faster the sound.", "labels": ["solid", "liquid", "gas"]}],
+      "pictures": [
+        {
+          "diagram": "p6-notes-arrive-together",
+          "caption": "High notes and low notes travel at the same speed.",
+          "labels": [],
+          "showAt": [
+            "It does not depend on the frequency"
+          ]
+        },
+        {
+          "diagram": "p6-passing-it-on",
+          "caption": "Particles in a solid pass on vibrations faster than particles in a gas.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-speed-of-sound",
+          "caption": "The closer the particles, the faster the sound.",
+          "labels": [
+            "solid",
+            "liquid",
+            "gas"
+          ],
+          "showAt": [
+            "In solids, particles are closest"
+          ]
+        },
+        {
+          "diagram": "p6-sound-changes-direction",
+          "caption": "Sound can change direction when it goes into a new medium.",
+          "labels": [],
+          "showAt": [
+            "Sound can be reflected"
+          ]
+        }
+      ],
       "writeBullets": [
         "Speed of sound: fastest in solids, slower in liquids, slowest in gases",
         "Solids — strong forces between particles pass vibrations on quickly",
@@ -79,7 +151,62 @@
       "cardFlag": true,
       "diagram": "p6-pitch-loudness",
       "diagramCaption": "Frequency sets the pitch. Amplitude sets the loudness.",
-      "pictures": [{"diagram": "p6-pitch-loudness", "caption": "Frequency sets the pitch. Amplitude sets the loudness.", "labels": ["low pitch", "high pitch", "quiet", "loud", "ultrasound"]}],
+      "pictures": [
+        {
+          "diagram": "p6-high-and-low-notes",
+          "caption": "A higher frequency gives a higher pitch.",
+          "labels": [],
+          "showAt": [
+            "a higher frequency = a higher pitch"
+          ]
+        },
+        {
+          "diagram": "p6-shout-or-whisper",
+          "caption": "A bigger amplitude gives a louder sound.",
+          "labels": [],
+          "showAt": [
+            "a larger amplitude = a louder sound"
+          ]
+        },
+        {
+          "diagram": "p6-ear-drum",
+          "caption": "Sound waves make the ear drum vibrate.",
+          "labels": [],
+          "showAt": [
+            "How we hear"
+          ]
+        },
+        {
+          "diagram": "p6-microphone",
+          "caption": "A microphone takes sound in. A loudspeaker sends sound out.",
+          "labels": [],
+          "showAt": [
+            "In a microphone"
+          ]
+        },
+        {
+          "diagram": "p6-hearing-range",
+          "caption": "Normal human hearing runs from 20 Hz to 20 kHz.",
+          "labels": [],
+          "showAt": [
+            "The range of normal human hearing"
+          ]
+        },
+        {
+          "diagram": "p6-pitch-loudness",
+          "caption": "Frequency sets the pitch. Amplitude sets the loudness.",
+          "labels": [
+            "low pitch",
+            "high pitch",
+            "quiet",
+            "loud",
+            "ultrasound"
+          ],
+          "showAt": [
+            "It is too high for humans"
+          ]
+        }
+      ],
       "writeBullets": [
         "Frequency → pitch: a higher frequency = a higher pitch",
         "Amplitude → loudness: a larger amplitude = a louder sound",
@@ -125,11 +252,45 @@
       "diagramCaption": "The sound goes down to the seabed and back up, so the depth is half the distance it travels.",
       "pictures": [
         {
+          "diagram": "p6-there-and-back",
+          "caption": "The sound goes to the wall and back again.",
+          "labels": [],
+          "showAt": [
+            "reflecting off a hard surface"
+          ]
+        },
+        {
+          "diagram": "p6-partly-reflected",
+          "caption": "At each boundary, some reflects back and the rest carries on.",
+          "labels": [],
+          "showAt": [
+            "When they meet a boundary"
+          ]
+        },
+        {
+          "diagram": "p6-baby-scan",
+          "caption": "Echoes from each boundary build up a picture.",
+          "labels": [],
+          "showAt": [
+            "ultrasound pulses reflect off boundaries",
+            "It is safe for the baby"
+          ]
+        },
+        {
+          "diagram": "p6-hidden-crack",
+          "caption": "The echo from a crack comes back sooner.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p6-echo-sounding",
           "caption": "The sound goes down to the seabed and back up, so the depth is half the distance it travels.",
           "labels": [
             "echo sounding",
             "echo"
+          ],
+          "showAt": [
+            "ships send high-frequency"
           ]
         }
       ],
@@ -177,12 +338,37 @@
       "diagramCaption": "S-waves stop at the liquid outer core. P-waves go through it, and their paths bend.",
       "pictures": [
         {
+          "diagram": "p6-inside-the-earth",
+          "caption": "The core is at the centre of the Earth, and it has two parts.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-p-waves-and-s-waves",
+          "caption": "P-waves are longitudinal. S-waves are transverse.",
+          "labels": [],
+          "showAt": [
+            "There are two types"
+          ]
+        },
+        {
+          "diagram": "p6-s-waves-stop",
+          "caption": "No S-waves arrive on the far side of the Earth.",
+          "labels": [],
+          "showAt": [
+            "Detectors around the world"
+          ]
+        },
+        {
           "diagram": "p6-seismic-waves",
           "caption": "S-waves stop at the liquid outer core. P-waves go through it, and their paths bend.",
           "labels": [
             "P-waves",
             "S-waves",
             "outer core"
+          ],
+          "showAt": [
+            "P-waves change speed"
           ]
         }
       ],

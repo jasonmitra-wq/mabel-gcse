@@ -102,10 +102,11 @@ D['p6-colour'] = [474, () => {
   s += dash(20, 184, 460, 184, FNT, 1.4) + t(20, 210, 'A red filter', { bold: 1 }) + `<path d="${rect(146, 220, 14, 72)}" fill="${VIS[0]}" opacity="0.5"/>` + pth(rect(146, 220, 14, 72), INK, 2);
   s += Y0(232).map((y, i) => line(20, y, i ? 142 : 144, y, VIS[i], 3.4)).join('') + arrow(162, 232, 256, 232, VIS[0], 3.4, 11);
   s += t(276, 236, 'lets red through,', { size: 15 }) + t(276, 255, 'absorbs the rest.', { size: 15 }) + t(276, 281, 'It adds no colour.', { size: 15, bold: 1 });
-  // blue object through the red filter
-  s += dash(20, 308, 460, 308, FNT, 1.4) + t(20, 334, 'A blue object, through the red filter', { bold: 1 }) + fill(rect(20, 350, 40, 52), VIS[4]) + pth(rect(20, 350, 40, 52), INK, 2.2) + line(66, 376, 142, 376, VIS[4], 4) + head(142, 376, 0, VIS[4], 11) + `<path d="${rect(146, 346, 14, 60)}" fill="${VIS[0]}" opacity="0.5"/>` + pth(rect(146, 346, 14, 60), INK, 2) + dash(170, 376, 206, 376) + pth('M212 376 Q232 356 252 376 Q232 396 212 376 Z', INK, 2.2) + dot(232, 376, 5, INK);
-  s += t(276, 360, 'Only blue comes off it.', { size: 15 }) + t(276, 379, 'The filter absorbs blue.', { size: 15 }) + t(276, 405, 'It looks black.', { size: 15, bold: 1 });
-  return s + t(20, 440, 'Reflects them all: white. Absorbs them all: black.') + t(20, 462, 'Filters take colours away.');
+  // white and black objects (the blue object through the filter is a question in the lesson, so it is not drawn here)
+  s += dash(20, 308, 460, 308, FNT, 1.4) + t(20, 334, 'A white object and a black object', { bold: 1 });
+  [[96, '#fdfdf8'], [330, '#0a0a12']].forEach(([x, f]) => { s += VIS.map((c, i) => line(x - 76, 352 + i * 7, x - 2, 352 + i * 7, c, 3)).join('') + fill(rect(x, 346, 22, 56), f) + pth(rect(x, 346, 22, 56), INK, 2.2); if (x === 96) s += [0, 3, 6].map((n, k) => arrow(x - 2, 352 + n * 7, x - 62, 340 + n * 11, VIS[n], 2.4, 8)).join(''); });
+  s += t(130, 372, 'reflects', { size: 15 }) + t(130, 391, 'them all', { size: 15 }) + t(364, 372, 'absorbs', { size: 15 }) + t(364, 391, 'them all', { size: 15 });
+  return s + t(20, 440, 'Reflects them all: it looks white. Absorbs them') + t(20, 462, 'all: it looks black. Filters take colours away.');
 }];
 
 // MUST SHOW: ray box, normal, crosses, both angles from the normal; refraction worked out for glass (n = 1.5), 50° in.

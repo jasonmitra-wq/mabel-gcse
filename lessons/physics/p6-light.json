@@ -21,6 +21,20 @@
       "diagramCaption": "The angle of incidence equals the angle of reflection. Both are measured from the normal.",
       "pictures": [
         {
+          "diagram": "p6-ray-and-normal",
+          "caption": "A ray of light, and the normal where it hits.",
+          "labels": [],
+          "showAt": [
+            "This is an imaginary line"
+          ]
+        },
+        {
+          "diagram": "p6-protractor",
+          "caption": "Measure the angle from the normal round to the ray.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
           "diagram": "p6-reflection",
           "caption": "The angle of incidence equals the angle of reflection. Both are measured from the normal.",
           "labels": [
@@ -29,6 +43,17 @@
             "reflected ray",
             "angle of incidence",
             "angle of reflection"
+          ],
+          "showAt": [
+            "Drawing a reflection ray diagram"
+          ]
+        },
+        {
+          "diagram": "p6-smooth-or-rough",
+          "caption": "A smooth surface reflects light one way. A rough surface scatters it.",
+          "labels": [],
+          "showAt": [
+            "a smooth surface (a mirror)"
           ]
         }
       ],
@@ -69,6 +94,30 @@
       "diagramCaption": "The ray bends toward the normal going into the glass, and away from the normal coming out.",
       "pictures": [
         {
+          "diagram": "p6-into-glass",
+          "caption": "Going into glass, the ray bends toward the normal.",
+          "labels": [],
+          "showAt": [
+            "When light passes from air into glass"
+          ]
+        },
+        {
+          "diagram": "p6-along-the-normal",
+          "caption": "Light travelling along the normal does not bend.",
+          "labels": [],
+          "showAt": [
+            "it does not change direction"
+          ]
+        },
+        {
+          "diagram": "p6-slower-in-glass",
+          "caption": "In the same time, light goes less far in glass.",
+          "labels": [],
+          "showAt": [
+            "The wave travels at a different speed"
+          ]
+        },
+        {
           "diagram": "p6-refraction",
           "caption": "The ray bends toward the normal going into the glass, and away from the normal coming out.",
           "labels": [
@@ -76,13 +125,25 @@
             "refracted ray",
             "angle of incidence",
             "angle of refraction"
+          ],
+          "showAt": [
+            "Drawing a refraction ray diagram"
           ]
+        },
+        {
+          "diagram": "p6-pond-wave-fronts",
+          "caption": "Each ring joins the points along one crest.",
+          "labels": [],
+          "aiOnly": true
         },
         {
           "diagram": "p6-wave-fronts",
           "caption": "The end of each wave front that reaches the glass first slows down first, so the wave front turns.",
           "labels": [
             "wave front"
+          ],
+          "showAt": [
+            "joining the points along the crest"
           ]
         }
       ],
@@ -124,7 +185,44 @@
       "cardFlag": true,
       "diagram": "p6-colour",
       "diagramCaption": "What happens to each colour at an object and at a filter.",
-      "pictures": [{"diagram": "p6-colour", "caption": "What happens to each colour at an object and at a filter.", "labels": ["red object", "red filter", "blue object"]}],
+      "pictures": [
+        {
+          "diagram": "p6-white-light",
+          "caption": "A prism splits white light into its colours.",
+          "labels": [],
+          "showAt": [
+            "is a mix of all the colours"
+          ]
+        },
+        {
+          "diagram": "p6-visible-colours",
+          "caption": "The colours of visible light, from the longest wavelength to the shortest.",
+          "labels": [],
+          "aiOnly": true
+        },
+        {
+          "diagram": "p6-colour",
+          "caption": "What happens to each colour at an object and at a filter.",
+          "labels": [
+            "red object",
+            "red filter",
+            "white object",
+            "black object"
+          ],
+          "showAt": [
+            "does not let light through",
+            "absorbs some wavelengths and transmits others"
+          ]
+        },
+        {
+          "diagram": "p6-see-through",
+          "caption": "Transparent, translucent and opaque materials.",
+          "labels": [],
+          "showAt": [
+            "Objects that let light through"
+          ]
+        }
+      ],
       "writeBullets": [
         "White light is a mix of all colours. Each colour has its own narrow band of wavelength and frequency",
         "Opaque object: its colour is the wavelengths it reflects most. The rest are absorbed",
@@ -162,6 +260,14 @@
       "diagramCaption": "The three rays meet at one point. The image there is real and upside down.",
       "pictures": [
         {
+          "diagram": "p6-convex-focus",
+          "caption": "A convex lens brings parallel rays together at the principal focus.",
+          "labels": [],
+          "showAt": [
+            "is thicker in the middle"
+          ]
+        },
+        {
           "diagram": "p6-convex-lens",
           "caption": "The three rays meet at one point. The image there is real and upside down.",
           "labels": [
@@ -169,6 +275,25 @@
             "principal focus",
             "focal length",
             "real image"
+          ],
+          "showAt": [
+            "Ray diagrams for a convex lens"
+          ]
+        },
+        {
+          "diagram": "p6-magnifying-glass",
+          "caption": "A magnifying glass makes a virtual image.",
+          "labels": [],
+          "showAt": [
+            "the rays only appear to spread out"
+          ]
+        },
+        {
+          "diagram": "p6-concave-focus",
+          "caption": "A concave lens spreads parallel rays apart.",
+          "labels": [],
+          "showAt": [
+            "is thinner in the middle"
           ]
         },
         {
@@ -178,6 +303,33 @@
             "concave lens",
             "principal focus",
             "virtual image"
+          ],
+          "showAt": [
+            "use two standard rays"
+          ]
+        },
+        {
+          "diagram": "p6-lens-uses",
+          "caption": "Three uses of a convex lens, and the image each one makes.",
+          "labels": [],
+          "showAt": [
+            "virtual, magnified"
+          ]
+        },
+        {
+          "diagram": "p6-magnification",
+          "caption": "Magnification compares the height of the image with the height of the object.",
+          "labels": [],
+          "showAt": [
+            "Magnification is a ratio"
+          ]
+        },
+        {
+          "diagram": "p6-lens-practical",
+          "caption": "Move the screen until the image is sharp, then measure.",
+          "labels": [],
+          "showAt": [
+            "Put a lit object in front"
           ]
         }
       ],
@@ -258,7 +410,53 @@
       "cardFlag": true,
       "diagram": "p6-ray-box-practical",
       "diagramCaption": "A ray box, a mirror and a glass block, seen from above.",
-      "pictures": [{"diagram": "p6-ray-box-practical", "caption": "A ray box, a mirror and a glass block, seen from above.", "labels": ["ray box", "normal", "mirror", "glass"]}],
+      "pictures": [
+        {
+          "diagram": "p6-ray-box",
+          "caption": "A lamp in a box with a narrow slit makes a thin ray.",
+          "labels": [],
+          "showAt": [
+            "makes a thin beam of light"
+          ]
+        },
+        {
+          "diagram": "p6-ray-box-practical",
+          "caption": "A ray box, a mirror and a glass block, seen from above.",
+          "labels": [
+            "ray box",
+            "normal",
+            "mirror",
+            "glass"
+          ],
+          "showAt": [
+            "Draw a straight line on the paper"
+          ]
+        },
+        {
+          "diagram": "p6-through-the-block",
+          "caption": "Join the marks to see the path through the block.",
+          "labels": [],
+          "showAt": [
+            "Draw round a block"
+          ]
+        },
+        {
+          "diagram": "p6-refraction-curve",
+          "caption": "Angle of refraction against angle of incidence: a curve.",
+          "labels": [],
+          "showAt": [
+            "A graph of angle of refraction"
+          ]
+        },
+        {
+          "diagram": "p6-thin-or-thick-ray",
+          "caption": "A thin ray is easier to mark.",
+          "labels": [],
+          "showAt": [
+            "Use a thin ray"
+          ]
+        }
+      ],
       "writeBullets": [
         "Ray box, protractor, mirror, and blocks of different materials",
         "Mark the ray with crosses, remove the mirror or block, then join the crosses",
